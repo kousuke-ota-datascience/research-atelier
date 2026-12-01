@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000330",
+  "notion_url": "https://app.notion.com/p/429e5855be39818e86b8e5b8e0d51a0f",
+  "title": "Prediction of Arrival Time of Vessels Considering Future Weather Conditions",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Applied Sciences",
+  "authors": "Takahiro Ogura; Teppei Inoue; Naoshi Uchihira",
+  "year": 2021,
+  "url": "https://doi.org/10.3390/app11104410",
+  "doi": "10.3390/app11104410",
+  "version_or_edition": null,
+  "reliability_note": "原著。本文テキストを確認。スクリーンショット取得失敗。家電・自動車関連貨物の船舶到着時刻予測であり、調達全体ではない。過去の予報データの発行時刻の厳密な管理は別途確認。"
+}
