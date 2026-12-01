@@ -1,0 +1,487 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000049",
+  "rq_id": "RQ-000048",
+  "snapshot_at": "2026-12-01T06:09:44Z",
+  "sources": [
+    {
+      "source_id": "SRC-000320",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "ec731faa20958d4ab8e2615a2f23ef808294ad33"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be39814c976ecd2952790e9f"
+    },
+    {
+      "source_id": "SRC-000321",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "8ca45464664dc57f6ce31c3a5d5c91c1a0a39b67"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be398185adf6eb1a5fc5308c"
+    },
+    {
+      "source_id": "SRC-000322",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "16a3c6aa18f6abcd2e478c170151f2d426cd8efa"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be3981beb464d1d4d5bea8af"
+    },
+    {
+      "source_id": "SRC-000323",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "04bd87d0471d72168aa862e745a1d81283aa53f0"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be3981249b3cc27a2ca59dc0"
+    },
+    {
+      "source_id": "SRC-000324",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "6b0781c714aa672aae18d2161acd6c3e32b54878"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be3981daa6a2caeb3fd25e25"
+    },
+    {
+      "source_id": "SRC-000325",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "8c7af860e2b9894d4abe95a7f78ba061c29ceec3"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be398110ba0ddad294fb9326"
+    },
+    {
+      "source_id": "SRC-000326",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "76bbf2ae29150c3c1c8a98aa67e32db0c67d57ed"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be3981408be2c1bbe3ff5bfb"
+    },
+    {
+      "source_id": "SRC-000327",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "322d214cbb191a4ae1cff7d1df9019822222a81e"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be3981bf80b6e61607f44c5d"
+    },
+    {
+      "source_id": "SRC-000328",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "401b0d635bebd2394c801068b3f70d978b565125"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be398131bd79dc69564026ce"
+    },
+    {
+      "source_id": "SRC-000329",
+      "source_revision": {
+        "commit_sha": "3071a6aebe5bf2b128f677094f42b6a5aad6a804",
+        "blob_sha": "d97681d00345a8a001bc60c6c0316dde915d0e09"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be398144a26bc2a3242373c8"
+    },
+    {
+      "source_id": "SRC-000330",
+      "source_revision": {
+        "commit_sha": "e384df9ead191880e3aba444af574f95002a67df",
+        "blob_sha": "dceee86b0f1742488b5bae927624e4b410e0b172"
+      },
+      "accessed_at": "2026-12-01T06:08:00Z",
+      "notion_url": "https://app.notion.com/p/429e5855be39818e86b8e5b8e0d51a0f"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "韓国造船所の配管スプール調達を対象とし、資材払い出し完了から完成品の受入までを製造・後処理の工程として扱う。実績106,403スプール、2,919,961イベントを用いた。",
+      "source_locator": "§3, §4.1",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000320",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39814ba14cffab4854d450",
+          "title": "EV-000561"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "12静的属性と5動的属性を用い、イベント系列の時間情報をBiLSTMで表現し、静的属性のMLP表現と結合して所要時間を回帰する。",
+      "source_locator": "§3, §4.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000320",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981b9b751d6ff785791b3",
+          "title": "EV-000562"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "Table 2の提案法のMAEは製造4.18日、後処理1.66日、調達4.66日、静的決定木はそれぞれ5.45日、3.35日、6.02日。Table 3のBiLSTM調達MAEは4.44日、Table 4の時間情報を除く比較では8.11日。表間の数値は別々に扱う。",
+      "source_locator": "§4.2, Table 2–4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000320",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981818300f2d22d0dfaf1",
+          "title": "EV-000563"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "産業設備メーカーのERP履歴（2018–2021年）から160,048購買注文、17,728 SKUを分析。発注から受入までの期間を扱い、42か月の学習期間と6か月のテスト期間を設けた。",
+      "source_locator": "§5, empirical data",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39812dace1ebe6c976d8b1",
+          "title": "EV-000564"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "部品記述の類似性、サプライヤー、購買履歴等から特徴量を構成し、線形回帰・ランダムフォレスト・勾配ブースティング等を比較する。新規SKUの推定にも部品間類似性を利用する。",
+      "source_locator": "§4–5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39814a966fc2f3c8e9af0a",
+          "title": "EV-000565"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "ランダムフォレストによる既存ERPパラメータ比のMSE低減は30%超と報告。新規SKUでも約25%の低減が報告される。在庫への効果はシミュレーションに基づき、実現した削減額とは区別する。",
+      "source_locator": "§5–6, results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39817fbc96c752a4636985",
+          "title": "EV-000566"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "鋼構造物製造企業の単一機械における99製品の実測データ、8製品カテゴリを使用。製品のサイズ、径、重量等をモデル入力とする。",
+      "source_locator": "Materials and methods",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000322",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39815589bdeb4ea1784458",
+          "title": "EV-000567"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "決定木、ランダムフォレスト、勾配ブースティングを比較。交差検証を用いた勾配ブースティングはR²=0.969727010、MAE=4.3、RMSE=8.75、MAPE=19.25%。交差検証なしのMAPEは198.90–214.46%。時間単位は本抽出では確定しない。",
+      "source_locator": "Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000322",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39811696d2f6bc684cc95f",
+          "title": "EV-000568"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "未製造品についてモデルから所要時間を推定した例を掲載。これらの推定値について実績との比較は確認されない。",
+      "source_locator": "Table 5, conclusion",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000322",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981158024c20093ca3b28",
+          "title": "EV-000569"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "ドイツの少量多品種機械メーカーにおけるサプライヤー納入遅延を、購買プロセスの早い段階で予測する回帰モデルを提案し、実際の企業事例に適用する。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39815da6c3ef6b980227eb",
+          "title": "EV-000570"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "購買プロセスに由来する特徴量を用い、遅延の程度を予測対象とする。部品識別子を用いる改善を検討する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39818bbea8d59d74383a40",
+          "title": "EV-000571"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "自動車部品調達の4年間の履歴、2,248部品、159サプライヤーを対象に、二回の分割納入を扱う。",
+      "source_locator": "§2, industrial case",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000324",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be398175a0d6f44f3d8dbcca",
+          "title": "EV-000572"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "注文属性を入力にCatBoostを用い、約束納期に対する二回の納入時点と数量を予測する。",
+      "source_locator": "§2.1–2.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000324",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39816586cfef0e2bf9c4ab",
+          "title": "EV-000573"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "分割納入を明示した方法では、分割納入を区別しないCatBoost比較法に対し、75%のケースでDCIEが小さいと報告する。これは評価指標の比較であり実運用の費用削減額ではない。",
+      "source_locator": "Results, DCIE comparison",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000324",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981cb9bf5c74e3be4591d",
+          "title": "EV-000574"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "ロッテルダム・アムステルダムを含む港湾に関係するコンテナ船・タンカーのAIS、船舶静的属性、海上気象・海象を位置・時刻・船舶IDで統合。風、雨、気温、波向等を利用する。",
+      "source_locator": "Data preparation, Table 4",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000325",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981efb4b8c653a891716b",
+          "title": "EV-000575"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "CNN、LSTM、attention等を組み合わせ、船舶到着時刻を推定する。",
+      "source_locator": "Proposed VATP architecture",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000325",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981b19dc0ce04465ea7ab",
+          "title": "EV-000576"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "AIS拡張情報と船舶属性のみの構成はRMSE 14.2497、MAPE 42.98%、気象情報を含む構成はRMSE 10.6301、MAPE 35.11%と報告する。RMSEの時間単位は本抽出では確定しない。",
+      "source_locator": "Table 5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000325",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981d89ae6e24073446b72",
+          "title": "EV-000577"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "釜山港に向かう船舶のAIS軌跡、静的船舶情報、時刻対応する海上気象情報を用いて残存航海時間を予測する。",
+      "source_locator": "Abstract, model description",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000326",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be398126aa59f5f9f68f7522",
+          "title": "EV-000578"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "局所・大域の時系列表現と船舶静的情報を階層的cross-attention Transformerで統合する。",
+      "source_locator": "Abstract, model architecture",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000326",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981618731df4167bd550e",
+          "title": "EV-000579"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "テストデータ15%（4,425サンプル）における提案法のMAE 29.35分、RMSE 40.06分。XGBoostのMAE 51.42分、LSTM 37.66分と報告する。",
+      "source_locator": "Table 6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000326",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981739fa5e0284b517a9a",
+          "title": "EV-000580"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "鉄鋼業の資材調達プロセスに対してVSMを適用し、交渉・文書確認・見積待ち等を含む工程時間を分析して改善を提案する。",
+      "source_locator": "Abstract, value stream mapping",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000327",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981b6ac8edcd5b50fdc0f",
+          "title": "EV-000581"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "調達リードタイム41日から21日への短縮を報告する。将来リードタイムの予測モデルによる性能比較は確認されない。",
+      "source_locator": "Abstract, results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000327",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be398121b110dc1756fb4acd",
+          "title": "EV-000582"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "日立建機と滋賀大学の共同研究では、納期遅延予測の説明可能性を重視し、専門知識を用いた要因選択と判別・回帰モデルを検討する。数週間前と数か月前の予測に関する評価を扱う。",
+      "source_locator": "2024年度研究概要",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000328",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39813881f2ffbf2855197c",
+          "title": "EV-000583"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "機械学習を用いた検討を記載する。公表資料からは実購買データの規模・種類、数値性能および実運用効果を確定できない。",
+      "source_locator": "2025年度研究概要",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000328",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be398186ac4feac8e6b5a192",
+          "title": "EV-000584"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "産業用配管スプールの製作期間予測を対象に、6,989件の記録を使用し、製品構成や工場負荷の情報を取り込む。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000329",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981c5a000d0bb42bf0086",
+          "title": "EV-000585"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "木ベースの機械学習手法により経験則を用いる比較法比でMAPEを35%低減し、相関係数0.8を報告する。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000329",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39814d9f4bff869928ac1f",
+          "title": "EV-000586"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "家電・自動車関連貨物の船舶について、過去航海データと気象庁の波浪GPV・風GSMの情報を統合する。波高、波向、波周期、東西・南北風成分を利用する。",
+      "source_locator": "§3.1, §4, Tables 1–3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000330",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981d5a0befcdb56890f21",
+          "title": "EV-000587"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "将来気象に近い過去航路を選び、船首方位・波浪・風を条件にベイズ学習で区間速力を推定し、区間所要時間を積み上げて到着時刻を求める。",
+      "source_locator": "§3.1–3.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000330",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be3981738c24ffcf58b42a37",
+          "title": "EV-000588"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "精度を100%−航海時間の絶対百分率誤差と定義し、10航海で提案法90%、従来法62%、追加30航海で85%、69%と報告する。追加30航海での平均精度差の95%信頼区間は0.081–0.23、p=0.00036。",
+      "source_locator": "§4, Table 4, Appendix A",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000330",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/429e5855be39816e8e98d7b917793369",
+          "title": "EV-000589"
+        }
+      }
+    }
+  ]
+}
