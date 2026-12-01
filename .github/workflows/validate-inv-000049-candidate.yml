@@ -1,27 +1,44 @@
-name: Validate INV-000049 candidate
+name: Prepare independent review INV-000049
 on:
   push:
     branches: ['validation/INV-000049']
 permissions:
   contents: read
 jobs:
-  validate:
+  review-preflight:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: a5204ce84a30fd2eacf26dc4a36d983bb55de26f
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - run: python -m pip install 'jsonschema>=4.18'
-      - name: Validate available canonical stages in order
+      - name: Prepare review target and reconciliation plan
         env:
           PYTHONPATH: src
         run: |
           set -euo pipefail
-          python -m research_atelier.validation.validate_investigation INV-000049 --through 10
-          python -m research_atelier.validation.validate_investigation INV-000049 --through 20
-          if [ -f investigations/INV-000049/30_analysis.json ]; then
-            python -m research_atelier.validation.validate_investigation INV-000049 --through 30
-          fi
+          python - <<'PY'
+          import json, subprocess
+          from dataclasses import asdict
+          from pathlib import Path
+          from research_atelier.reviewing.review_writer import prepare_review_cycle
+          from research_atelier.reviewing.review_state import load_review_history
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          inv='INV-000049'
+          root=Path('investigations')/inv
+          schema=Path('schemas/v2/review_cycle.schema.json')
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          assert sha == 'a5204ce84a30fd2eacf26dc4a36d983bb55de26f'
+          blobs={n:subprocess.check_output(['git','rev-parse',f'{sha}:{root}/{n}.json'],text=True).strip() for n in ('00_context','10_evidence','20_synthesis','30_analysis')}
+          hist=load_review_history(inv,review_dir=root/'reviews',schema_path=schema)
+          assert not hist.issues and not hist.records
+          prepared=prepare_review_cycle(inv,review_dir=root/'reviews',schema_path=schema,target_commit_sha=sha,artifact_blob_shas=blobs)
+          plan=reconcile_payload({'current':{'review_status':'未','latest_review_seq':None},'review':{'latest':None,'issues':list(hist.issues),'target_relation':'missing'},'context':json.loads((root/'00_context.json').read_text()),'events':{'review_requested':True}})
+          print('PREPARED='+json.dumps(asdict(prepared),ensure_ascii=False))
+          print('PLAN='+json.dumps(plan,ensure_ascii=False))
+          assert plan['outcome']=='UPDATE' and plan['changes']=={'Review Status':'レビュー待'}
+          PY
