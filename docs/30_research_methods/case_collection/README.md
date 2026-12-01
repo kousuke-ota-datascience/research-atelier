@@ -18,7 +18,7 @@
 - [L3: 異常検知・故障予測](L3_frameworks/anomaly_detection_failure_prediction.md) — INV-000045の探索結果、INV-000046での適用。
 - [L3: 製造不良の要因分析](L3_frameworks/manufacturing_quality_analysis.md) — INV-000047の固定9カテゴリ。
 - [L3: 研削品質保証・状態基準保全](L3_frameworks/grinding_quality_cbm.md) — INV-000048の固定10カテゴリ。
-- [L3: 調達リードタイム予測](L3_frameworks/procurement_lead_time_prediction.md) — 6カテゴリの候補案（未採択・未検証）。
+- [L3: 調達リードタイム予測](L3_frameworks/procurement_lead_time_prediction.md) — 6カテゴリ採択済み（Context未freeze・実事例による検証は未実施）。
 
 ## 参照手順
 
