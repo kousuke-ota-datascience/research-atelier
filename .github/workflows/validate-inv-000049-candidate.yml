@@ -1,0 +1,27 @@
+name: Validate INV-000049 candidate
+on:
+  push:
+    branches: ['validation/INV-000049']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate available canonical stages in order
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000049 --through 10
+          python -m research_atelier.validation.validate_investigation INV-000049 --through 20
+          if [ -f investigations/INV-000049/30_analysis.json ]; then
+            python -m research_atelier.validation.validate_investigation INV-000049 --through 30
+          fi
