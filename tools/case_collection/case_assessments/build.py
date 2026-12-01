@@ -19,7 +19,7 @@ import sys
 from jsonschema import Draft202012Validator
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 from research_atelier.reviewing.review_state import load_review_history
 from research_atelier.validation.schema_validator import validate_data

@@ -6,10 +6,16 @@
 
 ## 格納先と責務
 
-- `tools/case_assessments/`：生成スクリプト、局所的なJSON Schema、テンプレート、意味論的正規化用プロンプト、単体テストを一体として管理する。Research workflowの正本実装や正本schemaとは分離する。
+- `tools/case_collection/case_assessments/`：生成スクリプト、局所的なJSON Schema、テンプレート、意味論的正規化用プロンプト、単体テストを一体として管理する。Research workflowの正本実装や正本schemaとは分離する。
 - `investigations/<INV-ID>/derived/case_assessments.json`：各Investigationから生成した派生成果物を格納する。ツール自体はInvestigation固有のディレクトリに複製しない。
 
 現行architectureの `docs/00_management/0001_research_architecture.md` および `0003_canonical_artifact_chain.md` のsingle-authority ruleに従う。なお、`docs/98_reusable_artifact/` は旧workflow由来の参照資料であり、本ツールの格納先ではない。本ディレクトリの配置はこの補助ツールについての判断であり、リポジトリ全体の新しい正本仕様を追加するものではない。
+
+## 研究方法論・参照Frameworkとの責務境界
+
+[事例収集の参照基準](../../../docs/30_research_methods/case_collection/README.md) に従う。L2は導出方法論、L3は再利用可能な意味論的参照定義、frozen Contextは当該Investigationで採用した定義のauthorityである。本ツールは採択済み定義とAnalysisを読み取って派生成果物に変換する。L3のcurrent revisionを読み込んで過去のInvestigationの定義を置換したり、意味論的定義をツール内で独立管理したりしない。
+
+既存v1はContextがpinした先行Analysisから、v2/v3はContextから定義を取得する。既存の契約別ID・件数制約は抽出・検証の構造契約であり、意味論的な定義元ではない。新規Frameworkへの対応は互換性を保って別途設計する。ディレクトリ移動後も出力先は `investigations/<INV-ID>/derived/case_assessments.json` のままとする。
 
 ## ファイル構成
 
@@ -28,13 +34,13 @@
 Git checkout上でPython 3.10以上と `jsonschema` を使用する。リポジトリのルートから以下を実行する。
 
 ```sh
-python tools/case_assessments/build.py INV-000046
-python tools/case_assessments/build.py INV-000046 --check
+python tools/case_collection/case_assessments/build.py INV-000046
+python tools/case_collection/case_assessments/build.py INV-000046 --check
 # 生成
-python tools/case_assessments/build.py INV-000047
+python tools/case_collection/case_assessments/build.py INV-000047
 
 # 再生成一致検証
-python tools/case_assessments/build.py INV-000047 --check
+python tools/case_collection/case_assessments/build.py INV-000047 --check
 ```
 
 第1コマンドは生成、第2コマンドは保存済みJSONと再生成結果の完全一致を検証する。
@@ -60,7 +66,7 @@ v1はfrozen Contextから参照frameworkのRQ / INV / commit / blobを取得し�
 後続分析で属性値の分解が必要な場合のみ、プロンプトとoverlayテンプレートを使用する。入力としてbaseline JSON、正確なファイルバイト列のSHA-256（例えば `sha256sum` で取得）、対象のcase ID・factor IDを渡す。結果はbaselineとは別の非正本artifactとして保持する。
 
 ```sh
-python tools/case_assessments/build.py INV-000046 --overlay path/to/semantic_overlay.json
+python tools/case_collection/case_assessments/build.py INV-000046 --overlay path/to/semantic_overlay.json
 ```
 
 この検証ではbaselineの再生成一致、schema、参照先、原文抜粋との一致を確認する。フィールド名や属性への帰属の意味論的妥当性は機械検証だけでは保証できないため、利用前に別途人間またはsemantic reviewによる確認が必要である。overlayをbaselineへ自動統合・承認してはならない。今回の原文保持型baselineの生成にはoverlayを必要としない。
@@ -92,10 +98,10 @@ INV-000048のfrozen Contextにある「固定記述軸は合意済みの10カテ
 
 ```sh
 # 生成
-python tools/case_assessments/build.py INV-000048
+python tools/case_collection/case_assessments/build.py INV-000048
 
 # 再生成一致検証
-python tools/case_assessments/build.py INV-000048 --check
+python tools/case_collection/case_assessments/build.py INV-000048 --check
 ```
 
 - `grinding_adapter.py`：共通review_gate・lineageを使用する厳密抽出adapter。2経路と共通条件の整合を確認する。近接/除外の意味論的区分は正本に従い、生成器で再判定しない。

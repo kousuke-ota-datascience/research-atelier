@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from build import require,lineage,unique_index
 from grinding_adapter import build_grinding_contract
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[3]
 BASE=ROOT/"investigations/INV-000048"
 
 class GrindingAdapterTests(unittest.TestCase):

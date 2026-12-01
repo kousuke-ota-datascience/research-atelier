@@ -28,7 +28,7 @@
 以下のコマンドで検証する。
 
 ```sh
-python tools/case_assessments/build.py INV-ID --overlay path/to/semantic_overlay.json
+python tools/case_collection/case_assessments/build.py INV-ID --overlay path/to/semantic_overlay.json
 ```
 
 スクリプトはID、baselineのハッシュ、対象キーの一意性、原文抜粋の一致、schema適合性を確認する。ただし、属性名や値の帰属の意味論的妥当性はこの検証では保証されない。後続利用の前に別途人間またはsemantic reviewで確認すること。
