@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000327",
+  "notion_url": "https://app.notion.com/p/429e5855be3981bf80b6e61607f44c5d",
+  "title": "Application of lean manufacturing to improve procurement lead time in the case of the steel industry",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "IOP Conference Series: Materials Science and Engineering",
+  "authors": "M. Z. P. Nugroho; S. Hasibuan; H. Adiyatna",
+  "year": 2021,
+  "url": "https://doi.org/10.1088/1757-899X/1010/1/012022",
+  "doi": "10.1088/1757-899X/1010/1/012022",
+  "version_or_edition": null,
+  "reliability_note": "原著会議論文。鋼材調達プロセスの改善研究、予測モデルなし。近接事例として登録。"
+}

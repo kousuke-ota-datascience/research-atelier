@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000326",
+  "notion_url": "https://app.notion.com/p/429e5855be3981408be2c1bbe3ff5bfb",
+  "title": "Hierarchical Cross-Attention Transformer for Remaining Voyage Time prediction using AIS and weather data",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Ocean Engineering",
+  "authors": "Sangseok Lee; Wonhee Lee",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.oceaneng.2026.125806",
+  "doi": "10.1016/j.oceaneng.2026.125806",
+  "version_or_edition": null,
+  "reliability_note": "原著。出版社の検索取得本文・表6を確認。直接ページ403。天候変数の取得時点は別途確認。"
+}

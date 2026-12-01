@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000329",
+  "notion_url": "https://app.notion.com/p/429e5855be398144a26bc2a3242373c8",
+  "title": "Machine-Learning Approach to Predict Total Fabrication Duration of Industrial Pipe Spools",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Construction Engineering and Management",
+  "authors": "Osama Mohsen; Cristian Petre; Yasser Mohamed",
+  "year": 2023,
+  "url": "https://ascelibrary.org/doi/10.1061/JCEMD4.COENG-11973",
+  "doi": "10.1061/JCEMD4.COENG-11973",
+  "version_or_edition": null,
+  "reliability_note": "原著。出版社抄録を確認。データ・モデルは一部非公開。製作時間予測、調達全体ではない。"
+}

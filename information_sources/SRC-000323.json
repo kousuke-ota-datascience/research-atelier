@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000323",
+  "notion_url": "https://app.notion.com/p/429e5855be3981249b3cc27a2ca59dc0",
+  "title": "A novel machine learning model for predicting late supplier deliveries of low-volume-high-variety products with application in a German machinery industry",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Supply Chain Analytics",
+  "authors": "Fabian Steinberg; Peter Burggräf; Johannes Wagner; Benjamin Heinbach; Till Saßmannshausen; Alexandra Brintrup",
+  "year": 2023,
+  "url": "https://www.sciencedirect.com/science/article/pii/S294986352300002X",
+  "doi": "10.1016/j.sca.2023.100003",
+  "version_or_edition": null,
+  "reliability_note": "原著。出版社の検索取得本文・抄録を確認。直接ページ403のため詳細評価条件は未確認。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000321",
+  "notion_url": "https://app.notion.com/p/429e5855be398185adf6eb1a5fc5308c",
+  "title": "Lead Time Prediction for Inventory Optimization With Machine Learning",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Production and Operations Management",
+  "authors": "Robin Reiners; Christiane B. Haubitz; Ulrich W. Thonemann",
+  "year": 2025,
+  "url": "https://journals.sagepub.com/doi/10.1177/10591478251328630",
+  "doi": "10.1177/10591478251328630",
+  "version_or_edition": null,
+  "reliability_note": "原著。産業設備メーカーの歴史的ERPデータ。企業要請によるデータ加工あり。実装報告と在庫シミュレーションを区別。"
+}

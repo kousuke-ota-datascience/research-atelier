@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000320",
+  "notion_url": "https://app.notion.com/p/429e5855be39814c976ecd2952790e9f",
+  "title": "Process-Aware Procurement Lead Time Prediction for Shipyard Delay Mitigation",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Yongjae Lee; Eunhee Park; Daesan Park; Dongho Kim; Jongho Choi; Hyerim Bae",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2601.19296",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著preprint。韓国造船会社の実データ。本文テキスト取得済み、PDFスクリーンショット取得失敗。査読状況・予測時点のevent prefixを留保。"
+}

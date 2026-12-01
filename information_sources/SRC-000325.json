@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000325",
+  "notion_url": "https://app.notion.com/p/429e5855be398110ba0ddad294fb9326",
+  "title": "Enhancing vessel arrival time prediction: A fusion-based deep learning approach",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Expert Systems with Applications",
+  "authors": "Asad Abdi; Chintan Amrit",
+  "year": 2024,
+  "url": "https://doi.org/10.1016/j.eswa.2024.123988",
+  "doi": "10.1016/j.eswa.2024.123988",
+  "version_or_edition": null,
+  "reliability_note": "原著。大学リポジトリの出版版本文テキスト・表5を確認。スクリーンショット取得失敗。気象海象情報の時間的可用性は留保。"
+}

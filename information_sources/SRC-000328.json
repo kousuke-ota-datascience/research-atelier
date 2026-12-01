@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000328",
+  "notion_url": "https://app.notion.com/p/429e5855be398131bd79dc69564026ce",
+  "title": "日立建機と納期遅延予測モデルを開発",
+  "source_type": "Web Page",
+  "journal_or_publisher": "滋賀大学 データサイエンス・AIイノベーション研究推進センター",
+  "authors": null,
+  "year": 2025,
+  "url": "https://dsaic.shiga-u.ac.jp/project/2468/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "共同研究実施大学の公式報告。実務適用を想定するが、データ詳細・数値性能・実運用効果は未開示。"
+}

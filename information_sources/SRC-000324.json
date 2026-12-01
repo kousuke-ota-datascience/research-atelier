@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000324",
+  "notion_url": "https://app.notion.com/p/429e5855be3981daa6a2caeb3fd25e25",
+  "title": "A machine learning model predicting supplier delivery delays under partial shipments conditions: a case study in the automotive sector",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "XXIX Summer School Francesco Turco – Industrial Systems Engineering",
+  "authors": "Lorenzo Civolani; Matteo Gabellini; Alberto Regattieri; Francesca Calabrese; Michele Ronchi",
+  "year": 2024,
+  "url": "https://iris.unife.it/handle/11392/2617792",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著会議論文。大学リポジトリの本文テキスト確認。スクリーンショット取得失敗。部分納入を扱う。"
+}

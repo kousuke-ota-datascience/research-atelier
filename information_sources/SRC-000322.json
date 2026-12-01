@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000322",
+  "notion_url": "https://app.notion.com/p/429e5855be3981beb464d1d4d5bea8af",
+  "title": "The application of machine learning algorithms in the estimation of production lead times: A case study of a steel construction manufacturing company",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Advances in Manufacturing Engineering",
+  "authors": "Şeyma Duymaz; Ali Fuat Güneri",
+  "year": 2024,
+  "url": "https://jame.yildiz.edu.tr/storage/upload/pdfs/1720168522-en.pdf",
+  "doi": "10.14744/ytu.jame.2024.00004",
+  "version_or_edition": null,
+  "reliability_note": "原著。本文とTable 4の画像を確認。鋼構造物の加工時間であり調達全体ではない。"
+}
