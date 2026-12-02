@@ -1,0 +1,72 @@
+name: INV-000052 derivative generation and verification
+on:
+  push:
+    branches: [work/inv-000052-derived]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Generate or verify persisted derivative
+        run: |
+          set -euo pipefail
+          tool=tools/case_collection/case_assessments/build.py
+          out=investigations/INV-000052/derived/case_assessments.json
+          if [ -f "$out" ]; then
+            echo "DERIVATIVE_MODE PERSISTED"
+            python "$tool" INV-000052 --check
+          else
+            echo "DERIVATIVE_MODE GENERATED"
+            python "$tool" INV-000052
+            python "$tool" INV-000052 --check
+            python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("investigations/INV-000052/derived/case_assessments.json")
+          s=p.read_bytes().decode("utf-8")
+          for i in range(0,len(s),2000):
+              print("DERIVED_CHUNK "+json.dumps(s[i:i+2000],ensure_ascii=False))
+          PY
+          fi
+          echo "DERIVATIVE_BLOB $(git hash-object "$out")"
+          echo "DERIVATIVE_SHA256 $(sha256sum "$out" | cut -d' ' -f1)"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path("investigations/INV-000052")
+          data=json.loads((root/"derived/case_assessments.json").read_text())
+          a=json.loads((root/"30_analysis.json").read_text())
+          s=json.loads((root/"20_synthesis.json").read_text())
+          e=json.loads((root/"10_evidence.json").read_text())
+          lines=a["working_answer"]["text"].splitlines()
+          kus={x["knowledge_unit_id"]:x for x in s["knowledge_units"]}
+          evs={x["evidence_id"]:x for x in e["evidence_items"]}
+          import sys,re
+          sys.path.insert(0,"tools/case_collection/case_assessments")
+          from category_adapter import parse_refs
+          from build import require
+          for case in data["cases"]:
+              assert lines[case["analysis_line"]-1]==case["canonical_header"]
+              assert lines[case["scope_analysis_line"]-1]==case["canonical_scope_line"]
+              for row in case["factor_assessments"]:
+                  raw=lines[row["analysis_line"]-1]
+                  assert raw==row["canonical_line"]
+                  groups=re.findall(r"（(K[0-9]{4}[^（）]*)）",raw)
+                  refs=list(dict.fromkeys(k for g in groups for k in parse_refs(g,require)))
+                  assert refs==row["knowledge_unit_refs"],(case["case_id"],row["factor_id"])
+                  ee=sorted({eid for k in refs for eid in kus[k]["evidence_refs"]})
+                  assert ee==row["evidence_refs"]
+                  assert sorted({evs[i]["provenance"]["source_id"] for i in ee})==row["source_refs"]
+          assert data["summary"]["case_count"]==13 and data["summary"]["factor_assessment_count"]==130
+          assert data["summary"]["case_role_counts"]=={"direct":5,"adjacent":8}
+          print("VERIFIED_SUMMARY "+json.dumps(data["summary"]))
+          print("VERIFIED_LINEAGE "+str(sum(len(c["factor_assessments"]) for c in data["cases"])))
+          PY
