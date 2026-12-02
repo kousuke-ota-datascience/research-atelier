@@ -1,0 +1,36 @@
+name: RQ-000049 allocation preflight
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run canonical allocation guard
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
+          rq_id = "RQ-000049"
+          existing = []
+          for p in Path("investigations").glob("*/00_context.json"):
+              c = json.loads(p.read_text(encoding="utf-8"))
+              if c.get("rq_id") == rq_id:
+                  existing.append(c)
+          assert not existing, f"Existing Git contexts: {existing}"
+          result = decide_investigation_allocation_payload({"intent": "retry_completion", "existing": {}, "requested_context": {"rq_id": rq_id, "question_type": "Exploratory"}})
+          print(json.dumps(result, ensure_ascii=False))
+          assert result["decision"] == "allocate_new"
+          print("Git max:", max(p.name for p in Path("investigations").glob("INV-*") if p.is_dir()))
+          PY
