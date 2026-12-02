@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000350",
+  "notion_url": "https://app.notion.com/p/42ae5855be39819ab63fe9b5f3509bf8",
+  "title": "A fine-grained course session recommendation method based on knowledge point pruning",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Scientific Reports",
+  "authors": "Yiwen Zhang; Xiaolan Cao; Wangjian Li; Li Zhang",
+  "year": 2025,
+  "url": "https://d-nb.info/1369624824/34",
+  "doi": "10.1038/s41598-025-95395-y",
+  "version_or_edition": null,
+  "reliability_note": null
+}
