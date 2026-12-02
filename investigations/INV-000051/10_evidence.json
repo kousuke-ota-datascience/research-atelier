@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000051",
   "rq_id": "RQ-000049",
-  "snapshot_at": "2026-12-02T05:08:24.815Z",
+  "snapshot_at": "2026-12-02T05:37:13.014Z",
   "sources": [
     {
       "source_id": "SRC-000331",
@@ -11,7 +11,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "c42986b63f0801882d2da5f5db4594e6cc150b4e"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be39819a8feecd882fde094a"
     },
     {
@@ -20,7 +20,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "b57df001390029b546736cf1b2744cb43089c577"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dfa47dd9fe36742b96"
     },
     {
@@ -29,7 +29,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "d662d7d349c5d4d1b33dd1a57e263ab21da6dd45"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
     },
     {
@@ -38,7 +38,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "cf834541a290c14a4982910d787b7cd4361a3d82"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981d58af0d4687c15fa52"
     },
     {
@@ -47,7 +47,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "0fd4b38d8ef5c5e7481f181a3b5ef3c198fe477c"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be398124b3a0fcac1e3bb7fa"
     },
     {
@@ -56,7 +56,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
     },
     {
@@ -65,7 +65,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "d8d7c0a459cd44d5e96732e37e92f3e630fe154b"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
     },
     {
@@ -74,7 +74,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "6fbd6bb62aefc3468089a558f6f38c2cf4b6966f"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
     },
     {
@@ -83,7 +83,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "94c82af05008209988e360d4d3bd5ac859df5450"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab"
     },
     {
@@ -92,7 +92,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "273e944c24f485025d7fad6b6febabe7c7dd8aec"
       },
-      "accessed_at": "2026-12-02T05:08:24.815Z",
+      "accessed_at": "2026-12-02T05:37:13.014Z",
       "notion_url": "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c"
     }
   ],
@@ -437,7 +437,7 @@
     },
     {
       "evidence_id": "E0027",
-      "content": "対話時間の延長に伴う推薦商品数の増加には逓減があり、質問数・対話ターン数・応答時間の増加は利用者満足度の低下と関連したと報告される。",
+      "content": "対話時間が長いほど推薦商品数は増えるが、性能上の便益は低下する。質問数・対話ターン数・システム応答時間の増加は利用者満足度の低下と関連したと報告される。",
       "source_locator": "UvA DARE / Abstract",
       "note_type": "Result",
       "provenance": {
@@ -879,7 +879,7 @@
     },
     {
       "evidence_id": "E0061",
-      "content": "会話型設定の表ではGPT-4＋BM25のHIT@10=39.48、MRR@10=32.00、GTE単独=8.27、6.12と報告する。BM25とGTEの融合は36.93、18.36であり、この条件で融合・密検索がBM25単独を上回ってはいない。",
+      "content": "会話型設定のTable 3でGPT-4/BM25のRetrieve HIT@10・MRR@10・Rerank MRR@10は39.48・32.00・30.20、GPT-4/GTEは8.27・4.92・7.17、GPT-4/BM25+GTEは36.93・18.36・29.91。",
       "source_locator": "§6.1, Table 3, p.387",
       "note_type": "Result",
       "provenance": {
@@ -1017,6 +1017,344 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be3981d0ad7af2e627a7567d",
           "title": "EV-000673"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "当時のEndeca索引はMARCデータのライブ索引ではない。SirsiDynixのMARCレコードには一意レコード識別子がないため、更新レコードの統合には識別子の優先規則を用いる。更新処理はcronで毎夜実行する。",
+      "source_locator": "Data processing, steps 1–6",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b8a5a2c73fe9d122a4",
+          "title": "EV-000674"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "カタログの表示件数上限10,000件を超える場合は警告を出す。公式ガイドではこの上限はファセットに影響しないとし、絞り込みにファセット・高度検索を推奨する。",
+      "source_locator": "Sorting & Navigating Results; Using Facets",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398125bd28cae72df1dfad",
+          "title": "EV-000675"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "Amazonの書籍記述約150万件にLibraryThingの情報を付加したコレクションを使用する。ISBN単位のXMLレコードで書誌属性、DDC、Amazonの件名・カテゴリ、タグ・評価・レビューを別フィールドとして持つ。同一著作の版違いが複数レコードになることがある。",
+      "source_locator": "§3.1, pp.482–483",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398180bc4dfacee7c68ac6",
+          "title": "EV-000676"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "使用データのDDC付与率は61%であり、一部Amazon件名には書籍と関係しないとみられるノイズがある。著者は短いデータ収集期間と少数参加者も制約として明示した。",
+      "source_locator": "§3.1, p.482; §5, p.492",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811a8329f9774fb71805",
+          "title": "EV-000677"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "提供元はLLM応答が不正確になる可能性や、学習データ・研究文献の偏りが回答に反映される可能性を明記し、提示された出典で確認することを推奨している。",
+      "source_locator": "AI Limitations and Warnings, initial-release documentation updated 2024-09-11",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000334",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981cd9ab1d459e5fab77f",
+          "title": "EV-000678"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "著者はファセット分析・分類の浅い適用と不十分な表示構成を、図書館・文書館・博物館カタログで効果的なファセットナビゲーションを妨げる主要要因の一つと位置付ける。",
+      "source_locator": "Abstract / Findings; publisher abstract, DOI 10.1108/LHT-07-2019-0132",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000335",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d0b9cec72a790a6063",
+          "title": "EV-000679"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "TRECのトピック・ファセット別適合性判定を使用する。質問収集では人間が商用検索器の結果・入力補完候補を参照して候補質問を作り、ファセットとの関連性を評価して不足する質問を追加する。",
+      "source_locator": "§4.1–4.3, arXiv:1907.06554, PDF pp.3–4; §7, p.9",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981708088d334bf1b5a6c",
+          "title": "EV-000680"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "Qulac-Tで文書検索MRR・P@1はOriginalQueryが0.2715・0.1842、NeuQSが0.3625・0.2664。Qulac-FのNeuQSは0.3641・0.2682。表ではNeuQSの全比較ベースラインに対する有意差をp<0.001とする。",
+      "source_locator": "§6.2, Table 3, PDF p.7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aaa85be7fdbeb27637",
+          "title": "EV-000681"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "最良質問を1件選ぶoracleの本文報告はP@1が0.1933から0.4986（相対158%改善）、nDCG@1が0.1460から0.3988（相対173%改善）。抄録のP@1 170%超という表現とは数値が一致しない。結論節は両指標150%超としている。",
+      "source_locator": "§6.2, Oracle question selection: performance, PDF p.7; Abstract; §8, PDF p.9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e2a158ce5627235756",
+          "title": "EV-000682"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "NeuQSと原クエリのMRR比較ではファセットの45%で改善し19%で悪化した。著者は回答に追加情報があっても文書との語彙不一致で順位が悪化する例、無関係な質問に否定回答だけが返る失敗例を示す。",
+      "source_locator": "§6.2, Impact of clarifying questions on facets; Table 4, PDF pp.8–9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398168a64dcab7f1a8634e",
+          "title": "EV-000683"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "Qulacは実対話を収集したものではなく、単一質問・回答を基礎にする。候補質問の品質は参照した商用検索結果の多様性に依存し得る。著者は対話ターン数を固定しており、信頼度による停止判断は今後の課題とする。",
+      "source_locator": "§7 Limitations and Future Work, PDF p.9",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
+          "title": "EV-000684"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "Bing米国英語市場の1.5年分のログから同一セッション内の再定式化を抽出し頻度2以上に限定した。entity type情報には既存知識ベースのカバレッジが不足すると判断し、Bing検索スニペットからReVerbでis-a関係を抽出した。",
+      "source_locator": "§6.1 Data / Query Reformulation Data; Entity Type Data, PDF pp.7–8",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c392fdc4931c680445",
+          "title": "EV-000685"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "評価ではクエリ・質問・最大5件の回答候補を提示し、明確化への有用性、網羅性、理解しやすさ、多様性、順序等を人手で判定した。",
+      "source_locator": "§6.5 Evaluating Candidate Answer Set; §5.5, PDF pp.7,9",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158931ec7f9dded3891",
+          "title": "EV-000686"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "候補集合評価のCASはGood 4.8%、Fair 87.2%、Bad 8.0%。MLEは0.4%、82.4%、17.2%、MMRは0.4%、94.4%、5.2%。著者は最大5候補ですべての意図をカバーすることは多くの場合困難と述べる。",
+      "source_locator": "§6.5, Table 3, PDF p.9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e49df7cd68904c35da",
+          "title": "EV-000687"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "利用者が回答候補を選ぶと元のクエリとその回答を連結して検索器へ投入し、二次検索結果ページを得る。",
+      "source_locator": "§6.6 Secondary Search Result Evaluation, PDF pp.9–10",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39818e8e50c00b53923066",
+          "title": "EV-000688"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "回答選択後の検索結果ページの人手評価ではGood率がCAS 87.3%、MLE 69.9%、MMR 66.8%。Goodは意図に合う回答を上位等の目立つ位置で容易に得られるという判定。再定式化の多いクエリでは概して候補品質が高い。",
+      "source_locator": "§6.6, Table 4–5, PDF pp.9–10",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981be9c33f985844f3cb7",
+          "title": "EV-000689"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "側面推定は再定式化ログに依存し、検索文書等の別情報源の活用は今後の課題。複数ターンの明確化は研究対象外で、短期・長期の利用者履歴を考慮しない。回答候補間の整合性や利用者フィードバックによるモデル改善も今後の課題とする。",
+      "source_locator": "§7 Limitations and Future Directions, PDF p.10",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398199888af42a2286f032",
+          "title": "EV-000690"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "EC向けNERで54階層ラベルに構造化した商品記述を10属性ラベルへ圧縮する。商品カテゴリは文字列、ブランド・シリーズ・対象顧客・用途・装飾・素材・スタイル・仕様・色・機能は文字列リストとして定義されている。CoROMはECのquery-passageデータで訓練したBERT-base dual encoderを用いる。",
+      "source_locator": "Appendix A.1–A.2, Table 5, p.393",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398174a888d8d450a22f29",
+          "title": "EV-000691"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "属性統計取得方式のablationでHIT@10/MRR@10は統計なし15.60/10.69、無作為抽出39.50/19.54、BM25 47.00/38.51、CoROM 45.00/38.09、Text2SQL 39.90/32.40。統計取得方式の比較でありTable 3の最終検索器比較とは異なる。",
+      "source_locator": "§6.3, Table 4, p.388",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e3ad5bc53ad95ea979",
+          "title": "EV-000692"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "質問と回答選択肢を連結しBERTScoreで他の質問・選択肢との類似度を測ると、対話の進行とともに類似度が上昇する傾向を報告した。質問の重複がタスク効率・満足度に悪影響を及ぼす可能性を著者は指摘するが、人間での因果効果は測定していない。",
+      "source_locator": "§6.4, Fig.4, pp.388–389",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810e943ce717731f9aef",
+          "title": "EV-000693"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "人間を介さないLLM模擬利用者評価にはhallucination由来の未同定の偏りが生じ得る。エージェント・模擬利用者のプロンプト感度は体系的に検査していない。",
+      "source_locator": "Limitations / Absence of human users; Lack of analysis of prompt sensitivity, p.389",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f49fbecfd33cdd5243",
+          "title": "EV-000694"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "AliMe KGの商品情報には価格・顧客レビュー等の購入判断に重要な情報が十分含まれない。属性統計で補助するin-context質問生成は強い明示的制約を設けず、常に最適ではないと著者は述べる。",
+      "source_locator": "Limitations / Limitations of datasets; Controllability of clarification questions, p.389",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398134821ed7b57f0c6538",
+          "title": "EV-000695"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "QReCC全体のMRRは固定BM25でT5QR 0.328、CONQRR(mix) 0.373、CONQRR(RL) 0.383、固定dual encoderで0.361、0.395、0.418。未見TREC-ConvのBM25では順に0.230、0.229、0.198であり、全条件での改善ではない。",
+      "source_locator": "§4.2, Table 3, p.10005",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981719babe8dfbd1c8b91",
+          "title": "EV-000696"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "CONQRR(mix)の失敗例では、書き換え時に時間等の文脈を落とした例と、比較対象を取り違えた例を報告する。正解パッセージの順位は各例で人手書き換え6・1に対して69・78であった。",
+      "source_locator": "Appendix, Tables 10–11, p.10014",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398128a7b7eedcbea7c16d",
+          "title": "EV-000697"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "参加者は欧州・アジアの2大学の学生・職員。事前訓練と理解確認を行い、未完了会話・不完全な関連性判定を除外し、ラベル等を手作業で点検・訂正した。",
+      "source_locator": "§2.2 Participants and Quality Control, p.3928",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39818ca125f03053b8586a",
+          "title": "EV-000698"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "対話時間が長いほど推薦商品の関連商品比率は低下する傾向にあり、著者は要求の複雑さが対話時間に影響すると報告する。質問数・ターン数と満足度低下の関係はp<0.05。支援者の質問生成時間が長いほど満足度は低く、顧客の要求開示時間が長いほど満足度は高い傾向を示した。",
+      "source_locator": "§3.2 Conversation Time; §3.3, Fig.4–5, p.3930",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39816ebb6ef7dfc14591b0",
+          "title": "EV-000699"
         }
       }
     }
