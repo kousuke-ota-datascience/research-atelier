@@ -1,0 +1,55 @@
+name: INV-000051 evidence enrichment validation
+on:
+  push:
+    branches: [workflow10/inv-000051-evidence-enrichment]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Canonical validation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 10
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 20
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 30
+      - name: Check preserved boundary and derive review state
+        env:
+          PYTHONPATH: src:tools/case_collection/case_assessments
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          from build import require,lineage,unique_index
+          from exploratory_category_adapter import definitions,parse_cases
+          b=Path("investigations/INV-000051")
+          m=json.loads((b/"reviews/review-000002.json").read_text())
+          c,e,s,a=[json.loads((b/f"{x}.json").read_text()) for x in ("00_context","10_evidence","20_synthesis","30_analysis")]
+          old=json.loads(subprocess.check_output(["git","show","2f32783974b312c001517d613df5c4bf361d2286:"+str(b/"10_evidence.json")],text=True))
+          assert e["evidence_items"][:29]==old["evidence_items"]
+          assert len(e["evidence_items"])==71 and len(e["sources"])==10
+          assert [{k:v for k,v in x.items() if k!="accessed_at"} for x in old["sources"]]==[{k:v for k,v in x.items() if k!="accessed_at"} for x in e["sources"]]
+          assert {r for k in s["knowledge_units"] for r in k["evidence_refs"]}=={x["evidence_id"] for x in e["evidence_items"]}
+          blobs={k:subprocess.check_output(["git","hash-object",str(b/(k+".json"))],text=True).strip() for k in m["target"]["artifact_blob_shas"]}
+          assert blobs["00_context"]==m["target"]["artifact_blob_shas"]["00_context"]
+          assert blobs!=m["target"]["artifact_blob_shas"]
+          old_a=json.loads(subprocess.check_output(["git","show","2f32783974b312c001517d613df5c4bf361d2286:"+str(b/"30_analysis.json")],text=True))
+          assert a["working_answer"]["text"].split("## 事例別記述")[0]==old_a["working_answer"]["text"].split("## 事例別記述")[0]
+          cases=parse_cases(a["working_answer"]["text"],definitions(c,require),a["working_answer"]["knowledge_unit_refs"],unique_index(s["knowledge_units"],"knowledge_unit_id"),unique_index(e["evidence_items"],"evidence_id"),unique_index(e["sources"],"source_id"),require=require,lineage=lineage)
+          assert len(cases)==10 and sum(len(x["factor_assessments"]) for x in cases)==80
+          p=reconcile_payload({"current":{"review_status":"完了","latest_review_seq":2},"review":{"latest":m,"target_relation":"stale","issues":[]},"context":c,"events":{}})
+          assert p["outcome"]=="UPDATE" and p["changes"]["Review Status"]=="再レビュー待" and not p["issues"],p
+          print("REVIEW_PLAN",json.dumps(p,ensure_ascii=False))
+          print("GAP_REPAIR_PASS 71 Evidence, 10 sources, 10 cases, 80 rows; overview unchanged")
+          PY
