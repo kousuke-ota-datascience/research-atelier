@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000052",
   "rq_id": "RQ-000050",
-  "snapshot_at": "2026-12-02T08:46:32Z",
+  "snapshot_at": "2026-12-02T09:03:07.142Z",
   "sources": [
     {
       "source_id": "SRC-000341",
@@ -67,6 +67,60 @@
       },
       "accessed_at": "2026-12-02T17:19:46+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193"
+    },
+    {
+      "source_id": "SRC-000348",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "27c604d812a0c7680bbdf4d2521ad34f10ee710e"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be39815bace2d6f9632e5d17"
+    },
+    {
+      "source_id": "SRC-000349",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "39a087facf7f35b261577a90a776aa718dee4868"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981889af6cb0c9914dc1d"
+    },
+    {
+      "source_id": "SRC-000350",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "630acdf6ced43fb55928c26ac8cba9ec26a1d95b"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be39819ab63fe9b5f3509bf8"
+    },
+    {
+      "source_id": "SRC-000351",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "36a55b65ae9b31b3a8bdd82fd45e753c743d16af"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be398133af3ec52e914ecc24"
+    },
+    {
+      "source_id": "SRC-000352",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "b92e5869156c8fdd763dc63b4ed5d2051feb38bc"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be398119bca8e5ec3aa059cb"
+    },
+    {
+      "source_id": "SRC-000353",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "bc23ec81db052091506c5e2206f99b108cabec34"
+      },
+      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981e0bedeffc4beb9607f"
     }
   ],
   "evidence_items": [
@@ -712,6 +766,1071 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be39811b9694e4bb37267627",
           "title": "EV-000742"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "InterBookの画面は教材本文、目次・用語集・検索へのツールバー、近傍節の階層ナビゲーション、現在節の前提・成果概念一覧で構成される。リンク注釈は目次・用語集・通常ページの全リンクに適用される。",
+      "source_locator": "§2 pp.430–432, Fig.1",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a18e86cf33c8f1b383",
+          "title": "EV-000743"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "データベースと表計算の10問・12問の選択式テストを別の15人で検証し、初期Cronbach α 0.58・0.23を受けて項目を修正した。実験終了時に32人について0.75・0.82と報告した。",
+      "source_locator": "§5.1 pp.435–436",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981019c1acaadd7a6453f",
+          "title": "EV-000744"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "データベース章でANSありの群の平均6.41、なし7.12。表計算章でANSなし7.77、あり8.10。15回超アクセスしたデータベースの部分集団はANSあり8人平均7.9、なし9人平均8.0で有意差なし。",
+      "source_locator": "§5.2 Table 3–4",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a6adf9fb296246ac21",
+          "title": "EV-000745"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "約80%のナビゲーション操作は注釈対象でないContinue/Backボタンを経由し、他資料での学習や既有知識も影響した可能性がある。注釈受容度は緑リンク選択数と赤リンク選択数の差を全アクセス数で除して定義した。",
+      "source_locator": "§5.2–5.3",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819fba7ed65dcb6795fc",
+          "title": "EV-000746"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "端末の帯域に応じ教材メディア種別と容量を推論する。例示端末の帯域18kbpsでは281.25KB以下を許容し、利用可能メモリとの小さい方を採る。",
+      "source_locator": "§4 Rule-Set-3–5",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981639584e17c4115491d",
+          "title": "EV-000747"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "学習者の希望言語と端末の対応言語が一致する場合、その言語をSearchLanguageとして推論する。",
+      "source_locator": "§4 Rule-Set-6",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813c87d1c9f864ff1774",
+          "title": "EV-000748"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "クエリ概念に対応する教材の所要時間が学習可能時間以下なら候補とする。関連概念経由ではCoveredとConsumedを用いて既学習概念・既利用教材を除外する。",
+      "source_locator": "§4 Rule-Set-7 SimilarResourceRule1–2",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981229cfbd1eacdc3986b",
+          "title": "EV-000749"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "抽出概念対に計算機科学教授とデータ科学技術者が前提関係有無を1/0で付与し、ランダム80:20で訓練・テスト分割した。テストラベル分布は均衡化されている。",
+      "source_locator": "Experimentation / implementation details",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398168b5abd5e67fdaa865",
+          "title": "EV-000750"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "コースメタデータ取得はSelenium 3.141.0とSQLite3、前処理と分類はPython 3.7・Scikit-learn、索引・検索はElasticsearch 7.13.2、表示はFlask 1.1.4とBootstrap 3を利用した。",
+      "source_locator": "Experimentation / implementation details",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a6a3cdd33ca01d6a0e",
+          "title": "EV-000751"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "前提関係の分類評価指標はAccuracy、Precision、Recall、F1。著者はRandom ForestのAccuracy 0.90、Gradient Boosting 0.80、Naive Bayes 0.70と報告した。",
+      "source_locator": "Results / RQ2 Table 3",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811a8c09ced3a0ee4104",
+          "title": "EV-000752"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "PREAPの前提関係は非反射・非対称・推移的な二項関係。明示注釈されない推移関係を経路から推論でき、逆向きの非前提関係も非対称性から推論できる。",
+      "source_locator": "§3.2.2 prerequisite annotation",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814e924bc84732408028",
+          "title": "EV-000753"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "教材執筆者が意図した前提構造を抽出するため、注釈者自身の背景知識ではなく、教材中の説明文脈に基づく。AGとKEQにより曖昧事例を扱い、同一箇所を再読して採択・除外・修正する。",
+      "source_locator": "§3.2.2–3.2.3",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f5a2cfe3f7820832af",
+          "title": "EV-000754"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "必須前提と理解深化に有用な前提を重みで区別する拡張を提案しているが、重み付け指示は初稿で評価中とされる。",
+      "source_locator": "§3.2.2",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819a8588fd5b534b84cf",
+          "title": "EV-000755"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "推薦重みはlog10\\|1/(D(d)−P(s))\\|で、Dは教材難易度、Pは学習者の難易度選好。差がゼロにならない調整を行い、0–100へ線形正規化する。",
+      "source_locator": "pp.11–12 Table 1, recommendation weight",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810ea9cae0c99f4f84ed",
+          "title": "EV-000756"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "難易度差D−Pを−0.3、−0.1、0.1、0.3で区切る5段階の説明文を用意し、難易度が合わない教材にも学習上の価値を説明する。",
+      "source_locator": "p.11 Table 1",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981acb198eabb75ec63a0",
+          "title": "EV-000757"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "教材難易度上位5件の平均による選好推定は、詳細な言語特徴や学習者モデルの要素を考慮していないと著者は述べる。",
+      "source_locator": "p.23 limitations",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398175a8cfd2d717bfbbf3",
+          "title": "EV-000758"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "DBNは初期隠れ状態分布P(X1)、過去状態から現在への遷移P(Xt\\|X1:t−1)、隠れ状態から観測への条件付き分布P(Yt\\|Xt)を持つ。現在の観測から過去・現在・将来の状態を推論する。",
+      "source_locator": "§3.5.2",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ff8d2bd31e930cd7e4",
+          "title": "EV-000759"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "全40項目のQ3値は0.36未満、S-X²のp値は0.01超と報告され、著者は採用項目の局所独立性と項目適合を確認した。",
+      "source_locator": "§4.1",
+      "selection_reason": "既存事例の情報充足性再点検：処理機構・評価条件・制約を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812894bac0670117dbc9",
+          "title": "EV-000760"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "学習者、教材、学習履歴をオントロジーとして保持。教材はコース・レッスン・概念・Learning Objectの4階層で、概念間の有向グラフと概念から教材への対応を用いる。",
+      "source_locator": "§4 learner/material models",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981369203e35a5f6307bf",
+          "title": "EV-000761"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "623教材（Cプログラミング、データ構造、データマイニング）。3教員がシラバスに基づき関連を設定し専門家が検証、10教員が教材初期属性を注釈した。",
+      "source_locator": "§6 experimentation",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814f9132cfc4ae1383f1",
+          "title": "EV-000762"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "各教材を3人以上で注釈し、離散属性は多数決、連続属性は平均で初期化する。不一致時は専門家の判断を仰ぎ、学習者のフィードバックで属性を更新する。",
+      "source_locator": "§6 experimentation",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812fac02dc0cbb9ab088",
+          "title": "EV-000763"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "学習者の静的・動的情報として既学習内容、学習選好、所要時間、テスト得点、試行回数等を保持する。能力および教材難易度はログ由来の得点・時間・試行回数を使い動的に計算する。",
+      "source_locator": "§4–5, Table 2, Eqs.1–2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a59e8dff163a180f0e",
+          "title": "EV-000764"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "学習者に開始概念SUと目標概念TUを入力させ、概念グラフの部分DAGでDFSによりSU–TUの経路を列挙する。SUの全前提概念は既知と仮定する。",
+      "source_locator": "§5 path generation, Algorithms 1–2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ce8199c3f898184695",
+          "title": "EV-000765"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "説明教材（テキスト・動画・音声）と評価教材を区別する。学習者類似性によるTop N教材を抽出し、教材難易度と学習者能力が適合するものを選んで経路を構成する。",
+      "source_locator": "§5 selecting suitable LOs, Algorithm 3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dabfa6d38f4779c7bc",
+          "title": "EV-000766"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "JavaのJENA APIでRDF/OWLを利用し、新規学習者に対しSPARQLで類似学習者グループと履歴を取得する。教材メタデータはIEEE LOMと平均評価を使用する。",
+      "source_locator": "§4 Fig.2; §5 selecting suitable LOs",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815a8fa2cec93ea37d46",
+          "title": "EV-000767"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "インドの2大学の計算機科学系学部生96人が事前テスト・学習・練習の3段階を実施し、学習後に最大3問の課題に回答する。実験は2021年2–9月。",
+      "source_locator": "§6 experimentation",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817e8f54f96e9dcadd90",
+          "title": "EV-000768"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "3比較方式との評価で、次善方式比で所要時間予測の平均精度30%、期待得点予測27.8%、評価の比率25.5%の改善を著者が報告した。",
+      "source_locator": "Abstract; §8 conclusions",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817d945ef17a5d872733",
+          "title": "EV-000769"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "初期制約の調整には合成データを使用。教材・トピック数は限定的で、開始概念以前の全項目が既習と仮定し、一部入力誤りの記録を除外した。既存LMSとの統合は将来課題。",
+      "source_locator": "§7 limitations; §8",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000348",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c09301c7c54407aeb0",
+          "title": "EV-000770"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "学生IDのone-hotと学習可能行列から概念別習熟度ベクトルをsigmoidで表す。問題はQ-matrixの概念関連、概念別難易度、問題識別力で表現する。",
+      "source_locator": "§3.3 Eqs.2–5",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398159b9a4e0d846bb1526",
+          "title": "EV-000771"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "概念関連マスクと習熟度−難易度の差、問題識別力を組み合わせ、3全結合層で正答確率を予測する。重みを正に制約して習熟度に対する単調性を保ち、交差エントロピーで学習する。",
+      "source_locator": "§3.3 Eqs.6–10",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813ea24ef0fb28f45943",
+          "title": "EV-000772"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "NeuralCDM+は問題文のword2vec系列をCNNに入力し、手動Q-matrixをラベルにして既定概念への関連を予測する。Q-matrixの概念候補とCNNのtop-k候補を組み合わせ、手動ラベルを優先する。",
+      "source_locator": "§3.4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a4add7c950d3c95f71",
+          "title": "EV-000773"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "Mathは10,268人、1,488概念、864,722回答ログ、ASSISTは4,163人、123概念、324,572回答ログ。概念あたり平均ログ数は2.28と8.05。",
+      "source_locator": "§4.1 Table 1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981148fdbe1b9297e8c44",
+          "title": "EV-000774"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "全結合層512・256・1、sigmoid。CNNは3畳込み層（400/200/100チャネル、カーネル3/4/5）と多ラベル二値交差エントロピー、概念候補k=20を利用。比較はDINA、IRT、MIRT、PMF。",
+      "source_locator": "§4.2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398160968edc7abdece8ce",
+          "title": "EV-000775"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "MathでNeuralCDM accuracy 0.792、RMSE 0.378、AUC 0.820、NeuralCDM+は0.804、0.371、0.835。ASSISTでNeuralCDMは0.719、0.439、0.749。",
+      "source_locator": "§4.3 Table 2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aa98fbfa03b0f399a0",
+          "title": "EV-000776"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "概念別習熟度の順位と該当問題の正答順位の整合をDegree of Agreementで評価し、Q-matrixまたは単調制約の除去でDOAが低下した。",
+      "source_locator": "§4.3 Fig.5",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981038868fb9ee9f71ead",
+          "title": "EV-000777"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "真の習熟度は直接観測できないため正答予測性能は間接評価。ASSISTの長い回答系列には習熟変化や他概念の影響による矛盾があり、静的能力仮定の限界がある。",
+      "source_locator": "§4.3–4.4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000349",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398127beddee5d7a842306",
+          "title": "EV-000778"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "ACDGは対話で学習者の知識点への選好を把握し、コース推薦と質問を反復する方式。知識点候補を剪定して不要な質問・推薦を減らすことを目的とする。",
+      "source_locator": "Abstract; Fig.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817cae6cd127b79b5fbb",
+          "title": "EV-000779"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "MOOCCubeのcourse、course concept、user\\_video-actを使用。コースID・題名・概要・前提コース・動画情報、コースと概念の対応、48,640人の動画視聴行動ファイルを用いる。",
+      "source_locator": "Dataset, Tables 1–3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981259dfcc8cd1ecba8ac",
+          "title": "EV-000780"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "明示的評価がないため視聴時間/動画長を選好の代替指標とし、0.5以上の視聴評価をコースの評価に用いる。視聴比率により1–5へ離散化する。",
+      "source_locator": "Dataset processing Eq.13, Table 4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811098edf28230c112d7",
+          "title": "EV-000781"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "グラフで絞った候補に対し、現学習者と選好知識点を共有する学習者の埋込み、当該知識点と他の知識点の埋込みの類似性を使い剪定する。既受容・拒否の知識点を候補から除く。",
+      "source_locator": "Knowledge point clipping, Eqs.6–8",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981978681caea98bf4b63",
+          "title": "EV-000782"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "候補コース数、肯定回答した知識点数、対話履歴の報酬を連結した状態から知識点への質問またはコース推薦の行動を選ぶ。",
+      "source_locator": "Deep residual Q-learning network Eq.9",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a9b65ed9b503cf1dad",
+          "title": "EV-000783"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "訓練・検証・テスト7:1.5:1.5、推薦リスト長5/10/15、最大対話回数15。質問受容+0.01、質問拒否−0.1、推薦拒否−0.1、最大対話数超過−0.3と報酬設定。",
+      "source_locator": "Experiment settings, Table 5",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981afbf75cf8cf6de1834",
+          "title": "EV-000784"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "DQNは経験再生容量50,000、バッチ128、割引率0.999、RMSProp、20回ごとにtarget network更新、20,000反復。",
+      "source_locator": "Experiment settings",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981bc9140f5e8bbe41cea",
+          "title": "EV-000785"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "ACDGのHR@5/10/15=0.5091/0.6858/0.7229、SCPR=0.4980/0.6337/0.7275。NDCG@5/10/15はACDG 0.7000/0.6381/0.6272、SCPR 0.6784/0.6355/0.6255。",
+      "source_locator": "Table 8",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810b8f93e67b5a3bf35c",
+          "title": "EV-000786"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。",
+      "source_locator": "Results; Ablation experiment, Table 8–10",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819fa9c4f720055107f8",
+          "title": "EV-000787"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "New College English第3版の第3レベルのAudiovisual Said Tutorial（8単元）を使い、主題ごとに関連主題10件、単元語彙から10語を抽出して7,687合成対話を生成。",
+      "source_locator": "§4.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813cb6a0d8b3e0ca76e5",
+          "title": "EV-000788"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "教科書主題を抽出しChatGPTで関連する下位主題に展開することで、単元に基づくが内容を多様化した対話テーマを得る。",
+      "source_locator": "§3.1.1; Appendix A.1.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b9bf04e148def586a1",
+          "title": "EV-000789"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "一方を対象教科書の典型的学生に固定し、もう一方の背景を多様に生成する。主題・persona・単元語彙を条件にChatGPTで対話を生成し、bot役が対話を主導するよう指示する。",
+      "source_locator": "§3.1.2–3.1.3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398107b8f3d90fba0565df",
+          "title": "EV-000790"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "全単元の合成対話でVicuna-13Bをfine-tuneし、運用時には学生が選んだ単元、bot persona、テーマ、抽出語彙をプロンプトにする。",
+      "source_locator": "§3.2–3.3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815cbd9ecd44b737af8c",
+          "title": "EV-000791"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "参加者の75%がEduBotの質問による対話誘導をChatGPTより評価し、ChatGPTを選んだのは4.2%。自然さも62.5%対4.2%。理解できない単語が多いとの選択はEduBot20.8%、ChatGPT37.5%。",
+      "source_locator": "§5 Table 1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c08a84d382dbfbf28f",
+          "title": "EV-000792"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "教科書に直接ない関連主題の提示ではEduBot50.0%、ChatGPT16.7%の選択。一方、教科書に関連する逸話・例・質問の項目はEduBot25.0%、ChatGPT41.7%であった。",
+      "source_locator": "§5 Table 1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813db899c61e7f4d3d44",
+          "title": "EV-000793"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "合成対話に由来する不自然な感情・行動描写や会話状況への誤った仮定が観察された。データ合成とフィルタ改善は将来課題。ユーザ調査は対話評価であり、教材推薦性能や能力推定精度を測っていない。",
+      "source_locator": "§6–7",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398150bc61e492dd697481",
+          "title": "EV-000794"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "53主題についてYouTubeの字幕付き教育動画を収集し、各主題につき経験5年以上の教育専門家2人が学習成果への適合・不適合を付与した。",
+      "source_locator": "§2.1.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c9b222e242261986a8",
+          "title": "EV-000795"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "明示的学習成果を得られない場合は専門家が適合とした教材の字幕を代理表現とし、他教材の字幕埋込みとのcosine類似度で順位付けする。",
+      "source_locator": "§2.1.2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815993b0ecb946819567",
+          "title": "EV-000796"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0098",
+      "content": "長い字幕をモデルの最大入力長以下に分割し、各部分の埋込みを平均して教材全体を表す。8埋込みモデルとYouTube順位を比較。",
+      "source_locator": "§2.1.2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f3bfeef00019706af8",
+          "title": "EV-000797"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0099",
+      "content": "平均ランキングaccuracyはVoyage 0.79、Gemini 0.75、text-embedding-3-large 0.73、bge-small 0.71、YouTube 0.59。Voyage対Geminiは補正後有意差なし、全体Friedman χ²(8)=142.65、p\\<.001。",
+      "source_locator": "§2.1.3 Table 1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398134b43efd29a145446b",
+          "title": "EV-000798"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0100",
+      "content": "6 LLMによる個別化された生成教材を専門家評価し、Voyage埋込みによる適合順位が専門家のラベルと83%の精度で一致したと報告する。",
+      "source_locator": "Abstract; §2.2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981fe83c0f550667c2813",
+          "title": "EV-000799"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0101",
+      "content": "Pythonと機械学習の各6主題、各上位3教材に各10人を割当て、IT/プログラミング経験のない360人が簡潔さを条件とした教材を10分学び、専門家作成の選択式問題に回答した。",
+      "source_locator": "§2.3 learner performance",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981839a2ef58c73998c4b",
+          "title": "EV-000800"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0102",
+      "content": "3群のKruskal–Wallis χ²(2,N=360)=15.39、p\\<.001。上位1位対3位の差は有意だが、隣接順位群間のp=.049はBonferroni補正閾値.017を満たさない。",
+      "source_locator": "§2.3 Table 4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981639959db15a70650d0",
+          "title": "EV-000801"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0103",
+      "content": "53主題のYouTube由来ラベル・限られた生成教材、学習者試験は2領域・短時間の評価。個人の能力推定や長期学習効果は対象としていない。",
+      "source_locator": "§2.3 Discussion; §3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000352",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398125b600ea80c19345bb",
+          "title": "EV-000802"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0104",
+      "content": "Knowledge-Centric planningは現在の習熟状態、明示目標、カリキュラムの前提構造を用い、次に学ぶ教科書・単元・概念を順序付ける。項目履歴が同じでも目標が異なれば経路は変わり得る。",
+      "source_locator": "§1 Fig.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817b87b2c77830776ece",
+          "title": "EV-000803"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0105",
+      "content": "人民教育出版社の基礎教育教科書とSmart Education of Chinaの高等教育資料を用い、77科目、347教科書、1751単元、4092概念、2000合成personaを構成した。",
+      "source_locator": "§3.2; Table 2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ed81eed19489283a47",
+          "title": "EV-000804"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0106",
+      "content": "DeepSeek-V3で目次を解析して教科書・単元階層を作り、各単元の原子的概念を抽出する。専門家が構造誤りと抽出誤りを修正するHuman-AI方式。",
+      "source_locator": "§3.2 Knowledge Space Construction",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817a86efc33b1b584125",
+          "title": "EV-000805"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0107",
+      "content": "学習済み・学習中・未学習を現在学年で区切り、既習の習熟値を能力archetype、学習中を区間(0,1)の乱数で初期化する。新教科書への初期習熟は前提科目の習熟から設定。",
+      "source_locator": "§3.2 Persona Initialization",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e0b3eae668412fe2ee",
+          "title": "EV-000806"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0108",
+      "content": "グラフ循環検査と2専門家による前提関係・生成実体の確認、personaの学年順序と習熟のsanity checkを行う。347教科書411前提辺でDAG、検証部分のCohen κ 0.93、専門家訂正後precision 99.5%と報告。",
+      "source_locator": "§3.3–3.4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398109b541d96f6f88dfbf",
+          "title": "EV-000807"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0109",
+      "content": "100合成personaを2教育者が5段階評価。カリキュラム整合4.68（ICC .85）、進行妥当性4.37（.82）、習熟妥当性4.11（.74）、persona一貫性4.33（.79）。",
+      "source_locator": "§3.4 Table 3",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39816aa829e3bdd64821f6",
+          "title": "EV-000808"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0110",
+      "content": "10 LLMをzero-shot/CoTで比較し、各概念選択後に合成習熟状態を更新し次の選択に供給する。前提違反・幻覚によるValidity、persona整合とCog-GapによるAdaptivity、目標到達と進捗継続のEfficiencyを区別。",
+      "source_locator": "§4.1–4.2",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398122b918c6ca2b07b6a4",
+          "title": "EV-000809"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0111",
+      "content": "Qwen3-4BのRAG条件はbge-small-zh-v1.5のL2正規化埋込みとFAISS内積検索で上位3知識chunkを取得し、計画プロンプトの前に連結する。",
+      "source_locator": "§4.1; Appendix B.4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dc80b7d4e57a511468",
+          "title": "EV-000810"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0112",
+      "content": "基礎教育ではDeepSeek-V3.1 zero-shotのFinal Pass29.5%、高等教育14.6%。基礎教育の最高Adaptivityは44.7%。合成環境での3指標全通過率である。",
+      "source_locator": "Abstract; §4 Table 4",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e5b05ef2c7636b017a",
+          "title": "EV-000811"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0113",
+      "content": "基礎教育1000 personaのQwen3-4BではRAGによりValidity 39.7→73.8%、Adaptivity 12.5→19.3%、Efficiency 25.8→18.4%、Final Pass 3.2→2.9%。構造適合の改善は総合性能改善を保証しなかった。",
+      "source_locator": "§4 Table 5",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dc8487f0321ee6b010",
+          "title": "EV-000812"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0114",
+      "content": "初期習熟・各ステップの習熟更新は合成環境に基づく。専門家の妥当性評価は実際の学習者の測定精度・学習成果とは異なる。",
+      "source_locator": "§3.2–3.4; §4.1",
+      "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981cdadd8ed7d2cffcbb8",
+          "title": "EV-000813"
         }
       }
     }
