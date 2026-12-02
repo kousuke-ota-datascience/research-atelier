@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000341",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981f08bf4e41d4a172369",
+  "title": "A Study of User Model Based Link Annotation in Educational Hypermedia",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Universal Computer Science",
+  "authors": "Peter Brusilovsky; John Eklund",
+  "year": 1998,
+  "url": "https://www.jucs.org/jucs_4_4/a_study_of_user/Brusilovsky_P.html",
+  "doi": "10.3217/jucs-004-04-0429",
+  "version_or_edition": null,
+  "reliability_note": null
+}
