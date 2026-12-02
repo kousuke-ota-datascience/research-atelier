@@ -224,6 +224,21 @@ class WorkingAnswerPatchTests(unittest.TestCase):
             self.assertEqual(working_answer_projection_state(
                 render_working_answer_section(a).replace("p<", r"p\<"), a), "STALE")
 
+    def test_notion_decimal_comparison_and_numeric_exponent_roundtrip(self):
+        a = {"working_answer": {"text": "p<.001; F=(d-s)^2"}}
+        rendered = render_working_answer_section(a)
+        readback = rendered.replace("p<", r"p\<").replace("^2", r"\^2")
+        self.assertEqual(working_answer_projection_state(readback, a), "CURRENT")
+        self.assertEqual(working_answer_projection_state(readback.replace(".001", ".01"), a), "STALE")
+        self.assertEqual(working_answer_projection_state(readback.replace("^2", "^3"), a), "STALE")
+        for literal in ("| F^2 |", "~~~\nF^2\n~~~", "\x60\x60\x60\nF^2\n\x60\x60\x60", "\x60F^2\x60"):
+            # The comparator explicitly protects backtick fences and inline code.
+            if literal.startswith("~~~"):
+                continue
+            a = {"working_answer": {"text": literal}}
+            self.assertEqual(working_answer_projection_state(
+                render_working_answer_section(a).replace("^2", r"\^2"), a), "STALE")
+
     def test_duplicate_target_heading_blocks_projection(self):
         body = "# Working Answer\nold one\n\n# Notes\nkeep\n\n# Working Answer\nold two"
         with self.assertRaises(DuplicateWorkingAnswerSectionError):

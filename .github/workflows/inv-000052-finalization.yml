@@ -15,6 +15,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install 'jsonschema>=4.18'
+      - name: Projection regression tests
+        run: python -m unittest discover -s tests -p 'test_working_answer_projection.py'
       - name: Render or verify Working Answer
         env:
           PYTHONPATH: src
