@@ -1,0 +1,83 @@
+{
+  "schema_version": "5.0.0",
+  "artifact_type": "case_assessments",
+  "authority": "derived",
+  "contract": "exploratory_context_categories_v5",
+  "investigation_id": "<INV-ID>",
+  "rq_id": "<RQ-ID>",
+  "derived_from": "<review_gate provenance>",
+  "factor_framework": {
+    "origin": "frozen_context_assumption",
+    "canonical_assumption": "<adopted declaration>",
+    "factor_count": 1,
+    "factor_definitions": [
+      {
+        "factor_id": "D01",
+        "factor_label": "<label>",
+        "definition_text": "<definition>",
+        "canonical_definition": "<original definition line>"
+      }
+    ]
+  },
+  "selection_boundary": {
+    "include": [
+      "<original include>"
+    ],
+    "exclude": [
+      "<original exclude>"
+    ]
+  },
+  "summary": {
+    "case_count": 1,
+    "factor_assessment_count": 1,
+    "case_role_counts": {
+      "direct": 1
+    },
+    "factor_rows_without_explicit_status": 1
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "name": "<case name>",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C01 <case name>",
+      "canonical_scope_line": "- 事例区分：直接事例（K0001）",
+      "scope_analysis_line": 2,
+      "analysis_line": 1,
+      "knowledge_unit_scope": [
+        "K0001"
+      ],
+      "evidence_refs": [
+        "E0001"
+      ],
+      "source_refs": [
+        "SRC-000001"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "<label>",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "<original text>",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 <label>：<original text>（K0001）",
+          "analysis_line": 3,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001"
+          ],
+          "source_refs": [
+            "SRC-000001"
+          ]
+        }
+      ]
+    }
+  ]
+}

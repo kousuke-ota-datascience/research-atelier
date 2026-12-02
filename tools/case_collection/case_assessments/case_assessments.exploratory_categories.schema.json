@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exploratory Context-defined category case assessments (v5)",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "5.0.0"
+    },
+    "artifact_type": {
+      "const": "case_assessments"
+    },
+    "authority": {
+      "const": "derived"
+    },
+    "investigation_id": {
+      "type": "string",
+      "pattern": "^INV-[0-9]{6}$"
+    },
+    "rq_id": {
+      "type": "string",
+      "pattern": "^RQ-[0-9]{6}$"
+    },
+    "derived_from": {
+      "type": "object",
+      "properties": {
+        "analysis_commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "analysis_blob_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "artifact_blob_shas": {
+          "type": "object",
+          "properties": {
+            "00_context": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "10_evidence": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "20_synthesis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "30_analysis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            }
+          },
+          "required": [
+            "00_context",
+            "10_evidence",
+            "20_synthesis",
+            "30_analysis"
+          ],
+          "additionalProperties": false
+        },
+        "review_seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "review_target_commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "review_manifest_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_manifest_blob_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "projection_log_blob_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      },
+      "required": [
+        "analysis_commit_sha",
+        "analysis_blob_sha",
+        "artifact_blob_shas",
+        "review_seq",
+        "review_target_commit_sha",
+        "review_manifest_path",
+        "review_manifest_blob_sha",
+        "projection_log_blob_sha"
+      ],
+      "additionalProperties": false
+    },
+    "factor_framework": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "const": "frozen_context_assumption"
+        },
+        "canonical_assumption": {
+          "type": "string",
+          "minLength": 1
+        },
+        "factor_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "factor_definitions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "factor_id": {
+                "type": "string",
+                "pattern": "^D[0-9]{2,}$"
+              },
+              "factor_label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "definition_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "canonical_definition": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "factor_id",
+              "factor_label",
+              "definition_text",
+              "canonical_definition"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "origin",
+        "canonical_assumption",
+        "factor_count",
+        "factor_definitions"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "case_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "factor_assessment_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "factor_rows_without_explicit_status": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "case_role_counts": {
+          "type": "object",
+          "properties": {
+            "direct": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "adjacent": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "minProperties": 1,
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "case_count",
+        "factor_assessment_count",
+        "factor_rows_without_explicit_status",
+        "case_role_counts"
+      ],
+      "additionalProperties": false
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^C[0-9]{2,}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^SRC-[0-9]{6}$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "knowledge_unit_scope": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^K[0-9]{4}$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "canonical_header": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canonical_scope_line": {
+            "type": "string",
+            "minLength": 1
+          },
+          "analysis_line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "factor_assessments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "factor_id": {
+                  "type": "string",
+                  "pattern": "^D[0-9]{2,}$"
+                },
+                "factor_label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "canonical_status": {
+                  "type": "null"
+                },
+                "applicability": {
+                  "type": "null"
+                },
+                "epistemic_status": {
+                  "type": "null"
+                },
+                "value": {
+                  "type": "null"
+                },
+                "assessment_text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "limitations": {
+                  "type": "null"
+                },
+                "reference_role": {
+                  "const": "category_scope"
+                },
+                "canonical_line": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "analysis_line": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "knowledge_unit_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^K[0-9]{4}$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "evidence_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^E[0-9]{4}$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "source_refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^SRC-[0-9]{6}$"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "factor_id",
+                "factor_label",
+                "canonical_status",
+                "applicability",
+                "epistemic_status",
+                "value",
+                "assessment_text",
+                "limitations",
+                "reference_role",
+                "canonical_line",
+                "analysis_line",
+                "knowledge_unit_refs",
+                "evidence_refs",
+                "source_refs"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "scope_analysis_line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^E[0-9]{4}$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "case_role": {
+            "enum": [
+              "direct",
+              "adjacent"
+            ]
+          },
+          "canonical_case_role": {
+            "enum": [
+              "直接事例",
+              "隣接事例"
+            ]
+          }
+        },
+        "required": [
+          "case_id",
+          "name",
+          "source_refs",
+          "knowledge_unit_scope",
+          "canonical_header",
+          "canonical_scope_line",
+          "analysis_line",
+          "factor_assessments",
+          "scope_analysis_line",
+          "evidence_refs",
+          "case_role",
+          "canonical_case_role"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "contract": {
+      "const": "exploratory_context_categories_v5"
+    },
+    "selection_boundary": {
+      "type": "object",
+      "properties": {
+        "include": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "exclude": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "include",
+        "exclude"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "authority",
+    "contract",
+    "investigation_id",
+    "rq_id",
+    "derived_from",
+    "factor_framework",
+    "selection_boundary",
+    "summary",
+    "cases"
+  ],
+  "additionalProperties": false
+}

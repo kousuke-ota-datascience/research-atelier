@@ -32,3 +32,26 @@ jobs:
               python -m research_atelier.validation.validate_investigation "$id" --through "$stage"
             fi
           done
+      - name: Test case assessment adapters and staged structural extraction
+        env:
+          PYTHONPATH: src:tools/case_collection/case_assessments
+        run: |
+          python -m unittest discover -s tools/case_collection/case_assessments -p 'test_*.py'
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from build import require, lineage, unique_index
+          from exploratory_category_adapter import definitions, parse_cases
+          base = Path("investigations/INV-000051")
+          context, evidence, synthesis, analysis = [json.loads((base / f"{x}.json").read_text()) for x in ("00_context", "10_evidence", "20_synthesis", "30_analysis")]
+          answer = analysis["working_answer"]
+          cases = parse_cases(answer["text"], definitions(context, require), answer["knowledge_unit_refs"],
+                              unique_index(synthesis["knowledge_units"], "knowledge_unit_id"),
+                              unique_index(evidence["evidence_items"], "evidence_id"),
+                              unique_index(evidence["sources"], "source_id"), require=require, lineage=lineage)
+          assert len(cases) == 10
+          assert sum(len(c["factor_assessments"]) for c in cases) == 80
+          assert {k for c in cases for k in c["knowledge_unit_scope"]} == set(answer["knowledge_unit_refs"])
+          assert sum(c["case_role"] == "direct" for c in cases) == 5
+          print("PASS staged extraction: 10 cases, 80 category rows, all 16 K units covered; no derivative written")
+          PY
