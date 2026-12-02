@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000340",
+  "notion_url": "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c",
+  "title": "Ask or Recommend: An Empirical Study on Conversational Product Search",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CIKM",
+  "authors": null,
+  "year": 2024,
+  "url": "https://www.dare.uva.nl/id/70b80505-4b22-4388-b918-57f94291aebe",
+  "doi": "10.1145/3627673.3679875",
+  "version_or_edition": null,
+  "reliability_note": "所属機関リポジトリの原著抄録。詳細な実験条件未確認。"
+}

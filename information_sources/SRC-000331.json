@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000331",
+  "notion_url": "https://app.notion.com/p/42ae5855be39819a8feecd882fde094a",
+  "title": "Endeca Technology: NCSU Libraries",
+  "source_type": "Documentation",
+  "journal_or_publisher": "NCSU Libraries",
+  "authors": null,
+  "year": null,
+  "url": "https://www.lib.ncsu.edu/endeca/technology.html",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "公式実装技術説明。検索結果とrefinement、MARC・LC分類の利用を確認。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000338",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6",
+  "title": "ProductAgent: Benchmarking Conversational Product Search Agent with Asking Clarification Questions",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP Industry Track",
+  "authors": "Jingheng Ye; Yong Jiang; Xiaobin Wang; Yinghui Li; Yangning Li; Pengjun Xie; Fei Huang",
+  "year": 2025,
+  "url": "https://aclanthology.org/2025.emnlp-industry.25/",
+  "doi": "10.18653/v1/2025.emnlp-industry.25",
+  "version_or_edition": null,
+  "reliability_note": "公式論文ページ。LLMによる模擬ユーザー評価。"
+}

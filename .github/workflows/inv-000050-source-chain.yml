@@ -1,0 +1,26 @@
+name: INV-000050 Source validation
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Canonical source validation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -e
+          for id in SRC-000331 SRC-000332 SRC-000333 SRC-000334 SRC-000335 SRC-000336 SRC-000337 SRC-000338 SRC-000339 SRC-000340; do
+            git hash-object "information_sources/$id.json"
+            python -m research_atelier.validation.validate_information_source "$id"
+          done
