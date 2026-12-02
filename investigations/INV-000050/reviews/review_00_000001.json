@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "838b48b79f6a6edc19cd99f3c65a61850070831e",
+  "assessment": "RQ-000049との関係、探索的Question Type、調査対象・除外条件・Assumptionsを確認した。図書館・書籍探索と隣接領域の事例および部分機能を含める境界はRQと整合し、直接的実証と転用可能性を区別する設計である。",
+  "findings": [],
+  "verdict": "PASS"
+}

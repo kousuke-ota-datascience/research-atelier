@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "078e2293f40c323a29a53b0ee20e4d4914afc9ea",
+  "assessment": "Evidenceから10事例を整理する構成、K0001以降の機能・評価・限定の対応を確認した。直接事例と隣接事例、実装と提案、oracle・模擬利用者による評価の区別は妥当であり、主要な反証・限定の脱落や過剰な統合を認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

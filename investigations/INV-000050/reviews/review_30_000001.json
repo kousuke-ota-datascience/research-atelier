@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "71e19dcfb47eb3388b2d78912da8c1f5e4c3eb18",
+  "assessment": "Working AnswerとJudgmentsは探索的RQに対応し、10事例の設計上の示唆と未検証事項を区別している。ただし候補展開に利用者生成情報を利用するという分類は、現行Evidence/Synthesisの機能記述から直接支持される範囲を超える。既存タグによる絞り込みと候補概念展開を区別する必要がある。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Minor",
+      "target": "30_analysis.working_answer：候補の展開には利用者生成情報を利用する方式がある、という機能分類",
+      "evidence": [
+        "10_evidence E0006・E0007：利用者生成情報の参照と異なるファセットを適用した探索UIの記述",
+        "20_synthesis K0004：INEXの利用者生成情報・探索UIに関する統合",
+        "INEX 2014 Social Book Search原著 §3.4, Fig.6：Focus段階のFilter By User tags。既存タグによる絞り込みと候補概念の生成・展開を同一視できない。"
+      ],
+      "impact": "設計上の候補展開機構として利用者生成情報を位置付ける根拠が不足し、情報提示・絞り込み・概念展開の異なる処理を混同するおそれがある。事例収集全体の結論を覆すものではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "INEX原著§3.4・Fig.6等から利用者生成情報の具体的な利用機構をEvidenceに補足し、20_synthesisと30_analysisを再構築して情報提示・既存ファセットによる絞り込み・候補概念の展開を区別する。原典で確認できない生成機構は主張しない。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

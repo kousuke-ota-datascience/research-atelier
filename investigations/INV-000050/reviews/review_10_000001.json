@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "712eeed8410e216d904f3f6b82ecbf9b01253c68",
+  "assessment": "10件のSource原典を確認し、27件のEvidenceについてNotion原記録の本文、locator、Note Type、Source relationを照合した。記録済みEvidenceの主要主張は原典に対応しており、INEXの比較結果、Qulacのoracle評価等の限定を確認した。一部抄録ベースの資料については詳細評価の独立確認に限界がある。",
+  "findings": [],
+  "verdict": "PASS"
+}
