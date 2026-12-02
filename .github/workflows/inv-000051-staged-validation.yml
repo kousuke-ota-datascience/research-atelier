@@ -55,3 +55,16 @@ jobs:
           assert sum(c["case_role"] == "direct" for c in cases) == 5
           print("PASS staged extraction: 10 cases, 80 category rows, all 16 K units covered; no derivative written")
           PY
+      - name: Derive independent Review request mutation plan
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          context = json.loads(Path("investigations/INV-000051/00_context.json").read_text())
+          result = reconcile_payload({"current": {"review_status": "未", "latest_review_seq": None}, "review": {"latest": None, "target_relation": "missing", "issues": []}, "context": context, "events": {"review_requested": True}})
+          assert result["outcome"] == "UPDATE" and result["changes"] == {"Review Status": "レビュー待"} and not result["issues"], result
+          print("REVIEW_REQUEST_PLAN", json.dumps(result, ensure_ascii=False))
+          PY
