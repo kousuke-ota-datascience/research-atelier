@@ -1,0 +1,114 @@
+[
+  {
+    "Direct Quote": "",
+    "Evidence": "EC向けNERで54階層ラベルに構造化した商品記述を10属性ラベルへ圧縮する。商品カテゴリは文字列、ブランド・シリーズ・対象顧客・用途・装飾・素材・スタイル・仕様・色・機能は文字列リストとして定義されている。CoROMはECのquery-passageデータで訓練したBERT-base dual encoderを用いる。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8174-a888-d8d450a22f29/aX5UaQ",
+    "Evidence UID": "691",
+    "Location": "Appendix A.1–A.2, Table 5, p.393",
+    "Name": "EV-000691",
+    "Note Type": "Method",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398174a888d8d450a22f29",
+    "id": "42ae5855-be39-8174-a888-d8d450a22f29"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "著者はファセット分析・分類の浅い適用と不十分な表示構成を、図書館・文書館・博物館カタログで効果的なファセットナビゲーションを妨げる主要要因の一つと位置付ける。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81d0-b9ce-c72a790a6063/aX5UaQ",
+    "Evidence UID": "679",
+    "Location": "Abstract / Findings; publisher abstract, DOI 10.1108/LHT-07-2019-0132",
+    "Name": "EV-000679",
+    "Note Type": "Claim",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be398124b3a0fcac1e3bb7fa"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981d0b9cec72a790a6063",
+    "id": "42ae5855-be39-81d0-b9ce-c72a790a6063"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "使用データのDDC付与率は61%であり、一部Amazon件名には書籍と関係しないとみられるノイズがある。著者は短いデータ収集期間と少数参加者も制約として明示した。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-811a-8329-f9774fb71805/aX5UaQ",
+    "Evidence UID": "677",
+    "Location": "§3.1, p.482; §5, p.492",
+    "Name": "EV-000677",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be39811a8329f9774fb71805",
+    "id": "42ae5855-be39-811a-8329-f9774fb71805"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "Amazonの書籍記述約150万件にLibraryThingの情報を付加したコレクションを使用する。ISBN単位のXMLレコードで書誌属性、DDC、Amazonの件名・カテゴリ、タグ・評価・レビューを別フィールドとして持つ。同一著作の版違いが複数レコードになることがある。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8180-bc4d-facee7c68ac6/aX5UaQ",
+    "Evidence UID": "676",
+    "Location": "§3.1, pp.482–483",
+    "Name": "EV-000676",
+    "Note Type": "Data",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398180bc4dfacee7c68ac6",
+    "id": "42ae5855-be39-8180-bc4d-facee7c68ac6"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "Qulacは実対話を収集したものではなく、単一質問・回答を基礎にする。候補質問の品質は参照した商用検索結果の多様性に依存し得る。著者は対話ターン数を固定しており、信頼度による停止判断は今後の課題とする。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8193-8290-eb41fec36651/aX5UaQ",
+    "Evidence UID": "684",
+    "Location": "§7 Limitations and Future Work, PDF p.9",
+    "Name": "EV-000684",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
+    "id": "42ae5855-be39-8193-8290-eb41fec36651"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "回答選択後の検索結果ページの人手評価ではGood率がCAS 87.3%、MLE 69.9%、MMR 66.8%。Goodは意図に合う回答を上位等の目立つ位置で容易に得られるという判定。再定式化の多いクエリでは概して候補品質が高い。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81be-9c33-f985844f3cb7/aX5UaQ",
+    "Evidence UID": "689",
+    "Location": "§6.6, Table 4–5, PDF pp.9–10",
+    "Name": "EV-000689",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981be9c33f985844f3cb7",
+    "id": "42ae5855-be39-81be-9c33-f985844f3cb7"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "側面推定は再定式化ログに依存し、検索文書等の別情報源の活用は今後の課題。複数ターンの明確化は研究対象外で、短期・長期の利用者履歴を考慮しない。回答候補間の整合性や利用者フィードバックによるモデル改善も今後の課題とする。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8199-888a-f42a2286f032/aX5UaQ",
+    "Evidence UID": "690",
+    "Location": "§7 Limitations and Future Directions, PDF p.10",
+    "Name": "EV-000690",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398199888af42a2286f032",
+    "id": "42ae5855-be39-8199-888a-f42a2286f032"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "属性統計取得方式のablationでHIT@10/MRR@10は統計なし15.60/10.69、無作為抽出39.50/19.54、BM25 47.00/38.51、CoROM 45.00/38.09、Text2SQL 39.90/32.40。統計取得方式の比較でありTable 3の最終検索器比較とは異なる。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81e3-ad5b-c53ad95ea979/aX5UaQ",
+    "Evidence UID": "692",
+    "Location": "§6.3, Table 4, p.388",
+    "Name": "EV-000692",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981e3ad5bc53ad95ea979",
+    "id": "42ae5855-be39-81e3-ad5b-c53ad95ea979"
+  }
+]
