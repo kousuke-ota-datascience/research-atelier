@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000347",
+  "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193",
+  "title": "Intelligent english education resource recommendation via LLM–knowledge graph integration and ecological niche fitness modeling",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Scientific Reports",
+  "authors": "You Wang; Dong Han",
+  "year": 2026,
+  "url": "https://www.nature.com/articles/s41598-026-56933-4",
+  "doi": "10.1038/s41598-026-56933-4",
+  "version_or_edition": null,
+  "reliability_note": null
+}
