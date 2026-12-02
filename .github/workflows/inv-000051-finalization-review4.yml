@@ -1,0 +1,83 @@
+name: INV-000051 Review 000004 finalization
+on:
+  push:
+    branches: [workflow00/inv-000051-finalization-review4]
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate reviewed chain and render
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 30
+          python - <<'PY'
+          import json, subprocess, hashlib
+          from pathlib import Path
+          from research_atelier.projection.working_answer import render_working_answer_section, working_answer_projection_state, build_projection_log_v2
+          from research_atelier.validation.schema_validator import validate_data
+          b=Path("investigations/INV-000051")
+          m=json.loads((b/"reviews/review-000004.json").read_text())
+          c,e,s,a=[json.loads((b/f"{k}.json").read_text()) for k in ("00_context","10_evidence","20_synthesis","30_analysis")]
+          assert m["verdict"]=="PASS" and m["review_seq"]==4
+          assert len(e["evidence_items"])==97 and len(e["sources"])==10 and len(s["knowledge_units"])==16
+          assert sorted(x.name for x in (b/"reviews").glob("review-[0-9]*.json"))==[f"review-{i:06d}.json" for i in range(1,5)]
+          for k,sha in m["target"]["artifact_blob_shas"].items():
+              p=str(b/(k+".json"))
+              assert sha==subprocess.check_output(["git","hash-object",p],text=True).strip()==subprocess.check_output(["git","rev-parse",m["target"]["commit_sha"]+":"+p],text=True).strip()
+          rendered=render_working_answer_section(a)
+          print("RENDER_SHA256",hashlib.sha256(rendered.encode()).hexdigest())
+          for i in range(0,len(rendered),1500):
+              print("RENDER_CHUNK",i//1500,json.dumps(rendered[i:i+1500],ensure_ascii=False))
+          print("RENDER_END",len(rendered))
+          readback=Path(".github/verification/inv-000051-review4-readback.json")
+          if readback.exists():
+              saved=json.loads(readback.read_text())
+              assert saved["rq_url"]==c["question"]["notion_url"]
+              assert working_answer_projection_state(saved["body"],a)=="CURRENT"
+              log=build_projection_log_v2(target_rq_url=c["question"]["notion_url"],rq_id=c["rq_id"],source_investigation_id=c["investigation_id"],source_30_analysis_commit_sha=m["target"]["commit_sha"],projection_timestamp=saved["verified_at"],result="SUCCESS")
+              assert validate_data(log,Path("schemas/v2/projection_log.schema.json"),artifact="projection_log_v2.json").ok
+              (b/"projection_log_v2.json").write_text(json.dumps(log,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+              print("PROJECTION CURRENT; log schema PASS")
+          PY
+      - name: Regenerate derivative after verified projection
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          if [ ! -f .github/verification/inv-000051-review4-readback.json ]; then
+            echo "No verified readback yet"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add investigations/INV-000051/projection_log_v2.json
+          git diff --cached --quiet || git commit -m 'Finalize INV-000051 Review 000004 projection'
+          python tools/case_collection/case_assessments/build.py INV-000051
+          python tools/case_collection/case_assessments/build.py INV-000051 --check
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path("investigations/INV-000051/derived/case_assessments.json")
+          d=json.loads(p.read_text())
+          assert d["derived_from"]["review_seq"]==4
+          assert d["derived_from"]["analysis_blob_sha"]=="1799eb1262a7e7622abb57f8a3330b53ee467a3d"
+          assert d["summary"]["case_count"]==10 and d["summary"]["factor_assessment_count"]==80
+          assert d["summary"]["case_role_counts"]=={"adjacent":5,"direct":5}
+          assert len(d["factor_framework"]["factor_definitions"])==8
+          print("DERIVATIVE_SUMMARY",json.dumps(d["summary"],ensure_ascii=False))
+          print("DERIVATIVE_SHA256",hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          git add investigations/INV-000051/derived/case_assessments.json
+          git diff --cached --quiet || git commit -m 'Regenerate reproducibility-checked INV-000051 case assessments'
+          git push origin HEAD:refs/heads/workflow00/inv-000051-finalization-review4
