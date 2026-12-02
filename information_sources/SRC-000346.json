@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000346",
+  "notion_url": "https://app.notion.com/p/42ae5855be39814fa512fbd5c00a391d",
+  "title": "Development of Adaptive Formative Assessment System Using Computerized Adaptive Testing and Dynamic Bayesian Networks",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Applied Sciences",
+  "authors": "Younyoung Choi; Cayce McClenen",
+  "year": 2020,
+  "url": "https://www.mdpi.com/2076-3417/10/22/8196",
+  "doi": "10.3390/app10228196",
+  "version_or_edition": null,
+  "reliability_note": null
+}
