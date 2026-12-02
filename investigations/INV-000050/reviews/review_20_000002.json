@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "2ce0680d856a415d39c8ca02b5f3a885537e81b7",
+  "assessment": "K0004はE0006・E0007・E0028・E0029から支持される。U0002も追加Evidenceを参照し、既存タグの提示・絞り込みと新規概念生成の未確認を区別した。その他のKnowledge Unit・relation・uncertaintyは前回から不変であり、主要な限定・評価条件の脱落や新規の過剰一般化は認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

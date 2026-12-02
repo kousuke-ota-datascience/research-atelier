@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "838b48b79f6a6edc19cd99f3c65a61850070831e",
+  "assessment": "前回Review 000001からfrozen Contextのblobは不変。RQ-000049、Exploratory、Scopeおよび部分技術を含む調査境界は整合し、修正はContext-defining changeを必要としない。",
+  "findings": [],
+  "verdict": "PASS"
+}
