@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000343",
+  "notion_url": "https://app.notion.com/p/42ae5855be39816992fbd422be7d2bb3",
+  "title": "Prerequisites-based course recommendation: recommending learning objects using concept prerequisites and metadata matching",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Smart Learning Environments",
+  "authors": "Abdessamad Chanaa; Nour-eddine El Faddouli",
+  "year": 2024,
+  "url": "https://link.springer.com/article/10.1186/s40561-024-00301-0",
+  "doi": "10.1186/s40561-024-00301-0",
+  "version_or_edition": null,
+  "reliability_note": null
+}
