@@ -1,0 +1,16 @@
+[
+  {
+    "Direct Quote": "",
+    "Evidence": "最良質問を1件選ぶoracleの本文報告はP@1が0.1933から0.4986（相対158%改善）、nDCG@1が0.1460から0.3988（相対173%改善）。抄録のP@1 170%超という表現とは数値が一致しない。結論節は両指標150%超としている。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81e2-a158-ce5627235756/aX5UaQ",
+    "Evidence UID": "682",
+    "Location": "§6.2, Oracle question selection: performance, PDF p.7; Abstract; §8, PDF p.9",
+    "Name": "EV-000682",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981e2a158ce5627235756",
+    "id": "42ae5855-be39-81e2-a158-ce5627235756"
+  }
+]
