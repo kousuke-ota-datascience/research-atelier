@@ -130,3 +130,19 @@ python tools/case_collection/case_assessments/build.py INV-000049 --check
 ```
 
 既存の調査結果は変更しない。新規契約の構造テストと対象Investigationの生成・Schema・lineage検証を行う。意味論的な再分析は行わない。
+
+
+## 探索的事例比較のContext定義型カテゴリ契約 v5
+
+INV-000051（RQ-000049）の8カテゴリを含む、固定記述軸を採択し部分技術を含める探索的事例比較向けの書式契約。Contextの「採択済みのNカテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。」という明示的宣言とDxx定義を用いる。v4の全R条件充足型の採択判定とは異なり、既存のInclude/Excludeを原文保持し、事例の直接／隣接区分から完全適合や除外を推測しない。カテゴリ数・名称・事例数は固定しない。
+
+- exploratory_category_adapter.py: 明示された「## 事例別記述」節の事例見出し、区分、全カテゴリ記述を抽出し、順序・件数・参照を厳密に検証する。区分は原文を保持し、K/E/Source lineageを共通関数で解決する。
+- case_assessments.exploratory_categories.schema.json / .template.json: 局所構造契約（5.0.0、exploratory_context_categories_v5）とplaceholderを含む例示。
+- test_exploratory_category_adapter.py: 合成入力で書式、件数、参照範囲、schemaおよび決定論的抽出を検証する。
+
+v4同様、カテゴリ全体の認識状態・適用可否・値は機械的に分類せずnullとし、原文記述・行番号とcategory_scopeを保持する。未知・未確認の原文を肯定的証拠に変換しない。Review・Finalization gateは既存共通関数を変更せず適用する。v1〜v4の成果物は変更しない。
+
+```sh
+python tools/case_collection/case_assessments/build.py INV-000051
+python tools/case_collection/case_assessments/build.py INV-000051 --check
+```

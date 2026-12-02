@@ -226,11 +226,20 @@ def build(inv):
     from category_adapter import PREFIX, build_category_contract
     from grinding_adapter import PREFIX as GRINDING_PREFIX, build_grinding_contract
     from context_category_adapter import DECLARATION, build_context_category_contract
+    from exploratory_category_adapter import DECLARATION as EXPLORATORY_DECLARATION, build_exploratory_category_contract
     category_contract = [x for x in context["assumptions"] if x.startswith(PREFIX)]
     grinding_contract = [x for x in context["assumptions"] if x.startswith(GRINDING_PREFIX)]
     external_contract = [x for x in context["assumptions"] if FRAMEWORK_PIN.fullmatch(x)]
     context_category_contract = [x for x in context["assumptions"] if DECLARATION.fullmatch(x)]
-    require(sum(bool(x) for x in (category_contract, grinding_contract, external_contract, context_category_contract)) == 1, "missing or ambiguous case contract")
+    exploratory_contract = [x for x in context["assumptions"] if EXPLORATORY_DECLARATION.fullmatch(x)]
+    require(sum(bool(x) for x in (category_contract, grinding_contract, external_contract, context_category_contract, exploratory_contract)) == 1, "missing or ambiguous case contract")
+    if exploratory_contract:
+        data = build_exploratory_category_contract(context, analysis, provenance,
+            unique_index(synthesis["knowledge_units"], "knowledge_unit_id"),
+            unique_index(evidence["evidence_items"], "evidence_id"),
+            unique_index(evidence["sources"], "source_id"), require=require, lineage=lineage)
+        Draft202012Validator(read_json(HERE / "case_assessments.exploratory_categories.schema.json")).validate(data)
+        return data
     if context_category_contract:
         data = build_context_category_contract(context, analysis, provenance,
             unique_index(synthesis["knowledge_units"], "knowledge_unit_id"),
