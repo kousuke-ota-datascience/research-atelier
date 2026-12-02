@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000353",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981e0bedeffc4beb9607f",
+  "title": "PersonaPath: Towards Knowledge-Centric Personalized Learning Path Planning",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Yu Liu; Zeming Liu; Tianle Zhang; Zihao Cheng; Yuhang Guo; Kehai Chen; Min Zhang; Yunhong Wang; Haifeng Wang",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2609.18861",
+  "doi": "10.48550/arXiv.2609.18861",
+  "version_or_edition": null,
+  "reliability_note": "調査時に確認したarXiv版を根拠とする。査読出版版との一致は未確認。"
+}
