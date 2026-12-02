@@ -1,0 +1,42 @@
+name: Validate INV-000049 review repair
+on:
+  push:
+    branches: ['validation/INV-000049-repair-000001']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Canonical validation and review reconciliation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000049 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          root=Path('investigations/INV-000049')
+          history=load_review_history('INV-000049',review_dir=root/'reviews',schema_path=Path('schemas/v2/review_cycle.schema.json'))
+          assert not history.issues and len(history.records)==1
+          latest=history.records[-1]
+          blobs={n:subprocess.check_output(['git','rev-parse',f'HEAD:{root}/{n}.json'],text=True).strip() for n in ('00_context','10_evidence','20_synthesis','30_analysis')}
+          relation=target_relation_from_blobs(latest,blobs)
+          assert latest['verdict']=='FINDINGS'
+          state='要修正' if relation=='exact' else '再作業中'
+          plan=reconcile_payload({'current':{'review_status':state,'latest_review_seq':1},'review':{'latest':latest,'issues':list(history.issues),'target_relation':relation},'context':json.loads((root/'00_context.json').read_text()),'events':{'repair_started':relation=='exact'}})
+          print('BLOBS='+json.dumps(blobs))
+          print('RELATION='+relation)
+          print('PLAN='+json.dumps(plan,ensure_ascii=False))
+          assert plan['outcome']=='UPDATE' and plan['changes']=={'Review Status':'再作業中' if relation=='exact' else '再レビュー待'}
+          PY
