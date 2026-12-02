@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000348",
+  "notion_url": "https://app.notion.com/p/42ae5855be39815bace2d6f9632e5d17",
+  "title": "An improved adaptive learning path recommendation model driven by real-time learning analytics",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Computers in Education",
+  "authors": "Nisha S Raj; V G Renumol",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9748379/",
+  "doi": "10.1007/s40692-022-00250-y",
+  "version_or_edition": null,
+  "reliability_note": null
+}
