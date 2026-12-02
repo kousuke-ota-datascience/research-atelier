@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "2ace4b622862f7ecb036710650ffeb281eaba6c5",
+  "assessment": "R1–R4判定、全11候補のD01–D06、横断的回答・J0001–7・profile・limitations・unresolvedを照合。C01をR2未確認の保留へ、C04を実データ確認済の主要採択へ、C09はR1確認済・R3未確認の保留へ変更し、主要採択8件・近接保留3件と整合する。C01とC04は将来予測タスクの定義の有無と厳密なas-of性能の不確実性を区別している。C02、C05の業務効果・予測指標の分離も反映。鋼材直接事例未確認を不存在とせず、異質な性能を順位化せず、気象寄与と業務効果の外挿を留保する。前回5 Findingすべて解消、追加Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}
