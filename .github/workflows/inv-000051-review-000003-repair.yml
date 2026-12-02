@@ -1,0 +1,50 @@
+name: INV-000051 Review 000003 repair validation
+on:
+  push:
+    branches: [workflow10/inv-000051-review-000003-repair]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Canonical validation and review state
+        env:
+          PYTHONPATH: src:tools/case_collection/case_assessments
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 10
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 20
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          from build import require,lineage,unique_index
+          from exploratory_category_adapter import definitions,parse_cases
+          b=Path("investigations/INV-000051")
+          m=json.loads((b/"reviews/review-000003.json").read_text())
+          c,e,s,a=[json.loads((b/f"{x}.json").read_text()) for x in ("00_context","10_evidence","20_synthesis","30_analysis")]
+          blobs={k:subprocess.check_output(["git","hash-object",str(b/(k+".json"))],text=True).strip() for k in m["target"]["artifact_blob_shas"]}
+          assert blobs["00_context"]==m["target"]["artifact_blob_shas"]["00_context"]
+          exact=blobs==m["target"]["artifact_blob_shas"]
+          current="要修正" if exact else "再作業中"
+          plan=reconcile_payload({"current":{"review_status":current,"latest_review_seq":3},"review":{"latest":m,"target_relation":"exact" if exact else "stale","issues":[]},"context":c,"events":{"repair_started":True} if exact else {}})
+          assert plan["outcome"]=="UPDATE" and not plan["issues"] and plan["changes"]["Review Status"]==("再作業中" if exact else "再レビュー待"),plan
+          print("REPAIR_PLAN",json.dumps(plan,ensure_ascii=False))
+          cases=parse_cases(a["working_answer"]["text"],definitions(c,require),a["working_answer"]["knowledge_unit_refs"],unique_index(s["knowledge_units"],"knowledge_unit_id"),unique_index(e["evidence_items"],"evidence_id"),unique_index(e["sources"],"source_id"),require=require,lineage=lineage)
+          assert len(cases)==10 and sum(len(x["factor_assessments"]) for x in cases)==80 and len(e["sources"])==10
+          assert {r for k in s["knowledge_units"] for r in k["evidence_refs"]}=={x["evidence_id"] for x in e["evidence_items"]}
+          print("COVERAGE_PASS",len(e["evidence_items"]),"Evidence; 10 cases; 80 rows")
+          if not exact:
+              assert "4.92" in next(x["content"] for x in e["evidence_items"] if x["evidence_id"]=="E0061")
+              assert "6.12" not in next(x["statement"] for x in s["knowledge_units"] if x["knowledge_unit_id"]=="K0013")
+              assert len(e["evidence_items"])>71
+          PY
