@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000049",
   "rq_id": "RQ-000048",
-  "snapshot_at": "2026-12-01T06:09:44Z",
+  "snapshot_at": "2026-12-02T01:21:38.512Z",
   "sources": [
     {
       "source_id": "SRC-000320",
@@ -480,6 +480,175 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/429e5855be39816e8e98d7b917793369",
           "title": "EV-000589"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "調達は資材払い出し完了から完成品受入まで。加工に加え移送・待ち・再検査・手直しを含む。静的属性例は素材の性状・協力会社。trace内全イベントに対し、先頭からの経過時間、直前イベントからの時間差、曜日を生成し、順方向・逆方向LSTMの表現を静的属性表現と結合する。",
+      "source_locator": "§2.1–2.2, §3.1–3.2, Fig. 2, Eq. 5–10; arXiv:2601.19296v1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000320",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981479bc5cec1b57a41c8",
+          "title": "EV-000590"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "系列長18–36、スプール単位70%学習・10%検証・20%テスト。本文はtrace内全イベントから時間特徴を作ると記述するが、予測実施時点、対象終了前のprefix切断、終端イベント除外、時系列分割条件を明示する記述は確認できない。スプール分割は時点可用性の証明ではない。leakageの実発生も確定しない。PDF本文テキスト確認、画像取得不可。",
+      "source_locator": "§3.1–3.2, §4.1–4.2, Table 1; arXiv:2601.19296v1",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000320",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981bb88cbc43658bde670",
+          "title": "EV-000591"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "SKUごとに学習履歴の数値変数の平均とカテゴリ変数の最頻値を使う代表注文を構成し、学習モデルの応答をSKUの計画リードタイム（点推定）とする。注文レベルの回帰と在庫管理に用いる計画マスタ値の導出を区別する。",
+      "source_locator": "§4.3末尾, §6.2–6.3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981838354f1ff00410757",
+          "title": "EV-000592"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "ランダムフォレストのMSEは既存ERP計画LT比34.84%低減。履歴に基づく在庫シミュレーションでは日次レビューのbase-stock policyを採用し、達成サービス水準95%で約7%少ない拘束資本を報告。実測された資本削減ではない。§6.3の約10%という総括は同じ条件の値と同一視しない。",
+      "source_locator": "§5.1, Fig. 5–6, §5.2, Fig. 8, §6.1",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981afbfc9ea41f05c9101",
+          "title": "EV-000593"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "著者は企業内に機械学習ツールを導入したと報告。具体的な運用更新頻度、導入後実測の予測性能・在庫削減額は確認できない。費用削減の根拠としてはシミュレーションを参照している。",
+      "source_locator": "§6.1末尾, §6.2",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000321",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981baa7abe51e3d793f11",
+          "title": "EV-000594"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "実企業ERPの3年間の購買注文とBOMをIDで結合した119,610注文・17データ項目。数量、材質、重量、図面番号、需要日、発注関連日付、供給者等を含む。材質S235は項目の例示であり鋼材専用母集団ではない。機密データは非公開。",
+      "source_locator": "§3.2, Table 1; DOI 10.1016/[j.sca](http://j.sca).2023.100003（著者公開本文）",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981daa8e9c8bcc62aa882",
+          "title": "EV-000595"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "DDLを実納入日から組立で必要とする需要日を引いた暦日数と定義（早着は負、遅延は正）。購買要求・発注・供給者の納期回答の3時点ごとに利用可能と想定する特徴を変え、12変数を選択し、カテゴリ変数をbinary encoding等で処理。",
+      "source_locator": "§3.2–3.4, Eq. 4, Table 2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981099d0dccad20f41a13",
+          "title": "EV-000596"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "同一の固定random\\_stateによる80:20学習/テスト分割で回帰モデルを比較。AdaBoostは購買要求時MAE8.2日・RMSE19.9日・R²0.92、発注時3.2日・9.9日・0.98、納期回答時3.2日・10.7日・0.98。早期対策を重視して著者は購買要求時モデルを選択。実運用成果の実測は未確認。",
+      "source_locator": "§3.5, Table 4, §4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981519245cddd23b89e9d",
+          "title": "EV-000597"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "ERPは更新ごとに注文項目を上書きして変更履歴を保持しないため、実際の予測時点のデータと遡及取得データが異なり得ると著者が明示。時点別特徴選択はas-of保証ではなく、固定乱数分割も時系列将来評価と区別する。",
+      "source_locator": "§4 Discussion（ERP overwrite limitation）",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000323",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817db061c02655fb1b10",
+          "title": "EV-000598"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "部品ごとに各納入の絶対誤差を平均してMAE\\_i、絶対百分率誤差を平均してMAPE\\_iを算出。履歴を時間順に学習・検証・テストへ分け、検証で調整後に学習+検証で再学習しテストで評価。DCIEは部品ごとの費用影響推定を比較する指標で、式3の分母は実際の分割納入の早着・遅延日数×数量×保管/欠品単価の総和。",
+      "source_locator": "§2.2.3–2.2.4, Eq. 1–2, 3; 大学リポジトリ出版版本文",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000324",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398164a07bcaa182da90a6",
+          "title": "EV-000599"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "テストセットの2,248部品の部品別MAE分布の中央値：第1便の納期差8.2日、第2便1.9日、第1便数量1.5個。本文記載のMAPE中央値は順に122%、97%、9%。第2便数量の別個の指標は確認できない。DCIE差（提案−比較法）が負の部品は75%。図画像取得に失敗したため数値は本文記載に限定し図の目測値は採用しない。",
+      "source_locator": "§3.1, Fig. 3–4本文, §3.2, Fig. 5本文; 大学リポジトリ出版版",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000324",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814e885be6f96e426ef6",
+          "title": "EV-000600"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "建設機械の生産に用いる部品の発注について遅延有無の判別と遅延時の日数回帰を行う。2024年度は特定分野の発注を対象に調達担当者の知見で説明変数を選び、実務感覚との照合を通じモデルを構築・修正。実運用を想定した数週間・数か月単位の評価を実施。",
+      "source_locator": "公式共同研究報告 2025-12-12、2024年度の活動記述",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000328",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f6ad48f4233fe2a72e",
+          "title": "EV-000601"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "2025年度は機械学習による予測と他分野への展開を検討する旨の記述。実購買データの具体的由来・件数、数値性能、モデルの実運用導入は公表記述から確定できない。",
+      "source_locator": "公式共同研究報告 2025-12-12、2025年度展開記述",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000328",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981939076c6a0b72d53eb",
+          "title": "EV-000602"
         }
       }
     }
