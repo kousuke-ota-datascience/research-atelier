@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 2,
+  "report_type": "semantic_review_layer",
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "597824ef50c4f5a05fb0debe7de82e5df79f99e1",
+  "assessment": "frozen ContextはReview 000001と同一blob。RQ、Exploratory型、D01–D10固定構成、直接/隣接定義、限定観測と5問程度の目標を維持している。追加6事例は範囲内。新規Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 2,
+  "report_type": "semantic_review_layer",
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "9373f9488f29fc1a6b95fc782f168d9f00cd215e",
+  "assessment": "13 Source・114 Evidenceについて全114 Notion Evidence Noteの本文、タイトル、locator、note type、Source relationを照合し一致した。前回F001のKG更新/汎化、F002のCAFT推定/停止条件、F003のTakii位置付けに必要な追加収録を確認した。既存7事例・追加6事例を横断してD01–D10とRQへの情報充足性を点検。C07–C13に主要な原典情報の未収録または指標解釈の誤り7件（Moderate 6、Minor 1）を認める。C01–C06は今回確認した主要箇所・収録粒度で新たな重大欠陥を特定しなかったが逐語的全数値照合や完全な情報充足の保証ではない。Wang・Hanは同一DOI accepted manuscriptで確認し出版社最終版全文未取得。Raj・RenumolはPMC版と出版社abstractを区別した。原典全ページの網羅性ではなく、RQと実装・比較・評価に実質的な影響がある情報を選定した。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "SRC-000347 / E0024–E0025・E0033 → K0013/K0014 → C07 D02/D03/D04/D06/D09/D10",
+      "evidence": [
+        "同一DOIのaccepted manuscript https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling §2.2 Eq.4・§2.3 Eq.8にLLM評価と行動特徴の融合、重み付き適合度と許容幅の算定が記述される。現Evidenceは概略に留まる。",
+        "§4.2 Table 6にCEFR rubricによる下位技能0–4の評価、正規化、9500件のrubricラベル学習サンプル、評価学習者との分離、複数評価者のκ=.79、held-out 1200件で全体能力r=.83・MAE=.092、下位技能平均r=.78・MAE=.114、適合度r=.80・MAE=.103が報告される。現E0024–E0033にこの測定妥当性評価がない。",
+        "§5はKGの教材属性誤りの伝播等を限定する。出版社最終版の全文ではなく同一DOIのaccepted manuscriptを参照した。"
+      ],
+      "impact": "状態推定・教材適合度の評価をランキング評価だけで代表させ、RQに直結する測定手続と妥当性の報告を失う。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "参照版を明示して最終版と照合可能な範囲を確認し、rubric・学習/評価分離・融合/適合度算定・人手評価との比較および属性誤りの限界をEvidenceへ収録する。報告された人手基準との一致を潜在能力の独立した真値や5問診断の精度と同一視しない。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "SRC-000348 / E0065–E0071 → K0016/K0017 → C08 D03/D06/D09/D10",
+      "evidence": [
+        "原著 https://pmc.ncbi.nlm.nih.gov/articles/PMC9748379/ のselecting suitable LOs、Algorithm 3、Eq.1–2には能力・教材難易度の動的計算と候補選択規則が記載される。得点・時間・試行回数という変数列挙だけでは算定規則を復元できない。",
+        "同原著の評価節にはR²・RMSE、適応性/多様性の定義、教材評価分布がある。評価の比率改善25.5%は学習者の満足率そのものではない。PMC版本文623教材と出版社側abstractの530教材には版間差がある。"
+      ],
+      "impact": "実際に観測情報を学習者状態と教材要求へ写像する機構、および比較方式の評価対象が不明瞭となり設計転用が困難。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "能力・教材難易度の式と重み、更新・候補選択・制約、評価指標の定義と比較条件・結果を参照版に即して補完する。評価分布を満足率や学習効果と混同せず、623/530の版差を記録する。"
+      }
+    },
+    {
+      "finding_id": "F003",
+      "severity": "Moderate",
+      "target": "SRC-000349 / E0075/E0077/E0079 → K0020 → C09 D02/D03/D07/D10",
+      "evidence": [
+        "原著 https://doi.org/10.1609/aaai.v34i04.6080 §4.1 p.6158 Table 1及び実験設定ではMathの30未満、ASSISTの15未満の回答記録を持つ学習者を除外する。現Evidenceには総データ規模のみがあり、この条件を欠く。",
+        "Mathの診断実験対象は2507問題・497概念。学習者ごとの回答を80:20に分割した5-fold評価であり、未知学習者・5回答だけの推定評価ではない。ASSISTは問題文がなくNeuralCDM+を評価していない。"
+      ],
+      "impact": "観測が少ない利用者への適用を判断する最も重要な条件が失われ、診断精度を一般化しやすくなる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "最小履歴条件・実験対象への絞り込み、分割単位、データ利用可能性とモデル別評価範囲をEvidenceへ追加し、正答予測/診断・cold-start・自由対話の区別を下流へ反映する。"
+      }
+    },
+    {
+      "finding_id": "F004",
+      "severity": "Moderate",
+      "target": "SRC-000350 / E0083–E0088 → K0022/K0023 → C10 D07/D09/D10・J0010",
+      "evidence": [
+        "原著 https://d-nb.info/1369624824/34 Table 10のattribute clip除去ではHR@5 .4141対full .5091、HR@10 .5699対.6858、positive state除去ではHR@5 .4519。剪定と肯定状態の寄与を直接比較したablationが未収録。",
+        "Table 9では残差除去が一部指標の変動を小さくする例もある。現EvidenceのSCPR比較とHR@15低下だけでは質問政策の各構成要素を独立評価できない。"
+      ],
+      "impact": "候補剪定・回答履歴利用というRQの設計候補の直接比較を欠き、全モデル性能を個別機構の効果として扱いかねない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "ablationの比較条件と主要指標、安定性・例外、選好ベースの評価である点をEvidenceへ補完する。HRの改善を質問数の減少や能力診断の改善とは見なさない。"
+      }
+    },
+    {
+      "finding_id": "F005",
+      "severity": "Minor",
+      "target": "SRC-000351 / E0093–E0095 → K0025 → C11 D03/D07/D10",
+      "evidence": [
+        "原著 https://aclanthology.org/2024.sigdial-1.35/ §4.2–4.3 pp.404–405では48名の事前登録から24名の有効参加者、College English 4修了直後、2単元、各botとの対話、1対話20発話以上等の条件を明記する。",
+        "比較はChatGPTへの短いpromptとEduBotの利用者主観評価で、同一base modelのfine-tuning有無の対照実験ではない。現Evidenceでは質問誘導の75%対4.2%の分母・評価条件が不足する。"
+      ],
+      "impact": "質問誘導評価を少数対話や一般的な能力推定に転用できる条件が判断しにくい。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "参加者・対話条件・比較prompt・評価方式をEvidenceに補完し、20発話以上と5問目標を区別する。fine-tuningの因果効果はこの比較だけで同定しない。"
+      }
+    },
+    {
+      "finding_id": "F006",
+      "severity": "Moderate",
+      "target": "SRC-000352 / E0096–E0103 → K0026/K0027/K0028 → C12 D02/D05/D08/D10・J0006",
+      "evidence": [
+        "原著 https://arxiv.org/abs/2512.13658 v1 §2.1–2.2ではranking accuracyは適合/不適合のペアが正しい順序に並ぶ割合。E0100の生成教材83%はラベル分類の一致率ではなくpairwise ranking指標。K0027/C12 D10の表現はこれを誤って伝える。",
+        "Table 2のP@3=.68、P@5=.61（baseline .55/.51）、教材候補取得条件、生成264教材の専門家採択基準、短時間学習者実験の条件は現Evidenceでは十分に区別されない。"
+      ],
+      "impact": "候補順位付けと個々の教材の適合判定精度を混同し、検索器の設計評価を誤る。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "83%を正確なペア順位指標として訂正し、候補収集・専門家ラベル基準・P@k・生成教材評価と学習者実験の条件を補完する。ラベル分類精度、採択率、学習効果を分離して再構築する。"
+      }
+    },
+    {
+      "finding_id": "F007",
+      "severity": "Moderate",
+      "target": "SRC-000353 / E0104–E0114 → K0029–K0031 → C13 D03/D04/D05/D06/D07/D09/D10・J0009",
+      "evidence": [
+        "原著 https://aclanthology.org/2026.aacl-long.154/ §3.1–3.2には教科書前提関係から下位階層の関係を導く構造・資料ごとの順序構築がある。現Evidenceは教科書レベルの辺と抽出概略に留まる。",
+        "§5.1–5.3 Tables 6–8のQwen3-30B-A3B CoT比較でmastery除去によりAdaptivity 44.7→18.6%、Final Pass 27.7→8.5%。OOD教科書名のノイズでValidity 70.8→15.9%、Final Pass 27.7→6.5%。一括計画で逐次計画比Adaptivity 44.7→15.9%、Final Pass 27.7→3.6%（Validity 70.8→84.4%）。これらが現Evidenceにない。"
+      ],
+      "impact": "学習者状態・領域知識・逐次更新の役割を分離検証した、RQへの直接性が高い実験を欠く。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "階層間の前提構築・合成状態更新の規則、習熟情報除去、知識空間ノイズ、一括/逐次計画の比較条件・全主要指標をEvidenceへ補完する。合成環境の計画比較であり実学習者の観測・自然言語対話の評価ではないことを保持する。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

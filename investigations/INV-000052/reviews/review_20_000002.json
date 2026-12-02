@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 2,
+  "report_type": "semantic_review_layer",
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "534a965def24e8b50881bae014c8fb7d45c4998c",
+  "assessment": "31 KUの事例別統合とEvidence参照を点検。前回のKG補完/汎化、CAT評価、難易度選好の区分は反映済み。今回の主要欠陥はEvidenceの未収録または指標の上流記述に起因するため10_evidenceに集約し、重複Findingは付けない。Evidence修正後のKU再構築は必須であり、本層PASSは現Evidenceに対する独立欠陥を追加特定しなかった意味に限る。",
+  "findings": [],
+  "verdict": "PASS"
+}

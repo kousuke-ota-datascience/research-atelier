@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 2,
+  "report_type": "semantic_review_layer",
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "b8e264556ecb28787b28570372a50803daf93b96",
+  "assessment": "13事例×D01–D10の130記述、直接5/隣接8、横断概要・judgments・limitations・alternative interpretations・evidence_gapsを点検。前回F003はTakiiを隣接へ修正。PersonaPathは既知合成状態の計画として限定、CAFT・ACDG・EduBotと5問診断を区別し、RAGの負の結果等も保持する。現在の主要問題は上流Evidenceの情報不足と誤った指標定義であり10_evidenceに集約した。新たな独立Findingなし。PASSは修復不要の意味ではなく、10修復後20/30の再構築・再評価が必要。",
+  "findings": [],
+  "verdict": "PASS"
+}
