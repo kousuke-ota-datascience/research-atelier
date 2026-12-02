@@ -1,0 +1,114 @@
+[
+  {
+    "Direct Quote": "",
+    "Evidence": "参加者は欧州・アジアの2大学の学生・職員。事前訓練と理解確認を行い、未完了会話・不完全な関連性判定を除外し、ラベル等を手作業で点検・訂正した。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-818c-a125-f03053b8586a/aX5UaQ",
+    "Evidence UID": "698",
+    "Location": "§2.2 Participants and Quality Control, p.3928",
+    "Name": "EV-000698",
+    "Note Type": "Data",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be39818ca125f03053b8586a",
+    "id": "42ae5855-be39-818c-a125-f03053b8586a"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "AliMe KGの商品情報には価格・顧客レビュー等の購入判断に重要な情報が十分含まれない。属性統計で補助するin-context質問生成は強い明示的制約を設けず、常に最適ではないと著者は述べる。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8134-821e-d7b57f0c6538/aX5UaQ",
+    "Evidence UID": "695",
+    "Location": "Limitations / Limitations of datasets; Controllability of clarification questions, p.389",
+    "Name": "EV-000695",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398134821ed7b57f0c6538",
+    "id": "42ae5855-be39-8134-821e-d7b57f0c6538"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "対話時間が長いほど推薦商品の関連商品比率は低下する傾向にあり、著者は要求の複雑さが対話時間に影響すると報告する。質問数・ターン数と満足度低下の関係はp\\<0.05。支援者の質問生成時間が長いほど満足度は低く、顧客の要求開示時間が長いほど満足度は高い傾向を示した。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-816e-bb6e-f7dfc14591b0/aX5UaQ",
+    "Evidence UID": "699",
+    "Location": "§3.2 Conversation Time; §3.3, Fig.4–5, p.3930",
+    "Name": "EV-000699",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be39816ebb6ef7dfc14591b0",
+    "id": "42ae5855-be39-816e-bb6e-f7dfc14591b0"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "提供元はLLM応答が不正確になる可能性や、学習データ・研究文献の偏りが回答に反映される可能性を明記し、提示された出典で確認することを推奨している。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81cd-9ab1-d459e5fab77f/aX5UaQ",
+    "Evidence UID": "678",
+    "Location": "AI Limitations and Warnings, initial-release documentation updated 2024-09-11",
+    "Name": "EV-000678",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981d58af0d4687c15fa52"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981cd9ab1d459e5fab77f",
+    "id": "42ae5855-be39-81cd-9ab1-d459e5fab77f"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "NeuQSと原クエリのMRR比較ではファセットの45%で改善し19%で悪化した。著者は回答に追加情報があっても文書との語彙不一致で順位が悪化する例、無関係な質問に否定回答だけが返る失敗例を示す。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8168-a64d-cab7f1a8634e/aX5UaQ",
+    "Evidence UID": "683",
+    "Location": "§6.2, Impact of clarifying questions on facets; Table 4, PDF pp.8–9",
+    "Name": "EV-000683",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398168a64dcab7f1a8634e",
+    "id": "42ae5855-be39-8168-a64d-cab7f1a8634e"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "利用者が回答候補を選ぶと元のクエリとその回答を連結して検索器へ投入し、二次検索結果ページを得る。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-818e-8e50-c00b53923066/aX5UaQ",
+    "Evidence UID": "688",
+    "Location": "§6.6 Secondary Search Result Evaluation, PDF pp.9–10",
+    "Name": "EV-000688",
+    "Note Type": "Method",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be39818e8e50c00b53923066",
+    "id": "42ae5855-be39-818e-8e50-c00b53923066"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "候補集合評価のCASはGood 4.8%、Fair 87.2%、Bad 8.0%。MLEは0.4%、82.4%、17.2%、MMRは0.4%、94.4%、5.2%。著者は最大5候補ですべての意図をカバーすることは多くの場合困難と述べる。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81e4-9df7-cd68904c35da/aX5UaQ",
+    "Evidence UID": "687",
+    "Location": "§6.5, Table 3, PDF p.9",
+    "Name": "EV-000687",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981e49df7cd68904c35da",
+    "id": "42ae5855-be39-81e4-9df7-cd68904c35da"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "Qulac-Tで文書検索MRR・P@1はOriginalQueryが0.2715・0.1842、NeuQSが0.3625・0.2664。Qulac-FのNeuQSは0.3641・0.2682。表ではNeuQSの全比較ベースラインに対する有意差をp\\<0.001とする。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81aa-a85b-e7fdbeb27637/aX5UaQ",
+    "Evidence UID": "681",
+    "Location": "§6.2, Table 3, PDF p.7",
+    "Name": "EV-000681",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981aaa85be7fdbeb27637",
+    "id": "42ae5855-be39-81aa-a85b-e7fdbeb27637"
+  }
+]
