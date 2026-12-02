@@ -1,0 +1,128 @@
+[
+  {
+    "Direct Quote": "",
+    "Evidence": "TRECのトピック・ファセット別適合性判定を使用する。質問収集では人間が商用検索器の結果・入力補完候補を参照して候補質問を作り、ファセットとの関連性を評価して不足する質問を追加する。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8170-8088-d334bf1b5a6c/aX5UaQ",
+    "Evidence UID": "680",
+    "Location": "§4.1–4.3, arXiv:1907.06554, PDF pp.3–4; §7, p.9",
+    "Name": "EV-000680",
+    "Note Type": "Method",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981708088d334bf1b5a6c",
+    "id": "42ae5855-be39-8170-8088-d334bf1b5a6c"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "カタログの表示件数上限10,000件を超える場合は警告を出す。公式ガイドではこの上限はファセットに影響しないとし、絞り込みにファセット・高度検索を推奨する。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8125-bd28-cae72df1dfad/aX5UaQ",
+    "Evidence UID": "675",
+    "Location": "Sorting & Navigating Results; Using Facets",
+    "Name": "EV-000675",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981dfa47dd9fe36742b96"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398125bd28cae72df1dfad",
+    "id": "42ae5855-be39-8125-bd28-cae72df1dfad"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "当時のEndeca索引はMARCデータのライブ索引ではない。SirsiDynixのMARCレコードには一意レコード識別子がないため、更新レコードの統合には識別子の優先規則を用いる。更新処理はcronで毎夜実行する。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81b8-a5a2-c73fe9d122a4/aX5UaQ",
+    "Evidence UID": "674",
+    "Location": "Data processing, steps 1–6",
+    "Name": "EV-000674",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be39819a8feecd882fde094a"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981b8a5a2c73fe9d122a4",
+    "id": "42ae5855-be39-81b8-a5a2-c73fe9d122a4"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "評価ではクエリ・質問・最大5件の回答候補を提示し、明確化への有用性、網羅性、理解しやすさ、多様性、順序等を人手で判定した。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8158-931e-c7f9dded3891/aX5UaQ",
+    "Evidence UID": "686",
+    "Location": "§6.5 Evaluating Candidate Answer Set; §5.5, PDF pp.7,9",
+    "Name": "EV-000686",
+    "Note Type": "Method",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398158931ec7f9dded3891",
+    "id": "42ae5855-be39-8158-931e-c7f9dded3891"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "人間を介さないLLM模擬利用者評価にはhallucination由来の未同定の偏りが生じ得る。エージェント・模擬利用者のプロンプト感度は体系的に検査していない。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81f4-9fbe-cfd33cdd5243/aX5UaQ",
+    "Evidence UID": "694",
+    "Location": "Limitations / Absence of human users; Lack of analysis of prompt sensitivity, p.389",
+    "Name": "EV-000694",
+    "Note Type": "Limitation",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981f49fbecfd33cdd5243",
+    "id": "42ae5855-be39-81f4-9fbe-cfd33cdd5243"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "QReCC全体のMRRは固定BM25でT5QR 0.328、CONQRR(mix) 0.373、CONQRR(RL) 0.383、固定dual encoderで0.361、0.395、0.418。未見TREC-ConvのBM25では順に0.230、0.229、0.198であり、全条件での改善ではない。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8171-9bab-e8dfbd1c8b91/aX5UaQ",
+    "Evidence UID": "696",
+    "Location": "§4.2, Table 3, p.10005",
+    "Name": "EV-000696",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981719babe8dfbd1c8b91",
+    "id": "42ae5855-be39-8171-9bab-e8dfbd1c8b91"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "質問と回答選択肢を連結しBERTScoreで他の質問・選択肢との類似度を測ると、対話の進行とともに類似度が上昇する傾向を報告した。質問の重複がタスク効率・満足度に悪影響を及ぼす可能性を著者は指摘するが、人間での因果効果は測定していない。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-810e-943c-e717731f9aef/aX5UaQ",
+    "Evidence UID": "693",
+    "Location": "§6.4, Fig.4, pp.388–389",
+    "Name": "EV-000693",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be39810e943ce717731f9aef",
+    "id": "42ae5855-be39-810e-943c-e717731f9aef"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "Bing米国英語市場の1.5年分のログから同一セッション内の再定式化を抽出し頻度2以上に限定した。entity type情報には既存知識ベースのカバレッジが不足すると判断し、Bing検索スニペットからReVerbでis-a関係を抽出した。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-81c3-92fd-c4931c680445/aX5UaQ",
+    "Evidence UID": "685",
+    "Location": "§6.1 Data / Query Reformulation Data; Entity Type Data, PDF pp.7–8",
+    "Name": "EV-000685",
+    "Note Type": "Data",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be3981c392fdc4931c680445",
+    "id": "42ae5855-be39-81c3-92fd-c4931c680445"
+  },
+  {
+    "Direct Quote": "",
+    "Evidence": "CONQRR(mix)の失敗例では、書き換え時に時間等の文脈を落とした例と、比較対象を取り違えた例を報告する。正解パッセージの順位は各例で人手書き換え6・1に対して69・78であった。",
+    "Evidence ID": "formulaResult://910e920f-352c-4923-9941-5a9292344b06/42ae5855-be39-8128-a7b7-eedcbea7c16d/aX5UaQ",
+    "Evidence UID": "697",
+    "Location": "Appendix, Tables 10–11, p.10014",
+    "Name": "EV-000697",
+    "Note Type": "Result",
+    "Source": [
+      "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab"
+    ],
+    "url": "https://app.notion.com/p/42ae5855be398128a7b7eedcbea7c16d",
+    "id": "42ae5855-be39-8128-a7b7-eedcbea7c16d"
+  }
+]
