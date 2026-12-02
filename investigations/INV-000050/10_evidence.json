@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000050",
   "rq_id": "RQ-000049",
-  "snapshot_at": "2026-12-02T02:29:48Z",
+  "snapshot_at": "2026-12-02T02:59:41.355Z",
   "sources": [
     {
       "source_id": "SRC-000331",
@@ -29,7 +29,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "d662d7d349c5d4d1b33dd1a57e263ab21da6dd45"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T02:59:41.355Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
     },
     {
@@ -445,6 +445,32 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be3981f4aa0bcfce445c52a1",
           "title": "EV-000629"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "INEX 2014のExplore段階では各列の書籍タイトルとレビュー評価を表示し、書籍選択時のポップアップで専門的メタデータとレビュー・タグを別タブで提示する。",
+      "source_locator": "§3.4 Interfaces, pp.487–488, Figs.4–5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398192adf4c21a1e7eb32d",
+          "title": "EV-000630"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "INEX 2014のFocus段階は書籍の詳細メタデータを検索結果に表示し、左側のFilter by TopicsおよびFilter by User tagsで既存の分類値・利用者タグによる結果の絞り込みを提供する。",
+      "source_locator": "§3.4 Interfaces, p.488, Fig.6",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981859143c58ce2470287",
+          "title": "EV-000631"
         }
       }
     }
