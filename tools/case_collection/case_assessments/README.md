@@ -1,4 +1,4 @@
-# 事例評価の派生成果物生成ツール（契約 v1 / v2 / v3 / v4）
+# 事例評価の派生成果物生成ツール（契約 v1 / v2 / v3 / v4 / v5）
 
 本ツールは、明示的に選択された調査固有の事例記述契約に従い、Review済みの調査結果を再利用可能なJSONへ変換するための任意の補助ツールである。
 
@@ -134,7 +134,7 @@ python tools/case_collection/case_assessments/build.py INV-000049 --check
 
 ## 探索的事例比較のContext定義型カテゴリ契約 v5
 
-INV-000051（RQ-000049）の8カテゴリを含む、固定記述軸を採択し部分技術を含める探索的事例比較向けの書式契約。Contextの「採択済みのNカテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。」という明示的宣言とDxx定義を用いる。v4の全R条件充足型の採択判定とは異なり、既存のInclude/Excludeを原文保持し、事例の直接／隣接区分から完全適合や除外を推測しない。カテゴリ数・名称・事例数は固定しない。
+INV-000051（RQ-000049）の8カテゴリおよびINV-000052（RQ-000050）の10カテゴリを含む、固定記述軸を採択し部分技術を含める探索的事例比較向けの書式契約。Contextの「採択済みのNカテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。」または「採択済みのNカテゴリを全事例の固定記述軸とし、事例採択条件とは区別する。」という明示的宣言とDxx定義を用いる。v4の全R条件充足型の採択判定とは異なり、既存のInclude/Excludeを原文保持し、事例の直接／隣接区分から完全適合や除外を推測しない。カテゴリ数・名称・事例数は固定しない。
 
 - exploratory_category_adapter.py: 明示された「## 事例別記述」節の事例見出し、区分、全カテゴリ記述を抽出し、順序・件数・参照を厳密に検証する。区分は原文を保持し、K/E/Source lineageを共通関数で解決する。
 - case_assessments.exploratory_categories.schema.json / .template.json: 局所構造契約（5.0.0、exploratory_context_categories_v5）とplaceholderを含む例示。
@@ -145,4 +145,11 @@ v4同様、カテゴリ全体の認識状態・適用可否・値は機械的に
 ```sh
 python tools/case_collection/case_assessments/build.py INV-000051
 python tools/case_collection/case_assessments/build.py INV-000051 --check
+```
+
+INV-000052の修正追記のように、1カテゴリ行に複数の明示的なK参照群がある場合は、各群を検証し出現順で重複を除いた和集合をlineageとする。行内の原文、既存のcase scope、K/E/Source整合性を保持し、未知値を推定しない。単一参照群の従来出力は変更しない。
+
+```sh
+python tools/case_collection/case_assessments/build.py INV-000052
+python tools/case_collection/case_assessments/build.py INV-000052 --check
 ```

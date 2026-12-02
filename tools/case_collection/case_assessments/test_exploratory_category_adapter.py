@@ -45,6 +45,36 @@ class ExploratoryCategoryTests(unittest.TestCase):
         self.assertNotIn("criteria_assessments", cases[0])
         self.assertIsNone(V4_DECLARATION.fullmatch(self.context["assumptions"][0]))
 
+    def test_alternate_declaration_preserves_original(self):
+        declaration = "採択済みの2カテゴリを全事例の固定記述軸とし、事例採択条件とは区別する。"
+        self.context["assumptions"][0] = declaration
+        self.assertEqual(definitions(self.context, require)["canonical_assumption"], declaration)
+        self.assertEqual(len(self.parse()), 2)
+        self.assertIsNone(V4_DECLARATION.fullmatch(declaration))
+
+    def test_ambiguous_declarations_rejected(self):
+        self.context["assumptions"].append("採択済みの2カテゴリを全事例の固定記述軸とし、事例採択条件とは区別する。")
+        with self.assertRaises(ValueError):
+            self.parse()
+
+    def test_appended_reference_groups_union_preserves_all_lineage(self):
+        text = self.text.replace("直接事例（K0001）", "直接事例（K0001、K0002）").replace(
+            "- D01 対象：対象の記述。（K0001）", "- D01 対象：対象の記述。（K0001） 追加。（K0002） 再補足。（K0001）")
+        row = self.parse(text)[0]["factor_assessments"][0]
+        self.assertEqual(row["knowledge_unit_refs"], ["K0001", "K0002"])
+        self.assertEqual(row["evidence_refs"], ["E0001", "E0002"])
+        self.assertEqual(row["source_refs"], ["SRC-000001", "SRC-000002"])
+        self.assertEqual(row["assessment_text"], "対象の記述。（K0001） 追加。（K0002） 再補足。")
+        self.assertEqual(row["canonical_line"], "- D01 対象：対象の記述。（K0001） 追加。（K0002） 再補足。（K0001）")
+
+    def test_appended_reference_groups_cannot_escape_scope(self):
+        for group in ("K0002", "K0001、K0001", "K0001、bad"):
+            with self.subTest(group=group):
+                text = self.text.replace("- D01 対象：対象の記述。（K0001）",
+                    f"- D01 対象：対象の記述。（{group}） 追加。（K0001）")
+                with self.assertRaises(ValueError):
+                    self.parse(text)
+
     def test_reject_inconsistent_structure(self):
         for changed in (
             self.text.replace("- D02 評価：未確認。（K0001）", ""),
