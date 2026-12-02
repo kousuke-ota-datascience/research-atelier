@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "f5e1481bc0b4878a41fda132161f6a17d2a42837",
+  "assessment": "20 Knowledge Unitを固定Evidenceに照合し、対象・比較条件・不確実性を概ね保持している。独立したunsupported synthesis findingなし。上流Evidenceの5件の修復に伴い再構築が必要。",
+  "findings": [],
+  "verdict": "PASS"
+}
