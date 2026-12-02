@@ -1,0 +1,58 @@
+name: INV-000052 repair validation
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install jsonschema
+      - name: Canonical stage validation
+        env:
+          PYTHONPATH: src
+        run: |
+          for stage in 10 20 30; do
+            python -m research_atelier.validation.validate_investigation INV-000052 --through "$stage"
+          done
+      - name: Verify repair lineage and review reconciliation
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess, re
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=pathlib.Path("investigations/INV-000052")
+          def load(name):
+              return json.loads((p/(name+".json")).read_text())
+          ctx=load("00_context")
+          e=load("10_evidence")
+          s=load("20_synthesis")
+          a=load("30_analysis")
+          rev=load("reviews/review-000001")
+          blobs={name:subprocess.check_output(["git","hash-object",str(p/(name+".json"))],text=True).strip() for name in ["00_context","10_evidence","20_synthesis","30_analysis"]}
+          print(json.dumps(blobs))
+          assert blobs["00_context"]==rev["target"]["artifact_blob_shas"]["00_context"]
+          assert all(blobs[name]!=rev["target"]["artifact_blob_shas"][name] for name in ["10_evidence","20_synthesis","30_analysis"])
+          old=json.loads(subprocess.check_output(["git","show",rev["target"]["commit_sha"]+":"+str(p/"10_evidence.json")],text=True))
+          assert old["sources"]==e["sources"]
+          assert old["evidence_items"]==e["evidence_items"][:27]
+          assert len(e["evidence_items"])==43
+          assert set(x["evidence_id"] for x in e["evidence_items"])=={f"E{i:04d}" for i in range(1,44)}
+          assert set(x for u in s["knowledge_units"] for x in u["evidence_refs"])==set(x["evidence_id"] for x in e["evidence_items"])
+          body=a["working_answer"]["text"]
+          cases=re.split(r"(?m)^### C[0-9]{2} ",body)[1:]
+          assert len(cases)==7
+          assert all(re.findall(r"(?m)^- (D[0-9]{2}) ",x)==[f"D{i:02d}" for i in range(1,11)] for x in cases)
+          assert sum("- 事例区分：直接事例" in x for x in cases)==3
+          assert sum("- 事例区分：隣接事例" in x for x in cases)==4
+          assert "隣接事例" in cases[4].splitlines()[1]
+          result=reconcile_payload({"current":{"review_status":"再作業中","latest_review_seq":1},"context":ctx,"review":{"latest":rev,"target_relation":"stale"}})
+          print(json.dumps(result,ensure_ascii=False))
+          assert result["outcome"]=="UPDATE" and result["changes"]["Review Status"]=="再レビュー待"
+          PY
