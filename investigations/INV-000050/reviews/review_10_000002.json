@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "ad46d61b81357d40ca9eb09cbc23a9e25d6f5c6d",
+  "assessment": "前回Reviewから10件のSource revisionと既存27 Evidenceの内容は不変。追加E0028・E0029はSRC-000333原著§3.4 pp.487–488、Figs.4–6の本文・図に対応し、Notion EV-000630・EV-000631のEvidence本文、locator、Note Type、Source relationとも一致した。Exploreの表示とFocusの既存タグ・トピック絞り込みを原著の範囲で記述している。F001に対するEvidence修正は妥当。前回確認済みの未変更原典は再取得せず、変更箇所を重点照合した。",
+  "findings": [],
+  "verdict": "PASS"
+}

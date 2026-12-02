@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000050",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "fe7aa4dff89041bebfd2f02b3e344f124f424cf2",
+  "assessment": "前回F001は解消。Working Answer、J0002、patterns、evidence_gaps、limitations、alternative_interpretationsが修正され、候補概念・分類軸の提示／構成、情報提示、既存ファセット絞り込み、質問生成を区別する。INEXから新規概念生成の実装・効果を推定していない。10事例の探索的回答と直接実証・転用可能性・未検証の区別を維持しており、修正による新規のsemantic defectを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
