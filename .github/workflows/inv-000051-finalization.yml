@@ -3,7 +3,7 @@ on:
   push:
     branches: [workflow00/inv-000051-finalization]
 permissions:
-  contents: read
+  contents: write
 jobs:
   finalization:
     runs-on: ubuntu-latest
@@ -15,17 +15,20 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install 'jsonschema>=4.18'
-      - name: Validate reviewed canonical chain
+      - name: Validate reviewed chain and exact Notion readback; construct projection log
         env:
           PYTHONPATH: src
         run: |
           set -euo pipefail
           python -m research_atelier.validation.validate_investigation INV-000051 --through 30
           python - <<'PY'
-          import json, subprocess
+          import json, subprocess, hashlib
           from pathlib import Path
-          from research_atelier.projection.working_answer import render_working_answer_section
+          from research_atelier.projection.working_answer import render_working_answer_section, working_answer_projection_state, build_projection_log_v2
+          from research_atelier.validation.schema_validator import validate_data
           b = Path("investigations/INV-000051")
+          c = json.loads((b/"00_context.json").read_text())
+          a = json.loads((b/"30_analysis.json").read_text())
           m = json.loads((b/"reviews/review-000002.json").read_text())
           assert m["verdict"] == "PASS"
           assert sorted(x.name for x in (b/"reviews").glob("review-[0-9]*.json")) == ["review-000001.json","review-000002.json"]
@@ -34,24 +37,34 @@ jobs:
               actual = subprocess.check_output(["git","hash-object",path],text=True).strip()
               pinned = subprocess.check_output(["git","rev-parse",m["target"]["commit_sha"]+":"+path],text=True).strip()
               assert sha == actual == pinned
-          analysis = json.loads((b/"30_analysis.json").read_text())
-          rendered = render_working_answer_section(analysis)
-          import hashlib
-          print("RENDER_SHA256",hashlib.sha256(rendered.encode()).hexdigest())
-          for i in range(0,len(rendered),1500):
-              print("RENDER_CHUNK",i//1500,json.dumps(rendered[i:i+1500],ensure_ascii=False))
-          print("RENDER_END",len(rendered))
+          rendered = render_working_answer_section(a)
+          assert hashlib.sha256(rendered.encode()).hexdigest() == "f5f3ee0bf08ade4945afcf3895757579514736c5cac5b73b73316d43fa5da33e"
+          readback = Path(".github/verification/inv-000051-notion-readback.md").read_text()
+          state = working_answer_projection_state(readback,a)
+          assert state == "CURRENT", state
+          log = build_projection_log_v2(target_rq_url=c["question"]["notion_url"], rq_id=c["rq_id"], source_investigation_id=c["investigation_id"], source_30_analysis_commit_sha=m["target"]["commit_sha"], projection_timestamp="2026-12-02T04:34:38.559Z", result="SUCCESS")
+          assert validate_data(log,Path("schemas/v2/projection_log.schema.json"),artifact="projection_log_v2.json").ok
+          path = b/"projection_log_v2.json"
+          payload = json.dumps(log,ensure_ascii=False,indent=2)+"\n"
+          if path.exists():
+              assert path.read_text() == payload
+          else:
+              path.write_text(payload,encoding="utf-8")
+          print("PROJECTION CURRENT; projection log schema PASS")
+          print("PROJECTION_LOG", json.dumps(log,ensure_ascii=False))
           PY
-      - name: Generate and check derivative when projection is committed
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add investigations/INV-000051/projection_log_v2.json
+          git diff --cached --quiet || git commit -m 'Finalize INV-000051 verified Working Answer projection'
+      - name: Generate and check exact derivative using canonical builder
         env:
           PYTHONPATH: src
         run: |
           set -euo pipefail
-          b=investigations/INV-000051
-          if [ -f "$b/projection_log_v2.json" ]; then
-            python tools/case_collection/case_assessments/build.py INV-000051
-            python tools/case_collection/case_assessments/build.py INV-000051 --check
-            python - <<'PY'
+          python tools/case_collection/case_assessments/build.py INV-000051
+          python tools/case_collection/case_assessments/build.py INV-000051 --check
+          python - <<'PY'
           import json, hashlib
           from pathlib import Path
           p = Path("investigations/INV-000051/derived/case_assessments.json")
@@ -61,12 +74,11 @@ jobs:
           assert data["summary"]["factor_assessment_count"] == 80
           assert data["summary"]["case_role_counts"] == {"adjacent":5,"direct":5}
           assert data["derived_from"]["review_seq"] == 2
+          assert len(data["factor_framework"]["factor_definitions"]) == 8
           print("DERIVATIVE_SHA256",hashlib.sha256(raw).hexdigest())
-          s = raw.decode("utf-8")
-          for i in range(0,len(s),2000):
-              print("DERIVATIVE_CHUNK",i//2000,json.dumps(s[i:i+2000],ensure_ascii=False))
-          print("DERIVATIVE_END",len(s))
+          print("DERIVATIVE_BYTES",len(raw))
+          print("DERIVATIVE_SUMMARY",json.dumps(data["summary"],ensure_ascii=False))
           PY
-          else
-            echo "Projection not yet committed; derivative generation skipped."
-          fi
+          git add investigations/INV-000051/derived/case_assessments.json
+          git diff --cached --quiet || git commit -m 'Generate and verify INV-000051 case assessments'
+          git push origin HEAD:refs/heads/workflow00/inv-000051-finalization
