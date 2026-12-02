@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "report_type": "projection_log",
+  "target_rq_url": "https://app.notion.com/p/42ae5855be39810abd4bdaf0a44430a2",
+  "rq_id": "RQ-000050",
+  "source_investigation_id": "INV-000052",
+  "source_30_analysis_commit_sha": "4dce6654d0d9c92dfe570441ec791ef536b4bdf4",
+  "projection_timestamp": "2026-12-02T08:30:31.352Z",
+  "projection_target": {
+    "surface": "page_body",
+    "section_heading": "# Working Answer"
+  },
+  "result": "SUCCESS"
+}
