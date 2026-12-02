@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "63ad827c013cad6472b8886f4ca1330bfcc879fd",
+  "assessment": "INV-000050 Review 000002 PASSの対象と、investigation_idを除き10_evidence全文が一致する。10 Source revisionのblob SHAも一致し、29 Evidenceの既存原典確認結果を再利用できる。Notion Evidence Notes EV-000603〜EV-000631全29件について本文、locator、Note Type、title、Source relationの一致を今回確認した。新規Source・Evidenceの追加はなく、原典再取得は行わない。既存の採択境界と評価条件を保持している。",
+  "findings": [],
+  "verdict": "PASS"
+}

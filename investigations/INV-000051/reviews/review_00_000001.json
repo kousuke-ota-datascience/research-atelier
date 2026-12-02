@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ce9fb2dd5eae5b2b7261651bf9f579741d57416e",
+  "assessment": "RQ-000049、Exploratory、部分技術を含む調査範囲および直接・隣接事例の区別が整合する。Human採択済みFramework（commit de30983b0af69beceb200f1da7642eba0a85d87a、blob cd09a5530ecb553eab174b7653f030c3ddce0e57）のD01–D08定義とfrozen Contextが一致する。既存INVへの遡及変更ではなくContext-defining differenceによる新規INVとしたことは妥当。Framework参照文字列にNotion由来のエスケープがあるがcommitとblobから一意に解決でき、意味上の不整合ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

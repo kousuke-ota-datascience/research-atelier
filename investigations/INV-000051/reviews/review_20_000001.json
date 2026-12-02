@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "3bd3440a7dfae4aa66c9782fef8545d82b75b924",
+  "assessment": "INV-000050 Review 000002の対象とinvestigation_idを除き20_synthesis全文が一致する。16 KUの参照Evidenceによる支持、6 relation、4 uncertaintyは保持されており、既存KUの内容自体には新規のunsupported propositionを認めない。ただし新しい8カテゴリ記述が必要とする詳細の一部はKUに未保持であり、30_analysisへのtransitionでF001として扱う。",
+  "findings": [],
+  "verdict": "PASS"
+}
