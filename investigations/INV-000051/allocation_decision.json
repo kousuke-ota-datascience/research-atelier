@@ -1,0 +1,45 @@
+{
+  "decision": "allocate_new",
+  "selected_existing_investigation": "INV-000050",
+  "new_investigation_allocated": true,
+  "semantic_differences": [
+    {
+      "field": "assumptions",
+      "existing": [
+        "テーマの展開は、厳密な概念階層（is-a関係）に限定せず、関連概念や多面的な分類軸（Facet）を含む。",
+        "図書館・書籍探索への転用可能性と、当該領域で実証された有効性は区別する。",
+        "実装された機能と、実験等によって有効性が確認された機能は区別する。",
+        "対話は自然言語による質問応答に限定せず、選択肢提示やインタラクティブな検索条件の選択も含む。",
+        "拡散・収束は必ずしも独立した逐次処理である必要はなく、反復的・統合的に実行する手法も対象とする。",
+        "書誌情報は利用可能な情報源の一つであり、その利用を必須条件としない。"
+      ],
+      "requested": [
+        "D01 Problem Formulation：対象領域、情報要求の曖昧性、解決対象となる探索課題",
+        "D02 Information Sources：書誌情報、統制語彙、本文、利用者生成情報、検索ログ、外部知識等",
+        "D03 Knowledge Representation：概念階層、Ontology、Facet、ベクトル表現、検索意図の構造化表現等",
+        "D04 Concept Expansion：下位概念・関連概念・候補分類軸の生成、抽出、提示方法",
+        "D05 Interactive Intent Refinement：明確化質問、選択肢提示、絞り込み、対話状態管理、停止条件",
+        "D06 Query Formulation & Retrieval：具体化された意図からのクエリ生成、検索器との接続、反復検索",
+        "D07 Computational Methods & Models：ルール、アルゴリズム、統計的手法、機械学習、LLM等の処理機構",
+        "D08 Evaluation & Limitations：評価設計、性能指標、実測結果、適用範囲、制約、未検証事項",
+        "INV-000050のレビュー済み10 Source・29 Evidenceを再利用し、既存の採択境界と直接・隣接事例の区別を維持する。候補概念の生成、既存候補提示、情報提示、既存ファセット絞り込みを区別し、未確認を非該当とみなさない。",
+        "テーマの展開は、厳密な概念階層（is-a関係）に限定せず、関連概念や多面的な分類軸（Facet）を含む。",
+        "参照Framework: docs/30\\_research\\_methods/case\\_collection/L3\\_frameworks/interactive\\_information\\_[exploration.md](http://exploration.md); commit de30983b0af69beceb200f1da7642eba0a85d87a; blob cd09a5530ecb553eab174b7653f030c3ddce0e57。2026-12-02にHuman採択。",
+        "図書館・書籍探索への転用可能性と、当該領域で実証された有効性は区別する。",
+        "実装された機能と、実験等によって有効性が確認された機能は区別する。",
+        "対話は自然言語による質問応答に限定せず、選択肢提示やインタラクティブな検索条件の選択も含む。",
+        "拡散・収束は必ずしも独立した逐次処理である必要はなく、反復的・統合的に実行する手法も対象とする。",
+        "採択済みの8カテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。",
+        "書誌情報は利用可能な情報源の一つであり、その利用を必須条件としない。"
+      ],
+      "material": true,
+      "reason": "context_defining_field_changed"
+    }
+  ],
+  "explicit_new_execution_intent": false,
+  "intent": "semantic_reinvestigation",
+  "reason_codes": [
+    "material_semantic_difference"
+  ],
+  "issues": []
+}
