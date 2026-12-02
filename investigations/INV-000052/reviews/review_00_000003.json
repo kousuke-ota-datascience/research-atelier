@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "597824ef50c4f5a05fb0debe7de82e5df79f99e1",
+  "assessment": "Review 000002と同一のfrozen Context blobを確認。RQ、Exploratory型、D01–D10固定構成、直接/隣接事例の定義、限定観測と5問程度の応用目標は維持される。変更されたEvidence・KU・Analysisは既存13事例の採択範囲内。指定targetと同一SHAのGitHub Actions run 46862570838/job 143395409613におけるcanonical validation成功および再レビュー待へのreconciliationを確認した。",
+  "findings": [],
+  "verdict": "PASS"
+}

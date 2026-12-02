@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "2166909316bc12feea2e730aea081284ea855a6a",
+  "assessment": "31 KUのEvidence参照とC07–C13の修正反映を確認。K0013/14は能力と需要強度、LLM rubric一致とniche fitを区別。K0015–17は算定・候補選択と評価指標の原典内不整合を保持。K0020は最低履歴と学習者内分割、K0022/23は構成要素比較と質問数/能力診断の区別、K0024/25は主観比較の条件、K0026–28はペア順位精度と採択率・短時間学習評価の区別、K0029–31は合成状態・知識構造・計画比較を保持。前回Finding対応の意味論的伝播を確認し、新たな重要な過剰一般化・矛盾・修正必須の情報欠落は特定しなかった。",
+  "findings": [],
+  "verdict": "PASS"
+}

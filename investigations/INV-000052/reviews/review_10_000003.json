@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "188fcaa729c16321053bc66978248ae9c20c1a90",
+  "assessment": "13 Source revisionは変更なし（C07–C13のaccessed_atのみ更新）。114 Evidence中26件の本文・locator修正、未変更88件を確認。全114 Notion Evidence Noteの本文・locator・title・Note Type・Source relationを照合し、MarkdownエスケープとURLリンク表現を正規化すると一致。F001はE0024–E0027/E0033にCEFR rubric、融合・平滑化、需要供給のGaussian proximityとoverlap/separation、評価者一致・held-out評価、属性誤りの限界を補完。同一DOI出版社組版コピー https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling の§2.2–2.3, Table 6等を照合。F002はE0063/E0065/E0067/E0069/E0070にPMC9748379本文のEq.1–3、重み、Algorithm 3、R²/RMSE、rating share、本文/abstractの教材数差と原典内の距離解釈不一致を補完。F003はE0075/E0077/E0079に https://doi.org/10.1609/aaai.v34i04.6080 §4.1 の最低履歴30/15件、Math 2507問題・497概念、学習者内80:20分割、ASSISTの本文欠落とNeuralCDM+未評価を補完。F004はE0087/E0088に https://d-nb.info/1369624824/34 Tables 9–10 のablation、標準偏差、原典のstate表記揺れを補完。F005はE0092/E0093/E0095に https://aclanthology.org/2024.sigdial-1.35/ §4.2–4.3 の24有効参加者、各20発話以上、異なるモデルの主観比較を補完。F006はE0096/E0099–E0101に https://arxiv.org/html/2512.13658v1 §2.1–2.2 Tables 1–4 のpairwise ranking accuracy、P@k、採択件数・判定条件、ランダム割当を補完。F007はE0106/E0110/E0112/E0114に https://aclanthology.org/2026.aacl-long.154/ §3–5 Tables 6–8、Appendix A.1の階層前提、合成IRT更新式、習熟除去・OOD・一括計画の比較を補完。旧7件は解消。追加調査候補としてWang・Han §4 Fig.6の閾値感度（O_min 0.4–0.6、D_max 0.5–0.7の良好範囲）とTable 7のstatic profiling NDCG@10=.697があるが、主要な機構・適用条件・評価解釈は既に保持され、現RQの探索的回答を実質的に変更する欠落ではないため修正必須Findingにはしない。出版社サイト配信版との完全一致・原典全数値の逐語照合・独立再現は保証しない。未変更の88件の原典評価は先行レビューを再利用。情報充足性はRQへの実質的回答、機構、適用範囲、評価解釈に影響する欠陥に限定し、網羅的論文抽出や実装再現性を要求しない。",
+  "findings": [],
+  "verdict": "PASS"
+}
