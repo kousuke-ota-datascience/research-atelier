@@ -1,0 +1,2207 @@
+{
+  "schema_version": "5.0.0",
+  "artifact_type": "case_assessments",
+  "authority": "derived",
+  "contract": "exploratory_context_categories_v5",
+  "investigation_id": "INV-000051",
+  "rq_id": "RQ-000049",
+  "derived_from": {
+    "analysis_commit_sha": "2f32783974b312c001517d613df5c4bf361d2286",
+    "analysis_blob_sha": "1db05a468044ebd50adc56833f651a76b6d0158e",
+    "artifact_blob_shas": {
+      "00_context": "ce9fb2dd5eae5b2b7261651bf9f579741d57416e",
+      "10_evidence": "63ad827c013cad6472b8886f4ca1330bfcc879fd",
+      "20_synthesis": "2f1ec3b6459e6cd4f685eb08bbcf206af4cc3ba6",
+      "30_analysis": "1db05a468044ebd50adc56833f651a76b6d0158e"
+    },
+    "review_seq": 2,
+    "review_target_commit_sha": "2f32783974b312c001517d613df5c4bf361d2286",
+    "review_manifest_path": "investigations/INV-000051/reviews/review-000002.json",
+    "review_manifest_blob_sha": "f67dc75fa678655577634b9b40e922118d8cdc1b",
+    "projection_log_blob_sha": "e688c3b37fb0f7c414568760b09ee283aed10700"
+  },
+  "factor_framework": {
+    "origin": "frozen_context_assumption",
+    "canonical_assumption": "採択済みの8カテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。",
+    "factor_count": 8,
+    "factor_definitions": [
+      {
+        "factor_id": "D01",
+        "factor_label": "Problem Formulation",
+        "definition_text": "対象領域、情報要求の曖昧性、解決対象となる探索課題",
+        "canonical_definition": "D01 Problem Formulation：対象領域、情報要求の曖昧性、解決対象となる探索課題"
+      },
+      {
+        "factor_id": "D02",
+        "factor_label": "Information Sources",
+        "definition_text": "書誌情報、統制語彙、本文、利用者生成情報、検索ログ、外部知識等",
+        "canonical_definition": "D02 Information Sources：書誌情報、統制語彙、本文、利用者生成情報、検索ログ、外部知識等"
+      },
+      {
+        "factor_id": "D03",
+        "factor_label": "Knowledge Representation",
+        "definition_text": "概念階層、Ontology、Facet、ベクトル表現、検索意図の構造化表現等",
+        "canonical_definition": "D03 Knowledge Representation：概念階層、Ontology、Facet、ベクトル表現、検索意図の構造化表現等"
+      },
+      {
+        "factor_id": "D04",
+        "factor_label": "Concept Expansion",
+        "definition_text": "下位概念・関連概念・候補分類軸の生成、抽出、提示方法",
+        "canonical_definition": "D04 Concept Expansion：下位概念・関連概念・候補分類軸の生成、抽出、提示方法"
+      },
+      {
+        "factor_id": "D05",
+        "factor_label": "Interactive Intent Refinement",
+        "definition_text": "明確化質問、選択肢提示、絞り込み、対話状態管理、停止条件",
+        "canonical_definition": "D05 Interactive Intent Refinement：明確化質問、選択肢提示、絞り込み、対話状態管理、停止条件"
+      },
+      {
+        "factor_id": "D06",
+        "factor_label": "Query Formulation & Retrieval",
+        "definition_text": "具体化された意図からのクエリ生成、検索器との接続、反復検索",
+        "canonical_definition": "D06 Query Formulation & Retrieval：具体化された意図からのクエリ生成、検索器との接続、反復検索"
+      },
+      {
+        "factor_id": "D07",
+        "factor_label": "Computational Methods & Models",
+        "definition_text": "ルール、アルゴリズム、統計的手法、機械学習、LLM等の処理機構",
+        "canonical_definition": "D07 Computational Methods & Models：ルール、アルゴリズム、統計的手法、機械学習、LLM等の処理機構"
+      },
+      {
+        "factor_id": "D08",
+        "factor_label": "Evaluation & Limitations",
+        "definition_text": "評価設計、性能指標、実測結果、適用範囲、制約、未検証事項",
+        "canonical_definition": "D08 Evaluation & Limitations：評価設計、性能指標、実測結果、適用範囲、制約、未検証事項"
+      }
+    ]
+  },
+  "selection_boundary": {
+    "include": [
+      "図書館、OPAC、書籍販売ECにおける情報探索事例。",
+      "一般EC、学術文献検索、Web検索、ナレッジベース探索等の類似事例。",
+      "テーマの下位概念・関連概念・分類軸を生成、抽出、展開する事例。",
+      "利用者への質問や選択肢の提示を通じて、検索意図を具体化する事例。",
+      "具体化された検索意図をキーワード、検索式、自然言語クエリ等へ変換する事例。",
+      "上記プロセスの一部のみを実現する事例。",
+      "実運用システム、研究プロトタイプ、実験的手法。",
+      "技術的な仕組みや実装内容を追跡可能な資料が存在する事例。"
+    ],
+    "exclude": [
+      "利用者の検索意図の具体化に関与しない、検索結果のランキング改善のみを扱う事例。",
+      "購買履歴や閲覧履歴に基づく推薦のみを扱う事例。",
+      "検索意図の具体化や候補概念の展開を伴わない、単純な質問応答システム。",
+      "具体的な手法・実装・研究事例を確認できない構想や宣伝資料。",
+      "情報探索との関連性を説明できない汎用的な対話システム。"
+    ]
+  },
+  "summary": {
+    "case_count": 10,
+    "factor_assessment_count": 80,
+    "case_role_counts": {
+      "adjacent": 5,
+      "direct": 5
+    },
+    "factor_rows_without_explicit_status": 80
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "name": "NCSU Endeca OPAC",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C01 NCSU Endeca OPAC",
+      "canonical_scope_line": "- 事例区分：直接事例（K0001）",
+      "scope_analysis_line": 16,
+      "analysis_line": 15,
+      "knowledge_unit_scope": [
+        "K0001"
+      ],
+      "evidence_refs": [
+        "E0001",
+        "E0002"
+      ],
+      "source_refs": [
+        "SRC-000331"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館OPACにおける書誌・所蔵資料の検索とナビゲーション。曖昧な自然言語要求の解釈は確認されていない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館OPACにおける書誌・所蔵資料の検索とナビゲーション。曖昧な自然言語要求の解釈は確認されていない。（K0001）",
+          "analysis_line": 17,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "MARC書誌・所蔵レコード。LC分類の請求記号範囲を階層的分類軸の構成に用いる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：MARC書誌・所蔵レコード。LC分類の請求記号範囲を階層的分類軸の構成に用いる。（K0001）",
+          "analysis_line": 18,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "書誌レコードの索引とLC分類に基づく階層的な分類軸。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：書誌レコードの索引とLC分類に基づく階層的な分類軸。（K0001）",
+          "analysis_line": 19,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ナビゲーションエンジンが書誌レコードと利用可能な絞り込み項目を返す。既存分類等に基づく候補提示であり、任意テーマからの新規概念生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：ナビゲーションエンジンが書誌レコードと利用可能な絞り込み項目を返す。既存分類等に基づく候補提示であり、任意テーマからの新規概念生成は未確認。（K0001）",
+          "analysis_line": 20,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "返された分類軸による利用者の絞り込み操作。自然言語の明確化質問、対話状態管理、停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：返された分類軸による利用者の絞り込み操作。自然言語の明確化質問、対話状態管理、停止条件は未確認。（K0001）",
+          "analysis_line": 21,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "URLパラメータをJava Webアプリケーションがクエリに変換し、ナビゲーションエンジンが書誌レコードを返す。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：URLパラメータをJava Webアプリケーションがクエリに変換し、ナビゲーションエンジンが書誌レコードを返す。（K0001）",
+          "analysis_line": 22,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Endecaナビゲーションエンジン、MARC抽出・索引構築、LC分類階層。原典記述の実装では毎夜索引更新。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：Endecaナビゲーションエンジン、MARC抽出・索引構築、LC分類階層。原典記述の実装では毎夜索引更新。（K0001）",
+          "analysis_line": 23,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "当時のOPAC実装を示す資料である。候補概念網羅性、意図特定精度、比較性能は本Evidence範囲では未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：当時のOPAC実装を示す資料である。候補概念網羅性、意図特定精度、比較性能は本Evidence範囲では未確認。（K0001）",
+          "analysis_line": 24,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002"
+          ],
+          "source_refs": [
+            "SRC-000331"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "name": "Library of Congress Catalog",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C02 Library of Congress Catalog",
+      "canonical_scope_line": "- 事例区分：直接事例（K0002、K0003）",
+      "scope_analysis_line": 26,
+      "analysis_line": 25,
+      "knowledge_unit_scope": [
+        "K0002",
+        "K0003"
+      ],
+      "evidence_refs": [
+        "E0003",
+        "E0004",
+        "E0005"
+      ],
+      "source_refs": [
+        "SRC-000332"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館カタログにおける検索語入力支援と検索後の結果絞り込み。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館カタログにおける検索語入力支援と検索後の結果絞り込み。（K0002）",
+          "analysis_line": 27,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "書誌レコード由来のタイトル・著者・件名、キーワード検索対象の注記等、および件名・資料形式・言語・ジャンル／形式・出版社等のファセットに用いるメタデータ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：書誌レコード由来のタイトル・著者・件名、キーワード検索対象の注記等、および件名・資料形式・言語・ジャンル／形式・出版社等のファセットに用いるメタデータ。（K0002）",
+          "analysis_line": 28,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "書誌フィールド、検索種別、複数ファセット。メタデータ欠落は分類値の可用性を制約する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：書誌フィールド、検索種別、複数ファセット。メタデータ欠落は分類値の可用性を制約する。（K0002、K0003）",
+          "analysis_line": 29,
+          "knowledge_unit_refs": [
+            "K0002",
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004",
+            "E0005"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "入力中のタイトル・著者・件名候補を提示する。既存書誌フィールド由来の候補であり、書誌外概念の自動生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：入力中のタイトル・著者・件名候補を提示する。既存書誌フィールド由来の候補であり、書誌外概念の自動生成は未確認。（K0002）",
+          "analysis_line": 30,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "複数ファセットの選択・組合せ、ファセット内部の用語検索。自然言語の質問生成・対話状態管理・停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：複数ファセットの選択・組合せ、ファセット内部の用語検索。自然言語の質問生成・対話状態管理・停止条件は未確認。（K0002）",
+          "analysis_line": 31,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "候補選択時に該当検索種別で検索を実行し、キーワード検索は複数フィールドを対象とする。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：候補選択時に該当検索種別で検索を実行し、キーワード検索は複数フィールドを対象とする。（K0002）",
+          "analysis_line": 32,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "公式ガイドに示された書誌候補提示・ファセット検索の機能。候補ランキングやモデルの詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：公式ガイドに示された書誌候補提示・ファセット検索の機能。候補ランキングやモデルの詳細は未確認。（K0002）",
+          "analysis_line": 33,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "公式ガイドは古いレコード等で制限対象のメタデータが欠落すると該当資料がファセット適用で除外されると注意する。比較評価値は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：公式ガイドは古いレコード等で制限対象のメタデータが欠落すると該当資料がファセット適用で除外されると注意する。比較評価値は未確認。（K0002、K0003）",
+          "analysis_line": 34,
+          "knowledge_unit_refs": [
+            "K0002",
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004",
+            "E0005"
+          ],
+          "source_refs": [
+            "SRC-000332"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "name": "INEX 2014 Interactive Social Book Search",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C03 INEX 2014 Interactive Social Book Search",
+      "canonical_scope_line": "- 事例区分：直接事例（K0004、K0005）",
+      "scope_analysis_line": 36,
+      "analysis_line": 35,
+      "knowledge_unit_scope": [
+        "K0004",
+        "K0005"
+      ],
+      "evidence_refs": [
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0028",
+        "E0029"
+      ],
+      "source_refs": [
+        "SRC-000333"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "書籍探索における目的指向・非目的指向の課題と段階的な探索UIの比較。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：書籍探索における目的指向・非目的指向の課題と段階的な探索UIの比較。（K0004、K0005）",
+          "analysis_line": 37,
+          "knowledge_unit_refs": [
+            "K0004",
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0009",
+            "E0010",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専門的書誌情報（出版社、ISBN、説明等）と利用者生成情報（レビュー、タグ、評価等）。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：専門的書誌情報（出版社、ISBN、説明等）と利用者生成情報（レビュー、タグ、評価等）。（K0004）",
+          "analysis_line": 38,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存のトピック・利用者タグのファセット、書誌メタデータ、レビュー評価。新規概念階層の内部表現は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：既存のトピック・利用者タグのファセット、書誌メタデータ、レビュー評価。新規概念階層の内部表現は未確認。（K0004）",
+          "analysis_line": 39,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Exploreで同一クエリに異なるファセットを適用した結果を並列提示する。利用者生成情報は提示・絞り込みに用いるが、新たな候補概念の生成・展開機構は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：Exploreで同一クエリに異なるファセットを適用した結果を並列提示する。利用者生成情報は提示・絞り込みに用いるが、新たな候補概念の生成・展開機構は未確認。（K0004）",
+          "analysis_line": 40,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Explore・Focus・Refineを切り替え、Focusで既存トピック・利用者タグによる絞り込みを行う。自然言語質問による明確化とは区別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：Explore・Focus・Refineを切り替え、Focusで既存トピック・利用者タグによる絞り込みを行う。自然言語質問による明確化とは区別する。（K0004）",
+          "analysis_line": 41,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Exploreでは同じ検索語に異なるファセットを適用した結果を表示し、Focusでは既存分類値・タグで絞り込む。自然言語意図からの自動クエリ生成・外部検索器への引き渡しは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：Exploreでは同じ検索語に異なるファセットを適用した結果を表示し、Focusでは既存分類値・タグで絞り込む。自然言語意図からの自動クエリ生成・外部検索器への引き渡しは未確認。（K0004）",
+          "analysis_line": 42,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "多段階探索UIと既存ファセットの操作。利用者生成情報からの概念生成アルゴリズムやモデルは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：多段階探索UIと既存ファセットの操作。利用者生成情報からの概念生成アルゴリズムやモデルは未確認。（K0004）",
+          "analysis_line": 43,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0028",
+            "E0029"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "41名（多段階22名、ベースライン19名）の比較で非目的指向課題の収集書籍数の中央値2対1に有意差。目的指向課題の同指標、セッション長、検索回数、閲覧書籍数は有意差なし。概念網羅性の実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：41名（多段階22名、ベースライン19名）の比較で非目的指向課題の収集書籍数の中央値2対1に有意差。目的指向課題の同指標、セッション長、検索回数、閲覧書籍数は有意差なし。概念網羅性の実証ではない。（K0005）",
+          "analysis_line": 44,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0008",
+            "E0009",
+            "E0010"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "name": "Primo Research Assistant",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C04 Primo Research Assistant",
+      "canonical_scope_line": "- 事例区分：直接事例（K0006）",
+      "scope_analysis_line": 46,
+      "analysis_line": 45,
+      "knowledge_unit_scope": [
+        "K0006"
+      ],
+      "evidence_refs": [
+        "E0011",
+        "E0012"
+      ],
+      "source_refs": [
+        "SRC-000334"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館ディスカバリーで自然言語質問を検索と参照付き回答に結び付け、関連トピック探索を支援する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館ディスカバリーで自然言語質問を検索と参照付き回答に結び付け、関連トピック探索を支援する。（K0006）",
+          "analysis_line": 47,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Central Discovery Index（CDI）のメタデータと抄録。参照付き回答の生成に上位5件の抄録を使用する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：Central Discovery Index（CDI）のメタデータと抄録。参照付き回答の生成に上位5件の抄録を使用する。（K0006）",
+          "analysis_line": 48,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "観測できる入出力・表現は自然言語質問、Boolean検索式、検索結果・抄録、関連トピックの検索候補。意図の独立した内部表現は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：観測できる入出力・表現は自然言語質問、Boolean検索式、検索結果・抄録、関連トピックの検索候補。意図の独立した内部表現は未確認。（K0006）",
+          "analysis_line": 49,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "関連トピックを探索する検索候補を提供する。候補の内部生成アルゴリズムや網羅性は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：関連トピックを探索する検索候補を提供する。候補の内部生成アルゴリズムや網羅性は未確認。（K0006）",
+          "analysis_line": 50,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "関連トピック候補・結果リンクを提供するが、利用者への明確化質問による収束、対話状態管理、停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：関連トピック候補・結果リンクを提供するが、利用者への明確化質問による収束、対話状態管理、停止条件は未確認。（K0006）",
+          "analysis_line": 51,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "自然言語質問をBoolean検索へ変換し、CDI検索・再順位付けを経て参照付き回答と全検索結果一覧へのリンクを提供する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：自然言語質問をBoolean検索へ変換し、CDI検索・再順位付けを経て参照付き回答と全検索結果一覧へのリンクを提供する。（K0006）",
+          "analysis_line": 52,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "自然言語からの検索式変換、メタデータ・抄録に基づく検索・再順位付け、回答生成。具体的なモデル構成は本Evidence範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：自然言語からの検索式変換、メタデータ・抄録に基づく検索・再順位付け、回答生成。具体的なモデル構成は本Evidence範囲で未確認。（K0006）",
+          "analysis_line": 53,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "公式機能説明に基づく。書籍限定の比較評価や明確化対話・概念網羅性の有効性は確認していない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：公式機能説明に基づく。書籍限定の比較評価や明確化対話・概念網羅性の有効性は確認していない。（K0006）",
+          "analysis_line": 54,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000334"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "name": "Cuna・Angeliの階層的件名ファセット手法",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C05 Cuna・Angeliの階層的件名ファセット手法",
+      "canonical_scope_line": "- 事例区分：直接事例（K0007）",
+      "scope_analysis_line": 56,
+      "analysis_line": 55,
+      "knowledge_unit_scope": [
+        "K0007"
+      ],
+      "evidence_refs": [
+        "E0013",
+        "E0014"
+      ],
+      "source_refs": [
+        "SRC-000335"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館の件名探索を支援する階層的ファセット構成の提案手法。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館の件名探索を支援する階層的ファセット構成の提案手法。（K0007）",
+          "analysis_line": 57,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般・専門統制語彙を用いる。手法はMARCベースであり、具体的な入力フィールドの内訳は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：一般・専門統制語彙を用いる。手法はMARCベースであり、具体的な入力フィールドの内訳は未確認。（K0007）",
+          "analysis_line": 58,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "統制語彙から抽出する階層的件名ファセット。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：統制語彙から抽出する階層的件名ファセット。（K0007）",
+          "analysis_line": 59,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存統制語彙から階層的件名ファセットを半自動抽出し表示する。外部知識から任意の新規概念を生成する手法とは確認していない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：既存統制語彙から階層的件名ファセットを半自動抽出し表示する。外部知識から任意の新規概念を生成する手法とは確認していない。（K0007）",
+          "analysis_line": 60,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ファセット表示の提案は確認できるが、利用者との具体的な明確化対話・選択フロー・停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：ファセット表示の提案は確認できるが、利用者との具体的な明確化対話・選択フロー・停止条件は未確認。（K0007）",
+          "analysis_line": 61,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ファセット構成の部分技術であり、具体的な検索式生成・検索器への接続実装は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：ファセット構成の部分技術であり、具体的な検索式生成・検索器への接続実装は未確認。（K0007）",
+          "analysis_line": 62,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "MARCベースの半自動手法、ファセット分析・分類・言語学的原則。詳細アルゴリズムは抄録ベースのため未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：MARCベースの半自動手法、ファセット分析・分類・言語学的原則。詳細アルゴリズムは抄録ベースのため未確認。（K0007）",
+          "analysis_line": 63,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "抄録に基づく研究提案。Webスケールのディスカバリーサービスは対象外と明記。比較性能や実利用者評価は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：抄録に基づく研究提案。Webスケールのディスカバリーサービスは対象外と明記。比較性能や実利用者評価は未確認。（K0007）",
+          "analysis_line": 64,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014"
+          ],
+          "source_refs": [
+            "SRC-000335"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "name": "Qulac",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C06 Qulac",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0008、K0009）",
+      "scope_analysis_line": 66,
+      "analysis_line": 65,
+      "knowledge_unit_scope": [
+        "K0008",
+        "K0009"
+      ],
+      "evidence_refs": [
+        "E0015",
+        "E0016",
+        "E0017"
+      ],
+      "source_refs": [
+        "SRC-000336"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般Web検索で曖昧なクエリに対する明確化質問を選び、検索意図を具体化するオフライン研究。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：一般Web検索で曖昧なクエリに対する明確化質問を選び、検索意図を具体化するオフライン研究。（K0008）",
+          "analysis_line": 67,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "TREC Web Track 2009–2012に基づく198トピック・762ファセット、クラウドソーシングによる1万件超の質問回答ペア。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：TREC Web Track 2009–2012に基づく198トピック・762ファセット、クラウドソーシングによる1万件超の質問回答ペア。（K0008）",
+          "analysis_line": 68,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "データセット上のトピック・ファセット・質問回答ペアと、質問選択の入力となる原クエリ・過去の質問回答履歴。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：データセット上のトピック・ファセット・質問回答ペアと、質問選択の入力となる原クエリ・過去の質問回答履歴。（K0008）",
+          "analysis_line": 69,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問候補検索によって明確化質問候補を取得する。任意テーマからの新規概念生成は本Evidence範囲では未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：質問候補検索によって明確化質問候補を取得する。任意テーマからの新規概念生成は本Evidence範囲では未確認。（K0008）",
+          "analysis_line": 70,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "原クエリと過去の質問回答履歴をニューラル質問選択モデルへ入力し、利用者応答を反映する。停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：原クエリと過去の質問回答履歴をニューラル質問選択モデルへ入力し、利用者応答を反映する。停止条件は未確認。（K0008）",
+          "analysis_line": 71,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者の応答後に文書を再検索する。具体的なOPAC検索式生成への転用は未検証。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：利用者の応答後に文書を再検索する。具体的なOPAC検索式生成への転用は未検証。（K0008）",
+          "analysis_line": 72,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問候補検索・ニューラル質問選択・文書検索の枠組み。詳細なモデル構成は本Evidence範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：質問候補検索・ニューラル質問選択・文書検索の枠組み。詳細なモデル構成は本Evidence範囲で未確認。（K0008）",
+          "analysis_line": 73,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "oracleで良い質問1件によりP@1が170%以上改善。実際の自動質問選択器の性能値ではなく、書籍探索の実証でもない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：oracleで良い質問1件によりP@1が170%以上改善。実際の自動質問選択器の性能値ではなく、書籍探索の実証でもない。（K0008、K0009）",
+          "analysis_line": 74,
+          "knowledge_unit_refs": [
+            "K0008",
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0016",
+            "E0017"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "name": "Zamani et al. の明確化質問生成",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C07 Zamani et al. の明確化質問生成",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0010、K0011）",
+      "scope_analysis_line": 76,
+      "analysis_line": 75,
+      "knowledge_unit_scope": [
+        "K0010",
+        "K0011"
+      ],
+      "evidence_refs": [
+        "E0018",
+        "E0019",
+        "E0020"
+      ],
+      "source_refs": [
+        "SRC-000337"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般Web検索の曖昧なクエリに対して明確化質問と選択式回答候補を生成する研究。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：一般Web検索の曖昧なクエリに対して明確化質問と選択式回答候補を生成する研究。（K0010）",
+          "analysis_line": 77,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Bingのクエリ再定式化ログ、質問テンプレートから構成する弱教師データ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：Bingのクエリ再定式化ログ、質問テンプレートから構成する弱教師データ。（K0010）",
+          "analysis_line": 78,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "明確化のtaxonomy、質問テンプレート、スロット、選択式回答候補。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：明確化のtaxonomy、質問テンプレート、スロット、選択式回答候補。（K0010）",
+          "analysis_line": 79,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "クエリ再定式化ログから明確化の類型を抽出し、質問テンプレートとスロット充填で質問を生成する。回答候補も生成する。任意テーマの概念階層生成とは区別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：クエリ再定式化ログから明確化の類型を抽出し、質問テンプレートとスロット充填で質問を生成する。回答候補も生成する。任意テーマの概念階層生成とは区別する。（K0010）",
+          "analysis_line": 80,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者が生成された回答候補を選択できる方式。複数ターンの状態管理・停止条件の具体的実装は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：利用者が生成された回答候補を選択できる方式。複数ターンの状態管理・停止条件の具体的実装は未確認。（K0010）",
+          "analysis_line": 81,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "検索クエリを対象とするが、回答後の具体的な検索式生成や検索器接続は本Evidence範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：検索クエリを対象とするが、回答後の具体的な検索式生成や検索器接続は本Evidence範囲で未確認。（K0010）",
+          "analysis_line": 82,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "テンプレート・スロット充填、弱教師データ、教師あり学習および強化学習。詳細なモデル構成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：テンプレート・スロット充填、弱教師データ、教師あり学習および強化学習。詳細なモデル構成は未確認。（K0010）",
+          "analysis_line": 83,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0018",
+            "E0019"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "数百クエリに対する質問・回答候補の人手評価で有効性を報告。抄録ベースで詳細な評価値・効果量は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：数百クエリに対する質問・回答候補の人手評価で有効性を報告。抄録ベースで詳細な評価値・効果量は未確認。（K0011）",
+          "analysis_line": 84,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0020"
+          ],
+          "source_refs": [
+            "SRC-000337"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "name": "ProductAgent / PROCLARE",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C08 ProductAgent / PROCLARE",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0012、K0013）",
+      "scope_analysis_line": 86,
+      "analysis_line": 85,
+      "knowledge_unit_scope": [
+        "K0012",
+        "K0013"
+      ],
+      "evidence_refs": [
+        "E0021",
+        "E0022"
+      ],
+      "source_refs": [
+        "SRC-000338"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般ECで曖昧な商品要求から反復的な明確化と商品検索を行う研究。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：一般ECで曖昧な商品要求から反復的な明確化と商品検索を行う研究。（K0012）",
+          "analysis_line": 87,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話記憶および候補商品の特徴量統計を用いる。商品検索には記号・密ベクトルのハイブリッド索引を用いる。具体的な元データ構成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：対話記憶および候補商品の特徴量統計を用いる。商品検索には記号・密ベクトルのハイブリッド索引を用いる。具体的な元データ構成は未確認。（K0012）",
+          "analysis_line": 88,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "構造化された対話記憶、候補商品の特徴量統計の要約、記号・密ベクトルによる索引。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：構造化された対話記憶、候補商品の特徴量統計の要約、記号・密ベクトルによる索引。（K0012）",
+          "analysis_line": 89,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "候補商品の特徴量統計を要約し明確化質問を生成する。新規概念階層や候補分類軸の網羅的生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：候補商品の特徴量統計を要約し明確化質問を生成する。新規概念階層や候補分類軸の網羅的生成は未確認。（K0012）",
+          "analysis_line": 90,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "LLMと専門ツールによる構造化対話記憶、明確化質問、反復検索の閉ループ。停止条件の詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：LLMと専門ツールによる構造化対話記憶、明確化質問、反復検索の閉ループ。停止条件の詳細は未確認。（K0012）",
+          "analysis_line": 91,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "記号・密ベクトルのハイブリッド索引により反復的に商品検索する。OPAC用検索式への変換は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：記号・密ベクトルのハイブリッド索引により反復的に商品検索する。OPAC用検索式への変換は未確認。（K0012）",
+          "analysis_line": 92,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "LLM、専門ツール、特徴量統計の要約、ハイブリッド索引。個別LLM・学習手順の詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：LLM、専門ツール、特徴量統計の要約、ハイブリッド索引。個別LLM・学習手順の詳細は未確認。（K0012）",
+          "analysis_line": 93,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "PROCLAREのLLM利用者シミュレータを用いた2000件の自動生成セッションでターン数に伴う検索指標の単調改善。人間の満足度や書籍探索の実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：PROCLAREのLLM利用者シミュレータを用いた2000件の自動生成セッションでターン数に伴う検索指標の単調改善。人間の満足度や書籍探索の実証ではない。（K0013）",
+          "analysis_line": 94,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000338"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C09",
+      "name": "CONQRR",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C09 CONQRR",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0014）",
+      "scope_analysis_line": 96,
+      "analysis_line": 95,
+      "knowledge_unit_scope": [
+        "K0014"
+      ],
+      "evidence_refs": [
+        "E0023",
+        "E0024"
+      ],
+      "source_refs": [
+        "SRC-000339"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "オープンドメイン会話型質問応答で、文脈に依存する質問を既存検索器向けに書き換える部分技術。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：オープンドメイン会話型質問応答で、文脈に依存する質問を既存検索器向けに書き換える部分技術。（K0014）",
+          "analysis_line": 97,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話文脈と質問を入力とする。具体的な訓練データ構成は未確認。検索性能は探索時の情報源ではなく学習報酬の基準としてD07に記述する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：対話文脈と質問を入力とする。具体的な訓練データ構成は未確認。検索性能は探索時の情報源ではなく学習報酬の基準としてD07に記述する。（K0014）",
+          "analysis_line": 98,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "入出力は対話文脈に依存する質問と、単独で解釈可能な質問。独立した内部意図表現は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：入出力は対話文脈に依存する質問と、単独で解釈可能な質問。独立した内部意図表現は未確認。（K0014）",
+          "analysis_line": 99,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "候補概念や分類軸の展開機構は本Evidence範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：候補概念や分類軸の展開機構は本Evidence範囲で未確認。（K0014）",
+          "analysis_line": 100,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存の対話文脈を利用するが、利用者への明確化質問の生成・選択や停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：既存の対話文脈を利用するが、利用者への明確化質問の生成・選択や停止条件は未確認。（K0014）",
+          "analysis_line": 101,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "文脈依存質問を独立した質問へ書き換え、既存検索器への接続を想定する。Boolean検索式への変換は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：文脈依存質問を独立した質問へ書き換え、既存検索器への接続を想定する。Boolean検索式への変換は未確認。（K0014）",
+          "analysis_line": 102,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "検索性能を直接最適化する報酬を用いた強化学習による質問書き換え。学習時の評価信号と探索時の入力情報を区別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：検索性能を直接最適化する報酬を用いた強化学習による質問書き換え。学習時の評価信号と探索時の入力情報を区別する。（K0014）",
+          "analysis_line": 103,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "オープンドメインCQAデータで2種類の既存検索器への適用の有効性とドメイン外対話への頑健性を報告。抄録ベースで詳細効果量は未確認。書籍探索の実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：オープンドメインCQAデータで2種類の既存検索器への適用の有効性とドメイン外対話への頑健性を報告。抄録ベースで詳細効果量は未確認。書籍探索の実証ではない。（K0014）",
+          "analysis_line": 104,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0023",
+            "E0024"
+          ],
+          "source_refs": [
+            "SRC-000339"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C10",
+      "name": "Ask or Recommend",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C10 Ask or Recommend",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0015、K0016）",
+      "scope_analysis_line": 106,
+      "analysis_line": 105,
+      "knowledge_unit_scope": [
+        "K0015",
+        "K0016"
+      ],
+      "evidence_refs": [
+        "E0025",
+        "E0026",
+        "E0027"
+      ],
+      "source_refs": [
+        "SRC-000340"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般商品探索の模擬会話で、質問・商品提示のタイミングと対話負荷を調べる人間参加者実験。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：一般商品探索の模擬会話で、質問・商品提示のタイミングと対話負荷を調べる人間参加者実験。（K0015、K0016）",
+          "analysis_line": 107,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026",
+            "E0027"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人間参加者による模擬商品探索の会話を対象とし、質問・商品提示・検索語と検索成績、関連商品発見、利用者満足度の関連等を分析する。具体的データ形式は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：人間参加者による模擬商品探索の会話を対象とし、質問・商品提示・検索語と検索成績、関連商品発見、利用者満足度の関連等を分析する。具体的データ形式は未確認。（K0015、K0016）",
+          "analysis_line": 108,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026",
+            "E0027"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "細粒度検索語が分析対象に含まれるが、機械的な意図表現や概念階層は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Knowledge Representation：細粒度検索語が分析対象に含まれるが、機械的な意図表現や概念階層は未確認。（K0015）",
+          "analysis_line": 109,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Concept Expansion",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "候補概念・分類軸の自動生成機構は本Evidence範囲で未確認。人間の会話観測を自動生成実装とみなさない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Concept Expansion：候補概念・分類軸の自動生成機構は本Evidence範囲で未確認。人間の会話観測を自動生成実装とみなさない。（K0015）",
+          "analysis_line": 110,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Interactive Intent Refinement",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "早期の明確化質問と後期の商品提示は検索成績・満足度の改善に関連した。質問数・ターン数・応答時間の増加は満足度低下と関連した。最適な停止条件は未確定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Interactive Intent Refinement：早期の明確化質問と後期の商品提示は検索成績・満足度の改善に関連した。質問数・ターン数・応答時間の増加は満足度低下と関連した。最適な停止条件は未確定。（K0015、K0016）",
+          "analysis_line": 111,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026",
+            "E0027"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "細粒度の検索語と明確化質問は関連商品の発見に正の関連を示したが、意図からクエリを自動生成する機構は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Query Formulation & Retrieval：細粒度の検索語と明確化質問は関連商品の発見に正の関連を示したが、意図からクエリを自動生成する機構は未確認。（K0015）",
+          "analysis_line": 112,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人間が顧客・購買支援者の役割を担う模擬実験システムであり、自律エージェントの計算モデルの実装評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Computational Methods & Models：人間が顧客・購買支援者の役割を担う模擬実験システムであり、自律エージェントの計算モデルの実装評価ではない。（K0015）",
+          "analysis_line": 113,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "早期の明確化質問と後期の商品提示は検索成績・満足度の改善に関連し、細粒度の検索語と明確化質問は関連商品発見に正の関連を示した。推薦商品数増加の逓減、質問数・ターン数・応答時間と満足度低下の関連も報告。観測上の関連を因果効果とみなさない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Evaluation & Limitations：早期の明確化質問と後期の商品提示は検索成績・満足度の改善に関連し、細粒度の検索語と明確化質問は関連商品発見に正の関連を示した。推薦商品数増加の逓減、質問数・ターン数・応答時間と満足度低下の関連も報告。観測上の関連を因果効果とみなさない。（K0015、K0016）",
+          "analysis_line": 114,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0025",
+            "E0026",
+            "E0027"
+          ],
+          "source_refs": [
+            "SRC-000340"
+          ]
+        }
+      ]
+    }
+  ]
+}
