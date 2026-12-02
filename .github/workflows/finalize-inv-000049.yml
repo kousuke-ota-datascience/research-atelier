@@ -1,0 +1,49 @@
+name: Finalize INV-000049
+on:
+  push:
+    branches: ['validation/INV-000049-finalization']
+permissions:
+  contents: read
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Render and verify
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000049 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.projection.working_answer import patch_working_answer_section, render_working_answer_section, working_answer_projection_state, build_projection_log_v2
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.validation.schema_validator import validate_data
+          root=Path('investigations/INV-000049')
+          analysis=json.loads((root/'30_analysis.json').read_text())
+          context=json.loads((root/'00_context.json').read_text())
+          hist=load_review_history('INV-000049',review_dir=root/'reviews',schema_path=Path('schemas/v2'))
+          blobs={n:subprocess.check_output(['git','rev-parse',f'HEAD:{root}/{n}.json'],text=True).strip() for n in ('00_context','10_evidence','20_synthesis','30_analysis')}
+          assert not hist.issues and hist.latest['verdict']=='PASS' and target_relation_from_blobs(hist.latest,blobs)=='exact'
+          body=Path('.projection-input.txt').read_text()
+          patch=patch_working_answer_section(body,analysis)
+          print('ACTION='+patch.action)
+          print('RENDERED_JSON='+json.dumps(render_working_answer_section(analysis),ensure_ascii=False))
+          if Path('.projection-readback.txt').exists():
+              from datetime import datetime, timezone
+              readback=Path('.projection-readback.txt').read_text()
+              state=working_answer_projection_state(readback,analysis)
+              print('PROJECTION_STATE='+state)
+              assert state=='CURRENT'
+              log=build_projection_log_v2(target_rq_url=context['question']['notion_url'],rq_id=context['rq_id'],source_investigation_id=context['investigation_id'],source_30_analysis_commit_sha=hist.latest['target']['commit_sha'],projection_timestamp=datetime.now(timezone.utc).isoformat(),result='SUCCESS')
+              assert validate_data(log,Path('schemas/v2/projection_log.schema.json'),artifact='projection_log_v2.json').ok
+              print('LOG_JSON='+json.dumps(log,ensure_ascii=False))
+          PY
