@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 4,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ce9fb2dd5eae5b2b7261651bf9f579741d57416e",
+  "assessment": "Review 000003からfrozen Contextのblobは不変。RQ-000049、Exploratory、Human採択済みD01〜D08、既存10事例および直接・隣接事例の採択境界を維持する。既存Source内のEvidence選択補完・訂正はContext-defining changeを必要としない。same-Investigation repairは妥当。",
+  "findings": [],
+  "verdict": "PASS"
+}

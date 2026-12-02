@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 4,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "1799eb1262a7e7622abb57f8a3330b53ee467a3d",
+  "assessment": "C01〜C10の全80カテゴリ記述、概要Working Answer、profile、judgments、limitations、alternative_interpretationsを現行KUとfrozen Contextに照合した。F001〜F003の下流反映は妥当。C07 D02/D03/D05/D06/D08および概要・J0004に選択回答の原クエリ連結・再検索と評価条件が反映され、C08 D02/D03/D05/D08では情報不足、属性表現、質問重複、制御性、模擬利用者バイアスとTable 3の訂正を保持。C06 D08のoracleと自動選択器、C09 D08の未見条件の反例、C10の観測上の関連と因果効果の区別を確認した。C01〜C05の補完も対応KUから支持される。直接5件・隣接5件、候補概念生成／既存候補提示／情報提示／既存ファセット絞り込み、原典報告と分析推論、未確認と不存在の区別を保持する。Review 000001のSynthesis bypass再発を認めない。現行調査目的に照らし重要な新規semantic defectなし。事例の網羅性や書籍探索での統合方式の有効性は引き続き未検証。",
+  "findings": [],
+  "verdict": "PASS"
+}

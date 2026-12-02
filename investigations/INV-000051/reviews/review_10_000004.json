@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 4,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "7ffc22171cac933d659555fb3a99b6de05f48670",
+  "assessment": "全10 Source revisionと変更のない69 Evidenceは前回と同一。追加26件E0072〜E0097および訂正2件E0027/E0061を原典の該当箇所と照合し、対応Notion Evidence Notes全28件の本文・locator・Note Type・title・Source relationが表示エスケープを正規化した上で一致することを確認した。F001: SRC-000337 §6.1、§6.5–6.6、§7、Tables 3–4に基づくE0083〜E0088でentity typeの情報源、回答連結再検索、候補集合と二次SERPの異なる評価、複数ターン対象外等が補完された。F002: E0061のGPT-4/GTE Retrieve MRR@10=4.92はTable 3 p.387と一致しRetrieve/Rerankを区別する。F003: E0091〜E0093は§6.4/Fig.4とLimitationsの質問重複、制御不足、情報不足、LLM模擬利用者の偏りを忠実に記述し因果実証としない。横断点検のE0072〜E0082/E0089〜E0090/E0094〜E0097およびE0027の訂正も、実装条件、情報源、評価値、失敗事例、適用限界を支持する。Qulac E0080は抄録のP@1 170%超と本文の158%・nDCG@1 173%の不一致を隠さない。Cuna・Angeliは同一DOIの出版社抄録を確認し本文未取得の限定を維持。Primoは2024-09-11版の公式記述を照合した。未変更69件の原典・Notion Noteは前回照合を再利用した。現行の10 Source・frozen RQの範囲内で追加修正を要求すべき重要な選択漏れ・原典不忠実性は認めない。網羅的抽出・独立再現性を保証する判定ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

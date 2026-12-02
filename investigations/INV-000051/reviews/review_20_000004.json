@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 4,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "bdc6af7c60acbfcd4cfa3f2faf7ca0d4f02eac1e",
+  "assessment": "16 KUの追加・訂正statement/qualifiersと対応Evidenceを照合。K0010/K0011にE0083〜E0088の情報源・再検索・評価・限定を保持し、K0013にE0061訂正とE0090〜E0093、K0012にE0089/E0093を保持する。K0008/K0009は自動選択器とoracleを区別し、E0079〜E0082の性能悪化・原典内数値不一致・停止判断の限界を保持。K0014はE0094/E0095の反例・失敗例でドメイン外頑健性を限定し、K0015/K0016は参加者条件・推薦数と関連商品比率・満足度との観測上の関係を区別する。K0001〜K0007の補完もE0072〜E0077に支持され、従前の限定およびrelation/uncertaintyの意味を損なわない。既存Evidenceにない肯定的断定や重要なqualificationの消失を認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
