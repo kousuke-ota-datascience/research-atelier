@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "63ad827c013cad6472b8886f4ca1330bfcc879fd",
+  "assessment": "Review 000001から10_evidenceおよび10 Source revisionのblobは不変。前回全29件について確認した原典・Evidence Noteとの一致を再利用する。新規EvidenceやSource追加はなく、今回の修正に伴うEvidence内容・provenanceの変更は認めない。原典・Notion Evidence Notesの再取得は行わず、前回の照合とcanonical blob一致に依拠した。",
+  "findings": [],
+  "verdict": "PASS"
+}

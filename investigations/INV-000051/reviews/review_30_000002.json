@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "1db05a468044ebd50adc56833f651a76b6d0158e",
+  "assessment": "F001解消。C01〜C10のD01〜D08全80記述を修正後KUのstatement・qualifiersおよびfrozen Contextと照合した。前回指摘されたEvidence詳細のSynthesis bypassは解消し、事例記述は対応KUの意味内容と許容されるRQ-specific inferenceから支持される。直接事例5件・隣接事例5件、候補概念生成／既存候補提示／情報提示／既存ファセット絞り込みの区別、原典報告と分析上の推論、未確認と不存在の区別を維持した。CONQRRのD02探索入力とD07学習報酬の区別も明確化された。INEXの評価群・非目的指向課題での限定的有意差、Qulacのoracle、PROCLAREの模擬利用者、Ask or Recommendの人間参加者による観測条件と非因果的解釈を保持している。修正による新規のsemantic defectを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
