@@ -1,0 +1,4086 @@
+{
+  "schema_version": "5.0.0",
+  "artifact_type": "case_assessments",
+  "authority": "derived",
+  "contract": "exploratory_context_categories_v5",
+  "investigation_id": "INV-000052",
+  "rq_id": "RQ-000050",
+  "derived_from": {
+    "analysis_commit_sha": "9fdaf4c9e8bbb770d5308adf101e501a9509ea29",
+    "analysis_blob_sha": "65a82beb45ff3f367aed7d292ce267462add7be6",
+    "artifact_blob_shas": {
+      "00_context": "597824ef50c4f5a05fb0debe7de82e5df79f99e1",
+      "10_evidence": "188fcaa729c16321053bc66978248ae9c20c1a90",
+      "20_synthesis": "2166909316bc12feea2e730aea081284ea855a6a",
+      "30_analysis": "65a82beb45ff3f367aed7d292ce267462add7be6"
+    },
+    "review_seq": 3,
+    "review_target_commit_sha": "9fdaf4c9e8bbb770d5308adf101e501a9509ea29",
+    "review_manifest_path": "investigations/INV-000052/reviews/review-000003.json",
+    "review_manifest_blob_sha": "4d90a6d588616a7285007ca87cc78fb52fdcf315",
+    "projection_log_blob_sha": "6c808ce594e9b53fc81da3c9ccaa86942db6369d"
+  },
+  "factor_framework": {
+    "origin": "frozen_context_assumption",
+    "canonical_assumption": "採択済みの10カテゴリを全事例の固定記述軸とし、事例採択条件とは区別する。",
+    "factor_count": 10,
+    "factor_definitions": [
+      {
+        "factor_id": "D01",
+        "factor_label": "Problem Formulation",
+        "definition_text": "対象学習領域、対象学習者、解決課題、システムの入出力",
+        "canonical_definition": "D01 Problem Formulation：対象学習領域、対象学習者、解決課題、システムの入出力"
+      },
+      {
+        "factor_id": "D02",
+        "factor_label": "Information Sources",
+        "definition_text": "学習領域・学習者・教材についての知識を取得する情報源",
+        "canonical_definition": "D02 Information Sources：学習領域・学習者・教材についての知識を取得する情報源"
+      },
+      {
+        "factor_id": "D03",
+        "factor_label": "Learner Modeling",
+        "definition_text": "学習者の現在水準、能力、目標、制約条件の表現および推定方法",
+        "canonical_definition": "D03 Learner Modeling：学習者の現在水準、能力、目標、制約条件の表現および推定方法"
+      },
+      {
+        "factor_id": "D04",
+        "factor_label": "Knowledge Representation",
+        "definition_text": "学習領域、能力、到達基準、教材およびそれらの関係性の表現方法",
+        "canonical_definition": "D04 Knowledge Representation：学習領域、能力、到達基準、教材およびそれらの関係性の表現方法"
+      },
+      {
+        "factor_id": "D05",
+        "factor_label": "Knowledge Acquisition & Construction",
+        "definition_text": "情報源から推論に利用可能な知識体系を構築・検証・更新する方法",
+        "canonical_definition": "D05 Knowledge Acquisition & Construction：情報源から推論に利用可能な知識体系を構築・検証・更新する方法"
+      },
+      {
+        "factor_id": "D06",
+        "factor_label": "Learning Gap & Material Matching",
+        "definition_text": "学習者の現在状態と目標から必要な学習内容および教材要件を導出する方法",
+        "canonical_definition": "D06 Learning Gap & Material Matching：学習者の現在状態と目標から必要な学習内容および教材要件を導出する方法"
+      },
+      {
+        "factor_id": "D07",
+        "factor_label": "Interactive Elicitation",
+        "definition_text": "不足情報の特定、質問の選択、回答による状態更新、停止条件",
+        "canonical_definition": "D07 Interactive Elicitation：不足情報の特定、質問の選択、回答による状態更新、停止条件"
+      },
+      {
+        "factor_id": "D08",
+        "factor_label": "Query Formulation & Retrieval",
+        "definition_text": "教材要件から検索語・検索条件を生成し、検索器に接続する方法",
+        "canonical_definition": "D08 Query Formulation & Retrieval：教材要件から検索語・検索条件を生成し、検索器に接続する方法"
+      },
+      {
+        "factor_id": "D09",
+        "factor_label": "Computational Methods & Models",
+        "definition_text": "各処理を実現するアルゴリズム、統計モデル、機械学習モデル、LLM等",
+        "canonical_definition": "D09 Computational Methods & Models：各処理を実現するアルゴリズム、統計モデル、機械学習モデル、LLM等"
+      },
+      {
+        "factor_id": "D10",
+        "factor_label": "Evaluation & Limitations",
+        "definition_text": "評価設計、実測性能、適用範囲、限界、未検証事項",
+        "canonical_definition": "D10 Evaluation & Limitations：評価設計、実測性能、適用範囲、限界、未検証事項"
+      }
+    ]
+  },
+  "selection_boundary": {
+    "include": [
+      "学習者の試験結果、学習履歴、自己申告、対話等から、到達水準や習熟度を推定する事例。",
+      "学習領域における能力体系、概念階層、到達基準、前提知識、学習経路等を構築・表現する事例。",
+      "教材の内容、難易度、対象能力、対象水準、教材種別等を抽出・構造化する事例。",
+      "学習領域の知識と教材に関する知識を接続する事例。",
+      "学習者状態および学習目標から、必要な学習内容や教材要件を推論する事例。",
+      "学習者に対する追加質問によって、学習者状態や教材要件の推定精度を改善する事例。",
+      "推論された教材要件を検索クエリまたは推薦結果へ変換する事例。",
+      "明示的な知識体系を用いる方式と比較可能な、暗黙的知識表現やEnd-to-End型の推論事例。",
+      "上記の一部のみを実現する事例であっても、今回の研究課題との技術的関連性を説明できる事例。"
+    ],
+    "exclude": [
+      "人気度、購買履歴、閲覧履歴等のみを利用し、学習者の能力状態や学習目的との関係を考慮しない書籍推薦。",
+      "学習者状態や教材要件の推論に関与しない、一般的な書籍分類・書誌情報管理。",
+      "学習領域との対応関係を確認できない汎用的なKnowledge Graph構築事例。",
+      "教材探索への技術的関連性を説明できない汎用的な対話システム。",
+      "具体的な技術的仕組みを確認できない構想・宣伝資料。"
+    ]
+  },
+  "summary": {
+    "case_count": 13,
+    "factor_assessment_count": 130,
+    "case_role_counts": {
+      "adjacent": 8,
+      "direct": 5
+    },
+    "factor_rows_without_explicit_status": 130
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "name": "InterBook",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C01 InterBook",
+      "canonical_scope_line": "- 事例区分：直接事例（K0001、K0002）",
+      "scope_analysis_line": 18,
+      "analysis_line": 17,
+      "knowledge_unit_scope": [
+        "K0001",
+        "K0002"
+      ],
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0003",
+        "E0004",
+        "E0043",
+        "E0044",
+        "E0045",
+        "E0046",
+        "E0047"
+      ],
+      "source_refs": [
+        "SRC-000341"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Web電子教科書で学習者の知識に適応した教材節へのナビゲーション。書籍販売・外部検索は対象外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：Web電子教科書で学習者の知識に適応した教材節へのナビゲーション。書籍販売・外部検索は対象外。（K0001）",
+          "analysis_line": 19,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "領域概念ネットワーク、教材節の概念索引、登録時情報、閲覧・学習履歴。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：領域概念ネットワーク、教材節の概念索引、登録時情報、閲覧・学習履歴。（K0001）",
+          "analysis_line": 20,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念ごとの知識水準を初期ステレオタイプから設定し、閲覧・実証された知識等により更新。観測と実際の理解の一致は未確立。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：概念ごとの知識水準を初期ステレオタイプから設定し、閲覧・実証された知識等により更新。観測と実際の理解の一致は未確立。（K0001、K0002）",
+          "analysis_line": 21,
+          "knowledge_unit_refs": [
+            "K0001",
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0004",
+            "E0043",
+            "E0044",
+            "E0045",
+            "E0046",
+            "E0047"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "領域概念ネットワークと、各節の前提概念・学習成果概念の索引、概念別学習者モデル。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：領域概念ネットワークと、各節の前提概念・学習成果概念の索引、概念別学習者モデル。（K0001）",
+          "analysis_line": 22,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教材節のspectrumに領域概念と前提・学習成果の役割を付与し、概念から学習可能な節への逆引きも構成する。ネットワークの自動抽出・精度検証手順は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：教材節のspectrumに領域概念と前提・学習成果の役割を付与し、概念から学習可能な節への逆引きも構成する。ネットワークの自動抽出・精度検証手順は未確認。（K0001）",
+          "analysis_line": 23,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "前提概念の不足・既知・学習可能等の状態に応じてリンクに注釈し教材候補を案内。目標試験スコアに対する教材要件の推論ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：前提概念の不足・既知・学習可能等の状態に応じてリンクに注釈し教材候補を案内。目標試験スコアに対する教材要件の推論ではない。（K0001）",
+          "analysis_line": 24,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "登録時のステレオタイプと閲覧に応じた更新。自然言語の明確化質問や質問停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：登録時のステレオタイプと閲覧に応じた更新。自然言語の明確化質問や質問停止条件は未確認。（K0001）",
+          "analysis_line": 25,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "内部教材の目次・用語集・検索ツールバーと近傍節階層、前提・成果概念一覧によるリンクナビゲーション。外部書籍クエリの生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：内部教材の目次・用語集・検索ツールバーと近傍節階層、前提・成果概念一覧によるリンクナビゲーション。外部書籍クエリの生成は未確認。（K0001）",
+          "analysis_line": 26,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念索引・概念別状態に基づく適応的リンク注釈。学習状態更新の詳細な確率モデルは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：概念索引・概念別状態に基づく適応的リンク注釈。学習状態更新の詳細な確率モデルは未確認。（K0001）",
+          "analysis_line": 27,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0043",
+            "E0044"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教材由来の選択式テストを別の15人で検証・修正し、実験終了時32人でCronbach α 0.75/0.82。データベース章ANSあり平均6.41、なし7.12、表計算章ANSなし7.77、あり8.10。15回超アクセスした部分集団の平均7.9対8.0に有意差なし。約80%の操作は注釈なしContinue/Back、外部教材・既有知識の影響が未把握。緑/赤リンク選択数差を全アクセス数で割った受容度も評価した。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：教材由来の選択式テストを別の15人で検証・修正し、実験終了時32人でCronbach α 0.75/0.82。データベース章ANSあり平均6.41、なし7.12、表計算章ANSなし7.77、あり8.10。15回超アクセスした部分集団の平均7.9対8.0に有意差なし。約80%の操作は注釈なしContinue/Back、外部教材・既有知識の影響が未把握。緑/赤リンク選択数差を全アクセス数で割った受容度も評価した。（K0002）",
+          "analysis_line": 28,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0004",
+            "E0045",
+            "E0046",
+            "E0047"
+          ],
+          "source_refs": [
+            "SRC-000341"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "name": "Benlamri & Zhang：モバイル学習推薦",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C02 Benlamri & Zhang：モバイル学習推薦",
+      "canonical_scope_line": "- 事例区分：直接事例（K0003、K0004）",
+      "scope_analysis_line": 30,
+      "analysis_line": 29,
+      "knowledge_unit_scope": [
+        "K0003",
+        "K0004"
+      ],
+      "evidence_refs": [
+        "E0005",
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0040",
+        "E0048",
+        "E0049",
+        "E0050"
+      ],
+      "source_refs": [
+        "SRC-000342"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "目標・既学習内容・時間等の文脈に応じた教材系列生成。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：目標・既学習内容・時間等の文脈に応じた教材系列生成。（K0003、K0004）",
+          "analysis_line": 31,
+          "knowledge_unit_refs": [
+            "K0003",
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "領域概念の関係、IEEE LOM教材メタデータ、学習者の履歴・目標・環境。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：領域概念の関係、IEEE LOM教材メタデータ、学習者の履歴・目標・環境。（K0003）",
+          "analysis_line": 32,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0040"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "OWLで既学習概念、利用済み教材、目標、過去の活動、環境を表す。未知習熟度の診断精度は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：OWLで既学習概念、利用済み教材、目標、過去の活動、環境を表す。未知習熟度の診断精度は未確認。（K0003）",
+          "analysis_line": 33,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0040"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "前提・上位下位・部分全体・必須部分の関係を含む領域オントロジー、IsMappedToによる概念―教材リンク、OWL学習者モデル。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：前提・上位下位・部分全体・必須部分の関係を含む領域オントロジー、IsMappedToによる概念―教材リンク、OWL学習者モデル。（K0003）",
+          "analysis_line": 34,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0040"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "領域・教材・学習者の情報をオントロジーに統合し、写真領域のオントロジーはProtégéで編集。概念関係の自動抽出・品質評価は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：領域・教材・学習者の情報をオントロジーに統合し、写真領域のオントロジーはProtégéで編集。概念関係の自動抽出・品質評価は未確認。（K0003）",
+          "analysis_line": 35,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0040"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "クエリ概念に対応する教材・前提/中核/関連概念を推論し、所要時間が学習可能時間以内、関連概念でCovered/Consumedでないものを候補とする。端末帯域・メモリ・対応言語も制約にする。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：クエリ概念に対応する教材・前提/中核/関連概念を推論し、所要時間が学習可能時間以内、関連概念でCovered/Consumedでないものを候補とする。端末帯域・メモリ・対応言語も制約にする。（K0004）",
+          "analysis_line": 36,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "履歴・環境・目標と新たな概念選択から学習経路を更新。ログアウト又は関連概念網羅で学習活動を終了する。自然言語質問の選択・情報取得停止規則とは区別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：履歴・環境・目標と新たな概念選択から学習経路を更新。ログアウト又は関連概念網羅で学習活動を終了する。自然言語質問の選択・情報取得停止規則とは区別する。（K0003、K0004）",
+          "analysis_line": 37,
+          "knowledge_unit_refs": [
+            "K0003",
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "領域語彙とOWL/SWRLの推論結果を教材リポジトリ検索条件に使う。例示端末の帯域18kbpsに対する容量制約281.25KB、希望言語と端末対応言語の一致をSearchLanguageとする。OPAC/書籍EC向けクエリ出力は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：領域語彙とOWL/SWRLの推論結果を教材リポジトリ検索条件に使う。例示端末の帯域18kbpsに対する容量制約281.25KB、希望言語と端末対応言語の一致をSearchLanguageとする。OPAC/書籍EC向けクエリ出力は未確認。（K0004）",
+          "analysis_line": 38,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "OWL-DL・SWRL、Protégé-OWLとSWRL-Jess Bridge。再帰・ハイブリッド規則を避け、概念展開と端末・学習者制約を処理する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：OWL-DL・SWRL、Protégé-OWLとSWRL-Jess Bridge。再帰・ハイブリッド規則を避け、概念展開と端末・学習者制約を処理する。（K0003、K0004）",
+          "analysis_line": 39,
+          "knowledge_unit_refs": [
+            "K0003",
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "C++のループ等を用いたモバイル実装シナリオ。学習効果や対話回数の比較実験は今回未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：C++のループ等を用いたモバイル実装シナリオ。学習効果や対話回数の比較実験は今回未確認。（K0004）",
+          "analysis_line": 40,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0040",
+            "E0048",
+            "E0049",
+            "E0050"
+          ],
+          "source_refs": [
+            "SRC-000342"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "name": "Chanaa & El Faddouli：前提関係によるOER推薦",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C03 Chanaa & El Faddouli：前提関係によるOER推薦",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0005、K0006）",
+      "scope_analysis_line": 42,
+      "analysis_line": 41,
+      "knowledge_unit_scope": [
+        "K0005",
+        "K0006"
+      ],
+      "evidence_refs": [
+        "E0009",
+        "E0010",
+        "E0011",
+        "E0012",
+        "E0041",
+        "E0051",
+        "E0052",
+        "E0053"
+      ],
+      "source_refs": [
+        "SRC-000343"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "履修中コースを起点に前提関係を獲得しOER教材を検索する。個別能力診断とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：履修中コースを起点に前提関係を獲得しOER教材を検索する。個別能力診断とは異なる。（K0005、K0006）",
+          "analysis_line": 43,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "DBpedia、CPR、CPR-Recover、LectureBank2.0、PRET、RefD、Class Centralの英語4503 MOOC（計算機科学・データ科学）のメタデータ、コースの概念・難易度。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：DBpedia、CPR、CPR-Recover、LectureBank2.0、PRET、RefD、Class Centralの英語4503 MOOC（計算機科学・データ科学）のメタデータ、コースの概念・難易度。（K0005、K0006）",
+          "analysis_line": 44,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "履修中コースの概念と難易度を入力。個人メタデータ・利用履歴に依存しないため、個別の潜在能力モデルは確認されない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：履修中コースの概念と難易度を入力。個人メタデータ・利用履歴に依存しないため、個別の潜在能力モデルは確認されない。（K0006）",
+          "analysis_line": 45,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0052"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念対と前提関係リスト、教材メタデータの索引。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：概念対と前提関係リスト、教材メタデータの索引。（K0005、K0006）",
+          "analysis_line": 46,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "SPARQL/SKOSで1592概念対から対象領域939対を抽出し公開データセットと整理して4900対を構成。2専門家が前提関係有無を1/0で付与。ランダム80:20分割、均衡テストラベル、意味・文書出現・共起特徴を用いる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：SPARQL/SKOSで1592概念対から対象領域939対を抽出し公開データセットと整理して4900対を構成。2専門家が前提関係有無を1/0で付与。ランダム80:20分割、均衡テストラベル、意味・文書出現・共起特徴を用いる。（K0005）",
+          "analysis_line": 47,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0041",
+            "E0051",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "コース概念の前提を展開して難易度と教材メタデータに基づく候補を探索。個々の学習者に不足する概念かどうかは推定しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：コース概念の前提を展開して難易度と教材メタデータに基づく候補を探索。個々の学習者に不足する概念かどうかは推定しない。（K0006）",
+          "analysis_line": 48,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0052"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話的な質問選択・回答更新・停止条件は確認していない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：対話的な質問選択・回答更新・停止条件は確認していない。（K0006）",
+          "analysis_line": 49,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0052"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "前提概念と教材メタデータ索引の類似度検索。Selenium/SQLite3で収集・保持しElasticsearch 7.13.2で検索、Flask/Bootstrapで表示。図書館・ECへの受け渡しは未検証。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：前提概念と教材メタデータ索引の類似度検索。Selenium/SQLite3で収集・保持しElasticsearch 7.13.2で検索、Flask/Bootstrapで表示。図書館・ECへの受け渡しは未検証。（K0006）",
+          "analysis_line": 50,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0052"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "SPARQL、SKOS、特徴量に基づくRandom Forest分類、類似度検索。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：SPARQL、SKOS、特徴量に基づくRandom Forest分類、類似度検索。（K0005、K0006）",
+          "analysis_line": 51,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "前提分類でRF accuracy 0.90、Gradient Boosting 0.80、Naive Bayes 0.70。NDCG@10は前提利用0.8648対コンテンツベース0.615と報告。個人の診断精度・学習成果を直接測る評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：前提分類でRF accuracy 0.90、Gradient Boosting 0.80、Naive Bayes 0.70。NDCG@10は前提利用0.8648対コンテンツベース0.615と報告。個人の診断精度・学習成果を直接測る評価ではない。（K0005、K0006）",
+          "analysis_line": 52,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0041",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000343"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "name": "PREAP：教科書前提知識グラフ構築",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C04 PREAP：教科書前提知識グラフ構築",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0007、K0008）",
+      "scope_analysis_line": 54,
+      "analysis_line": 53,
+      "knowledge_unit_scope": [
+        "K0007",
+        "K0008"
+      ],
+      "evidence_refs": [
+        "E0013",
+        "E0014",
+        "E0015",
+        "E0042",
+        "E0054",
+        "E0055",
+        "E0056"
+      ],
+      "source_refs": [
+        "SRC-000344"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教科書から概念間の前提関係を注釈し、知識グラフを構築する手順。推薦システムそのものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：教科書から概念間の前提関係を注釈し、知識グラフを構築する手順。推薦システムそのものではない。（K0007）",
+          "analysis_line": 55,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教科書本文、教育専門家による注釈、レビュー、gold dataset。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：教科書本文、教育専門家による注釈、レビュー、gold dataset。（K0007、K0008）",
+          "analysis_line": 56,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0015",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "個別学習者状態の推定は本手法の対象として確認されない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：個別学習者状態の推定は本手法の対象として確認されない。（K0007）",
+          "analysis_line": 57,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念を節点、前提を非反射・非対称・推移的二項関係として表し、該当本文に結び付ける。推移関係は経路から推論できる。必須と有用の重み付けは評価中の拡張。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：概念を節点、前提を非反射・非対称・推移的二項関係として表し、該当本文に結び付ける。推移関係は経路から推論できる。必須と有用の重み付けは評価中の拡張。（K0007）",
+          "analysis_line": 58,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教材・注釈者選定、AG/KEQによる訓練・曖昧事例の扱い、教材文脈を再読する採択・除外・修正、PRATによる確認とgold dataset作成を含む。注釈者の一般知識より教材内の説明を基準にする。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：教材・注釈者選定、AG/KEQによる訓練・曖昧事例の扱い、教材文脈を再読する採択・除外・修正、PRATによる確認とgold dataset作成を含む。注釈者の一般知識より教材内の説明を基準にする。（K0007、K0008）",
+          "analysis_line": 59,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0015",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "構築した前提グラフは学習ギャップ推論の入力候補となり得る（分析上の推論）。教材要件推論の実装は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：構築した前提グラフは学習ギャップ推論の入力候補となり得る（分析上の推論）。教材要件推論の実装は未確認。（K0007）",
+          "analysis_line": 60,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専門家の注釈・レビュー工程であり、学習者への適応質問は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：専門家の注釈・レビュー工程であり、学習者への適応質問は未確認。（K0007）",
+          "analysis_line": 61,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "外部教材検索・クエリ生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：外部教材検索・クエリ生成は未確認。（K0007）",
+          "analysis_line": 62,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "PRATによる注釈・レビュー・循環確認。概念抽出方式別の前提関係学習を5-foldで評価する。分類モデルの詳細実装は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：PRATによる注釈・レビュー・循環確認。概念抽出方式別の前提関係学習を5-foldで評価する。分類モデルの詳細実装は未確認。（K0007、K0008）",
+          "analysis_line": 63,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0013",
+            "E0014",
+            "E0015",
+            "E0042",
+            "E0054",
+            "E0055",
+            "E0056"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "5領域で注釈品質・時間効率の改善を報告。事例のレビュー対象関係の平均50%超が修正され、Cohen k 0.60→0.62、Fleiss k 0.43→0.45、4人の和集合385関係を採用。概念自動・半自動・同時手動方式のCohen kは0.40、0.62、0.25で、5-fold分類も半自動が最良。合意度は正確性そのものではなく、学習効果の評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：5領域で注釈品質・時間効率の改善を報告。事例のレビュー対象関係の平均50%超が修正され、Cohen k 0.60→0.62、Fleiss k 0.43→0.45、4人の和集合385関係を採用。概念自動・半自動・同時手動方式のCohen kは0.40、0.62、0.25で、5-fold分類も半自動が最良。合意度は正確性そのものではなく、学習効果の評価ではない。（K0008）",
+          "analysis_line": 64,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0015",
+            "E0042"
+          ],
+          "source_refs": [
+            "SRC-000344"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "name": "Takii et al.：CEFR-J電子書籍推薦",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C05 Takii et al.：CEFR-J電子書籍推薦",
+      "canonical_scope_line": "- 事例区分：隣接事例（難易度適合の比較方式。K0009、K0010）",
+      "scope_analysis_line": 66,
+      "analysis_line": 65,
+      "knowledge_unit_scope": [
+        "K0009",
+        "K0010"
+      ],
+      "evidence_refs": [
+        "E0016",
+        "E0017",
+        "E0018",
+        "E0019",
+        "E0020",
+        "E0039",
+        "E0057",
+        "E0058",
+        "E0059"
+      ],
+      "source_refs": [
+        "SRC-000345"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "英語多読向け電子書籍の難易度選好に適合する推薦・説明。原著p.6は知識状態の推定を目的としないと明示。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：英語多読向け電子書籍の難易度選好に適合する推薦・説明。原著p.6は知識状態の推定を目的としないと明示。（K0009）",
+          "analysis_line": 67,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "CEFR-J Wordlist v1.6、電子書籍本文、利用済み書籍、CEFRレベル付き絵本。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：CEFR-J Wordlist v1.6、電子書籍本文、利用済み書籍、CEFRレベル付き絵本。（K0009、K0010）",
+          "analysis_line": 68,
+          "knowledge_unit_refs": [
+            "K0009",
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0020",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用済み書籍の難易度上位5件の平均で難易度選好を推定。能力の間接指標とするが、知識状態、個別技能や試験スコアそのものの推定ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：利用済み書籍の難易度上位5件の平均で難易度選好を推定。能力の間接指標とするが、知識状態、個別技能や試験スコアそのものの推定ではない。（K0009）",
+          "analysis_line": 69,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "A1–B2の4水準を数値化した語彙表、教材難易度スカラー、難易度選好。概念前提グラフではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：A1–B2の4水準を数値化した語彙表、教材難易度スカラー、難易度選好。概念前提グラフではない。（K0009）",
+          "analysis_line": 70,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "6868見出し語の水準を数値化し、本文のTF-IDFと正規化語数を組み合わせて教材難易度を算出。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：6868見出し語の水準を数値化し、本文のTF-IDFと正規化語数を組み合わせて教材難易度を算出。（K0009）",
+          "analysis_line": 71,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "難易度と選好の差の絶対値が小さいほど優先。推薦重みlog10|1/(D−P)|をゼロ差を避けて0–100に正規化。目標に必要な学習内容の推論ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：難易度と選好の差の絶対値が小さいほど優先。推薦重みlog10|1/(D−P)|をゼロ差を避けて0–100に正規化。目標に必要な学習内容の推論ではない。（K0009）",
+          "analysis_line": 72,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用履歴から選好を推定し、難易度差−0.3/−0.1/0.1/0.3を境とする5段階の説明を提示する。詳細な言語特徴は扱わず、適応質問による能力診断は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：利用履歴から選好を推定し、難易度差−0.3/−0.1/0.1/0.3を境とする5段階の説明を提示する。詳細な言語特徴は扱わず、適応質問による能力診断は未確認。（K0009）",
+          "analysis_line": 73,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "電子書籍の内部推薦。検索エンジン向けクエリ生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：電子書籍の内部推薦。検索エンジン向けクエリ生成は未確認。（K0009）",
+          "analysis_line": 74,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "語彙水準の数値化、TF-IDF、語数、難易度上位5冊平均、対数逆差推薦スコアと5段階説明。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：語彙水準の数値化、TF-IDF、語数、難易度上位5冊平均、対数逆差推薦スコアと5段階説明。（K0009）",
+          "analysis_line": 75,
+          "knowledge_unit_refs": [
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0039",
+            "E0057",
+            "E0058",
+            "E0059"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "水準ラベルと難易度順位のKendall相関0.9820、p<0.001。B1以降の上昇幅は小さい。240人中100人閲覧・46人クリック。英語能力・動機付けの有意な影響なし、複数条件の比較実験なし。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：水準ラベルと難易度順位のKendall相関0.9820、p<0.001。B1以降の上昇幅は小さい。240人中100人閲覧・46人クリック。英語能力・動機付けの有意な影響なし、複数条件の比較実験なし。（K0010）",
+          "analysis_line": 76,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0019",
+            "E0020"
+          ],
+          "source_refs": [
+            "SRC-000345"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "name": "CAFT：適応テストと動的学習段階推定",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C06 CAFT：適応テストと動的学習段階推定",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0011、K0012）",
+      "scope_analysis_line": 78,
+      "analysis_line": 77,
+      "knowledge_unit_scope": [
+        "K0011",
+        "K0012"
+      ],
+      "evidence_refs": [
+        "E0021",
+        "E0022",
+        "E0023",
+        "E0034",
+        "E0035",
+        "E0036",
+        "E0037",
+        "E0038",
+        "E0060",
+        "E0061"
+      ],
+      "source_refs": [
+        "SRC-000346"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "入門統計学の二標本t検定に関する適応的形成評価、時系列学習段階推定と次テスト選択。教材推薦ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：入門統計学の二標本t検定に関する適応的形成評価、時系列学習段階推定と次テスト選択。教材推薦ではない。（K0011、K0012）",
+          "analysis_line": 79,
+          "knowledge_unit_refs": [
+            "K0011",
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0034",
+            "E0035",
+            "E0036",
+            "E0037",
+            "E0038",
+            "E0060",
+            "E0061"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "二標本t検定の学習目標、40校正項目、410人の校正回答、1000人分のシミュレーション、120人の実データ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：二標本t検定の学習目標、40校正項目、410人の校正回答、1000人分のシミュレーション、120人の実データ。（K0011、K0012）",
+          "analysis_line": 80,
+          "knowledge_unit_refs": [
+            "K0011",
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0034",
+            "E0035",
+            "E0036",
+            "E0037",
+            "E0038",
+            "E0060",
+            "E0061"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "GRMに基づく能力推定はML/EAP、回答ごとに能力・測定標準誤差を更新。DBNは初期・遷移・観測確率から時系列の隠れ学習段階を推定する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：GRMに基づく能力推定はML/EAP、回答ごとに能力・測定標準誤差を更新。DBNは初期・遷移・観測確率から時系列の隠れ学習段階を推定する。（K0011）",
+          "analysis_line": 81,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0034",
+            "E0035",
+            "E0038",
+            "E0060"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "項目難易度・識別力、能力推定値・測定標準誤差、DBNの初期隠れ状態分布P(X1)、遷移P(Xt|X1:t−1)、観測P(Yt|Xt)。教材前提グラフではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：項目難易度・識別力、能力推定値・測定標準誤差、DBNの初期隠れ状態分布P(X1)、遷移P(Xt|X1:t−1)、観測P(Yt|Xt)。教材前提グラフではない。（K0011）",
+          "analysis_line": 82,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0034",
+            "E0035",
+            "E0038",
+            "E0060"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "二標本t検定の学習目標を40項目へ変換。410人でGRM校正、EFA/CFA、Q3、S-X²を用いて検証し、第1因子69%、CFI 0.95、RMSEA 0.04、全Q3<0.36、S-X²のp>0.01と報告。詳細な項目開発機能は未実装。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：二標本t検定の学習目標を40項目へ変換。410人でGRM校正、EFA/CFA、Q3、S-X²を用いて検証し、第1因子69%、CFI 0.95、RMSEA 0.04、全Q3<0.36、S-X²のp>0.01と報告。詳細な項目開発機能は未実装。（K0011、K0012）",
+          "analysis_line": 83,
+          "knowledge_unit_refs": [
+            "K0011",
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0034",
+            "E0035",
+            "E0036",
+            "E0037",
+            "E0038",
+            "E0060",
+            "E0061"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "能力状態から次のテストを選択。教材要件推論の実証は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：能力状態から次のテストを選択。教材要件推論の実証は未確認。（K0011）",
+          "analysis_line": 84,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0034",
+            "E0035",
+            "E0038",
+            "E0060"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "最大Fisher情報量、尤度重み付き情報量、最小期待事後分散から出題選択。標準誤差又は最大出題数で停止。シミュレーションで停止基準を厳しくすると項目数と精度が増加。自由記述質問への転用は仮説。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：最大Fisher情報量、尤度重み付き情報量、最小期待事後分散から出題選択。標準誤差又は最大出題数で停止。シミュレーションで停止基準を厳しくすると項目数と精度が増加。自由記述質問への転用は仮説。（K0011、K0012）",
+          "analysis_line": 85,
+          "knowledge_unit_refs": [
+            "K0011",
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0034",
+            "E0035",
+            "E0036",
+            "E0037",
+            "E0038",
+            "E0060",
+            "E0061"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "出題項目・テストの選択。外部書籍検索クエリの生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：出題項目・テストの選択。外部書籍検索クエリの生成は未確認。（K0011）",
+          "analysis_line": 86,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0034",
+            "E0035",
+            "E0038",
+            "E0060"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "CAT、GRM（IRT）、ML/EAP、最大Fisher情報量・尤度重み付き情報量・最小期待事後分散、DBNの平滑化・フィルタリング・予測。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：CAT、GRM（IRT）、ML/EAP、最大Fisher情報量・尤度重み付き情報量・最小期待事後分散、DBNの平滑化・フィルタリング・予測。（K0011）",
+          "analysis_line": 87,
+          "knowledge_unit_refs": [
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0034",
+            "E0035",
+            "E0038",
+            "E0060"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "1000人シミュレーションの停止なし／SE 0.2未満／0.3未満／0.4未満で平均項目数40／27.67／15.80／11.23、CRMSE 0.114／0.147／0.217／0.311、Cronbach α 0.98／0.95／0.92／0.89。120人実データは固定40項目とSE 0.3条件に分け、適応平均21.3項目、著者報告の推定値相関0.97。中間試験との相関は固定0.83・適応0.81、期末0.69・0.67。異なる評価条件であり5問の自由記述質問の性能を示さない。詳細な項目開発と適応学習との接続は今後の課題。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：1000人シミュレーションの停止なし／SE 0.2未満／0.3未満／0.4未満で平均項目数40／27.67／15.80／11.23、CRMSE 0.114／0.147／0.217／0.311、Cronbach α 0.98／0.95／0.92／0.89。120人実データは固定40項目とSE 0.3条件に分け、適応平均21.3項目、著者報告の推定値相関0.97。中間試験との相関は固定0.83・適応0.81、期末0.69・0.67。異なる評価条件であり5問の自由記述質問の性能を示さない。詳細な項目開発と適応学習との接続は今後の課題。（K0011、K0012）",
+          "analysis_line": 88,
+          "knowledge_unit_refs": [
+            "K0011",
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0034",
+            "E0035",
+            "E0036",
+            "E0037",
+            "E0038",
+            "E0060",
+            "E0061"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "name": "Wang & Han：Knowledge Graph・LLM教材推薦",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C07 Wang & Han：Knowledge Graph・LLM教材推薦",
+      "canonical_scope_line": "- 事例区分：直接事例（K0013、K0014）",
+      "scope_analysis_line": 90,
+      "analysis_line": 89,
+      "knowledge_unit_scope": [
+        "K0013",
+        "K0014"
+      ],
+      "evidence_refs": [
+        "E0024",
+        "E0025",
+        "E0026",
+        "E0027",
+        "E0028",
+        "E0029",
+        "E0030",
+        "E0031",
+        "E0032",
+        "E0033"
+      ],
+      "source_refs": [
+        "SRC-000347"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "英語能力別の学習者状態更新、教材ランキング、前提制約付き学習経路生成。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：英語能力別の学習者状態更新、教材ランキング、前提制約付き学習経路生成。（K0013）",
+          "analysis_line": 91,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0028",
+            "E0029",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "初期KGの構造化カリキュラム・教材記述（具体的資料名は未確認）、4大学の英語学習ログ（2022年9月–2023年6月、CEFR A2–C1、6教材形式）、学習者産出テキスト、誤り数・応答時間・完了率、KG部分グラフ、後続学習者証拠。（K0013、K0014） rubricラベル学習9500件は評価学習者と分離し、2評価者κ=.79、第三者で不一致を解消。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：初期KGの構造化カリキュラム・教材記述（具体的資料名は未確認）、4大学の英語学習ログ（2022年9月–2023年6月、CEFR A2–C1、6教材形式）、学習者産出テキスト、誤り数・応答時間・完了率、KG部分グラフ、後続学習者証拠。（K0013、K0014） rubricラベル学習9500件は評価学習者と分離し、2評価者κ=.79、第三者で不一致を解消。（K0013、K0014）",
+          "analysis_line": 92,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0026",
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ルーブリック付きLLMによる能力別評価と行動指標を融合し時系列更新。ログ切詰めによるcold-start評価はあるが、初回利用者の能力推定の校正や5問対話は未検証。（K0013、K0014） CEFR下位技能0–4を正規化、LLM特徴と行動特徴をtanhで融合しattention・時間/密度依存平滑化で更新。人手rubricとの一致は潜在能力真値ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：ルーブリック付きLLMによる能力別評価と行動指標を融合し時系列更新。ログ切詰めによるcold-start評価はあるが、初回利用者の能力推定の校正や5問対話は未検証。（K0013、K0014） CEFR下位技能0–4を正規化、LLM特徴と行動特徴をtanhで融合しattention・時間/密度依存平滑化で更新。人手rubricとの一致は潜在能力真値ではない。（K0013、K0014）",
+          "analysis_line": 93,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0026",
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "初期8739節点・41562 triple。知識点・教材・技能・評価項目・学習者の5実体種、12関係、難易度・認知要求・CEFR属性、TransRの関係別埋込み、能力ベクトル、教材要求。（K0013） 教材要求と能力ベクトルは次元別許容幅を持つ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：初期8739節点・41562 triple。知識点・教材・技能・評価項目・学習者の5実体種、12関係、難易度・認知要求・CEFR属性、TransRの関係別埋込み、能力ベクトル、教材要求。（K0013） 教材要求と能力ベクトルは次元別許容幅を持つ。（K0013）",
+          "analysis_line": 94,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0028",
+            "E0029",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "初期KGは構造化カリキュラムの規則照合と教材記述のTransformer NERで実体抽出。LLMが診断時に関係tripleを提案しconfidence 0.85以上かつ前提循環なしで暫定登録、後続証拠に反すれば削除。KGはLLM推論を制約。候補6142件中2968件が採択。閾値・循環検査は関係の意味的正確性を保証しない。初期の具体的資料名・独立した関係正確性・維持コストは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：初期KGは構造化カリキュラムの規則照合と教材記述のTransformer NERで実体抽出。LLMが診断時に関係tripleを提案しconfidence 0.85以上かつ前提循環なしで暫定登録、後続証拠に反すれば削除。KGはLLM推論を制約。候補6142件中2968件が採択。閾値・循環検査は関係の意味的正確性を保証しない。初期の具体的資料名・独立した関係正確性・維持コストは未確認。（K0013、K0014）",
+          "analysis_line": 95,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0026",
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "技能別需要ベクトルと教材供給ベクトルの適合度により候補を絞り、弱い能力周辺の部分グラフと教材説明を使いLLMで再評価。前提違反を検査して系列を再計画。（K0013） 重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。重みはengagementで学習。（K0013） O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)。O下限/D上限で候補選択。σ語彙約.34、文法約.11。c→dの具体式・閾値値は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：技能別需要ベクトルと教材供給ベクトルの適合度により候補を絞り、弱い能力周辺の部分グラフと教材説明を使いLLMで再評価。前提違反を検査して系列を再計画。（K0013） 重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。重みはengagementで学習。（K0013） O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)。O下限/D上限で候補選択。σ語彙約.34、文法約.11。c→dの具体式・閾値値は未確認。（K0013）",
+          "analysis_line": 96,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0028",
+            "E0029",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "行動・産出テキストにより動的更新。模擬cold-startでは履歴50→1件でランキング性能を評価したが、明確化質問の生成・停止規則・5問だけの能力推定は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：行動・産出テキストにより動的更新。模擬cold-startでは履歴50→1件でランキング性能を評価したが、明確化質問の生成・停止規則・5問だけの能力推定は未確認。（K0013、K0014）",
+          "analysis_line": 97,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0026",
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "候補選択と再順位付け、学習経路生成。外部書籍検索用語の出力・評価は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：候補選択と再順位付け、学習経路生成。外部書籍検索用語の出力・評価は未確認。（K0013）",
+          "analysis_line": 98,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0028",
+            "E0029",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ルーブリック付きLLaMA-2-13B（LoRA調整）、Transformer NER、TransR（実体200・関係150次元）、KG部分グラフ、適合度、ビーム探索（幅5）、前提循環・順序の検査、confidence gate・暫定書き戻しと削除。（K0013） 融合 f(t)=tanh(W_z z(t)+W_x x(t)+b) と適合度Gaussian proximity。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：ルーブリック付きLLaMA-2-13B（LoRA調整）、Transformer NER、TransR（実体200・関係150次元）、KG部分グラフ、適合度、ビーム探索（幅5）、前提循環・順序の検査、confidence gate・暫定書き戻しと削除。（K0013） 融合 f(t)=tanh(W_z z(t)+W_x x(t)+b) と適合度Gaussian proximity。（K0013）",
+          "analysis_line": 99,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0024",
+            "E0025",
+            "E0028",
+            "E0029",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "主評価は学習者履歴10件以上・教材5 engagement以上、3214人・12486教材・287653相互作用。NDCG@10 0.724（RippleNet 0.658、LLM-Rank 0.611）、適合度機構除去0.652、LLM除去0.681。KG補完6142候補中2968採択（48.3%）、41562→44530 triple、ラウンド間NDCG@10増0.021、書き戻しなし0.018低下。学習者・教材形式・難易度の軸別5-fold保持率0.907／0.841／0.846、等重み調和平均0.863（RippleNet 0.799、LLM-Rank 0.766）。履歴50→1件の模擬cold-startで相対低下18.3%、新規教材側0.214対MF-CF 0.387。履歴下限なし／5／10／15件でNDCG@10 0.713／0.719／0.724／0.726。著者報告であり独立再現、関係の真実性、5問対話、学習効果を保証しない。（K0014） held-out 1200件の人手rubric比較 r/MAE：全体 .83/.092、下位技能 .78/.114、compatibility .80/.103。KG属性誤り伝播・テキスト不足等の限界。参照はResearchGate掲載の同一DOI出版社組版コピー（Scientific Reports 16:26626）で最終版完全照合未了。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：主評価は学習者履歴10件以上・教材5 engagement以上、3214人・12486教材・287653相互作用。NDCG@10 0.724（RippleNet 0.658、LLM-Rank 0.611）、適合度機構除去0.652、LLM除去0.681。KG補完6142候補中2968採択（48.3%）、41562→44530 triple、ラウンド間NDCG@10増0.021、書き戻しなし0.018低下。学習者・教材形式・難易度の軸別5-fold保持率0.907／0.841／0.846、等重み調和平均0.863（RippleNet 0.799、LLM-Rank 0.766）。履歴50→1件の模擬cold-startで相対低下18.3%、新規教材側0.214対MF-CF 0.387。履歴下限なし／5／10／15件でNDCG@10 0.713／0.719／0.724／0.726。著者報告であり独立再現、関係の真実性、5問対話、学習効果を保証しない。（K0014） held-out 1200件の人手rubric比較 r/MAE：全体 .83/.092、下位技能 .78/.114、compatibility .80/.103。KG属性誤り伝播・テキスト不足等の限界。参照はResearchGate掲載の同一DOI出版社組版コピー（Scientific Reports 16:26626）で最終版完全照合未了。（K0014）",
+          "analysis_line": 100,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0026",
+            "E0027",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "name": "Raj & Renumol：動的学習経路推薦",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C08 Raj & Renumol：動的学習経路推薦",
+      "canonical_scope_line": "- 事例区分：直接事例（K0015、K0016、K0017）",
+      "scope_analysis_line": 102,
+      "analysis_line": 101,
+      "knowledge_unit_scope": [
+        "K0015",
+        "K0016",
+        "K0017"
+      ],
+      "evidence_refs": [
+        "E0062",
+        "E0063",
+        "E0064",
+        "E0065",
+        "E0066",
+        "E0067",
+        "E0068",
+        "E0069",
+        "E0070",
+        "E0071"
+      ],
+      "source_refs": [
+        "SRC-000348"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Cプログラミング等で、明示した開始・目標概念から能力・時間・選好に適した教材系列を生成。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：Cプログラミング等で、明示した開始・目標概念から能力・時間・選好に適した教材系列を生成。（K0015、K0016）",
+          "analysis_line": 103,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "シラバス、623教材、教員による属性注釈、学習者の事前テスト、得点・時間・試行回数・評価・履歴。（K0015、K0016、K0017） 本文623教材、abstract530教材の記載不一致を保持。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：シラバス、623教材、教員による属性注釈、学習者の事前テスト、得点・時間・試行回数・評価・履歴。（K0015、K0016、K0017） 本文623教材、abstract530教材の記載不一致を保持。（K0015）",
+          "analysis_line": 104,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016",
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0071"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "静的・動的属性と事前テストを用いる。能力と教材難易度をログから動的に計算し、開始概念以前は既習と仮定する。（K0016、K0017） 能力 A=.4 S_ij/S+.3(1−T_ij/T)+.3(1−R_ij)、教材難易度 D_new=.5D_old+.3(1−mean score/S)+.2mean time/T。未完了・拒否は得点0・最大時間。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：静的・動的属性と事前テストを用いる。能力と教材難易度をログから動的に計算し、開始概念以前は既習と仮定する。（K0016、K0017） 能力 A=.4 S_ij/S+.3(1−T_ij/T)+.3(1−R_ij)、教材難易度 D_new=.5D_old+.3(1−mean score/S)+.2mean time/T。未完了・拒否は得点0・最大時間。（K0016）",
+          "analysis_line": 105,
+          "knowledge_unit_refs": [
+            "K0016",
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0071"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "コース・レッスン・概念・LOの4階層、概念間有向グラフ、概念−教材対応、学習者・教材・履歴のRDF/OWLオントロジー。教材属性はIEEE LOM等。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：コース・レッスン・概念・LOの4階層、概念間有向グラフ、概念−教材対応、学習者・教材・履歴のRDF/OWLオントロジー。教材属性はIEEE LOM等。（K0015）",
+          "analysis_line": 106,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "3教員がシラバスから関係を設定し専門家が検証。10教員が初期属性を付与し各教材3人以上で離散値多数決、連続値平均、不一致時専門家判断。学習フィードバックで更新。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：3教員がシラバスから関係を設定し専門家が検証。10教員が初期属性を付与し各教材3人以上で離散値多数決、連続値平均、不一致時専門家判断。学習フィードバックで更新。（K0015）",
+          "analysis_line": 107,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "SU–TUの概念経路をDFS列挙し、説明教材・評価教材を区別。類似学習者のTop Nから能力と難易度の適合で教材を選択する。（K0016） Eq.3/Algorithm 3では能力と難易度の距離を昇順選択、本文の逆向き記述と不一致のため実装を断定しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：SU–TUの概念経路をDFS列挙し、説明教材・評価教材を区別。類似学習者のTop Nから能力と難易度の適合で教材を選択する。（K0016） Eq.3/Algorithm 3では能力と難易度の距離を昇順選択、本文の逆向き記述と不一致のため実装を断定しない。（K0016）",
+          "analysis_line": 108,
+          "knowledge_unit_refs": [
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "開始・目標概念の入力と事前テスト、学習後の最大3問の練習。新規学習者はSPARQLで類似グループを検索。自由対話の質問選択・停止条件は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：開始・目標概念の入力と事前テスト、学習後の最大3問の練習。新規学習者はSPARQLで類似グループを検索。自由対話の質問選択・停止条件は未確認。（K0016、K0017）",
+          "analysis_line": 109,
+          "knowledge_unit_refs": [
+            "K0016",
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0071"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念経路と各概念の教材候補を検索し系列化。外部の書籍検索語を出力する実装ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：概念経路と各概念の教材候補を検索し系列化。外部の書籍検索語を出力する実装ではない。（K0016）",
+          "analysis_line": 110,
+          "knowledge_unit_refs": [
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "JENA、RDF/OWL、SPARQL、類似学習者による候補生成、能力・難易度適合、DFS。（K0015、K0016） 能力と難易度の重み付き動的算定、Euclidean distance。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：JENA、RDF/OWL、SPARQL、類似学習者による候補生成、能力・難易度適合、DFS。（K0015、K0016） 能力と難易度の重み付き動的算定、Euclidean distance。（K0016）",
+          "analysis_line": 111,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067",
+            "E0068"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "2大学96人、623教材、3比較方式に対し次善方式比の時間予測平均精度30%、期待得点予測27.8%、評価比率25.5%改善との著者報告。初期調整に合成データ、開始以前既習の仮定、限定教材数、入力誤り除外、LMS統合は今後の課題。（K0017） SeqSt/SeqDyn/PathSt/PathDyn、最初の8 searches、時間/得点予測R²/RMSE、適応性は平均距離、多様性は経路重複。rating=5の全体分布17.39/24.63/26.08/31.88%。25.5%を各群満足率・学習効果と解釈しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：2大学96人、623教材、3比較方式に対し次善方式比の時間予測平均精度30%、期待得点予測27.8%、評価比率25.5%改善との著者報告。初期調整に合成データ、開始以前既習の仮定、限定教材数、入力誤り除外、LMS統合は今後の課題。（K0017） SeqSt/SeqDyn/PathSt/PathDyn、最初の8 searches、時間/得点予測R²/RMSE、適応性は平均距離、多様性は経路重複。rating=5の全体分布17.39/24.63/26.08/31.88%。25.5%を各群満足率・学習効果と解釈しない。（K0017）",
+          "analysis_line": 112,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0069",
+            "E0070",
+            "E0071"
+          ],
+          "source_refs": [
+            "SRC-000348"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C09",
+      "name": "NeuralCD：概念別認知診断",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C09 NeuralCD：概念別認知診断",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0018、K0019、K0020）",
+      "scope_analysis_line": 114,
+      "analysis_line": 113,
+      "knowledge_unit_scope": [
+        "K0018",
+        "K0019",
+        "K0020"
+      ],
+      "evidence_refs": [
+        "E0072",
+        "E0073",
+        "E0074",
+        "E0075",
+        "E0076",
+        "E0077",
+        "E0078",
+        "E0079"
+      ],
+      "source_refs": [
+        "SRC-000349"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "数学等の回答ログから概念別潜在習熟度を推定する認知診断。教材推薦そのものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：数学等の回答ログから概念別潜在習熟度を推定する認知診断。教材推薦そのものではない。（K0018、K0020）",
+          "analysis_line": 115,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0075",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学生ID、回答正誤、手動Q-matrix、問題本文、MathとASSISTの回答ログ。（K0018、K0019、K0020） Math回答30未満・ASSIST15未満を除外。Math診断対象2507問題・497概念、残余はQ-matrix refining。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：学生ID、回答正誤、手動Q-matrix、問題本文、MathとASSISTの回答ログ。（K0018、K0019、K0020） Math回答30未満・ASSIST15未満を除外。Math診断対象2507問題・497概念、残余はQ-matrix refining。（K0020）",
+          "analysis_line": 116,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0019",
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0074",
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学生IDを学習可能行列に写像しsigmoidで概念別習熟度ベクトルを推定する。真の習熟値は直接観測不能。（K0018、K0020） 各学習者のログを80:20分割した5-fold評価。未知学習者完全holdoutではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：学生IDを学習可能行列に写像しsigmoidで概念別習熟度ベクトルを推定する。真の習熟値は直接観測不能。（K0018、K0020） 各学習者のログを80:20分割した5-fold評価。未知学習者完全holdoutではない。（K0020）",
+          "analysis_line": 117,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0075",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Q-matrixの問題−概念関連、概念別習熟度・難易度、問題識別力。概念の前提関係や学習目標は表現対象として未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：Q-matrixの問題−概念関連、概念別習熟度・難易度、問題識別力。概念の前提関係や学習目標は表現対象として未確認。（K0018、K0019）",
+          "analysis_line": 118,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0074",
+            "E0076"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "NeuralCDM+は問題文word2vec系列をCNNに入力し手動Q-matrixで多ラベル学習、手動候補を優先してtop-k（k=20）を結合する。未知概念や前提関係の獲得とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：NeuralCDM+は問題文word2vec系列をCNNに入力し手動Q-matrixで多ラベル学習、手動候補を優先してtop-k（k=20）を結合する。未知概念や前提関係の獲得とは異なる。（K0019）",
+          "analysis_line": 119,
+          "knowledge_unit_refs": [
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0074",
+            "E0076"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "習熟度と問題難易度の差・概念関連を使い正答を予測する。必要教材や目標からの学習内容選択は未実装の対象外機能。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：習熟度と問題難易度の差・概念関連を使い正答を予測する。必要教材や目標からの学習内容選択は未実装の対象外機能。（K0018、K0020）",
+          "analysis_line": 120,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0075",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存回答ログによる推定。質問選択政策・停止条件・5問診断性能は今回未確認。（K0020） 5回答のみのcold-startや自由対話とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：既存回答ログによる推定。質問選択政策・停止条件・5問診断性能は今回未確認。（K0020） 5回答のみのcold-startや自由対話とは異なる。（K0020）",
+          "analysis_line": 121,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "問題関連概念の推定と正答予測であり、外部教材検索クエリは対象外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：問題関連概念の推定と正答予測であり、外部教材検索クエリは対象外。（K0018、K0019）",
+          "analysis_line": 122,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0074",
+            "E0076"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Q-matrix、sigmoid、正重み制約の512/256/1全結合ネット、交差エントロピー、CNN（3層、400/200/100チャネル、カーネル3/4/5）。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：Q-matrix、sigmoid、正重み制約の512/256/1全結合ネット、交差エントロピー、CNN（3層、400/200/100チャネル、カーネル3/4/5）。（K0018、K0019）",
+          "analysis_line": 123,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0072",
+            "E0073",
+            "E0074",
+            "E0076"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Math 10,268人、1,488概念、864,722回答、ASSIST 4,163人、123概念、324,572回答。MathのNeuralCDM accuracy/RMSE/AUC 0.792/0.378/0.820、+は0.804/0.371/0.835、ASSISTのNeuralCDMは0.719/0.439/0.749。Q-matrix・単調制約除去でDOA低下。正答予測は間接評価で、長期ログで静的能力仮定に制約。（K0020） ASSISTは問題文なしでNeuralCDM+未評価。正答予測評価の範囲は既存回答ログの分割。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：Math 10,268人、1,488概念、864,722回答、ASSIST 4,163人、123概念、324,572回答。MathのNeuralCDM accuracy/RMSE/AUC 0.792/0.378/0.820、+は0.804/0.371/0.835、ASSISTのNeuralCDMは0.719/0.439/0.749。Q-matrix・単調制約除去でDOA低下。正答予測は間接評価で、長期ログで静的能力仮定に制約。（K0020） ASSISTは問題文なしでNeuralCDM+未評価。正答予測評価の範囲は既存回答ログの分割。（K0020）",
+          "analysis_line": 124,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0077",
+            "E0078",
+            "E0079"
+          ],
+          "source_refs": [
+            "SRC-000349"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C10",
+      "name": "ACDG：知識点剪定による対話型コース推薦",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C10 ACDG：知識点剪定による対話型コース推薦",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0021、K0022、K0023）",
+      "scope_analysis_line": 126,
+      "analysis_line": 125,
+      "knowledge_unit_scope": [
+        "K0021",
+        "K0022",
+        "K0023"
+      ],
+      "evidence_refs": [
+        "E0080",
+        "E0081",
+        "E0082",
+        "E0083",
+        "E0084",
+        "E0085",
+        "E0086",
+        "E0087",
+        "E0088"
+      ],
+      "source_refs": [
+        "SRC-000350"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "コースへの関心を知識点レベルで対話的に収束させ推薦する。必要学習内容・潜在能力の推定とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：コースへの関心を知識点レベルで対話的に収束させ推薦する。必要学習内容・潜在能力の推定とは異なる。（K0021）",
+          "analysis_line": 127,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "MOOCCubeのコース概要・前提コース・動画・コース概念対応・48,640人の視聴行動ファイル。視聴時間/動画長を選好代理とし離散化。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：MOOCCubeのコース概要・前提コース・動画・コース概念対応・48,640人の視聴行動ファイル。視聴時間/動画長を選好代理とし離散化。（K0021）",
+          "analysis_line": 128,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学習者が受容/拒否した知識点と視聴由来の選好を利用する。能力状態を測定するものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：学習者が受容/拒否した知識点と視聴由来の選好を利用する。能力状態を測定するものではない。（K0021、K0022）",
+          "analysis_line": 129,
+          "knowledge_unit_refs": [
+            "K0021",
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学習者・知識点・コースのグラフと埋込み、候補集合、受容・拒否集合、候補コース数・肯定知識点数・対話報酬履歴。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：学習者・知識点・コースのグラフと埋込み、候補集合、受容・拒否集合、候補コース数・肯定知識点数・対話報酬履歴。（K0021、K0022）",
+          "analysis_line": 130,
+          "knowledge_unit_refs": [
+            "K0021",
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存MOOCCube関係と視聴ログを前処理し、学習者と知識点の埋込みを利用。新たな教育的前提関係を構築する精度評価は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：既存MOOCCube関係と視聴ログを前処理し、学習者と知識点の埋込みを利用。新たな教育的前提関係を構築する精度評価は未確認。（K0021、K0022）",
+          "analysis_line": 131,
+          "knowledge_unit_refs": [
+            "K0021",
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "選好知識点を共有する学習者・知識点間の類似性で候補を剪定し、既受容・拒否を除きコースを推薦。必要能力との差は推定しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：選好知識点を共有する学習者・知識点間の類似性で候補を剪定し、既受容・拒否を除きコースを推薦。必要能力との差は推定しない。（K0022）",
+          "analysis_line": 132,
+          "knowledge_unit_refs": [
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "深層残差Qネットワークが質問又は推薦を選択。質問受容+0.01、拒否−0.1、推薦拒否−0.1、上限超過−0.3。最大15対話。知識点選好を聞くため、自由対話による能力診断とは区別。（K0022） 質問・推薦の行動政策の構成要素比較は選好ランキング評価であり質問数削減の直接評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：深層残差Qネットワークが質問又は推薦を選択。質問受容+0.01、拒否−0.1、推薦拒否−0.1、上限超過−0.3。最大15対話。知識点選好を聞くため、自由対話による能力診断とは区別。（K0022） 質問・推薦の行動政策の構成要素比較は選好ランキング評価であり質問数削減の直接評価ではない。（K0022、K0023）",
+          "analysis_line": 133,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087",
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話に応じ内部候補コースを更新して順位付けする。書籍EC向けの語彙への変換・検索クエリ生成は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：対話に応じ内部候補コースを更新して順位付けする。書籍EC向けの語彙への変換・検索クエリ生成は未確認。（K0022、K0023）",
+          "analysis_line": 134,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087",
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "グラフ探索・埋込み類似剪定、残差DQN（経験再生50,000、バッチ128、割引0.999、RMSProp、20,000反復）。（K0022） attribute clip・positive state・residual除去のablationを実施。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：グラフ探索・埋込み類似剪定、残差DQN（経験再生50,000、バッチ128、割引0.999、RMSProp、20,000反復）。（K0022） attribute clip・positive state・residual除去のablationを実施。（K0023）",
+          "analysis_line": 135,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087",
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "7:1.5:1.5分割、リスト5/10/15と最大15対話。HR@5/10/15は0.5091/0.6858/0.7229対SCPR 0.4980/0.6337/0.7275。NDCG@5/10/15は0.7000/0.6381/0.6272対0.6784/0.6355/0.6255。HR@15は悪化、ロングテール候補除外の可能性。学習効果・5問の能力診断評価ではない。（K0022、K0023） HR/NDCG k=5/10/15：clip除去 .4141/.6749,.5699/.6104,.6910/.5878；positive state除去 .4519/.6787,.6779/.6135,.7023/.6162；residual除去 .4904/.6808,.6794/.6155,.7203/.5843。残差除去で一部変動指標が改善する例あり。HRは質問回数・能力診断ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：7:1.5:1.5分割、リスト5/10/15と最大15対話。HR@5/10/15は0.5091/0.6858/0.7229対SCPR 0.4980/0.6337/0.7275。NDCG@5/10/15は0.7000/0.6381/0.6272対0.6784/0.6355/0.6255。HR@15は悪化、ロングテール候補除外の可能性。学習効果・5問の能力診断評価ではない。（K0022、K0023） HR/NDCG k=5/10/15：clip除去 .4141/.6749,.5699/.6104,.6910/.5878；positive state除去 .4519/.6787,.6779/.6135,.7023/.6162；residual除去 .4904/.6808,.6794/.6155,.7203/.5843。残差除去で一部変動指標が改善する例あり。HRは質問回数・能力診断ではない。（K0023）",
+          "analysis_line": 136,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087",
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C11",
+      "name": "Curriculum-Driven EduBot：教科書由来合成対話",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C11 Curriculum-Driven EduBot：教科書由来合成対話",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0024、K0025）",
+      "scope_analysis_line": 138,
+      "analysis_line": 137,
+      "knowledge_unit_scope": [
+        "K0024",
+        "K0025"
+      ],
+      "evidence_refs": [
+        "E0089",
+        "E0090",
+        "E0091",
+        "E0092",
+        "E0093",
+        "E0094",
+        "E0095"
+      ],
+      "source_refs": [
+        "SRC-000351"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教科書主題・語彙に整合する英語会話を誘導するチャットボット。教材検索ではなく知識獲得・対話生成の隣接技術。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：教科書主題・語彙に整合する英語会話を誘導するチャットボット。教材検索ではなく知識獲得・対話生成の隣接技術。（K0024）",
+          "analysis_line": 139,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "New College English第3版、第3レベルの8単元、主題・単元語彙、合成persona、7,687合成対話。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：New College English第3版、第3レベルの8単元、主題・単元語彙、合成persona、7,687合成対話。（K0024）",
+          "analysis_line": 140,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対象学生像と選択単元を条件とする。個々の潜在能力を診断する推定器は確認されない。（K0024） 過去1年以内College English 4受講者で、登録48人中有効24人。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：対象学生像と選択単元を条件とする。個々の潜在能力を診断する推定器は確認されない。（K0024） 過去1年以内College English 4受講者で、登録48人中有効24人。（K0025）",
+          "analysis_line": 141,
+          "knowledge_unit_refs": [
+            "K0024",
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092",
+            "E0093",
+            "E0094",
+            "E0095"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "主題・関連主題・単元語彙・personaのプロンプトおよびfine-tuned Vicunaのパラメータ。明示的前提グラフとは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：主題・関連主題・単元語彙・personaのプロンプトおよびfine-tuned Vicunaのパラメータ。明示的前提グラフとは異なる。（K0024）",
+          "analysis_line": 142,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ChatGPTで主題ごとに関連主題10件、典型的学生と多様な相手persona、語彙10語を条件に対話を生成し、Vicuna-13Bをfine-tuneする。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：ChatGPTで主題ごとに関連主題10件、典型的学生と多様な相手persona、語彙10語を条件に対話を生成し、Vicuna-13Bをfine-tuneする。（K0024）",
+          "analysis_line": 143,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "選択単元の話題・語彙に適合する会話生成。目標達成に必要な教材の推論・推薦は対象外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：選択単元の話題・語彙に適合する会話生成。目標達成に必要な教材の推論・推薦は対象外。（K0024）",
+          "analysis_line": 144,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学生が単元を選択しbotに主導役を与える。会話誘導質問を生成するが、不足能力の診断目的の質問・停止規則は未確認。（K0024、K0025） Unit1/2を割当て、各人各bot2対話、各20発話以上、A/Bランダム割当。5問診断ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：学生が単元を選択しbotに主導役を与える。会話誘導質問を生成するが、不足能力の診断目的の質問・停止規則は未確認。（K0024、K0025） Unit1/2を割当て、各人各bot2対話、各20発話以上、A/Bランダム割当。5問診断ではない。（K0025）",
+          "analysis_line": 145,
+          "knowledge_unit_refs": [
+            "K0024",
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092",
+            "E0093",
+            "E0094",
+            "E0095"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "カリキュラムに従う会話主題・語彙の選択。外部教材検索器への接続は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：カリキュラムに従う会話主題・語彙の選択。外部教材検索器への接続は未確認。（K0024）",
+          "analysis_line": 146,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ChatGPTによるデータ合成、Vicuna-13Bのfine-tuning、単元・persona・語彙条件付きプロンプト。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：ChatGPTによるデータ合成、Vicuna-13Bのfine-tuning、単元・persona・語彙条件付きプロンプト。（K0024）",
+          "analysis_line": 147,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0090",
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問誘導75%対ChatGPT4.2%、自然さ62.5%対4.2%、理解困難語が多いとの選択20.8%対37.5%。教材関連例等は25%対41.7%。不自然な行動描写・文脈の誤った仮定あり。主観評価であり能力診断精度・学習効果ではない。（K0025） 6カテゴリ20基準A/B/tie主観比較。質問誘導18/24対1/24、tie5/24。ChatGPTは主題・逸話/事実/経験・応答1–2文のprompt。同一モデルのfine-tuning因果効果は同定しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：質問誘導75%対ChatGPT4.2%、自然さ62.5%対4.2%、理解困難語が多いとの選択20.8%対37.5%。教材関連例等は25%対41.7%。不自然な行動描写・文脈の誤った仮定あり。主観評価であり能力診断精度・学習効果ではない。（K0025） 6カテゴリ20基準A/B/tie主観比較。質問誘導18/24対1/24、tie5/24。ChatGPTは主題・逸話/事実/経験・応答1–2文のprompt。同一モデルのfine-tuning因果効果は同定しない。（K0025）",
+          "analysis_line": 148,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0092",
+            "E0093",
+            "E0094",
+            "E0095"
+          ],
+          "source_refs": [
+            "SRC-000351"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C12",
+      "name": "Molavi et al.：学習成果と教材の埋込み適合評価",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C12 Molavi et al.：学習成果と教材の埋込み適合評価",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0026、K0027、K0028）",
+      "scope_analysis_line": 150,
+      "analysis_line": 149,
+      "knowledge_unit_scope": [
+        "K0026",
+        "K0027",
+        "K0028"
+      ],
+      "evidence_refs": [
+        "E0096",
+        "E0097",
+        "E0098",
+        "E0099",
+        "E0100",
+        "E0101",
+        "E0102",
+        "E0103"
+      ],
+      "source_refs": [
+        "SRC-000352"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学習成果に整合する教材を順位付けする。明示的学習成果または適合教材が与えられる前提で、能力診断とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：学習成果に整合する教材を順位付けする。明示的学習成果または適合教材が与えられる前提で、能力診断とは異なる。（K0026）",
+          "analysis_line": 151,
+          "knowledge_unit_refs": [
+            "K0026"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "53主題のYouTube字幕付き動画、主題ごとに教育経験5年以上の専門家2人の適合ラベル、生成教材、初心者の短時間試験。（K0026、K0028） 各主題YouTube title search上位20の英語字幕付き動画。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：53主題のYouTube字幕付き動画、主題ごとに教育経験5年以上の専門家2人の適合ラベル、生成教材、初心者の短時間試験。（K0026、K0028） 各主題YouTube title search上位20の英語字幕付き動画。（K0026）",
+          "analysis_line": 152,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0101",
+            "E0102",
+            "E0103"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教材の個人化条件を扱うが個別潜在能力・必要学習目標の推定は行わない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：教材の個人化条件を扱うが個別潜在能力・必要学習目標の推定は行わない。（K0026、K0028）",
+          "analysis_line": 153,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0101",
+            "E0102",
+            "E0103"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "字幕の分割埋込みを平均した教材ベクトル、専門家の適合/不適合ラベル、適合教材を学習成果代理にする表現。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：字幕の分割埋込みを平均した教材ベクトル、専門家の適合/不適合ラベル、適合教材を学習成果代理にする表現。（K0026）",
+          "analysis_line": 154,
+          "knowledge_unit_refs": [
+            "K0026"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専門家ラベル付与、字幕分割と8埋込みモデルによる表現比較、6 LLMによる生成教材の適合性検証。明示的前提グラフ構築ではない。（K0026、K0027） 専門家は学習成果網羅、不正確/無関係内容なしを基準に合意。6 LLM×22主題×2個人化=264生成教材。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：専門家ラベル付与、字幕分割と8埋込みモデルによる表現比較、6 LLMによる生成教材の適合性検証。明示的前提グラフ構築ではない。（K0026、K0027） 専門家は学習成果網羅、不正確/無関係内容なしを基準に合意。6 LLM×22主題×2個人化=264生成教材。（K0026、K0027）",
+          "analysis_line": 155,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0099",
+            "E0100"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学習成果の代理となる適合教材と候補教材のcosine類似度で順位付けする。学習者固有のギャップ推論ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：学習成果の代理となる適合教材と候補教材のcosine類似度で順位付けする。学習者固有のギャップ推論ではない。（K0026）",
+          "analysis_line": 156,
+          "knowledge_unit_refs": [
+            "K0026"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ユーザの能力診断・適応質問の選択・停止は対象外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：ユーザの能力診断・適応質問の選択・停止は対象外。（K0026、K0028）",
+          "analysis_line": 157,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0101",
+            "E0102",
+            "E0103"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "字幕ベクトルの類似度による既収集候補の順位付け。書籍要件から検索語を生成するものではない。（K0026、K0027） P@3/P@5 Voyage .68/.61対YouTube .55/.51。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：字幕ベクトルの類似度による既収集候補の順位付け。書籍要件から検索語を生成するものではない。（K0026、K0027） P@3/P@5 Voyage .68/.61対YouTube .55/.51。（K0027）",
+          "analysis_line": 158,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0099",
+            "E0100"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Voyage、Gemini、OpenAI、BGE、DistilBERT等の埋込み、分割平均、cosine類似度、専門家ラベルとの比較。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：Voyage、Gemini、OpenAI、BGE、DistilBERT等の埋込み、分割平均、cosine類似度、専門家ラベルとの比較。（K0026、K0027）",
+          "analysis_line": 159,
+          "knowledge_unit_refs": [
+            "K0026",
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0096",
+            "E0097",
+            "E0098",
+            "E0099",
+            "E0100"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "平均ranking accuracy Voyage .79、Gemini .75、bge-small .71、YouTube .59。Voyage対Geminiは補正後有意差なし。初心者360人、10分学習後の選択式評価でχ²(2)=15.39、p<.001、1位対3位のみ有意。2領域・短時間、長期効果と診断精度は未確認。今回の根拠は2025年arXiv版。（K0027、K0028） ranking accuracyは適合/不適合ペアの順序正解率。生成教材83%もpairwise ranking accuracyであり分類精度・採択率ではない。360人の短時間実験は3順位群各120人ランダム割当。（K0027、K0028） 生成教材264件の条件別採択数は27/60、32/72、27/60、39/72で、順位精度とは別。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：平均ranking accuracy Voyage .79、Gemini .75、bge-small .71、YouTube .59。Voyage対Geminiは補正後有意差なし。初心者360人、10分学習後の選択式評価でχ²(2)=15.39、p<.001、1位対3位のみ有意。2領域・短時間、長期効果と診断精度は未確認。今回の根拠は2025年arXiv版。（K0027、K0028） ranking accuracyは適合/不適合ペアの順序正解率。生成教材83%もpairwise ranking accuracyであり分類精度・採択率ではない。360人の短時間実験は3順位群各120人ランダム割当。（K0027、K0028） 生成教材264件の条件別採択数は27/60、32/72、27/60、39/72で、順位精度とは別。（K0027）",
+          "analysis_line": 160,
+          "knowledge_unit_refs": [
+            "K0027",
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0099",
+            "E0100",
+            "E0101",
+            "E0102",
+            "E0103"
+          ],
+          "source_refs": [
+            "SRC-000352"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C13",
+      "name": "PersonaPath：Knowledge-Centric学習経路計画",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C13 PersonaPath：Knowledge-Centric学習経路計画",
+      "canonical_scope_line": "- 事例区分：直接事例（K0029、K0030、K0031）",
+      "scope_analysis_line": 162,
+      "analysis_line": 161,
+      "knowledge_unit_scope": [
+        "K0029",
+        "K0030",
+        "K0031"
+      ],
+      "evidence_refs": [
+        "E0104",
+        "E0105",
+        "E0106",
+        "E0107",
+        "E0108",
+        "E0109",
+        "E0110",
+        "E0111",
+        "E0112",
+        "E0113",
+        "E0114"
+      ],
+      "source_refs": [
+        "SRC-000353"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "現在習熟・明示目標・前提構造から教科書、単元、概念の学習順序を計画するbenchmark。直接事例だが学習者は合成で診断入力は既知。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：現在習熟・明示目標・前提構造から教科書、単元、概念の学習順序を計画するbenchmark。直接事例だが学習者は合成で診断入力は既知。（K0029、K0030）",
+          "analysis_line": 163,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人民教育出版社の基礎教育教科書、Smart Education of Chinaの高等教育資料、目次、専門家レビュー、2000合成persona。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：人民教育出版社の基礎教育教科書、Smart Education of Chinaの高等教育資料、目次、専門家レビュー、2000合成persona。（K0029、K0030）",
+          "analysis_line": 164,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "Learner Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学年・能力archetypeから既習/学習中/未学習を分け、学習中は乱数習熟値、前提科目から新教科書の初期値を設定。概念選択後の合成習熟更新を供給する。実学習者の観測からの推定ではない。（K0030） logistic IRTで合成成功確率を算出し成功/失敗別gainを上限1で更新。実測能力の推定ではない。（K0030） 成功確率はσ(k(M−D+δ_P))、成功時は難易度・学習率・challenge bonus、失敗時はη_Pε、上限1で加算。k=4、λ1=.25、λ0=.1、η_ref=.15、γ=.1、ε=.05。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 Learner Modeling：学年・能力archetypeから既習/学習中/未学習を分け、学習中は乱数習熟値、前提科目から新教科書の初期値を設定。概念選択後の合成習熟更新を供給する。実学習者の観測からの推定ではない。（K0030） logistic IRTで合成成功確率を算出し成功/失敗別gainを上限1で更新。実測能力の推定ではない。（K0030） 成功確率はσ(k(M−D+δ_P))、成功時は難易度・学習率・challenge bonus、失敗時はη_Pε、上限1で加算。k=4、λ1=.25、λ0=.1、η_ref=.15、γ=.1、ε=.05。（K0030）",
+          "analysis_line": 165,
+          "knowledge_unit_refs": [
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0107",
+            "E0109",
+            "E0110",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "77科目・347教科書・1751単元・4092概念の階層KG、教科書レベル411前提辺のDAG、personaの習熟状態・明示目標。（K0029、K0030） 包含Hと前提Eを分離、上位前提・包含から下位階層の前提を誘導。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：77科目・347教科書・1751単元・4092概念の階層KG、教科書レベル411前提辺のDAG、personaの習熟状態・明示目標。（K0029、K0030） 包含Hと前提Eを分離、上位前提・包含から下位階層の前提を誘導。（K0029）",
+          "analysis_line": 166,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "DeepSeek-V3で目次階層・原子的概念を抽出し専門家訂正。循環検査と2専門家による妥当性確認。検証部分κ .93、訂正後precision99.5%の報告。合成personaの論理整合も検査。（K0029、K0030） 標準教育課程等を参照して資料内順序を構築。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：DeepSeek-V3で目次階層・原子的概念を抽出し専門家訂正。循環検査と2専門家による妥当性確認。検証部分κ .93、訂正後precision99.5%の報告。合成personaの論理整合も検査。（K0029、K0030） 標準教育課程等を参照して資料内順序を構築。（K0029）",
+          "analysis_line": 167,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Learning Gap & Material Matching",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "明示目標へ到達するため現在習熟と前提構造に従って次の教科書・単元・概念を選ぶ。Cog-Gapで習熟と選択難易度の差も評価。（K0029、K0030） 既知のmastery、関連領域、逐次更新の寄与を比較。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Learning Gap & Material Matching：明示目標へ到達するため現在習熟と前提構造に従って次の教科書・単元・概念を選ぶ。Cog-Gapで習熟と選択難易度の差も評価。（K0029、K0030） 既知のmastery、関連領域、逐次更新の寄与を比較。（K0030、K0031）",
+          "analysis_line": 168,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念選択後に合成習熟状態を更新し次の計画へ供給する閉ループ。自由記述の明確化質問・5問能力診断ではない。（K0030） 一括計画は次の合成習熟更新を利用しない。自由対話とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：概念選択後に合成習熟状態を更新し次の計画へ供給する閉ループ。自由記述の明確化質問・5問能力診断ではない。（K0030） 一括計画は次の合成習熟更新を利用しない。自由対話とは異なる。（K0031）",
+          "analysis_line": 169,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0107",
+            "E0109",
+            "E0110",
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Query Formulation & Retrieval",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Qwen3-4BのRAG条件でbge-small-zh-v1.5/FAISS内積検索によりtop-3知識chunkを取得しプロンプトに付加。書籍カタログへ渡す検索クエリ生成ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Query Formulation & Retrieval：Qwen3-4BのRAG条件でbge-small-zh-v1.5/FAISS内積検索によりtop-3知識chunkを取得しプロンプトに付加。書籍カタログへ渡す検索クエリ生成ではない。（K0031）",
+          "analysis_line": 170,
+          "knowledge_unit_refs": [
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "DeepSeek-V3による構造抽出、専門家訂正、10 LLMのzero-shot/CoT比較、BGE埋込みとFAISSによるRAG。（K0029、K0030、K0031） 合成logistic IRT simulator、mastery除去、OODタイトルノイズ、一括計画を比較。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：DeepSeek-V3による構造抽出、専門家訂正、10 LLMのzero-shot/CoT比較、BGE埋込みとFAISSによるRAG。（K0029、K0030、K0031） 合成logistic IRT simulator、mastery除去、OODタイトルノイズ、一括計画を比較。（K0030、K0031）",
+          "analysis_line": 171,
+          "knowledge_unit_refs": [
+            "K0029",
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0104",
+            "E0105",
+            "E0106",
+            "E0107",
+            "E0108",
+            "E0109",
+            "E0110",
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "100合成personaを2専門家評価、平均4.11–4.68/5、ICC .74–.85。基礎教育最高Final Pass29.5%、高等教育14.6%、基礎最高Adaptivity44.7%。Qwen3-4B RAGでValidity39.7→73.8%、Adaptivity12.5→19.3%、Efficiency25.8→18.4%、Final Pass3.2→2.9%。構造整合向上は総合性能を保証しない。合成環境の評価で実学習者の成果ではない。（K0030、K0031） Qwen3-30B-A3B CoT基礎教育のValidity/Adaptivity/Efficiency/Final Pass (%)：基準70.8/44.7/59.4/27.7、mastery除去67.8/18.6/53.0/8.5、OODタイトル混入15.9/25.4/23.7/6.5、一括84.4/15.9/30.2/3.6。合成benchmarkの結果で実学習者測定・自然言語対話の評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：100合成personaを2専門家評価、平均4.11–4.68/5、ICC .74–.85。基礎教育最高Final Pass29.5%、高等教育14.6%、基礎最高Adaptivity44.7%。Qwen3-4B RAGでValidity39.7→73.8%、Adaptivity12.5→19.3%、Efficiency25.8→18.4%、Final Pass3.2→2.9%。構造整合向上は総合性能を保証しない。合成環境の評価で実学習者の成果ではない。（K0030、K0031） Qwen3-30B-A3B CoT基礎教育のValidity/Adaptivity/Efficiency/Final Pass (%)：基準70.8/44.7/59.4/27.7、mastery除去67.8/18.6/53.0/8.5、OODタイトル混入15.9/25.4/23.7/6.5、一括84.4/15.9/30.2/3.6。合成benchmarkの結果で実学習者測定・自然言語対話の評価ではない。（K0031）",
+          "analysis_line": 172,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0107",
+            "E0109",
+            "E0110",
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0114"
+          ],
+          "source_refs": [
+            "SRC-000353"
+          ]
+        }
+      ]
+    }
+  ]
+}
