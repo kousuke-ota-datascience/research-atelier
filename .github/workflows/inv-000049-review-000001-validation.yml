@@ -1,0 +1,60 @@
+name: Validate INV-000049 Review 000001
+on:
+  push:
+    branches: ['validation/inv-000049-review-000001']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate canonical Review writer, history, and projection
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, tempfile, subprocess
+          from pathlib import Path
+          from dataclasses import asdict
+          from research_atelier.reviewing.review_writer import prepare_review_cycle, save_review_cycle
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import derive_review_eligibility, reconcile_review_state
+          from research_atelier.projection.review import build_review_projection
+          inv = 'INV-000049'
+          root = Path('investigations') / inv
+          review_dir = root / 'reviews'
+          schema = Path('schemas/v2/review_manifest.schema.json')
+          manifest = json.loads((review_dir / 'review-000001.json').read_text())
+          target = manifest['target']['commit_sha']
+          blobs = manifest['target']['artifact_blob_shas']
+          for layer, sha in blobs.items():
+              assert subprocess.check_output(['git','rev-parse',f'{target}:{root}/{layer}.json'],text=True).strip() == sha
+              assert subprocess.check_output(['git','rev-parse',f'HEAD:{root}/{layer}.json'],text=True).strip() == sha
+          bodies = {layer: json.loads((review_dir / name).read_text()) for layer,name in manifest['layer_files'].items()}
+          with tempfile.TemporaryDirectory() as temp:
+              d = Path(temp)
+              prepared = prepare_review_cycle(inv,review_dir=d,schema_path=schema,target_commit_sha=target,artifact_blob_shas=blobs)
+              assert prepared.review_seq == 1
+              save_review_cycle(prepared,reviewed_at=manifest['reviewed_at'],layer_bodies=bodies,current_target_commit_sha=target,current_artifact_blob_shas=blobs,review_dir=d,schema_path=schema)
+              for f in d.glob('*.json'):
+                  assert json.loads(f.read_text()) == json.loads((review_dir/f.name).read_text()), f.name
+          history = load_review_history(inv,review_dir=review_dir,schema_path=schema)
+          assert not history.issues, history.issues
+          assert len(history.records) == 1
+          review = history.records[0]
+          projection = build_review_projection(review)
+          eligible, issues = derive_review_eligibility(json.loads((root/'00_context.json').read_text()))
+          assert not issues and eligible
+          state = reconcile_review_state(current_status='レビュー待',current_latest_review_seq=None,latest_review=review,history_issues=history.issues,target_relation=target_relation_from_blobs(review,blobs),review_eligible=eligible)
+          assert state.outcome == 'UPDATE', state
+          print('CANONICAL_REVIEW_VALIDATION_PASS')
+          print('PROJECTION_JSON='+json.dumps(asdict(projection),ensure_ascii=False))
+          print('RECONCILE_JSON='+json.dumps(asdict(state),ensure_ascii=False))
+          PY

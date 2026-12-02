@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "f0cd3281d3f6d85846d7c44aca9bf887baaf4a32",
+  "assessment": "Exploratory RQに対応する11候補、R1–R4、D01–D06、探索範囲と終了理由、不確実性、異質な性能指標の分離を確認。上流Evidenceに基づく判定・横断比較に独立した追加Findingなし。上流修復後に採択数・Working Answer・Judgments等を再構築する必要がある。",
+  "findings": [],
+  "verdict": "PASS"
+}

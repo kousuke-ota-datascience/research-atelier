@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "392002153653d79046b326bf69b16c179e4fec4d",
+  "assessment": "全29 Evidence Noteをfrozen snapshotの本文、Source relation、locator、Note Type、identityと照合し一致した。原典との照合では5件の重要な情報欠落を認める。C01のleakageは未確定、C05の図の視覚照合に取得制約あり。全件は同じfrozen Contextの範囲で修復可能。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "C01 / E0001–E0003 / K0001–K0003 / R2・D03・D06：予測時点と入力情報の境界",
+      "evidence": [
+        "SRC-000320: https://arxiv.org/abs/2601.19296 §3, §4.1–4.2, Tables 2–4。時間付きイベント系列を用いるが、予測時点と系列切断条件が固定Evidenceで確定していない。",
+        "E0002・K0002・30_analysis C01：event prefixの可用性を未確認としつつR2確認済、主要採択とする。"
+      ],
+      "impact": "報告性能を将来の判断時点で利用できる情報のみから得た性能として扱えるか未確定であり、RQの技術比較およびR2の根拠に影響する。BiLSTMであることだけではleakageの証明ではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著のイベント系列構成・予測起点・切断条件を確認し、確認できた内容と未確認事項をEvidence化する。将来予測の成立とprospective評価の妥当性を分け、R2を再評価する。leakageを断定しない。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "C02 / E0004–E0006 / K0004–K0006 / D03・D05・D06：計画LTと導入の欠落",
+      "evidence": [
+        "SRC-000321: https://journals.sagepub.com/doi/full/10.1177/10591478251328630 §6.1–6.2。SKU単位のplan lead timeを在庫管理の入力とし、企業へのツール導入を報告。",
+        "E0004–E0006・K0004–K0006：個別購買LT予測と在庫シミュレーションに記述が限定される。"
+      ],
+      "impact": "個別注文の予測と業務上の計画パラメータの推定を区別できず、実装実績を過小記述し、技術移転判断に影響する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "計画LTの導出と在庫管理への接続、著者報告のツール導入をEvidenceに追加する。実導入とシミュレーションによる費用効果を区別し、D03/D05/D06を再構築する。"
+      }
+    },
+    {
+      "finding_id": "F003",
+      "severity": "Moderate",
+      "target": "C04 / E0010–E0011 / K0009 / R3・D02・D03・D06：実購買データと予測性能の欠落",
+      "evidence": [
+        "SRC-000323: https://doi.org/10.1016/j.sca.2023.100003 §3.2, Table 4。3年間のERP購買・BOMデータ、119,610購買注文、17データ項目。実納入日と要求日との差を目的変数とし、購買要求時点のモデルでMAE 8.2日、R²約0.92を報告。",
+        "E0010–E0011は抄録に限定され、K0009と30_analysis C04は実データ・評価数値を未確定、R3未確認とする。"
+      ],
+      "impact": "原著に存在する実調達由来データの欠落により主要採択判定・事例数・早期予測の技術比較を変え得る。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "ERP/BOM由来・目的変数・早期および後続予測時点・性能・評価条件を原著からEvidence化する。R1–R4と採択数を再評価し、as-of未確認事項を保持する。"
+      }
+    },
+    {
+      "finding_id": "F004",
+      "severity": "Moderate",
+      "target": "C05 / E0012–E0014 / K0010–K0011 / D06：直接予測誤差の欠落",
+      "evidence": [
+        "SRC-000324: https://www.summerschool-aidi.it/images/papers/session_16_2024/1154_Civolani.pdf §2.2.3, §3.1 (p.5); https://iris.unife.it/handle/11392/2617792 。第1・第2分割納入の予測と実績のpunctuality差について中央値8.2日、1.9日を本文で報告。図の視覚照合は取得制約あり。",
+        "E0014・K0011・30_analysis C05 D06：DCIE比較を記録する一方、直接予測誤差は未知とする。"
+      ],
+      "impact": "費用関連評価だけではRQが明示的に求める納入時点・数量の予測性能を比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著本文と図表から予測誤差の厳密な指標名・集計単位・遅延/数量指標・DCIE比較の分母を確認し、Evidence化する。直接予測誤差と費用評価を分離し、未確認のMAPE値を推定しない。"
+      }
+    },
+    {
+      "finding_id": "F005",
+      "severity": "Moderate",
+      "target": "C09 / E0023–E0024 / K0017 / R1・D01・D03・D04：調達境界の欠落",
+      "evidence": [
+        "SRC-000328: https://dsaic.shiga-u.ac.jp/project/2468/ (2025-12-12)。建設機械部品の調達における発注品の遅延有無・日数予測、調達担当者の知見によるモデル構築・修正、実運用を想定した短期/長期評価を報告。",
+        "E0023–E0024・K0017・30_analysis C09：具体的な購買境界が不明としてR1未確認。"
+      ],
+      "impact": "明示された調達対象と予測タスクが落ちており、採択条件R1と比較軸D01/D03/D04の判断に影響する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "調達対象・発注品の遅延有無/日数・担当者の関与と評価フローをEvidence化する。R1とR3を独立に再評価し、実データの具体的由来・数値性能・実導入は未確認として区別する。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "4bffef2983f3e08d839119f05de3825383126e81",
+  "assessment": "frozen RQ・Scope・Exploratory type・R1–R4採択条件・Tier分類・D01–D06固定軸と予測時点のas-of原則は整合する。Notion RQ/Investigation bindingも確認。Context-defining defectなし。",
+  "findings": [],
+  "verdict": "PASS"
+}
