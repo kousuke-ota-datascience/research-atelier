@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000051",
   "rq_id": "RQ-000049",
-  "snapshot_at": "2026-12-02T02:59:41.355Z",
+  "snapshot_at": "2026-12-02T05:08:24.815Z",
   "sources": [
     {
       "source_id": "SRC-000331",
@@ -11,7 +11,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "c42986b63f0801882d2da5f5db4594e6cc150b4e"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be39819a8feecd882fde094a"
     },
     {
@@ -20,7 +20,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "b57df001390029b546736cf1b2744cb43089c577"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dfa47dd9fe36742b96"
     },
     {
@@ -29,7 +29,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "d662d7d349c5d4d1b33dd1a57e263ab21da6dd45"
       },
-      "accessed_at": "2026-12-02T02:59:41.355Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
     },
     {
@@ -38,7 +38,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "cf834541a290c14a4982910d787b7cd4361a3d82"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981d58af0d4687c15fa52"
     },
     {
@@ -47,7 +47,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "0fd4b38d8ef5c5e7481f181a3b5ef3c198fe477c"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be398124b3a0fcac1e3bb7fa"
     },
     {
@@ -56,7 +56,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
     },
     {
@@ -65,7 +65,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "d8d7c0a459cd44d5e96732e37e92f3e630fe154b"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
     },
     {
@@ -74,7 +74,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "6fbd6bb62aefc3468089a558f6f38c2cf4b6966f"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
     },
     {
@@ -83,7 +83,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "94c82af05008209988e360d4d3bd5ac859df5450"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab"
     },
     {
@@ -92,7 +92,7 @@
         "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
         "blob_sha": "273e944c24f485025d7fad6b6febabe7c7dd8aec"
       },
-      "accessed_at": "2026-12-02T02:29:48Z",
+      "accessed_at": "2026-12-02T05:08:24.815Z",
       "notion_url": "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c"
     }
   ],
@@ -471,6 +471,552 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be3981859143c58ce2470287",
           "title": "EV-000631"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "タイトルごとの並べ替え用LC請求記号には先頭の記号を選び、PerlでパディングしてASCIIソートに適合させる。分類階層の判定では各所蔵アイテムの請求記号を使用し、先頭1～3文字と後続の小数部分を対象にしてCutterを除外する。",
+      "source_locator": "Call numbers",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d1988cf46d1a69700a",
+          "title": "EV-000632"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "SirsiDynix Unicornから初回全件の書誌・所蔵レコードをエクスポートする。毎夜00:30に追加・変更レコードを抽出し、cat_keyをキーにMARCとMARC 999の所蔵情報を取得する。",
+      "source_locator": "Data processing",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d1b709e21b9e192050",
+          "title": "EV-000633"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "MARC4JでMARCをフラットファイルに変換し、Perlで識別子の優先規則に従って既存Endecaデータを上書き・追加する。その後全件索引を再構築してナビゲーションエンジンを再起動する。当時の処理時間は約7時間であった。",
+      "source_locator": "Data processing, steps 3–6",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d79dcdf925547a6ed6",
+          "title": "EV-000634"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "Apache・Tomcat上のJavaサーブレットがEndeca APIへクエリを渡す。返された複合オブジェクトは書誌レコードの属性と絞り込み候補を含み、Java Beansで所蔵情報を解析してJSPに表示する。並べ替えとページ送りにもEndecaのURLパラメータを使う。",
+      "source_locator": "Basic information",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981128d8dfd0f7880cc93",
+          "title": "EV-000635"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "Basic Searchはレコード中の検索入力の出現頻度を順位付けに用いる。キーワード検索は入力された全語を含むレコードを返し、通常は関連度順で表示する。基本キーワード検索ではBoolean演算子や入れ子検索を利用できない。",
+      "source_locator": "Basic Search Overview; Keyword Search; Keyword Search Tips",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dba47cd685f9196a00",
+          "title": "EV-000636"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "キーワード検索対象はタイトル、記述、識別子、著者、出版情報、版、注記、件名、資料種別、形式。結果の上限は1クエリ10,000件で、タイトル・著者・年による並べ替えも可能である。",
+      "source_locator": "Keyword Search; Sorting & Navigating Results",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d48205fb36028b124b",
+          "title": "EV-000637"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "一つのフィールドに複数の言語等の値が格納されている場合、制限検索では先頭の言語のみ取得できる。該当資料が得られない場合は制限を解除して検索を修正するよう公式ガイドは案内する。",
+      "source_locator": "Using Facets / Tip",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e8bb36cb7f6feb6971",
+          "title": "EV-000638"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "両UIはPyIRE上で構築し、共通のElasticSearchバックエンドで自由文検索・ファセット検索・書籍メタデータ取得を提供する。",
+      "source_locator": "§3.4 System and Interfaces, p.485 (PDF p.6)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810dabcfe39b18521f51",
+          "title": "EV-000639"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "入力クエリ、提示書籍、ページ送り、選択ファセット、詳細閲覧、閲覧メタデータ、book-bagへの追加・削除を時刻付きで記録し、参加者と課題に紐付けた。",
+      "source_locator": "§3.4 System and Interfaces, p.485",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b29543ea5cd8ffe7f4",
+          "title": "EV-000640"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "book-bagは選択書籍の再閲覧・削除を許す。Exploreの利用者は列ごとに適用するフィルタを選択でき、検索履歴や選択書籍のメモも表示される。",
+      "source_locator": "§3.4, pp.485–487, Figs.2,4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398104beffe8ceed3488c6",
+          "title": "EV-000641"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "Refineはbook-bagに1冊以上入れた後に利用でき、選択済み書籍に重点を置く。Focusと同じクエリ・フィルタ・結果の簡略表示に加え、選択書籍に対して類似と定義された書籍を提示し、個別書籍のボタンで対応する類似書籍を強調して一覧上位に移す。",
+      "source_locator": "§3.4, p.489, Fig.7",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981cfae2bde83b891ff8d",
+          "title": "EV-000642"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "公式説明では、利用者入力とライセンス対象コンテンツをLLMが即時応答のために処理し、LLMによる保存・当該セッション外での利用や利用者データによるLLM学習は行わないとしている。",
+      "source_locator": "Use of Large Language Models (LLMs), initial-release documentation updated 2024-09-11",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000334",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158b553d54982043ba1",
+          "title": "EV-000643"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "階層的件名ファセットの抽出に標準的なクライアント・サーバ間通信プロトコルを用いると抄録は述べる。",
+      "source_locator": "Abstract / Design/methodology/approach; DOI 10.1108/LHT-07-2019-0132",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000335",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981eea6c8e3e4fa61777a",
+          "title": "EV-000644"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "BERT-LeaQuRでは原クエリと既存質問候補をBERTでそれぞれ高次元表現へ変換し、全結合ネットワークとsoftmaxで候補の関連確率を算出する。Wikipediaで事前学習したBERTをQulacで3 epoch微調整する。",
+      "source_locator": "§5.1 Question Retrieval Model, arXiv:1907.06554, PDF p.5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aeac40d24d40936aac",
+          "title": "EV-000645"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "NeuQSは原クエリ、候補質問、過去の質問回答ペアの平均埋め込み、上位文書の検索スコアおよび検索性能予測スコアを結合して質問を順位付けする。表現にはBERT-baseのCLSを用いる。",
+      "source_locator": "§5.2 Question Selection Model, PDF pp.5–6, Eqs.2–3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398155ac9bcfb9a52993a3",
+          "title": "EV-000646"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "原クエリの言語モデルと全質問回答の言語モデルを線形補間し、KL-divergenceに基づく文書順位付けを行う。Dirichlet平滑化を用い、質問選択時には未回答の回答情報を使わない。",
+      "source_locator": "§5.3 Document Retrieval Model, PDF p.6, Eqs.4–5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158bf0bf055a284b01c",
+          "title": "EV-000647"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "5-fold交差検証においてトピック単位のQulac-Tとファセット単位のQulac-Fを区別する。複数ターンは質問組合せから人工的に構成し、907,366候補例・75,200文脈を得た。",
+      "source_locator": "§6.1 Experimental Setup, PDF p.6",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158b56bfc6e81699982",
+          "title": "EV-000648"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "質問検索でBERT-LeaQuRはMAP 0.8349、Recall@30 0.8630、BM25は0.6715、0.7076であった。表ではBERT-LeaQuRの全比較ベースラインに対する有意差をp<0.001と報告する。",
+      "source_locator": "§6.1, Table 2, PDF p.6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810eb862fa9b8ae99408",
+          "title": "EV-000649"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "明確化の類型は曖昧語の識別、選好（対象者・場所・時期・目的）、トピック（下位話題・イベント）、比較に整理されている。同一クエリの再定式化が複数類型に属する場合もある。",
+      "source_locator": "§4 Taxonomy; PDF p.4, https://www.microsoft.com/en-us/research/wp-content/uploads/2020/01/webconf-2020-camera-zamani-et-al.pdf",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981809f8ee403a6e2b47e",
+          "title": "EV-000650"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "同一検索セッションの連続クエリから、元の語列への追加語句とその頻度を抽出する。疎な再定式化データをNeural Collaborative Filteringで補い、重みを正規化してクエリ側面の確率分布を求める。",
+      "source_locator": "§5.1 Query Aspects Generation, PDF p.5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398116b8a1f6cb08f5c76f",
+          "title": "EV-000651"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "RTCはクエリ文字列・クエリのentity type・候補側面の多数派entity typeから5種類の質問テンプレートを優先規則で選ぶ。多数派entity typeの閾値は70%と設定した。",
+      "source_locator": "§5.2 RTC, PDF p.5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c8bd98d1088bb9347e",
+          "title": "EV-000652"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "QLMはクエリと側面の階層的BiLSTMエンコーダ、LSTMデコーダを用いてRTC生成の弱教師質問を学習する。QCMはQLM相当の事前学習後、明確化効用を報酬とするREINFORCEで最適化する。",
+      "source_locator": "§5.3–5.4, Fig.2–3, PDF pp.5–6",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b1bd4cc149ad575e80",
+          "title": "EV-000653"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "明確化効用は意図候補と回答候補の類似度（単語埋め込み平均の正規化コサイン）および回答確率から評価する。CASは再定式化分布の上位30語から貪欲に回答候補を選び、効用増分が閾値未満なら打ち切る。",
+      "source_locator": "§5.4.1–5.5, PDF p.7",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815088dce94902be194c",
+          "title": "EV-000654"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "Bingの米国英語市場で各条件250万人を対象に1週間、質問付き候補提示と固定タイトル付き候補提示を比較した。他のUI条件と検索結果品質を揃え、クリック率で測定した相対エンゲージメントが48.57%高かったと報告する。検索適合率そのものではない。",
+      "source_locator": "§3.3 Online Experiment, PDF p.4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981118aaae48faa9b78f9",
+          "title": "EV-000655"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "評価用250クエリに各3人の注釈者で多数決評価を行った。質問品質GoodはRTC 27.6%、QLM 32.8%、QCM 38.0%で、表ではQCMの品質スコアのRTC・QLMに対する有意改善が示される。",
+      "source_locator": "§6.1–6.4, Table 1, PDF p.8",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813fa558f0f36b157ec3",
+          "title": "EV-000656"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "カタログの各商品を構造化ファセットの完全一致フィルタを提供するSQL DBと、商品説明の文単位埋め込みを索引化するベクトルDBの双方に格納する。前者は制約適合、後者は意味的順位付けに用いる。",
+      "source_locator": "§4.3 Databases, p.386, https://aclanthology.org/2025.emnlp-industry.25.pdf",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981398344fa37faea3eac",
+          "title": "EV-000657"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "AliMe KGから20商品カテゴリにつき5万件ずつ、合計100万商品を無作為抽出する。NERでカテゴリ間の属性名を正規化し、得たタプルをSQL DBとベクトルストアに格納する。",
+      "source_locator": "§5.1 Document Set, pp.386–387",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b68a3acab9efc74bf6",
+          "title": "EV-000658"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "各ターンで既知制約を構造化し、Text2SQLでSQLに変換して候補群を取得する。CategoryAnalyzingがブランド・素材等の属性を集約統計に変換し、後続の質問生成に使う。これは最終推薦の順位付けとは別処理である。",
+      "source_locator": "§4.2 Category Analysis; §4.3, Table 1, pp.386–387",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817e9155e232cfddf500",
+          "title": "EV-000659"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "QueryGenerationが最新制約を自然言語クエリへ変換しRetrieverが全カタログから上位商品を返す。QuestionGenerationは候補属性統計と検索結果を用いて明確化質問を作り、実在商品で充足できる選択肢をカタログから取得する。",
+      "source_locator": "§4.2 Item Search / Clarification Question Generation; Fig.2, pp.385–386",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39818cb811ecb710a93fb7",
+          "title": "EV-000660"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "各ターンで3問の選択式明確化質問と検索結果を提示し、利用者は選択肢または自由記述で回答する。質問・回答・発行済み検索クエリは構造化オブジェクトとして記憶し、各ツールに必要なフィールドのみを渡して更新する。",
+      "source_locator": "§3; §4.3 Memory, pp.385–386",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dc95e8cc4a6faeee37",
+          "title": "EV-000661"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "検索器はBM25、GTE、CoROMを比較し、BGE再順位付け・reciprocal rank fusionも利用可能。実験は正解商品を知るGPT-3.5-turbo-0125シミュレータによる5明確化ターンで、ターンごとにMRR@10とHIT@10を測る。",
+      "source_locator": "§5.2–5.4; §6.1, p.387",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812f8ad0d26fa8b6a1c4",
+          "title": "EV-000662"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "会話型設定の表ではGPT-4＋BM25のHIT@10=39.48、MRR@10=32.00、GTE単独=8.27、6.12と報告する。BM25とGTEの融合は36.93、18.36であり、この条件で融合・密検索がBM25単独を上回ってはいない。",
+      "source_locator": "§6.1, Table 3, p.387",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811bbb3dcbe0c8ff791c",
+          "title": "EV-000663"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "T5-baseで対話発話の連結文字列から独立クエリを生成する。T5QRでは直近発話を先頭に逆順連結し、SEPで区切り、切り詰めは古い文脈から行う。CONQRRはT5またはT5QRから初期化する。",
+      "source_locator": "§3.1–3.2, pp.10002–10003, https://aclanthology.org/2022.emnlp-main.679.pdf",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398162aecdd78dc7d2ce10",
+          "title": "EV-000664"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "学習用の弱い正解パッセージを、人手書き換えを用いたBM25上位100候補から、後続回答とのトークン重複F1最大の文字列区間を持つパッセージとして選ぶ。",
+      "source_locator": "§3.2 Weak Retrieval Supervision, p.10003, Eq.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39818e999cd26d145acacb",
+          "title": "EV-000665"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "生成したクエリでバッチ内候補を検索し、正例が1位かを二値スコアとする。サンプリング生成と貪欲生成のスコア差をself-critical学習の報酬とし、推論時には貪欲生成した書き換えを既存検索器に渡す。",
+      "source_locator": "§3.2 RL Training / Inference, pp.10003–10004, Fig.2, Eq.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813e970dd5b7babc76f6",
+          "title": "EV-000666"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "QReCCは約1.4万対話・8万質問回答ペアと5,400万パッセージを含む。検索器はBM25とMS MARCOで微調整済みの固定T5-base dual encoder。評価はMRR・Recall@10・Recall@100である。",
+      "source_locator": "§3.3; §4 Dataset / Evaluation Metrics, p.10004",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398135a7c5f7fc92f1ed59",
+          "title": "EV-000667"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "固定検索器では話題転換への頑健性を報告する一方、検索器を微調整できる条件ではCONQRR(mix)が対話文脈直接入力を下回った。質問回答交替型CQAでのみ検証し、エージェント側からの明確化質問を含む対話は追加研究が必要とする。",
+      "source_locator": "§5 Limitations, p.10008",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811c9035dfcf2e4cd716",
+          "title": "EV-000668"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "Wizard-of-Oz方式のWebシステムで人間を顧客・支援者へ無作為に割り当てる。顧客は発話意図をReveal・Revise・Interpret・Chitchatから選び、支援者はChitchat・Clarify・Recommend・No-answerから行動を選ぶ。",
+      "source_locator": "§2.1 Study Design, p.3928, Fig.1, https://pure.uva.nl/ws/files/292941595/3627673.3679875.pdf",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398125a514c85ccdefe82b",
+          "title": "EV-000669"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "支援者はAmazon商品検索APIにキーワードを入力し結果から商品を選択する。Recommend選択時のみ商品を提示し、顧客は随時対話を終了できる。終了後、顧客は満足度を1～5で評価し、推薦商品の関連性を判定する。",
+      "source_locator": "§2.1 Step 3–4, p.3928",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b29ba2f8af3ec233c4",
+          "title": "EV-000670"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "196名が参加し、904対話・5,254発話・3,044ターン・291明確化質問・1,700検索要求・2,491推薦商品を収集した。",
+      "source_locator": "§2.2; §3, Table 1, pp.3928–3929",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398198887ed2cb19dd2e49",
+          "title": "EV-000671"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "SERPの多様性をnERR-IA@20で測り、多様性が高い場合ほど人間支援者が多く明確化質問を行う傾向を報告した。自動質問選択器の性能ではない。",
+      "source_locator": "§3.1.1, p.3929, Fig.2",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39818fac10ee74d320d066",
+          "title": "EV-000672"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "1、2、3キーワードの条件で関連商品数は平均1.24、2.17、3.41、推薦商品数は平均2.57、4.16、7.12だったと報告する。模擬対話中の観測上の関係である。",
+      "source_locator": "§3.2 Search Keywords, p.3929",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d0ad7af2e627a7567d",
+          "title": "EV-000673"
         }
       }
     }
