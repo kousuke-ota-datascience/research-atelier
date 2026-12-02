@@ -4,6 +4,7 @@ on:
     branches: [repair/inv-000052-review-000002]
     paths:
       - 'investigations/INV-000052/**'
+      - '.github/workflows/inv-000052-repair-validation.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,3 +27,30 @@ jobs:
           for stage in 10 20 30; do
             python -m research_atelier.validation.validate_investigation INV-000052 --through "$stage"
           done
+      - name: Reconcile review state
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          root=Path("investigations/INV-000052")
+          context=json.loads((root/"00_context.json").read_text())
+          history=load_review_history("INV-000052",review_dir=root/"reviews",schema_path="schemas/v2")
+          assert not history.issues, history.issues
+          assert history.latest["review_seq"]==2 and history.latest["verdict"]=="FINDINGS"
+          base="bab40da3b8865d1e012454bd197f42f0ee6d3c19"
+          subprocess.run(["git","merge-base","--is-ancestor",history.latest["target"]["commit_sha"],base],check=True)
+          def blobs(ref):
+              return {x:subprocess.check_output(["git","rev-parse",ref+":"+str(root/(x+".json"))],text=True).strip() for x in ("00_context","10_evidence","20_synthesis","30_analysis")}
+          relation0=target_relation_from_blobs(history.latest,blobs(base))
+          start=reconcile_payload({"current":{"review_status":"要修正","latest_review_seq":2},"context":context,"review":{"latest":history.latest,"target_relation":relation0,"issues":list(history.issues)},"events":{"repair_started":True}})
+          print("REPAIR_START",json.dumps(start,ensure_ascii=False))
+          assert start["changes"]=={"Review Status":"再作業中"},start
+          relation=target_relation_from_blobs(history.latest,blobs("HEAD"))
+          final=reconcile_payload({"current":{"review_status":"再作業中","latest_review_seq":2},"context":context,"review":{"latest":history.latest,"target_relation":relation,"issues":list(history.issues)}})
+          print("REVIEW_READY",json.dumps(final,ensure_ascii=False))
+          assert final["changes"]=={"Review Status":"再レビュー待"},final
+          PY
