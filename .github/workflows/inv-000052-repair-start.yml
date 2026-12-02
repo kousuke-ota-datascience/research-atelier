@@ -1,0 +1,26 @@
+name: INV-000052 repair start
+on: [pull_request]
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install jsonschema
+      - run: |
+          PYTHONPATH=src python - <<'PY'
+          import json, pathlib, subprocess
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=pathlib.Path("investigations/INV-000052")
+          context=json.loads((p/"00_context.json").read_text())
+          review=json.loads((p/"reviews/review-000001.json").read_text())
+          for k,v in review["target"]["artifact_blob_shas"].items():
+              assert subprocess.check_output(["git","hash-object",str(p/(k+".json"))],text=True).strip()==v
+          result=reconcile_payload({"current":{"review_status":"要修正","latest_review_seq":1},"context":context,"review":{"latest":review,"target_relation":"exact"},"events":{"repair_started":True}})
+          print(json.dumps(result,ensure_ascii=False))
+          assert result["outcome"]=="UPDATE" and result["changes"]["Review Status"]=="再作業中"
+          PY
