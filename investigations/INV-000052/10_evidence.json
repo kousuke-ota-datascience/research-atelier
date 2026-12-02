@@ -471,8 +471,8 @@
     },
     {
       "evidence_id": "E0024",
-      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。 CEFR rubricに従って下位技能を0–4で評価し0–1に正規化。LLM特徴zと行動特徴xを f(t)=tanh(W_z z(t)+W_x x(t)+b) で融合し、attentionによる集約および時間・履歴密度に依存する平滑化で状態を更新する。",
-      "source_locator": "§2.1–2.2, Eqs.4–7; §4.2 Table 6, same-DOI accepted manuscript (https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling)",
+      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。 CEFR rubricに従って下位技能を0–4で評価し0–1に正規化。LLM特徴zと行動特徴xを f(t)=tanh(W_z z(t)+W_x x(t)+b) で融合し、attentionによる集約および時間・履歴密度に依存する平滑化で状態を更新する。 Eq.7はc(t)=λ(t)c(t−1)+(1−λ(t))ĉ(t)、λ(t)は経過時間・相互作用密度で条件付けされ共同学習する。rubric応答をJSONとして解析し、不正形式（2%未満）は再問い合わせする。",
+      "source_locator": "§2.1–2.2, Eqs.4–7; §4.2 Table 6, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626) (https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling)",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Method",
       "direct_quote": null,
@@ -486,8 +486,8 @@
     },
     {
       "evidence_id": "E0025",
-      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。 適合度は能力次元ごとの重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。σ_iは次元別許容幅、重みはengagementを用いた最適化で学習する。overlap・separationは別指標。",
-      "source_locator": "§2.3–2.4 Eqs.8–10, same-DOI accepted manuscript",
+      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。 適合度は能力次元ごとの重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。σ_iは次元別許容幅、重みはengagementを用いた最適化で学習する。overlap・separationは別指標。 ここでdは能力そのものではなく、能力状態c(t)から写像する技能別需要強度（弱い技能ほど高値）、s_jはKGの技能・難易度属性から得た教材供給ベクトル。O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)。Oが下限を超えDが上限を下回る候補を通す。適合度重みはengagementの二値ラベルに対する交差エントロピー+L2正則化で学習。報告されたσは語彙約.34、文法約.11。cからdの具体写像・閾値の数値は今回未確認。",
+      "source_locator": "§2.3 Eqs.8–11; §3.1; ResearchGate掲載の同一DOI出版社組版コピー（Scientific Reports 16:26626）",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Method",
       "direct_quote": null,
@@ -502,7 +502,7 @@
     {
       "evidence_id": "E0026",
       "content": "3214人、12486教材、287653相互作用のログ評価でNDCG@10=0.724（RippleNet 0.658、LLM-Rank 0.611）と報告された。適合度機構を除くと0.652、LLMを除くと0.681であった。 Table 6のheld-out 1200サンプルの人手rubric scoreとのPearson r / Spearman ρ / weighted κ / MAEは全体能力 .83/.81/.74/.092、下位技能平均 .78/.76/.69/.114、compatibility .80/.78/.71/.103。compatibilityはLLM rubricの評価でありniche fitそのものではない。",
-      "source_locator": "§3–4 Fig.5 Tables 6–7, same-DOI accepted manuscript",
+      "source_locator": "§3–4 Fig.5 Tables 6–7, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Result",
       "direct_quote": null,
@@ -516,8 +516,8 @@
     },
     {
       "evidence_id": "E0027",
-      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。 不正確なKG教材属性の推論への伝播、自己訂正機構の不足、産出テキストが乏しい場合の制約が記される。人手rubricとの一致は潜在能力の独立真値や5問診断の評価ではない。参照は同一DOIのaccepted manuscriptであり、出版社最終版全文との完全一致は未確認。",
-      "source_locator": "§2.5; §4 Table 9; §5, same-DOI accepted manuscript",
+      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。 不正確なKG教材属性の推論への伝播、自己訂正機構の不足、産出テキストが乏しい場合の制約が記される。人手rubricとの一致は潜在能力の独立真値や5問診断の評価ではない。参照は同一DOIの出版社組版コピー（ResearchGate掲載）であり、出版社サイト配信版との完全一致は未確認。",
+      "source_locator": "§2.5; §4 Table 9; §5, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Limitation",
       "direct_quote": null,
@@ -607,7 +607,7 @@
     {
       "evidence_id": "E0033",
       "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。 rubricラベル学習サンプル9500件は評価学習者と分離。訓練済み評価者2名のκ=.79、不一致は第三者が解決した。",
-      "source_locator": "§4.1 Tables 3–5; §4.2 Table 6; Data availability, same-DOI accepted manuscript",
+      "source_locator": "§4.1 Tables 3–5; §4.2 Table 6; Data availability, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
       "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1431,7 +1431,7 @@
     },
     {
       "evidence_id": "E0088",
-      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。 残差除去ではk=10,15の変動指標の一部が改善するため全指標で安定性改善とはいえない。positive/negative stateの表記揺れがあり表ラベルを保持する。HR@kは推薦リストのhit rateで、質問k回の診断成功率ではない。",
+      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。 残差除去ではk=10,15の変動指標の一部が改善するため全指標で安定性改善とはいえない。positive/negative stateの表記揺れがあり表ラベルを保持する。HR@kは推薦リストのhit rateで、質問k回の診断成功率ではない。 Table 9のHR/NDCG標準偏差(%)：Full 5.34/1.01,7.61/2.62,5.54/1.82；clip除去12.68/4.59,12.09/4.33,7.16/4.57；positive state除去11.99/2.10,11.86/3.16,7.98/3.87；residual除去7.88/1.45,5.70/1.70,5.34/1.01（k=5/10/15）。",
       "source_locator": "Results; Ablation experiment Tables 8–10",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Limitation",
@@ -1611,7 +1611,7 @@
     },
     {
       "evidence_id": "E0100",
-      "content": "6 LLM×22主題×2個人化タイプの264生成教材を専門家が評価。学習成果を網羅し、不正確・無関係な内容を含まないことを合意判定の基準とした。Voyageの平均pairwise ranking accuracyは約83%で、適合/不適合ペアを正しい順序に並べる割合であり、個別ラベル分類精度や採択率ではない。",
+      "content": "6 LLM×22主題×2個人化タイプの264生成教材を専門家が評価。学習成果を網羅し、不正確・無関係な内容を含まないことを合意判定の基準とした。Voyageの平均pairwise ranking accuracyは約83%で、適合/不適合ペアを正しい順序に並べる割合であり、個別ラベル分類精度や採択率ではない。 Table 3の各条件の生成数/採択数/順位精度：簡潔性Python 60/27/.85、ML 72/32/.80、cognitive impairment Python 60/27/.80、ML 72/39/.83。採択済み参照教材とのcosine類似度で順位付けした。",
       "source_locator": "arXiv:2512.13658v1 §2.2 Table 3",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
@@ -1627,7 +1627,7 @@
     {
       "evidence_id": "E0101",
       "content": "Pythonと機械学習の各6主題、各上位3教材に各10人を割当て、IT/プログラミング経験のない360人が簡潔さを条件とした教材を10分学び、専門家作成の選択式問題に回答した。 3順位群各120人にランダム割当。各主題・順位につき10人。",
-      "source_locator": "arXiv:2512.13658v1 §2.2 learner performance",
+      "source_locator": "arXiv:2512.13658v1 §2.2 Learner Performance Evaluation",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1761,8 +1761,8 @@
     },
     {
       "evidence_id": "E0110",
-      "content": "10 LLMをzero-shot/CoTで比較し、各概念選択後に合成習熟状態を更新し次の選択に供給する。前提違反・幻覚によるValidity、persona整合とCog-GapによるAdaptivity、目標到達と進捗継続のEfficiencyを区別。 合成simulatorは習熟と難易度差・persona項のlogistic IRTで成功確率を算出し、成功/失敗で異なるmastery gainを適用、上限1で更新する。実学習者観測による更新則ではない。",
-      "source_locator": "§3.2; §4.1–4.2; Appendix A.1",
+      "content": "10 LLMをzero-shot/CoTで比較し、各概念選択後に合成習熟状態を更新し次の選択に供給する。前提違反・幻覚によるValidity、persona整合とCog-GapによるAdaptivity、目標到達と進捗継続のEfficiencyを区別。 合成simulatorは習熟と難易度差・persona項のlogistic IRTで成功確率を算出し、成功/失敗で異なるmastery gainを適用、上限1で更新する。実学習者観測による更新則ではない。 Eq.2–5：P(Y=1)=1/[1+exp(−k(M_t[u]−D(a_t)+δ_P))]。成功gain=(λ1D(a_t)+λ0)(η_P/η_ref)(1+γ·I(D(a_t)>M_t[u]))、失敗gain=η_Pε。M_{t+1}[u]=min(M_t[u]+gain,1)。Table A.1の既定値k=4、λ1=.25、λ0=.1、η_ref=.15、γ=.1、ε=.05。25設定各1000回の感度分析でarchetypeの習熟速度順序は維持されたが到達ステップ数は変動。",
+      "source_locator": "§3.2; §4.1–4.2; Appendix A.1 Eqs.2–5, Tables A.1–A.3",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
