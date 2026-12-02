@@ -1,0 +1,72 @@
+name: INV-000051 finalization and case assessment
+on:
+  push:
+    branches: [workflow00/inv-000051-finalization]
+permissions:
+  contents: read
+jobs:
+  finalization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate reviewed canonical chain
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.projection.working_answer import render_working_answer_section
+          b = Path("investigations/INV-000051")
+          m = json.loads((b/"reviews/review-000002.json").read_text())
+          assert m["verdict"] == "PASS"
+          assert sorted(x.name for x in (b/"reviews").glob("review-[0-9]*.json")) == ["review-000001.json","review-000002.json"]
+          for k,sha in m["target"]["artifact_blob_shas"].items():
+              path = str(b/(k+".json"))
+              actual = subprocess.check_output(["git","hash-object",path],text=True).strip()
+              pinned = subprocess.check_output(["git","rev-parse",m["target"]["commit_sha"]+":"+path],text=True).strip()
+              assert sha == actual == pinned
+          analysis = json.loads((b/"30_analysis.json").read_text())
+          rendered = render_working_answer_section(analysis)
+          import hashlib
+          print("RENDER_SHA256",hashlib.sha256(rendered.encode()).hexdigest())
+          for i in range(0,len(rendered),1500):
+              print("RENDER_CHUNK",i//1500,json.dumps(rendered[i:i+1500],ensure_ascii=False))
+          print("RENDER_END",len(rendered))
+          PY
+      - name: Generate and check derivative when projection is committed
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          b=investigations/INV-000051
+          if [ -f "$b/projection_log_v2.json" ]; then
+            python tools/case_collection/case_assessments/build.py INV-000051
+            python tools/case_collection/case_assessments/build.py INV-000051 --check
+            python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          p = Path("investigations/INV-000051/derived/case_assessments.json")
+          raw = p.read_bytes()
+          data = json.loads(raw)
+          assert data["summary"]["case_count"] == 10
+          assert data["summary"]["factor_assessment_count"] == 80
+          assert data["summary"]["case_role_counts"] == {"adjacent":5,"direct":5}
+          assert data["derived_from"]["review_seq"] == 2
+          print("DERIVATIVE_SHA256",hashlib.sha256(raw).hexdigest())
+          s = raw.decode("utf-8")
+          for i in range(0,len(s),2000):
+              print("DERIVATIVE_CHUNK",i//2000,json.dumps(s[i:i+2000],ensure_ascii=False))
+          print("DERIVATIVE_END",len(s))
+          PY
+          else
+            echo "Projection not yet committed; derivative generation skipped."
+          fi
