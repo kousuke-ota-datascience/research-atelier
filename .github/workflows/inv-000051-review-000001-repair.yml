@@ -1,0 +1,62 @@
+name: INV-000051 Review 000001 repair validation
+on:
+  push:
+    branches: [workflow10/inv-000051-review-000001-repair]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Verify fixed inputs and derive repair state
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          base = Path("investigations/INV-000051")
+          m = json.loads((base / "reviews/review-000001.json").read_text())
+          blobs = {k:subprocess.check_output(["git","hash-object",str(base/(k+".json"))],text=True).strip() for k in m["target"]["artifact_blob_shas"]}
+          for k in ("00_context","10_evidence"):
+              assert blobs[k] == m["target"]["artifact_blob_shas"][k], k
+          context = json.loads((base/"00_context.json").read_text())
+          relation = "exact" if blobs == m["target"]["artifact_blob_shas"] else "stale"
+          current = "要修正" if relation == "exact" else "再作業中"
+          events = {"repair_started":True} if relation == "exact" else {}
+          plan = reconcile_payload({"current":{"review_status":current,"latest_review_seq":1},"review":{"latest":m,"target_relation":relation,"issues":[]},"context":context,"events":events})
+          assert plan["outcome"] == "UPDATE" and not plan["issues"], plan
+          assert plan["changes"]["Review Status"] == ("再作業中" if relation == "exact" else "再レビュー待"), plan
+          print("REPAIR_PLAN",json.dumps(plan,ensure_ascii=False))
+          PY
+      - name: Canonical validation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 20
+          python -m research_atelier.validation.validate_investigation INV-000051 --through 30
+      - name: Verify case assessment structural extraction without bypassing review gate
+        env:
+          PYTHONPATH: src:tools/case_collection/case_assessments
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from build import require, lineage, unique_index
+          from exploratory_category_adapter import definitions, parse_cases
+          base=Path("investigations/INV-000051")
+          c,e,s,a=[json.loads((base/f"{x}.json").read_text()) for x in ("00_context","10_evidence","20_synthesis","30_analysis")]
+          cases=parse_cases(a["working_answer"]["text"],definitions(c,require),a["working_answer"]["knowledge_unit_refs"],unique_index(s["knowledge_units"],"knowledge_unit_id"),unique_index(e["evidence_items"],"evidence_id"),unique_index(e["sources"],"source_id"),require=require,lineage=lineage)
+          assert len(cases)==10 and sum(len(x["factor_assessments"]) for x in cases)==80
+          assert {k for x in cases for k in x["knowledge_unit_scope"]}==set(a["working_answer"]["knowledge_unit_refs"])
+          print("PASS 10 cases, 80 rows, full KU scope; no derivative generated")
+          PY
