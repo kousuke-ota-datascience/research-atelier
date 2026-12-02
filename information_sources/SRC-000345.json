@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000345",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981f5a6b7c0b639b066f8",
+  "title": "Explainable eBook recommendation for extensive reading in K-12 EFL learning",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Research and Practice in Technology Enhanced Learning",
+  "authors": "Kensuke Takii; Brendan Flanagan; Huiyong Li; Yuanyuan Yang; Kento Koike; Hiroaki Ogata",
+  "year": 2025,
+  "url": "https://rptel.apsce.net/index.php/RPTEL/article/view/2025-20027",
+  "doi": "10.58459/rptel.2025.20027",
+  "version_or_edition": null,
+  "reliability_note": null
+}
