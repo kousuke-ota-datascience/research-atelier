@@ -198,7 +198,10 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
             if observed != wanted:
                 # Notion escapes literal numeric comparisons in prose.
                 # Require exact equality of the full line after unescaping.
-                observed = re.sub(r"\\<(?=\d)", "<", observed)
+                observed = re.sub(r"\\<(?=\d|\.\d)", "<", observed)
+            if observed != wanted:
+                # A literal numeric exponent can also be escaped by Notion.
+                observed = re.sub(r"\\\^(?=[+-]?\d)", "^", observed)
             if observed != wanted:
                 return False
         if fence:
