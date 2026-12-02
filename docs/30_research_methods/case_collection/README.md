@@ -20,6 +20,8 @@
 - [L3: 研削品質保証・状態基準保全](L3_frameworks/grinding_quality_cbm.md) — INV-000048の固定10カテゴリ。
 - [L3: 調達リードタイム予測](L3_frameworks/procurement_lead_time_prediction.md) — 6カテゴリ採択済み（Context未freeze・実事例による検証は未実施）。
 
+- [L3: 対話的情報探索](L3_frameworks/interactive_information_exploration.md) — RQ-000049の8カテゴリ採択済み（INV-000050の探索結果を参照、当該定義での事例比較は未完了）。
+
 ## 参照手順
 
 1. 事例収集のRQと対象領域を明確にする。
