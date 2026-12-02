@@ -1,0 +1,16 @@
+name: INV-000052 expanded synthesis
+on: [pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install jsonschema
+      - run: |
+          git hash-object investigations/INV-000052/20_synthesis.json
+          PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000052 --through 20
