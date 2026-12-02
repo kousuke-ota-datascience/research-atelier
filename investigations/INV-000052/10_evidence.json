@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000052",
   "rq_id": "RQ-000050",
-  "snapshot_at": "2026-12-02T09:03:07.142Z",
+  "snapshot_at": "2026-12-02T10:29:09Z",
   "sources": [
     {
       "source_id": "SRC-000341",
@@ -65,7 +65,7 @@
         "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
         "blob_sha": "9ef0bf55bed032ce21f17f37a7be2a696ec962da"
       },
-      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193"
     },
     {
@@ -74,7 +74,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "27c604d812a0c7680bbdf4d2521ad34f10ee710e"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be39815bace2d6f9632e5d17"
     },
     {
@@ -83,7 +83,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "39a087facf7f35b261577a90a776aa718dee4868"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be3981889af6cb0c9914dc1d"
     },
     {
@@ -92,7 +92,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "630acdf6ced43fb55928c26ac8cba9ec26a1d95b"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be39819ab63fe9b5f3509bf8"
     },
     {
@@ -101,7 +101,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "36a55b65ae9b31b3a8bdd82fd45e753c743d16af"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be398133af3ec52e914ecc24"
     },
     {
@@ -110,7 +110,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "b92e5869156c8fdd763dc63b4ed5d2051feb38bc"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be398119bca8e5ec3aa059cb"
     },
     {
@@ -119,7 +119,7 @@
         "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
         "blob_sha": "bc23ec81db052091506c5e2206f99b108cabec34"
       },
-      "accessed_at": "2026-12-02T09:03:07.142Z",
+      "accessed_at": "2026-12-02T19:29:09+09:00",
       "notion_url": "https://app.notion.com/p/42ae5855be3981e0bedeffc4beb9607f"
     }
   ],
@@ -471,8 +471,8 @@
     },
     {
       "evidence_id": "E0024",
-      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。",
-      "source_locator": "§2.1–2.2, Knowledge graph construction; LLM-driven dynamic profiling",
+      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。 CEFR rubricに従って下位技能を0–4で評価し0–1に正規化。LLM特徴zと行動特徴xを f(t)=tanh(W_z z(t)+W_x x(t)+b) で融合し、attentionによる集約および時間・履歴密度に依存する平滑化で状態を更新する。",
+      "source_locator": "§2.1–2.2, Eqs.4–7; §4.2 Table 6, same-DOI accepted manuscript (https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling)",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Method",
       "direct_quote": null,
@@ -486,8 +486,8 @@
     },
     {
       "evidence_id": "E0025",
-      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。",
-      "source_locator": "§2.3–2.4, Ecological niche theory; path generation",
+      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。 適合度は能力次元ごとの重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。σ_iは次元別許容幅、重みはengagementを用いた最適化で学習する。overlap・separationは別指標。",
+      "source_locator": "§2.3–2.4 Eqs.8–10, same-DOI accepted manuscript",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Method",
       "direct_quote": null,
@@ -501,8 +501,8 @@
     },
     {
       "evidence_id": "E0026",
-      "content": "3214人、12486教材、287653相互作用のログ評価でNDCG@10=0.724（RippleNet 0.658、LLM-Rank 0.611）と報告された。適合度機構を除くと0.652、LLMを除くと0.681であった。",
-      "source_locator": "Abstract; §3–4, Fig. 5, Table 7",
+      "content": "3214人、12486教材、287653相互作用のログ評価でNDCG@10=0.724（RippleNet 0.658、LLM-Rank 0.611）と報告された。適合度機構を除くと0.652、LLMを除くと0.681であった。 Table 6のheld-out 1200サンプルの人手rubric scoreとのPearson r / Spearman ρ / weighted κ / MAEは全体能力 .83/.81/.74/.092、下位技能平均 .78/.76/.69/.114、compatibility .80/.78/.71/.103。compatibilityはLLM rubricの評価でありniche fitそのものではない。",
+      "source_locator": "§3–4 Fig.5 Tables 6–7, same-DOI accepted manuscript",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Result",
       "direct_quote": null,
@@ -516,8 +516,8 @@
     },
     {
       "evidence_id": "E0027",
-      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。",
-      "source_locator": "§2.5 Generalization ability evaluation; §4 Table 9",
+      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。 不正確なKG教材属性の推論への伝播、自己訂正機構の不足、産出テキストが乏しい場合の制約が記される。人手rubricとの一致は潜在能力の独立真値や5問診断の評価ではない。参照は同一DOIのaccepted manuscriptであり、出版社最終版全文との完全一致は未確認。",
+      "source_locator": "§2.5; §4 Table 9; §5, same-DOI accepted manuscript",
       "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
       "note_type": "Limitation",
       "direct_quote": null,
@@ -606,8 +606,8 @@
     },
     {
       "evidence_id": "E0033",
-      "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。",
-      "source_locator": "§4.1 Table 3–5; Data availability",
+      "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。 rubricラベル学習サンプル9500件は評価学習者と分離。訓練済み評価者2名のκ=.79、不一致は第三者が解決した。",
+      "source_locator": "§4.1 Tables 3–5; §4.2 Table 6; Data availability, same-DOI accepted manuscript",
       "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1056,8 +1056,8 @@
     },
     {
       "evidence_id": "E0063",
-      "content": "623教材（Cプログラミング、データ構造、データマイニング）。3教員がシラバスに基づき関連を設定し専門家が検証、10教員が教材初期属性を注釈した。",
-      "source_locator": "§6 experimentation",
+      "content": "623教材（Cプログラミング、データ構造、データマイニング）。3教員がシラバスに基づき関連を設定し専門家が検証、10教員が教材初期属性を注釈した。 本文623（468+155）教材とabstractの530教材は一致しない。本文記載を使用し、差異の原因は確定しない。",
+      "source_locator": "§6 experimentation; Abstract, PMC9748379 public full text / publisher abstract",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1086,8 +1086,8 @@
     },
     {
       "evidence_id": "E0065",
-      "content": "学習者の静的・動的情報として既学習内容、学習選好、所要時間、テスト得点、試行回数等を保持する。能力および教材難易度はログ由来の得点・時間・試行回数を使い動的に計算する。",
-      "source_locator": "§4–5, Table 2, Eqs.1–2",
+      "content": "学習者の静的・動的情報として既学習内容、学習選好、所要時間、テスト得点、試行回数等を保持する。能力および教材難易度はログ由来の得点・時間・試行回数を使い動的に計算する。 Eq.1の能力指標 A_ij=.4 S_ij/S+.3(1−T_ij/T)+.3(1−R_ij)。重みは合成・履歴データで試行設定。Eq.2の難易度更新 D_j,new=.5 D_j,old+.3(1−mean score/S)+.2 mean time/T。未完了・拒否教材には得点0と最大時間を用いる。Sは得点の基準、Tは時間基準、Rはretry項。原式の変数定義・範囲は本文とTable 2に従う。",
+      "source_locator": "§4–5 Table 2, Eqs.1–2, PMC9748379",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1116,8 +1116,8 @@
     },
     {
       "evidence_id": "E0067",
-      "content": "説明教材（テキスト・動画・音声）と評価教材を区別する。学習者類似性によるTop N教材を抽出し、教材難易度と学習者能力が適合するものを選んで経路を構成する。",
-      "source_locator": "§5 selecting suitable LOs, Algorithm 3",
+      "content": "説明教材（テキスト・動画・音声）と評価教材を区別する。学習者類似性によるTop N教材を抽出し、教材難易度と学習者能力が適合するものを選んで経路を構成する。 Eq.3では能力と教材難易度のEuclidean distanceを算定し、Algorithm 3では昇順で候補を選択する。一方本文には距離が大きいほどcompatibleとの逆向きの説明があり、原典内の不一致を保持する。",
+      "source_locator": "§5 selecting suitable LOs, Eq.3, Algorithm 3, PMC9748379",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1146,8 +1146,8 @@
     },
     {
       "evidence_id": "E0069",
-      "content": "インドの2大学の計算機科学系学部生96人が事前テスト・学習・練習の3段階を実施し、学習後に最大3問の課題に回答する。実験は2021年2–9月。",
-      "source_locator": "§6 experimentation",
+      "content": "インドの2大学の計算機科学系学部生96人が事前テスト・学習・練習の3段階を実施し、学習後に最大3問の課題に回答する。実験は2021年2–9月。 事前知識・learning styleを考慮した群分け。SeqSt、SeqDyn、PathSt、PathDynを比較し、最初の8 searchesを評価対象とした。",
+      "source_locator": "§6 experimentation; Evaluation, PMC9748379",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1161,8 +1161,8 @@
     },
     {
       "evidence_id": "E0070",
-      "content": "3比較方式との評価で、次善方式比で所要時間予測の平均精度30%、期待得点予測27.8%、評価の比率25.5%の改善を著者が報告した。",
-      "source_locator": "Abstract; §8 conclusions",
+      "content": "3比較方式との評価で、次善方式比で所要時間予測の平均精度30%、期待得点予測27.8%、評価の比率25.5%の改善を著者が報告した。 時間・得点予測にR²/RMSE、adaptabilityには能力・教材難易度の平均距離、diversityには学習経路の重複を使用。4285 ratings全体のrating=5の分布はSeqSt 17.39%、SeqDyn 24.63%、PathSt 26.08%、PathDyn 31.88%。著者の25.5%比較値は各群の満足率や学習効果ではない。",
+      "source_locator": "Evaluation section; Eq.7; Abstract; §8, PMC9748379",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1236,8 +1236,8 @@
     },
     {
       "evidence_id": "E0075",
-      "content": "Mathは10,268人、1,488概念、864,722回答ログ、ASSISTは4,163人、123概念、324,572回答ログ。概念あたり平均ログ数は2.28と8.05。",
-      "source_locator": "§4.1 Table 1",
+      "content": "Mathは10,268人、1,488概念、864,722回答ログ、ASSISTは4,163人、123概念、324,572回答ログ。概念あたり平均ログ数は2.28と8.05。 Mathは中国の高校試験、ASSISTは2009–10 skill builder公開データ。Math回答30未満、ASSIST回答15未満の学習者を除外。Mathの診断実験は2507問題・497概念に限定し残余をQ-matrix refiningに使用。各学習者のログを80:20に分割する5-fold評価。",
+      "source_locator": "§4.1 p.6158 Table 1",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1266,8 +1266,8 @@
     },
     {
       "evidence_id": "E0077",
-      "content": "MathでNeuralCDM accuracy 0.792、RMSE 0.378、AUC 0.820、NeuralCDM+は0.804、0.371、0.835。ASSISTでNeuralCDMは0.719、0.439、0.749。",
-      "source_locator": "§4.3 Table 2",
+      "content": "MathでNeuralCDM accuracy 0.792、RMSE 0.378、AUC 0.820、NeuralCDM+は0.804、0.371、0.835。ASSISTでNeuralCDMは0.719、0.439、0.749。 ASSISTは問題文がないためNeuralCDM+を評価していない。",
+      "source_locator": "§4.1; §4.3 Table 2",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1296,8 +1296,8 @@
     },
     {
       "evidence_id": "E0079",
-      "content": "真の習熟度は直接観測できないため正答予測性能は間接評価。ASSISTの長い回答系列には習熟変化や他概念の影響による矛盾があり、静的能力仮定の限界がある。",
-      "source_locator": "§4.3–4.4",
+      "content": "真の習熟度は直接観測できないため正答予測性能は間接評価。ASSISTの長い回答系列には習熟変化や他概念の影響による矛盾があり、静的能力仮定の限界がある。 各学習者のログを分割する評価であり、未知学習者を完全holdoutしたcold-start、5回答のみ、自由対話の診断精度の評価ではない。",
+      "source_locator": "§4.1; §4.3–4.4",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Limitation",
       "direct_quote": null,
@@ -1416,8 +1416,8 @@
     },
     {
       "evidence_id": "E0087",
-      "content": "ACDGのHR@5/10/15=0.5091/0.6858/0.7229、SCPR=0.4980/0.6337/0.7275。NDCG@5/10/15はACDG 0.7000/0.6381/0.6272、SCPR 0.6784/0.6355/0.6255。",
-      "source_locator": "Table 8",
+      "content": "ACDGのHR@5/10/15=0.5091/0.6858/0.7229、SCPR=0.4980/0.6337/0.7275。NDCG@5/10/15はACDG 0.7000/0.6381/0.6272、SCPR 0.6784/0.6355/0.6255。 AblationのHR/NDCGをk=5/10/15順に示す：attribute clip除去 .4141/.6749, .5699/.6104, .6910/.5878；positive state除去 .4519/.6787, .6779/.6135, .7023/.6162；residual除去 .4904/.6808, .6794/.6155, .7203/.5843。Fullは .5091/.7000, .6858/.6381, .7229/.6272。",
+      "source_locator": "Tables 8–10, pp.11–12",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1431,8 +1431,8 @@
     },
     {
       "evidence_id": "E0088",
-      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。",
-      "source_locator": "Results; Ablation experiment, Table 8–10",
+      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。 残差除去ではk=10,15の変動指標の一部が改善するため全指標で安定性改善とはいえない。positive/negative stateの表記揺れがあり表ラベルを保持する。HR@kは推薦リストのhit rateで、質問k回の診断成功率ではない。",
+      "source_locator": "Results; Ablation experiment Tables 8–10",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Limitation",
       "direct_quote": null,
@@ -1491,8 +1491,8 @@
     },
     {
       "evidence_id": "E0092",
-      "content": "全単元の合成対話でVicuna-13Bをfine-tuneし、運用時には学生が選んだ単元、bot persona、テーマ、抽出語彙をプロンプトにする。",
-      "source_locator": "§3.2–3.3",
+      "content": "全単元の合成対話でVicuna-13Bをfine-tuneし、運用時には学生が選んだ単元、bot persona、テーマ、抽出語彙をプロンプトにする。 比較は同一base modelのfine-tuning有無ではない。ChatGPTには教科書主題について会話し関連する逸話・事実・経験を示し各応答1–2文に制限するpromptを与える。",
+      "source_locator": "§3.2–3.3; §4.2–4.3 pp.404–405",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1506,8 +1506,8 @@
     },
     {
       "evidence_id": "E0093",
-      "content": "参加者の75%がEduBotの質問による対話誘導をChatGPTより評価し、ChatGPTを選んだのは4.2%。自然さも62.5%対4.2%。理解できない単語が多いとの選択はEduBot20.8%、ChatGPT37.5%。",
-      "source_locator": "§5 Table 1",
+      "content": "参加者の75%がEduBotの質問による対話誘導をChatGPTより評価し、ChatGPTを選んだのは4.2%。自然さも62.5%対4.2%。理解できない単語が多いとの選択はEduBot20.8%、ChatGPT37.5%。 登録survey48人中24人が有効結果を提供。全員が過去1年以内にCollege English 4を受講。Unit 1または2を割り当て、各人4対話（各bot2回、各20発話以上）、bot A/Bはランダム割当。直後に6カテゴリ20基準でA/B/tieの主観評価。質問誘導は18/24対1/24、tie 5/24。",
+      "source_locator": "§4.3 pp.404–405; §5 Table 1",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1536,8 +1536,8 @@
     },
     {
       "evidence_id": "E0095",
-      "content": "合成対話に由来する不自然な感情・行動描写や会話状況への誤った仮定が観察された。データ合成とフィルタ改善は将来課題。ユーザ調査は対話評価であり、教材推薦性能や能力推定精度を測っていない。",
-      "source_locator": "§6–7",
+      "content": "合成対話に由来する不自然な感情・行動描写や会話状況への誤った仮定が観察された。データ合成とフィルタ改善は将来課題。ユーザ調査は対話評価であり、教材推薦性能や能力推定精度を測っていない。 20発話以上の会話条件は5問以内の診断と異なる。ChatGPTとの比較だけでfine-tuning単独の因果効果は同定できない。",
+      "source_locator": "§4.2–4.3; §6–7",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Limitation",
       "direct_quote": null,
@@ -1551,8 +1551,8 @@
     },
     {
       "evidence_id": "E0096",
-      "content": "53主題についてYouTubeの字幕付き教育動画を収集し、各主題につき経験5年以上の教育専門家2人が学習成果への適合・不適合を付与した。",
-      "source_locator": "§2.1.1",
+      "content": "53主題についてYouTubeの字幕付き教育動画を収集し、各主題につき経験5年以上の教育専門家2人が学習成果への適合・不適合を付与した。 各主題のYouTube title search上位20件から英語字幕付き動画を集め、専門家は無関係、学習成果の欠落、余分な内容を不適合判定の理由とする。",
+      "source_locator": "arXiv:2512.13658v1 §2.1.1",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1596,8 +1596,8 @@
     },
     {
       "evidence_id": "E0099",
-      "content": "平均ランキングaccuracyはVoyage 0.79、Gemini 0.75、text-embedding-3-large 0.73、bge-small 0.71、YouTube 0.59。Voyage対Geminiは補正後有意差なし、全体Friedman χ²(8)=142.65、p\\<.001。",
-      "source_locator": "§2.1.3 Table 1",
+      "content": "平均ランキングaccuracyはVoyage 0.79、Gemini 0.75、text-embedding-3-large 0.73、bge-small 0.71、YouTube 0.59。Voyage対Geminiは補正後有意差なし、全体Friedman χ²(8)=142.65、p\\<.001。 ranking accuracyは適合/不適合ペアで適合側が上位となる割合。P@3/P@5はVoyage .68±.25/.61±.25、YouTube .55±.31/.51±.26。",
+      "source_locator": "arXiv:2512.13658v1 §2.1.2–2.1.3 Tables 1–2",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1611,8 +1611,8 @@
     },
     {
       "evidence_id": "E0100",
-      "content": "6 LLMによる個別化された生成教材を専門家評価し、Voyage埋込みによる適合順位が専門家のラベルと83%の精度で一致したと報告する。",
-      "source_locator": "Abstract; §2.2",
+      "content": "6 LLM×22主題×2個人化タイプの264生成教材を専門家が評価。学習成果を網羅し、不正確・無関係な内容を含まないことを合意判定の基準とした。Voyageの平均pairwise ranking accuracyは約83%で、適合/不適合ペアを正しい順序に並べる割合であり、個別ラベル分類精度や採択率ではない。",
+      "source_locator": "arXiv:2512.13658v1 §2.2 Table 3",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1626,8 +1626,8 @@
     },
     {
       "evidence_id": "E0101",
-      "content": "Pythonと機械学習の各6主題、各上位3教材に各10人を割当て、IT/プログラミング経験のない360人が簡潔さを条件とした教材を10分学び、専門家作成の選択式問題に回答した。",
-      "source_locator": "§2.3 learner performance",
+      "content": "Pythonと機械学習の各6主題、各上位3教材に各10人を割当て、IT/プログラミング経験のない360人が簡潔さを条件とした教材を10分学び、専門家作成の選択式問題に回答した。 3順位群各120人にランダム割当。各主題・順位につき10人。",
+      "source_locator": "arXiv:2512.13658v1 §2.2 learner performance",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Data",
       "direct_quote": null,
@@ -1701,8 +1701,8 @@
     },
     {
       "evidence_id": "E0106",
-      "content": "DeepSeek-V3で目次を解析して教科書・単元階層を作り、各単元の原子的概念を抽出する。専門家が構造誤りと抽出誤りを修正するHuman-AI方式。",
-      "source_locator": "§3.2 Knowledge Space Construction",
+      "content": "DeepSeek-V3で目次を解析して教科書・単元階層を作り、各単元の原子的概念を抽出する。専門家が構造誤りと抽出誤りを修正するHuman-AI方式。 階層包含Hと前提Eを区別し、教科書レベルの前提と包含構造から単元・概念の前提関係を誘導する。各資料の順序は標準教育課程等を参照して構築。",
+      "source_locator": "§3.1–3.2 Knowledge Space Construction",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1761,8 +1761,8 @@
     },
     {
       "evidence_id": "E0110",
-      "content": "10 LLMをzero-shot/CoTで比較し、各概念選択後に合成習熟状態を更新し次の選択に供給する。前提違反・幻覚によるValidity、persona整合とCog-GapによるAdaptivity、目標到達と進捗継続のEfficiencyを区別。",
-      "source_locator": "§4.1–4.2",
+      "content": "10 LLMをzero-shot/CoTで比較し、各概念選択後に合成習熟状態を更新し次の選択に供給する。前提違反・幻覚によるValidity、persona整合とCog-GapによるAdaptivity、目標到達と進捗継続のEfficiencyを区別。 合成simulatorは習熟と難易度差・persona項のlogistic IRTで成功確率を算出し、成功/失敗で異なるmastery gainを適用、上限1で更新する。実学習者観測による更新則ではない。",
+      "source_locator": "§3.2; §4.1–4.2; Appendix A.1",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Method",
       "direct_quote": null,
@@ -1791,8 +1791,8 @@
     },
     {
       "evidence_id": "E0112",
-      "content": "基礎教育ではDeepSeek-V3.1 zero-shotのFinal Pass29.5%、高等教育14.6%。基礎教育の最高Adaptivityは44.7%。合成環境での3指標全通過率である。",
-      "source_locator": "Abstract; §4 Table 4",
+      "content": "基礎教育ではDeepSeek-V3.1 zero-shotのFinal Pass29.5%、高等教育14.6%。基礎教育の最高Adaptivityは44.7%。合成環境での3指標全通過率である。 基礎教育Qwen3-30B-A3B CoTのValidity/Adaptivity/Efficiency/Final Pass (%)：基準70.8/44.7/59.4/27.7、mastery情報除去67.8/18.6/53.0/8.5、無関係教科書タイトル混入15.9/25.4/23.7/6.5、一括計画84.4/15.9/30.2/3.6。同一モデル・カリキュラム条件で比較。逐次計画のみ前ステップの合成習熟変化を次の選択に反映できる。",
+      "source_locator": "§4 Table 4; §5.1–5.3 Tables 6–8",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Result",
       "direct_quote": null,
@@ -1821,8 +1821,8 @@
     },
     {
       "evidence_id": "E0114",
-      "content": "初期習熟・各ステップの習熟更新は合成環境に基づく。専門家の妥当性評価は実際の学習者の測定精度・学習成果とは異なる。",
-      "source_locator": "§3.2–3.4; §4.1",
+      "content": "初期習熟・各ステップの習熟更新は合成環境に基づく。専門家の妥当性評価は実際の学習者の測定精度・学習成果とは異なる。 mastery情報除去、知識空間ノイズ、一括計画の比較は合成benchmarkであり、実学習者の測定・自然言語対話・質問数削減・長期成果の実証ではない。",
+      "source_locator": "§3.2–3.4; §4.1; §5; Limitations",
       "selection_reason": "追加事例探索：知識構築・学習者状態推定・教材要件推論・対話・検索・評価の技術的ギャップを補完",
       "note_type": "Limitation",
       "direct_quote": null,
