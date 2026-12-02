@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000349",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981889af6cb0c9914dc1d",
+  "title": "Neural Cognitive Diagnosis for Intelligent Education Systems",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "AAAI",
+  "authors": "Fei Wang; Qi Liu; Enhong Chen; Zhenya Huang; Yuying Chen; Yu Yin; Zai Huang; Shijin Wang",
+  "year": 2020,
+  "url": "https://cdn.aaai.org/ojs/6080/6080-13-9305-1-10-20200513.pdf",
+  "doi": "10.1609/aaai.v34i04.6080",
+  "version_or_edition": null,
+  "reliability_note": null
+}
