@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000344",
+  "notion_url": "https://app.notion.com/p/42ae5855be39813da5d3c018c9a9be33",
+  "title": "Annotation Protocol for Textbook Enrichment with Prerequisite Knowledge Graph",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Technology, Knowledge and Learning",
+  "authors": "Chiara Alzetta; Ilaria Torre; Frosina Koceva",
+  "year": 2024,
+  "url": "https://link.springer.com/article/10.1007/s10758-023-09682-6",
+  "doi": "10.1007/s10758-023-09682-6",
+  "version_or_edition": null,
+  "reliability_note": null
+}
