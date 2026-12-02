@@ -1,0 +1,26 @@
+name: Validate INV-000052 sources
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install jsonschema
+      - name: Validate canonical information source schemas
+        run: |
+          python - <<'PY'
+          import json, pathlib, jsonschema, subprocess
+          schema=json.loads(pathlib.Path("schemas/v2/information_source.schema.json").read_text())
+          validator=jsonschema.Draft202012Validator(schema, format_checker=jsonschema.FormatChecker())
+          for i in range(341,348):
+              p=pathlib.Path(f"information_sources/SRC-{i:06d}.json")
+              d=json.loads(p.read_text())
+              validator.validate(d)
+              assert p.stem==d["source_id"]
+              print(p, subprocess.check_output(["git","hash-object",str(p)],text=True).strip(), "PASS")
+          PY
