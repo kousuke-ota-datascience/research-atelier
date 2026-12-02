@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "7aaa88d2a5b0eb65d1ccf78b5ab9499daffab839",
+  "assessment": "20 KUのうちK0001–6・K0009–11・K0017を更新、他10 KUは不変。追加13 Evidenceの内容とqualifiersがKU、relations、uncertaintiesに整合して反映された。C01の予測成立とprospective評価、C04の時点別設計とERP as-of制約、C02の導入とsimulation、C05の部品別中央値と費用影響推定、C09の実データ未知を区別する。追加Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

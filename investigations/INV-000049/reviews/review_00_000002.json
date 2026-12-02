@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000049",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "4bffef2983f3e08d839119f05de3825383126e81",
+  "assessment": "前回PASSのfrozen Context blobが不変。RQ・Scope・Exploratory・R1–R4・D01–D06の定義とInvestigation bindingを維持し、Context-defining defectなし。",
+  "findings": [],
+  "verdict": "PASS"
+}
