@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 1,
+  "report_type": "semantic_review_layer",
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "deebb08f46a95a3edfb88e0d62a4732da9fea73a",
+  "assessment": "7件のSource revision、27件のEvidenceとNotion Evidence Noteの本文・locator・title・Note Type・Source relationを照合し一致を確認した。7原著の主要な記述を照合。特にWang・HanのKG更新/検証と汎化評価、CAFTの適応測定評価に実質的selection omissionを確認した。全数値・全文の逐語的照合を保証するものではない。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "SRC-000347 / E0024–E0027 → K0013/K0014 → C07 D02/D04/D05/D09/D10・evidence_gaps",
+      "evidence": [
+        "原著 https://doi.org/10.1038/s41598-026-56933-4 Abstract・M1/M2相互補完・§4.3: LLMが疎なKG領域の関係候補を生成し、KGがLLMを構造的に制約する。候補tripleのconfidence threshold 0.85、前提関係の循環禁止、暫定登録、後続観測と矛盾する関係の除去を記述する。",
+        "同原著Abstractは汎化の3軸評価とcomposite index 0.863、cold-start decay 18.3%を報告する。E0027は別評価の必要性と10件以上の主解析条件のみで、著者による別途実施の汎化・cold-start評価が収録されていない。",
+        "K0013/C07 D05はKG構築・検証・更新工程の詳細を未確認とするが、原典には上記の具体的機構が記載される。"
+      ],
+      "impact": "RQの中心である知識獲得・検証・更新とLLM–KG双方向推論の実装知見を失い、少数観測・未知条件での実証範囲を過小評価する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "SRC-000347のKG構築・LLMによる関係補完・confidence/整合性検証・更新・削除の方法、実験で報告された関係補完の結果と汎化/cold-startの条件・指標・限界をEvidenceに補完し、K0013/K0014とC07各関連カテゴリ、概要、judgments、limitations、evidence_gapsを再構築する。初期KGの原資料と更新機構を区別し、閾値・循環検査を事実の正確性保証とせず、報告値を独立再現や5問の自由対話実証と混同しない。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "SRC-000346 / E0021–E0023 → K0011/K0012 → C06 D01/D03/D05/D07/D09/D10・J0004",
+      "evidence": [
+        "原著 https://doi.org/10.3390/app10228196 §3.2–3.5: 入門統計学の二標本t検定の40項目、GRM校正、Fisher情報量・likelihood-weighted information・minimum expected posterior variance等の出題選択肢、ML/EAPの能力推定を記述する。",
+        "§4.2 Table 2–3: 厳しい停止基準で条件付きRMSE等が減少し必要項目数が増加。シミュレーションでは平均15.8項目で信頼性0.9超。§4.3 Table 4: SE 0.3で平均21.3項目（固定40項目）、推定値の相関0.97、同時的・予測的妥当性の相関を報告。",
+        "E0023はサンプル数のみ、K0012/C06 D10は具体的推定誤差・性能を未確認とする。"
+      ],
+      "impact": "限定的観測の回数と推定精度・停止条件の関係を評価した事例から主要な設計情報が欠落する。5問への転用の妥当性を判断する比較基盤が弱い。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原典の学習領域、項目生成・校正、能力推定と適応選択方式、シミュレーション及び実データの停止規則別項目数・誤差・信頼性・妥当性をEvidenceに収録しK0011/K0012とC06の関連カテゴリ・J0004を再構築する。15.8と21.3の評価条件を区別し、項目数を自由記述質問数と同一視しない。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

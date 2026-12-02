@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 1,
+  "report_type": "semantic_review_layer",
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "ba75a0911fb53a57f60e49a1ee05c8f63a1d98f5",
+  "assessment": "14 KU、5 relations、4 uncertaintiesを27 Evidenceと照合。主要な主張の支持と限定事項の保持は概ね妥当。F001/F002及びF003に関連する原典情報の不足はEvidence起点の欠陥であり、Synthesis単独の別Findingに重複計上しない。repair後の再構築と再評価が必要。",
+  "findings": [],
+  "verdict": "PASS"
+}

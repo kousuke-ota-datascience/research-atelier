@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000052",
+  "review_seq": 1,
+  "report_type": "semantic_review_layer",
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "22559dd98eaadcba7575db7ee8c3271b81ff4eee",
+  "assessment": "7事例の70カテゴリ、Working Answer、profile、judgments、limitations、alternative interpretationsをContext及びKUと照合した。報告された評価と学習効果、CATと自然言語対話、内部教材推薦と外部検索を区別している。Takiiの直接区分にfrozen定義と不整合がありF003とする。F001/F002の下流影響も残るためEvidence起点で再構築が必要。",
+  "findings": [
+    {
+      "finding_id": "F003",
+      "severity": "Moderate",
+      "target": "30_analysis Working Answer冒頭・C05事例区分 / SRC-000345 E0017 → K0009",
+      "evidence": [
+        "frozen 00_context assumptionsは直接事例を学習者状態と領域知識による必要学習内容・教材の推論、隣接事例を個別技術又は比較方式と規定。",
+        "原著 https://doi.org/10.58459/rptel.2025.20027 p.6 Positioning of this study: 知識状態推定ではなく教材難易度の選好に応じた推薦を目的とする。p.10では選好を能力の間接指標とするが能力そのものの推定とはしない。",
+        "K0009/C05 D03/D06は難易度選好であり目標に必要な能力・教材の推定ではないと明記する一方、Working Answerは直接4件と数え、直接事例を教材候補選択まで広げて定義している。"
+      ],
+      "impact": "事例を直接実証として数える基準がfrozen Contextより広くなり、能力状態推定・必要教材推論の実証事例数の意味を変える。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "p.6の研究位置付けをEvidenceに補完し、K0009の選好と知識状態の区別を維持する。frozen定義に従いC05を原則隣接（難易度適合の比較方式）として再分類するか、直接とする場合は必要教材推論の根拠と適用範囲を明示して整合を説明する。概要の件数・区分定義と関連記述を更新する。事例自体の除外やContextの変更は不要。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}
