@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 3,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "b926a4ea64981084bb5f5b169ef2ff3d8af2f078",
+  "assessment": "10 Source revisionおよび旧29 Evidenceは不変。追加E0030〜E0071の42件を既存原典の該当箇所と照合し、Notion EV-000632〜EV-000673全件の本文、locator、Note Type、title、Source relationを照合した。E0031/E0047のエスケープとE0048/E0055/E0062/E0067の同一URLの自動リンク化は表示表現差であり意味変質ではない。Cuna・Angeliは機関リポジトリ直アクセス403のため同一DOIの出版社掲載抄録を照合した。技術詳細・実験条件は概ね原典に忠実だが、Zamaniの情報源・検索器接続・評価・限定事項の選択漏れ（F001）、ProductAgent Table 3の転記誤り（F002）、同研究の質問重複・制御性等の限定事項の欠落（F003）を確認した。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "SRC-000337 → 10_evidence E0048〜E0054のselection → K0010/K0011 → C07 D02/D05/D06/D08",
+      "evidence": [
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/01/webconf-2020-camera-zamani-et-al.pdf §6.1 Entity Type Data: Bing検索スニペットのコーパスからReVerbでis-a関係を抽出しentity type情報を構成する。E0050等でentity typeを使用するが現行Evidenceに情報源の記述がない。",
+        "同原著 §6.6 PDF pp.9–10: 選択回答を元クエリに連結し検索器へ投入する。Table 4のCAS二次検索結果ページGood率87.3%。C07 D06は回答後のクエリ生成・検索器接続が未確認と記述している。",
+        "同原著 §6.5 Table 3: 回答集合は最大5候補で、CASのGood率4.8%、Fair率87.2%。候補数の制限による意図網羅の難しさを報告する。二次検索結果ページ評価とは別指標。",
+        "同原著 §7: クエリログへの依存、複数ターン対話は研究対象外、個人・セッション履歴を考慮していない等の制約を明記。"
+      ],
+      "impact": "本RQが対象とする意図具体化から検索器への接続を実装・評価した重要事例の機能が未確認として扱われ、比較上の能力を過小評価する。候補網羅性・情報源の依存条件も正しく比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "既存SRC-000337の§6.1、§6.5–6.6、§7、Table 3–4からentity type情報源、選択回答と元クエリの連結・再検索、候補集合および二次検索結果ページの評価と制約、複数ターン未検証をEvidenceとして補完する。K0010/K0011、C07の対応記述と必要な概要・限定を再構築する。人手SERP品質評価を検索適合率や書籍探索実証と混同しない。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Minor",
+      "target": "10_evidence E0061 / EV-000663 → K0013",
+      "evidence": [
+        "SRC-000338 https://aclanthology.org/2025.emnlp-industry.25.pdf p.387 Table 3 GPT-4/GTE行: Retrieve HIT@10=8.27、MRR@10=4.92、Rerank MRR@10=7.17。",
+        "現行E0061とK0013はGTE単独のRetrieve MRR@10を6.12と記載。GPT-4/BM25=39.48,32.00、GPT-4/B+G=36.93,18.36は一致。"
+      ],
+      "impact": "比較の方向は変わらないが、定量報告の原典忠実性を損なう。後続比較・派生資料に誤数値が伝播するおそれがある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "EV-000663とE0061のGPT-4/GTE Retrieve MRR@10を原典の4.92へ訂正し、K0013を再構築する。RetrieveとRerankの列を区別して数値を再照合する。30_analysisの比較結論は原典の条件のもとで再確認する。"
+      }
+    },
+    {
+      "finding_id": "F003",
+      "severity": "Minor",
+      "target": "SRC-000338 → 10_evidence E0055〜E0061のselection → K0012/K0013 → C08 D05/D08",
+      "evidence": [
+        "https://aclanthology.org/2025.emnlp-industry.25.pdf §6.4 Fig.4 pp.388–389: 対話ターン間で明確化質問が重複し、BERTScoreで類似度上昇を報告。効果や満足度への悪影響は可能性として述べる。",
+        "同原著 Limitations p.389: LLM模擬利用者の幻覚による潜在バイアス、AliMe KGに価格・顧客レビュー等の十分な情報がない、統計情報で補助するin-context質問生成に強い明示制約がなく常に最適ではないとする。",
+        "現行C08 D08は検索指標と模擬利用者条件を保持する一方、上記の質問多様性・情報源充足性・制御性の制約が未収録。"
+      ],
+      "impact": "対話負荷・質問選択・停止条件・書籍情報源の設計に利用する際、検索指標改善から実用性を過大評価し得る。既存の主要結論を反転させるものではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "既存SRC-000338の§6.4/Fig.4とLimitationsから質問重複の観測、質問生成の制御性、データセットの情報不足、模擬利用者の潜在バイアスをEvidenceへ補完し、K0012/K0013とC08の対応カテゴリ・限定事項へ反映する。重複が満足度を低下させたという因果実証とは扱わない。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 3,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ce9fb2dd5eae5b2b7261651bf9f579741d57416e",
+  "assessment": "Frozen ContextのblobはReview 000002と一致。RQ-000049、Exploratory、Human採択済みD01〜D08、10事例の境界は維持されている。同一Source内の追加情報による補完でありContext-defining changeは不要。",
+  "findings": [],
+  "verdict": "PASS"
+}
