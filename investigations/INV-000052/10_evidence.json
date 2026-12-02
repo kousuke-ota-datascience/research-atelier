@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000052",
   "rq_id": "RQ-000050",
-  "snapshot_at": "2026-12-02T17:23:31+09:00",
+  "snapshot_at": "2026-12-02T08:46:32Z",
   "sources": [
     {
       "source_id": "SRC-000341",
@@ -472,6 +472,246 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be3981d094e2e0126924ae39",
           "title": "EV-000726"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "初期KGは構造化カリキュラムへの規則照合と教材記述へのTransformer NERで実体抽出。知識点・教材・技能・評価項目・学習者の5種、12関係、難易度・認知要求・CEFR属性。8739節点、41562 triple。関係別射影を持つTransRを採用。",
+      "source_locator": "§2.1 English education knowledge graph construction; §4.1 Table 3",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398189b059c69418aa8c58",
+          "title": "EV-000727"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "診断時にLLMが推定した概念関係をtriple候補として提案し、confidence 0.85以上かつ前提関係の循環を生じない場合に暫定登録する。後続の学習者証拠に反する関係は削除する。KGは関連部分グラフによってLLMの推論を制約する。",
+      "source_locator": "§3.1 M1/M2 bidirectional exchange",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b0849cfb5ac9d19087",
+          "title": "EV-000728"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "LLM提案6142 triple中2968件（48.3%）がconfidence・整合性条件を通過し、41562から44530 tripleへ増加。NDCG@10は処理ラウンド間で0.021上昇、書き戻し無効化では0.018低下と報告。",
+      "source_locator": "§4.3 Fig. 9",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d4aefded9b41701eb2",
+          "title": "EV-000729"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "70/15/15の主評価と軸別5-fold分割。学習者・教材形式・CEFR難易度を分離したNDCG保持率は順に0.907、0.841、0.846、等重み調和平均0.863（RippleNet 0.799、LLM-Rank 0.766）。",
+      "source_locator": "§3.3 Eq. 16–19; §4.3 Table 8",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398140b681d6548b68c52c",
+          "title": "EV-000730"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "学習者履歴を50から1相互作用へ切り詰める模擬cold-startでNDCG@10相対低下18.3%（MF-CF約41%、NCF-SI約33%）。新規教材側低下0.214対MF-CF 0.387。主評価の履歴下限をなし・5・10・15件としたNDCG@10は0.713、0.719、0.724、0.726。",
+      "source_locator": "Abstract; §4.3 Fig. 8, Eq. 22, Table 9",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f29e53c8835f24fb34",
+          "title": "EV-000731"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。",
+      "source_locator": "§4.1 Table 3–5; Data availability",
+      "selection_reason": "F001：初期KG・双方向更新・汎化とcold-startの評価を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f4bae4edf75dfc4bd7",
+          "title": "EV-000732"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "入門統計の二標本t検定に関する40項目（研究疑問・仮定と性質・検定手続・結果解釈）を作成。410人の回答でGRM校正。EFA/CFA、Q3、S-X²で評価し、第1因子69%、CFI 0.95、RMSEA 0.04と報告。",
+      "source_locator": "§3.2; §4.1",
+      "selection_reason": "F002：CAFTの診断設計、停止規則別性能と制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981288c17f5d418d3588f",
+          "title": "EV-000733"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "CATの選択肢は最大Fisher情報量、尤度重み付き情報量、最小期待事後分散。能力推定はML/EAP、停止の測定標準誤差には事後分散を利用。DBNは初期・遷移・観測確率に基づく平滑化・フィルタリング・予測。",
+      "source_locator": "§3.5.1–3.5.2",
+      "selection_reason": "F002：CAFTの診断設計、停止規則別性能と制約を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981629c38cfe574ac245c",
+          "title": "EV-000734"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "真の能力を標準正規分布から生成した1000人のシミュレーション。停止なし／SE 0.2未満／0.3未満／0.4未満の順に、平均項目数40／27.67／15.80／11.23、CBIAS −0.004／0.002／0.006／0.008、CRMSE 0.114／0.147／0.217／0.311、重複率T 1／0.69／0.39／0.28、Cronbach α 0.98／0.95／0.92／0.89、全項目推定との相関1／0.97／0.94／0.91（Tables 2–3）。厳しい停止基準ほど項目数と精度が増す。",
+      "source_locator": "§3.3; §4.2 Table 2–3",
+      "selection_reason": "F002：CAFTの診断設計、停止規則別性能と制約を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398125a816dea3e1ba7b80",
+          "title": "EV-000735"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "実データ120人を固定40項目と適応SE 0.3の条件に分けた。適応平均21.3項目、著者報告の能力推定値相関0.97。中間試験との相関は固定0.83・適応0.81、期末試験との相関は0.69・0.67。",
+      "source_locator": "§4.3.1–4.3.2 Table 4",
+      "selection_reason": "F002：CAFTの診断設計、停止規則別性能と制約を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39816fae4df4346bcda1a8",
+          "title": "EV-000736"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "詳細な項目開発機能は未実装で、領域理論・項目設計・分析の結合、妥当な心理測定モデル、適応学習システムとの体系的接続を今後の課題とする。",
+      "source_locator": "§5 Discussion",
+      "selection_reason": "F002：CAFTの診断設計、停止規則別性能と制約を補完",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981568210c4cd6b3f9c15",
+          "title": "EV-000737"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "著者は知識状態の推定ではなく、教材難易度に対する学習者の選好に適合する多読教材推薦を研究目的と明示する。語彙表・本文と読書履歴を用いる内容ベース方式で、推薦理由を提示する。",
+      "source_locator": "p.6 Positioning of this study; Fig. 1",
+      "selection_reason": "F003：原著が規定する推定対象と事例区分を明確化",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398169a014d9eecf7b8b06",
+          "title": "EV-000738"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "Protégé-OWLとSWRL-Jess Bridgeで規則を実行し、再帰・ハイブリッド規則を避ける。領域語彙を用いたクエリから概念と端末・環境のメタデータを推論し各教材リポジトリを探索。選択概念に応じ再計画、ログアウト又は関連概念の網羅で終了。写真領域のオントロジーはProtégéで編集。",
+      "source_locator": "§4 Ontology reasoning, Fig. 10; §5 Fig. 19–20",
+      "selection_reason": "横断確認：同種の知識構築・評価・検索接続の情報不足を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981068bafe0e1a939bf3e",
+          "title": "EV-000739"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "公開データ（CPR、CPR-Recover、LectureBank2.0、PRET、RefD）とDBpediaの概念対を整理し4900対を構築。Class Centralから英語の計算機科学・データ科学4503 MOOCのメタデータを収集し、コーパスの出現・共起確率も前提関係分類に使用。",
+      "source_locator": "Experimentation / Concept prerequisite pairs corpus; Course corpus, Tables 1–2",
+      "selection_reason": "横断確認：同種の知識構築・評価・検索接続の情報不足を補完",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aeba3bd65da4bf41af",
+          "title": "EV-000740"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "PREAP事例では自己レビュー対象関係の平均50%超を訂正、Cohen k 0.60→0.62、Fleiss k 0.43→0.45。専門家4人の和集合385前提関係を採用しループ等をPRATで確認・討議。概念自動・半自動・同時手動方式のCohen kは0.40、0.62、0.25で、5-fold分類も半自動が最良。",
+      "source_locator": "§5.3–5.4; §6.1–6.3 Tables 3–5",
+      "selection_reason": "横断確認：同種の知識構築・評価・検索接続の情報不足を補完",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ef9ef7fc5350a05314",
+          "title": "EV-000741"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "概念を領域の原子的知識単位とし、教材節のspectrumに前提・成果の役割を付与する。用語集から概念を学べる全教材節へ逆引きでき、教材節から該当する用語集へもリンクする。",
+      "source_locator": "§2 pp.430–432 Fig. 1–2",
+      "selection_reason": "横断確認：同種の知識構築・評価・検索接続の情報不足を補完",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811b9694e4bb37267627",
+          "title": "EV-000742"
         }
       }
     }
