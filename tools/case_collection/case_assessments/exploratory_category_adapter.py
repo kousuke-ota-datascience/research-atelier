@@ -11,9 +11,10 @@ import re
 from category_adapter import parse_refs
 from context_category_adapter import DEFINITION, HEADER, AXIS
 
-DECLARATION = re.compile(r"^採択済みの([1-9][0-9]*)カテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。$")
+DECLARATION = re.compile(r"^採択済みの([1-9][0-9]*)カテゴリを全事例の固定記述軸(?:とする。採択条件と記述軸は別に扱い、部分技術も含める。|とし、事例採択条件とは区別する。)$")
+REFERENCE_GROUP = re.compile(r"（(K[0-9]{4}[^（）]*)）")
 CHAPTER = "## 事例別記述"
-SCOPE = re.compile(r"^- 事例区分：(直接事例|隣接事例)（(K[0-9]{4}[^（）]*)）$")
+SCOPE = re.compile(r"^- 事例区分：(直接事例|隣接事例)（(?:([^（）K]*。))?(K[0-9]{4}[^（）]*)）$")
 ROLE = {"直接事例": "direct", "隣接事例": "adjacent"}
 
 
@@ -55,7 +56,7 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
         require(len(body) == 1 + len(expected), f"{cid}: invalid case row count")
         scope = SCOPE.fullmatch(body[0][1])
         require(scope is not None, f"{cid}: invalid case role row")
-        label, raw_refs = scope.groups()
+        label, _scope_detail, raw_refs = scope.groups()
         refs = parse_refs(raw_refs, require)
         links = lineage(refs, kus, evidence, sources)
         require(set(refs) <= set(answer_refs), f"{cid}: case outside Working Answer references")
@@ -64,7 +65,13 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
             match = AXIS.fullmatch(raw)
             require(match is not None, f"{cid}: malformed category line {line_no}")
             ident, flabel, assessment, raw_refs = match.groups()
-            row_links = lineage(parse_refs(raw_refs, require), kus, evidence, sources)
+            # A reviewed repair can append independently cited clauses to a
+            # category line. Keep the complete original text and expand all
+            # explicit reference groups in source order; deduplicate only
+            # across groups, not malformed/duplicate refs within a group.
+            groups = [m.group(1) for m in REFERENCE_GROUP.finditer(assessment)] + [raw_refs]
+            row_refs = list(dict.fromkeys(k for group in groups for k in parse_refs(group, require)))
+            row_links = lineage(row_refs, kus, evidence, sources)
             require(set(row_links["knowledge_unit_refs"]) <= set(refs), f"{cid}/{ident}: outside case scope")
             factors.append({"factor_id": ident, "factor_label": flabel, "canonical_status": None,
                             "applicability": None, "epistemic_status": None, "value": None,
