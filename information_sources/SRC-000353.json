@@ -4,12 +4,12 @@
   "source_id": "SRC-000353",
   "notion_url": "https://app.notion.com/p/42ae5855be3981e0bedeffc4beb9607f",
   "title": "PersonaPath: Towards Knowledge-Centric Personalized Learning Path Planning",
-  "source_type": "Preprint",
-  "journal_or_publisher": "arXiv",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "IJCNLP-AACL 2026",
   "authors": "Yu Liu; Zeming Liu; Tianle Zhang; Zihao Cheng; Yuhang Guo; Kehai Chen; Min Zhang; Yunhong Wang; Haifeng Wang",
   "year": 2026,
-  "url": "https://arxiv.org/abs/2609.18861",
-  "doi": "10.48550/arXiv.2609.18861",
+  "url": "https://aclanthology.org/2026.aacl-long.154/",
+  "doi": null,
   "version_or_edition": null,
-  "reliability_note": "調査時に確認したarXiv版を根拠とする。査読出版版との一致は未確認。"
+  "reliability_note": "会議録版（2026年11月6–10日、pp.3387–3423）を使用。実験の学習者は合成persona。"
 }
