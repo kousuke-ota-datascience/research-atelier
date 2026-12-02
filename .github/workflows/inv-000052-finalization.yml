@@ -1,0 +1,54 @@
+name: INV-000052 finalization verification
+on:
+  push:
+    branches: [work/inv-000052-finalization]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Render or verify Working Answer
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m research_atelier.validation.validate_investigation INV-000052 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.projection.working_answer import render_working_answer_section, working_answer_projection_state, build_projection_log_v2
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          root=Path("investigations/INV-000052")
+          a=json.loads((root/"30_analysis.json").read_text())
+          h=load_review_history("INV-000052",review_dir=root/"reviews",schema_path="schemas/v2")
+          assert not h.issues and h.latest["review_seq"]==3 and h.latest["verdict"]=="PASS", h.issues
+          blobs={x:subprocess.check_output(["git","rev-parse","HEAD:"+str(root/(x+".json"))],text=True).strip() for x in ("00_context","10_evidence","20_synthesis","30_analysis")}
+          assert target_relation_from_blobs(h.latest,blobs)=="exact"
+          rendered=render_working_answer_section(a)
+          for i in range(0,len(rendered),1200):
+              print("RENDER_CHUNK "+json.dumps(rendered[i:i+1200],ensure_ascii=False))
+          readback=Path(".verification/inv-000052-working-answer.json")
+          if readback.exists():
+              from research_atelier.projection.working_answer import _notion_block_sequence
+              actual=json.loads(readback.read_text())["section"]
+              state=working_answer_projection_state(actual,a)
+              print("PROJECTION_STATE "+state)
+              if state!="CURRENT":
+                  import difflib
+                  for line in difflib.unified_diff(_notion_block_sequence(rendered).splitlines(),_notion_block_sequence(actual,notion_readback=True).splitlines(),n=0):
+                      print("DIFF "+line)
+                  raise SystemExit(1)
+              data=json.loads(readback.read_text())
+              log=build_projection_log_v2(target_rq_url=data["rq_url"],rq_id="RQ-000050",source_investigation_id="INV-000052",source_30_analysis_commit_sha=h.latest["target"]["commit_sha"],projection_timestamp=data["timestamp"],result="SUCCESS")
+              from research_atelier.validation.schema_validator import validate_data
+              checked=validate_data(log,Path("schemas/v2/projection_log.schema.json"),artifact="projection_log_v2.json")
+              assert checked.ok,checked.errors
+              print("PROJECTION_LOG "+json.dumps(log,ensure_ascii=False))
+          PY
