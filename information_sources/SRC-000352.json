@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000352",
+  "notion_url": "https://app.notion.com/p/42ae5855be398119bca8e5ec3aa059cb",
+  "title": "Embedding-Based Rankings of Educational Resources based on Learning Outcome Alignment: Benchmarking, Expert Validation, and Learner Performance",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Mohammadreza Molavi; Mohammad Moein; Mohammadreza Tavakoli; Abdolali Faraji; Stefan T. Mol; Gábor Kismihók",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2512.13658",
+  "doi": "10.48550/arXiv.2512.13658",
+  "version_or_edition": null,
+  "reliability_note": "調査時に確認したarXiv版を根拠とする。査読出版版との一致は未確認。"
+}
