@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 3,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "7812d518f648547751a9e747f0420afa8425af85",
+  "assessment": "16 KUのstatement・qualifiersを旧29件と追加42件のEvidenceに照合。追加記述は対応Evidenceに支持され、既存relations・uncertaintiesは維持される。特にINEXの類似書籍提示と概念生成、ProductAgentのSQL候補分析と最終順位付け、CONQRRの固定検索器条件と微調整可能な条件の区別は適切。K0010/K0011/K0012/K0013にF001〜F003の上流欠陥が伝播するが、20_synthesisで独立に生成された新規の誤りは認めない。上流欠陥をSynthesisで補完せず10_evidenceから修正し再構築する。",
+  "findings": [],
+  "verdict": "PASS"
+}

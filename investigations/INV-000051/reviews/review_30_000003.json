@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 3,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "3c8383259cf4b9cc82f9877f85898ee5d384c9b9",
+  "assessment": "10事例×8カテゴリ全80記述について対応KUとの支持関係、直接・隣接事例の区別、報告事実と推論、未確認の限定を確認した。前回F001（Synthesis bypass）の再発は認めない。追加技術詳細は20_synthesisに保持される。C07 D02/D05/D06/D08およびC08 D05/D08は上流のF001〜F003の影響を受けるため、Evidence修正後に再構築・再評価が必要。C07 D06の未確認記述は現行KUに忠実だが原典に記述が存在するためEvidence選択のFindingとして扱う。現行20_synthesisからの独立した新規semantic defectは認めない。旧概要結論・80記述の構成は維持される。",
+  "findings": [],
+  "verdict": "PASS"
+}
