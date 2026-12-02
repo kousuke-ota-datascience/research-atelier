@@ -1,0 +1,50 @@
+name: Validate INV-000050 F001 repair
+on:
+  push:
+    branches: [repair/inv-000050-f001-validation]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Canonical validation at each repair stage
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          git checkout --detach 851cffef2b384df9f2c37f9f7b73610ef85a72eb
+          python -m research_atelier.validation.validate_investigation INV-000050 --through 10
+          git checkout --detach ed7efd3c91c597e95d80154b6c37c932425f7c54
+          python -m research_atelier.validation.validate_investigation INV-000050 --through 20
+          git checkout --detach a48ca45297185cfacbbf8c826517f903959ec1e4
+          python -m research_atelier.validation.validate_investigation INV-000050 --through 30
+      - name: Verify repair reconciliation
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p = Path('investigations/INV-000050')
+          context = json.loads((p/'00_context.json').read_text())
+          manifest = json.loads((p/'reviews/review-000001.json').read_text())
+          old = manifest['target']['artifact_blob_shas']
+          new = {layer:subprocess.check_output(['git','hash-object',str(p/(layer+'.json'))],text=True).strip() for layer in old}
+          assert old['00_context']==new['00_context']
+          assert all(old[x]!=new[x] for x in ('10_evidence','20_synthesis','30_analysis'))
+          for status,relation,events,expected in [('要修正','exact',{'repair_started':True},'再作業中'),('再作業中','stale',{},'再レビュー待')]:
+              result = reconcile_payload({'current':{'review_status':status,'latest_review_seq':1},'review':{'latest':manifest,'target_relation':relation,'issues':[]},'context':context,'events':events})
+              assert not result['issues'] and result['changes']=={'Review Status':expected},result
+              print(json.dumps(result,ensure_ascii=False))
+          print('REPAIR TARGET',subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
+          print(json.dumps(new))
+          PY
