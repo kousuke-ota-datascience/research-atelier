@@ -1,0 +1,479 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000052",
+  "rq_id": "RQ-000050",
+  "snapshot_at": "2026-12-02T17:23:31+09:00",
+  "sources": [
+    {
+      "source_id": "SRC-000341",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "8ad3258dcc04dc0904599d85dcc5b6da9452ee1e"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981f08bf4e41d4a172369"
+    },
+    {
+      "source_id": "SRC-000342",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "8639b8b981e4b19e9bf20ac13151371afad12b5d"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981f88aa7d73b44aba39b"
+    },
+    {
+      "source_id": "SRC-000343",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "55eb90d7009c84114a4efa1bcf00606cb248dab0"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be39816992fbd422be7d2bb3"
+    },
+    {
+      "source_id": "SRC-000344",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "50f7d947a59e9458d7d27388f2234a75ea33703a"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be39813da5d3c018c9a9be33"
+    },
+    {
+      "source_id": "SRC-000345",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "3396e502ace4f87078811b303d2d5a52acce10c7"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981f5a6b7c0b639b066f8"
+    },
+    {
+      "source_id": "SRC-000346",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "20820a3cb769818f927e3a0910cbb1da1a24cabc"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be39814fa512fbd5c00a391d"
+    },
+    {
+      "source_id": "SRC-000347",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "9ef0bf55bed032ce21f17f37a7be2a696ec962da"
+      },
+      "accessed_at": "2026-12-02T17:19:46+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "InterBookはWeb上の適応型電子教科書であり、領域概念ネットワークを用いて各節を前提概念と学習成果概念で索引付けする。用語集と教材節は相互リンクされる。",
+      "source_locator": "§2, pp. 430–432, Fig. 1–2",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812b9381df6e2fbe81a4",
+          "title": "EV-000700"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "学習者モデルは概念ごとの知識水準を保持し、登録時のステレオタイプから初期化して閲覧に伴い更新する。履歴、前提節への訪問、実証された知識をナビゲーション適応に利用する。",
+      "source_locator": "§2, pp. 432–433",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ee9396fe62c689a4a5",
+          "title": "EV-000701"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "教材節へのリンクを、学習可能かつ未習得、前提不足、既知内容、訪問済みという状態に応じて注釈する。",
+      "source_locator": "§2, Fig. 1, pp. 431–432",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398139882fef12658dc9fa",
+          "title": "EV-000702"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "教員養成課程の大学生25人がデータベースと表計算の教材を注釈あり・なしで使用した。著者は初期に集団全体で負の影響を報告し、助言を受け入れた学習者には利益があり得たと述べる。事前知識と外部教材での学習は把握できなかった。",
+      "source_locator": "Abstract; §3, Table 1; §5.1",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000341",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815280f1eb80d15d77e0",
+          "title": "EV-000703"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "領域オントロジーは概念の前提・上位下位・部分全体・必須部分関係を表現し、IsMappedToで教材と結ぶ。IEEE LOMの教材メタデータを用い、キーワード、学習目標、所要時間を関連付ける。",
+      "source_locator": "§3.2.1–3.2.2, Fig. 5–6",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814b9ac4fe115b2b9836",
+          "title": "EV-000704"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "学習者の既学習概念、利用済み教材、目標、過去の活動、環境を記録し、OWLによる学習者モデルを構成する。推論にはOWL-DL上のSWRLルールを用いる。",
+      "source_locator": "§3.2.2; §4 Ontology reasoning",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813f9cffd0b69e78b7ba",
+          "title": "EV-000705"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "入力クエリから前提・中核・関連概念を推論して教材候補を作り、既学習概念と利用済み教材を除き、利用可能時間に収まる教材を選択して学習系列を作る。",
+      "source_locator": "§4.2, Rule-Set-7; Fig. 10",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810db4eade927ace9744",
+          "title": "EV-000706"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "モバイル端末に実装され、C++のループ等を例とする学習シナリオで適応処理が示された。",
+      "source_locator": "Abstract; §5 case study",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000342",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398186af2cf707eeb364bc",
+          "title": "EV-000707"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "DBpediaからSPARQLとSKOS述語により概念対候補を抽出し、1592対から計算機科学・データ科学に関連する939対に絞った。公開前提関係データセットも組み合わせた。",
+      "source_locator": "Experimentation / Concept prerequisite pairs corpus; §Results / RQ1",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c7992fee918fbe82cb",
+          "title": "EV-000708"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "概念対の意味的・コーパス由来特徴から前提関係を分類する。Random Forestのaccuracyは0.90と報告された。",
+      "source_locator": "Prerequisite identification; Results / RQ2, Table 3",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981728f20f3030c755225",
+          "title": "EV-000709"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "履修中コースの概念と難易度を入力し、既構築の前提概念リストを展開してOER教材メタデータ索引を類似度で検索する。個人のメタデータや利用履歴には依存しない。",
+      "source_locator": "Prerequisite-based course recommendation, Fig. 6",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810990e0ec26c74b0090",
+          "title": "EV-000710"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "前提関係を使う推薦のNDCG@10は0.8648、通常のコンテンツベース推薦は0.615と報告された。これはランキング評価である。",
+      "source_locator": "Results / recommendation performance, Table 4",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000343",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398113b95fd668f9d134cd",
+          "title": "EV-000711"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "PREAPは教科書本文の該当箇所に概念間の前提関係を結び付け、概念を節点、前提関係を辺とするグラフを構築する。管理、注釈、レビュー、gold dataset作成を規定する。",
+      "source_locator": "§3.1–3.2, Fig. 2–3",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398116ac2cdc5083bcf5ee",
+          "title": "EV-000712"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "注釈手順を定義・試行・定量/定性評価・改訂の3サイクルで改善した。管理段階では教科書、注釈者、訓練、ガイドラインを選定する。PRATを注釈・分析に利用する。",
+      "source_locator": "§3.1; §3.2.1",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813ea1c1fff16c73c228",
+          "title": "EV-000713"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "教育専門家による5領域の評価で、ベースラインの手作業法と比べて注釈の一致性・正確性と時間効率の改善が著者から報告された。自動前提関係抽出の品質は手作業に達していないと報告された。",
+      "source_locator": "§4; §7 Conclusions",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000344",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981889c5ff58d5fbdfa29",
+          "title": "EV-000714"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "CEFR-J Wordlist v1.6の6868見出し語をA1–B2の4水準に数値化し、本文の語のTF-IDFと正規化した語数を組み合わせて教材の難易度を算出する。",
+      "source_locator": "pp. 8–10, Material difficulty evaluation",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ce922be6d3fa77ad19",
+          "title": "EV-000715"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "利用済み電子書籍のうち難易度上位5件の平均を学習者の難易度選好の推定値とする。著者はこれを英語能力の間接的指標と位置付ける。",
+      "source_locator": "p. 10, Learner’s difficulty preference estimation",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398157a43cc25645a8325d",
+          "title": "EV-000716"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "教材難易度と推定された難易度選好の絶対差が小さい教材を優先し、推薦理由と重みを提示する。",
+      "source_locator": "pp. 10–12, Recommendation generation",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815289e6c31c3b97eb79",
+          "title": "EV-000717"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "事前にCEFRレベルが付された絵本を用いた難易度検証で、著者は水準ラベルと推定難易度の順位にKendall相関0.9820（p\\<0.001）を報告した。B1以降では難易度の上昇幅が小さかった。",
+      "source_locator": "pp. 12–13, Experiment for RQ1, Table 2",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812da8ead1711760a487",
+          "title": "EV-000718"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "日本の中学生の多読プログラムでは240人中100人が推薦ページを閲覧し、46人が推薦教材をクリックした。著者は英語能力や動機付けに有意な影響がなかったと報告した。複数条件の比較実験は実施しなかった。",
+      "source_locator": "Abstract; p. 13, Participants and experimental settings; p. 16",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000345",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981048084e1367986f3d9",
+          "title": "EV-000719"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "CATでは項目反応理論で難易度・識別力を校正した項目バンクを用い、回答から能力と測定標準誤差を更新して、現在の能力に対する情報量等の大きい次の項目を選ぶ。標準誤差又は最大出題数を停止基準とする。",
+      "source_locator": "§1; §2, Fig. 1",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d1a68dd73c4cc663db",
+          "title": "EV-000720"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "CAFTは項目レベルの適応選択にCATを用い、複数時点の学習段階推定と次のテスト選択に動的ベイジアンネットワークを組み合わせる。",
+      "source_locator": "§2; §3 Materials and Methods",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398137b4e3ca77cf28408b",
+          "title": "EV-000721"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "40項目の校正に410人、シミュレーションに1000人、実適用評価に120人を用いたと報告されている。",
+      "source_locator": "Abstract; §3–4",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981168300c98ce09924e1",
+          "title": "EV-000722"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。",
+      "source_locator": "§2.1–2.2, Knowledge graph construction; LLM-driven dynamic profiling",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b58b4bfafcb32d8195",
+          "title": "EV-000723"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。",
+      "source_locator": "§2.3–2.4, Ecological niche theory; path generation",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398146bbd2ce410f4a68fd",
+          "title": "EV-000724"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "3214人、12486教材、287653相互作用のログ評価でNDCG@10=0.724（RippleNet 0.658、LLM-Rank 0.611）と報告された。適合度機構を除くと0.652、LLMを除くと0.681であった。",
+      "source_locator": "Abstract; §3–4, Fig. 5, Table 7",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d59f37ed8445491881",
+          "title": "EV-000725"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。",
+      "source_locator": "§2.5 Generalization ability evaluation; §4 Table 9",
+      "selection_reason": "採択済みRQの事例構成ファクタに関係する原典の方法・評価・制約を把握するため",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d094e2e0126924ae39",
+          "title": "EV-000726"
+        }
+      }
+    }
+  ]
+}
