@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000351",
+  "notion_url": "https://app.notion.com/p/42ae5855be398133af3ec52e914ecc24",
+  "title": "Curriculum-Driven Edubot: A Framework for Developing Language Learning Chatbots through Synthesizing Conversational Data",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGDIAL",
+  "authors": "Yu Li; Shang Qu; Jili Shen; Shangchao Min; Zhou Yu",
+  "year": 2024,
+  "url": "https://aclanthology.org/2024.sigdial-1.35/",
+  "doi": "10.18653/v1/2024.sigdial-1.35",
+  "version_or_edition": null,
+  "reliability_note": null
+}
