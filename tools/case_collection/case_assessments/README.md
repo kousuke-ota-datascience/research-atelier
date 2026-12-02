@@ -1,4 +1,4 @@
-# 事例評価の派生成果物生成ツール（契約 v1 / v2 / v3）
+# 事例評価の派生成果物生成ツール（契約 v1 / v2 / v3 / v4）
 
 本ツールは、明示的に選択された調査固有の事例記述契約に従い、Review済みの調査結果を再利用可能なJSONへ変換するための任意の補助ツールである。
 
@@ -108,4 +108,25 @@ python tools/case_collection/case_assessments/build.py INV-000048 --check
 - `case_assessments.grinding.schema.json`：局所schema（3.0.0、`grinding_quality_cbm_categories_v3`）。
 - `case_assessments.grinding.template.json`：出力形の例示。placeholderを含むためそのままではschemaに適合しない。
 
-v2と同じくRの根拠はcase scope、Dの根拠はcategory scopeを示す。カテゴリ全体に単一の認識状態・適用可否を割り当てずnullを保持する。採択区分の原文補足はeligibility_detailに保存する。条件定義の順はContext、判定の順はAnalysisに従う（条件IDで結合）。個別属性の意味論的抽出は別工程であり、baselineの自動補完をしない。v1/v2を変更せず再生成一致を回帰確認する。
+v2と同じくRの根拠はcase scope、Dの根拠はcategory scopeを示す。カテゴリ全体に単一の認識状態・適用可否を割り当てずnullを保持する。採択区分の原文補足はeligibility_detailに保存する。条件定義の順はContext、判定の順はAnalysisに従う（条件IDで結合）。個別属性の意味論的抽出は別工程であり、baselineの自動補完をしない。v1/v2の既存成果物は固定された研究成果として保持する。過去のInvestigationの一律再生成を新規研究資産の改善条件としない。
+
+
+## Context定義型カテゴリ記述契約 v4
+
+`INV-000049` の6カテゴリを含む、frozen Contextで「採択済みのNメジャーカテゴリを全事例の固定記述軸とする。」と宣言し、個別の `Dxx 名称：定義` と `R番号：条件` を持つ調査向けの書式契約。N・事例数・カテゴリ名・採択条件数は入力から抽出する。6カテゴリ固有の意味論的定義はツールやSchemaに埋め込まない。既存v1〜v3のdispatchと併存する曖昧な契約は拒否する。
+
+- `context_category_adapter.py`：Context定義、Analysisの「回答と採択判定」内の事例見出し、採択区分・Tier・R判定・理由・D記述と表を照合。全R確認済みと主要採択の整合、カテゴリ数・ID・名称・順序、K/E/Source lineageを検証する。
+- `case_assessments.context_categories.schema.json`：件数可変の構造契約（4.0.0、`context_categories_v4`）。Context依存の件数・順序・整合はadapterで検証する。
+- `case_assessments.context_categories.template.json`：構造の例示。定義はplaceholderのみ。
+- `test_context_category_adapter.py`：2カテゴリ・1条件の合成入力による可変件数と欠損・重複・表矛盾・参照逸脱等の拒否を検証。
+
+`canonical_tier` はTier表記の原文であり序列・数値化は行わない。採択区分の「近接・確認保留」は既存の `near_match` に対応させ、保留と不適合の違いは各R判定と原文理由を保持する。R判定はcase scope、D記述はcategory scope、理由は明示されたK参照範囲を保持する。単一カテゴリ全体に原典報告・未知・非該当等を機械的に付与しないため、v2/v3と同様に構造化されていない状態・値はnullとし、原文を完全に保存する。表行・見出し・理由・各判定行の1始まりの行番号も保持する。
+
+これは共通の**書式**への対応であり、異なる事例収集方法や任意の自由記述への普遍的なparserではない。未対応書式を推測で処理しない。L3は上流の参照資料で、実行時の定義元は当該frozen Contextである。
+
+```sh
+python tools/case_collection/case_assessments/build.py INV-000049
+python tools/case_collection/case_assessments/build.py INV-000049 --check
+```
+
+既存の調査結果は変更しない。新規契約の構造テストと対象Investigationの生成・Schema・lineage検証を行う。意味論的な再分析は行わない。
