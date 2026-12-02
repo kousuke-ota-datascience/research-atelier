@@ -14,7 +14,7 @@ from context_category_adapter import DEFINITION, HEADER, AXIS
 DECLARATION = re.compile(r"^採択済みの([1-9][0-9]*)カテゴリを全事例の固定記述軸(?:とする。採択条件と記述軸は別に扱い、部分技術も含める。|とし、事例採択条件とは区別する。)$")
 REFERENCE_GROUP = re.compile(r"（(K[0-9]{4}[^（）]*)）")
 CHAPTER = "## 事例別記述"
-SCOPE = re.compile(r"^- 事例区分：(直接事例|隣接事例)（(K[0-9]{4}[^（）]*)）$")
+SCOPE = re.compile(r"^- 事例区分：(直接事例|隣接事例)（(?:([^（）K]*。))?(K[0-9]{4}[^（）]*)）$")
 ROLE = {"直接事例": "direct", "隣接事例": "adjacent"}
 
 
@@ -56,7 +56,7 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
         require(len(body) == 1 + len(expected), f"{cid}: invalid case row count")
         scope = SCOPE.fullmatch(body[0][1])
         require(scope is not None, f"{cid}: invalid case role row")
-        label, raw_refs = scope.groups()
+        label, _scope_detail, raw_refs = scope.groups()
         refs = parse_refs(raw_refs, require)
         links = lineage(refs, kus, evidence, sources)
         require(set(refs) <= set(answer_refs), f"{cid}: case outside Working Answer references")

@@ -75,6 +75,18 @@ class ExploratoryCategoryTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.parse(text)
 
+    def test_case_role_qualifier_preserves_original_and_scope(self):
+        text = self.text.replace("隣接事例（K0002）", "隣接事例（難易度適合の比較方式。K0002）")
+        case = self.parse(text)[1]
+        self.assertEqual(case["case_role"], "adjacent")
+        self.assertEqual(case["canonical_case_role"], "隣接事例")
+        self.assertEqual(case["canonical_scope_line"], "- 事例区分：隣接事例（難易度適合の比較方式。K0002）")
+        self.assertEqual(case["knowledge_unit_scope"], ["K0002"])
+        for malformed in ("説明のみ。", "補足K0001。K0002", "K0002、bad"):
+            with self.subTest(malformed=malformed):
+                with self.assertRaises(ValueError):
+                    self.parse(text.replace("難易度適合の比較方式。K0002", malformed))
+
     def test_reject_inconsistent_structure(self):
         for changed in (
             self.text.replace("- D02 評価：未確認。（K0001）", ""),

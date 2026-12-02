@@ -153,3 +153,5 @@ INV-000052の修正追記のように、1カテゴリ行に複数の明示的な
 python tools/case_collection/case_assessments/build.py INV-000052
 python tools/case_collection/case_assessments/build.py INV-000052 --check
 ```
+
+事例区分行では、直接／隣接ラベルとK参照の間の句点で終わる補足説明も許容する。補足を含む `canonical_scope_line` を原文のまま保持し、区分や根拠を補足から推測しない。
