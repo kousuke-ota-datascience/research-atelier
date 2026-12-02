@@ -1,0 +1,452 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000050",
+  "rq_id": "RQ-000049",
+  "snapshot_at": "2026-12-02T02:29:48Z",
+  "sources": [
+    {
+      "source_id": "SRC-000331",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "c42986b63f0801882d2da5f5db4594e6cc150b4e"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be39819a8feecd882fde094a"
+    },
+    {
+      "source_id": "SRC-000332",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "b57df001390029b546736cf1b2744cb43089c577"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dfa47dd9fe36742b96"
+    },
+    {
+      "source_id": "SRC-000333",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "d662d7d349c5d4d1b33dd1a57e263ab21da6dd45"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
+    },
+    {
+      "source_id": "SRC-000334",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "cf834541a290c14a4982910d787b7cd4361a3d82"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981d58af0d4687c15fa52"
+    },
+    {
+      "source_id": "SRC-000335",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "0fd4b38d8ef5c5e7481f181a3b5ef3c198fe477c"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be398124b3a0fcac1e3bb7fa"
+    },
+    {
+      "source_id": "SRC-000336",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    },
+    {
+      "source_id": "SRC-000337",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "d8d7c0a459cd44d5e96732e37e92f3e630fe154b"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b"
+    },
+    {
+      "source_id": "SRC-000338",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "6fbd6bb62aefc3468089a558f6f38c2cf4b6966f"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981a7b226e451c7c89db6"
+    },
+    {
+      "source_id": "SRC-000339",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "94c82af05008209988e360d4d3bd5ac859df5450"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab"
+    },
+    {
+      "source_id": "SRC-000340",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "273e944c24f485025d7fad6b6febabe7c7dd8aec"
+      },
+      "accessed_at": "2026-12-02T02:29:48Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be39817f8262c4055dd7dc9c"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "NCSU LibrariesのEndeca OPACでは、URLパラメータをJava Webアプリケーションがクエリに変換し、ナビゲーションエンジンが書誌レコードと利用可能な絞り込み項目を返す。",
+      "source_locator": "The Technology Behind the Endeca Catalog / Basic information",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398155863bec4a6a9f71e0",
+          "title": "EV-000603"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "MARC書誌・所蔵レコードを抽出して索引を構築し、LC分類の請求記号範囲から階層的な分類軸を構成する。索引は当時の実装では毎夜更新された。",
+      "source_locator": "Call numbers; Data processing",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000331",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811ea85cf67b962f420e",
+          "title": "EV-000604"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "Library of Congressのカタログは、入力中に書誌レコード由来のタイトル・著者・件名の候補を提示し、候補を選択すると該当検索種別で検索を実行する。キーワード検索はタイトル、注記、件名等の複数フィールドを対象とする。",
+      "source_locator": "Suggested Search Terms; Keyword Search",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39816694f7c5bee62dd386",
+          "title": "EV-000605"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "検索後に件名・資料形式・言語・ジャンル／形式・出版社等のファセットを組み合わせて結果を絞り込める。ファセット内部の用語検索にも対応する。",
+      "source_locator": "Using Facets",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813ead04fb44daf1f10e",
+          "title": "EV-000606"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "古いレコードなどに制限対象のメタデータが欠落している場合、ファセット適用によって該当資料が結果から除外されると公式ガイドは注意している。",
+      "source_locator": "Using Facets / Tip",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000332",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981498ebff7e2ba3bb012",
+          "title": "EV-000607"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "INEX 2014の書籍探索実験では専門的書誌情報（出版社、ISBN、説明等）と利用者生成情報（タグ、レビュー、評価等）を参照できるインタフェースを使用した。",
+      "source_locator": "§3.1 Social Book Search; §3.4 Interfaces, p.486",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981108529cbdee16a6476",
+          "title": "EV-000608"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "多段階インタフェースはExplore、Focus、Refineを切り替えられる。Exploreでは同じ検索語に対して異なるファセットを適用した結果を二列に並べ、探索範囲を広く見渡せるようにした。",
+      "source_locator": "§3.4 Interfaces, pp.486–489, Fig.4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d8b58fd09cf38eb59a",
+          "title": "EV-000609"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "参加者41名のうち多段階UIを22名、ベースラインUIを19名が使用し、目的指向・非目的指向の探索課題を実施した。",
+      "source_locator": "§3.5 Participants, p.489",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b4acc7d446fca65ce4",
+          "title": "EV-000610"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "非目的指向課題で収集した書籍数の中央値は多段階UIで2冊、ベースラインで1冊となり、有意差が報告された。目的指向課題では有意差が報告されていない。",
+      "source_locator": "§4 Results, Table 5, pp.491–492",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f2a23ffed6b2f8256e",
+          "title": "EV-000611"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "セッション長、検索回数、閲覧書籍数について、UI間の有意な差は報告されなかった。",
+      "source_locator": "§4 Results, Tables 2–4, pp.490–491",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812d876cd3a2437bf4c6",
+          "title": "EV-000612"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "Primo Research Assistantは自然言語質問をBoolean検索へ変換し、Central Discovery Indexのメタデータと抄録を利用して結果を検索・再順位付けし、上位5件の抄録を基に参照付き回答を生成する。",
+      "source_locator": "Primo Research Assistant / initial release functionality",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000334",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817bbbd6e2046a27e5df",
+          "title": "EV-000613"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "Primo Research Assistantは関連トピックを探索するための検索候補と、Primoの全検索結果一覧へのリンクを提供する。",
+      "source_locator": "Primo Research Assistant / initial release functionality",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000334",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981028bb5f862977e3696",
+          "title": "EV-000614"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "CunaとAngeliは一般・専門統制語彙からMARCベースの半自動手法で階層的件名ファセットを抽出し、ファセット分析、分類、言語学的原則を適用して表示する手法を提案した。",
+      "source_locator": "Abstract / Design/methodology/approach",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000335",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981908de9ee50dcbd95b5",
+          "title": "EV-000615"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "著者はこの手法の対象にWebスケールのディスカバリーサービスを含めないと明記している。",
+      "source_locator": "Abstract / Research limitations/implications",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000335",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817cb69ac0e88c8ce039",
+          "title": "EV-000616"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "QulacはTREC Web Track 2009–2012に基づく198トピック・762ファセットに対する1万件超の質問回答ペアをクラウドソーシングで収集したオフライン評価データセットである。",
+      "source_locator": "Abstract; §1 Introduction",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814d8463df594ffd131e",
+          "title": "EV-000617"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "質問候補検索、質問選択、文書検索からなる枠組みを提案し、原クエリと過去の質問回答履歴をニューラル質問選択モデルの入力とする。利用者の応答後に文書を再検索する。",
+      "source_locator": "§1 Introduction; Fig.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e7bef1fa7d592e52a4",
+          "title": "EV-000618"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "最適な質問を選択できるoracle実験では、一つの良い質問によってP@1が170%以上改善したと著者は報告する。これは実際の自動質問選択器の性能値ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398188b695d4a01e03d3e8",
+          "title": "EV-000619"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "Bingのクエリ再定式化ログから明確化の類型を抽出し、質問テンプレートとスロット充填で質問を生成し、弱教師データを作成する。",
+      "source_locator": "Microsoft Research / Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398138b223f5b3b6de65cb",
+          "title": "EV-000620"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "弱教師データによる教師あり学習および強化学習モデルを提案し、質問への回答候補も生成して利用者が選択できるようにした。",
+      "source_locator": "Microsoft Research / Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819b8091ed9970ed1df8",
+          "title": "EV-000621"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "数百の検索クエリに対する質問・回答候補の人手評価で提案手法の有効性を報告している。抄録では詳細な評価値は示されていない。",
+      "source_locator": "Microsoft Research / Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000337",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ae99d6d4520e60fde7",
+          "title": "EV-000622"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "ProductAgentは曖昧な商品要求から開始し、LLMと専門ツールを用いて対話記憶を構造化し、候補商品の特徴量統計を要約し、明確化質問を生成し、記号・密ベクトルのハイブリッド索引で反復検索する。",
+      "source_locator": "ACL Anthology / Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b1b4e6eba62da99be3",
+          "title": "EV-000623"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "PROCLAREはLLM利用者シミュレータを用い、2000件の自動生成セッションでターン数に伴う検索指標の単調な改善を報告している。実利用者による検証ではない。",
+      "source_locator": "ACL Anthology / Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000338",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398137871bec00e3c0035d",
+          "title": "EV-000624"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "CONQRRは対話文脈に依存する質問を単独で解釈可能な質問に書き換え、検索性能を直接最適化する報酬を用いた強化学習で学習する。既存検索器への接続を想定する。",
+      "source_locator": "ACL Anthology / Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812f9e7ec7fe532e2164",
+          "title": "EV-000625"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "オープンドメインCQAデータセットにおける2種類の既存検索器への適用で有効性を報告した。著者はドメイン外対話への頑健性も報告している。",
+      "source_locator": "ACL Anthology / Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000339",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981da8773ca6806eb0c24",
+          "title": "EV-000626"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "会話型商品探索を模擬するシステムを構築し、人間参加者が顧客または購買支援者の役割を担う実験を実施した。",
+      "source_locator": "UvA DARE / Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819ebf57ec6e64c5c64c",
+          "title": "EV-000627"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "会話初期の明確化質問と後半の商品提示は、検索成績と利用者満足度の改善に関連し、細粒度の検索語と明確化質問は関連商品の発見に正の関連を示したと報告される。",
+      "source_locator": "UvA DARE / Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d48b92fe70d34de664",
+          "title": "EV-000628"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "対話時間の延長に伴う推薦商品数の増加には逓減があり、質問数・対話ターン数・応答時間の増加は利用者満足度の低下と関連したと報告される。",
+      "source_locator": "UvA DARE / Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000340",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f4aa0bcfce445c52a1",
+          "title": "EV-000629"
+        }
+      }
+    }
+  ]
+}
