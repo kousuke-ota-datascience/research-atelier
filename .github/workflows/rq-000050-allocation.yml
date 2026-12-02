@@ -1,0 +1,39 @@
+name: RQ-000050 allocation validation
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Canonical allocation guard and global sequence preflight
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, pathlib, re
+          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
+          root=pathlib.Path("investigations")
+          ids=[]
+          matches=[]
+          for p in root.iterdir():
+              if re.fullmatch(r"INV-\d{6}", p.name):
+                  ids.append(int(p.name[4:]))
+                  c=p/"00_context.json"
+                  if c.exists() and json.loads(c.read_text()).get("rq_id")=="RQ-000050":
+                      matches.append(p.name)
+          assert not matches, matches
+          decision=decide_investigation_allocation_payload({"intent":"explicit_new_execution","existing":{},"requested_context":{"rq_id":"RQ-000050","question_type":"Exploratory"}})
+          print(json.dumps(decision,ensure_ascii=False))
+          assert decision["decision"]=="allocate_new"
+          print("git_max="+str(max(ids)))
+          print("next_id=INV-%06d"%(max(max(ids),51)+1))
+          PY
