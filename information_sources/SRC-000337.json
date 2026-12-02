@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000337",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981e8997df9dd25f6468b",
+  "title": "Generating Clarifying Questions for Information Retrieval",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "The Web Conference",
+  "authors": "Hamed Zamani; Susan Dumais; Nick Craswell; Paul Bennett; Gord Lueck",
+  "year": 2020,
+  "url": "https://www.microsoft.com/en-us/research/publication/generating-clarifying-questions-for-information-retrieval/?lang=ja",
+  "doi": "10.1145/3366423.3380126",
+  "version_or_edition": null,
+  "reliability_note": "研究実施機関の原著紹介・抄録。評価詳細未確認。"
+}

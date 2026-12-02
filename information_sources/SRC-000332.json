@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000332",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981dfa47dd9fe36742b96",
+  "title": "Basic Search - Catalog Help and Documentation",
+  "source_type": "Documentation",
+  "journal_or_publisher": "Library of Congress",
+  "authors": null,
+  "year": 2026,
+  "url": "https://guides.loc.gov/c.php?g=1472768&p=10988945",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "公式利用ガイド。ファセット、検索語候補、メタデータ欠落による制約を確認。"
+}

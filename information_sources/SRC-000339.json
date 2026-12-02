@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000339",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981919b63faa001a3f6ab",
+  "title": "CONQRR: Conversational Query Rewriting for Retrieval with Reinforcement Learning",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP",
+  "authors": "Zeqiu Wu et al.",
+  "year": 2022,
+  "url": "https://aclanthology.org/2022.emnlp-main.679/",
+  "doi": "10.18653/v1/2022.emnlp-main.679",
+  "version_or_edition": null,
+  "reliability_note": "公式論文ページ。対話履歴から検索クエリ再構成。"
+}

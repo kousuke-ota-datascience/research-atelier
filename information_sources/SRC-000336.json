@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000336",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f",
+  "title": "Asking Clarifying Questions in Open-Domain Information-Seeking Conversations",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Mohammad Aliannejadi; Hamed Zamani; Fabio Crestani; W. Bruce Croft",
+  "year": 2019,
+  "url": "https://arxiv.org/abs/1907.06554",
+  "doi": "10.1145/3331184.3331265",
+  "version_or_edition": null,
+  "reliability_note": "原著公開版。Qulac・質問選択・検索評価。"
+}

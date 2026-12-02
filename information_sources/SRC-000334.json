@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000334",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981d58af0d4687c15fa52",
+  "title": "Primo Research Assistant",
+  "source_type": "Documentation",
+  "journal_or_publisher": "Ex Libris",
+  "authors": null,
+  "year": null,
+  "url": "https://knowledge.exlibrisgroup.com/Primo/Product_Materials/001_Next_Discovery_Experience_(NDE)/Primo_Research_Assistant",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "公式機能・処理説明。自然言語からBoolean query、関連トピック提示。"
+}

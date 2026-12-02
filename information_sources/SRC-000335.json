@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000335",
+  "notion_url": "https://app.notion.com/p/42ae5855be398124b3a0fcac1e3bb7fa",
+  "title": "Improving the effectiveness of subject facets in library catalogs and beyond: a MARC-based semiautomated approach",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Library Hi Tech",
+  "authors": "Cuna; Angeli",
+  "year": 2020,
+  "url": "https://air.uniud.it/handle/11390/1188989",
+  "doi": "10.1108/LHT-07-2019-0132",
+  "version_or_edition": null,
+  "reliability_note": "著者所属機関リポジトリの原著抄録。全文未確認。"
+}
