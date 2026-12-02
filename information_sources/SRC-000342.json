@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000342",
+  "notion_url": "https://app.notion.com/p/42ae5855be3981f88aa7d73b44aba39b",
+  "title": "Context-aware recommender for mobile learners",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Human-centric Computing and Information Sciences",
+  "authors": "Rachid Benlamri; Xiaoyun Zhang",
+  "year": 2014,
+  "url": "https://link.springer.com/article/10.1186/s13673-014-0012-z",
+  "doi": "10.1186/s13673-014-0012-z",
+  "version_or_edition": null,
+  "reliability_note": null
+}
