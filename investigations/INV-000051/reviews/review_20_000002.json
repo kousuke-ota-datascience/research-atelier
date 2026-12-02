@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "2f1ec3b6459e6cd4f685eb08bbcf206af4cc3ba6",
+  "assessment": "修正後の16 KUのstatement・qualifiersを既存29 Evidenceに照合した。K0001/E0001–E0002のURL変換・LC請求記号範囲・索引更新、K0002/E0003–E0004の個別フィールド・ファセット内部検索、K0004/K0005とE0006/E0008の書誌情報内訳・実験群構成、K0006/E0011の上位5抄録、K0007/E0013の一般・専門統制語彙、K0008/E0015のTREC・クラウドソーシング、K0014/E0024のドメイン外対話への頑健性が保持された。その他の追加限定は参照Evidenceの確認範囲を明示し、未確認を不存在と断定しない。K0015/K0016は観測上の関連と因果効果を区別する。既存のrelation・uncertaintyとoracle・模擬利用者・実験条件を保持し、新規のunsupported propositionや重要なqualificationの消失を認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000051",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ce9fb2dd5eae5b2b7261651bf9f579741d57416e",
+  "assessment": "Review 000001からfrozen Contextのblobは不変。RQ-000049、Exploratory、Human採択済みD01〜D08の記述軸、部分技術を含む採択境界を維持している。F001の修正にContext-defining changeは不要であり、same-Investigation repairは妥当。",
+  "findings": [],
+  "verdict": "PASS"
+}

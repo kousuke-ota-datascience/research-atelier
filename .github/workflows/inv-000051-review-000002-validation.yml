@@ -1,0 +1,64 @@
+name: INV-000051 Review 000002 validation
+on:
+  push:
+    branches: [validation/inv-000051-review-000002]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Canonical Review writer and projection validation
+        run: |
+          PYTHONPATH=src python - <<'PY'
+          import json, subprocess, tempfile
+          from pathlib import Path
+          from research_atelier.reviewing.review_writer import prepare_review_cycle, save_review_cycle
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.projection.review import plan_review_projection
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=Path('investigations/INV-000051/reviews')
+          m=json.loads((p/'review-000002.json').read_text())
+          t=m['target']
+          commit=t['commit_sha']
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          assert git('rev-parse','HEAD^')==commit
+          blobs={k:git('rev-parse',commit+':investigations/INV-000051/'+k+'.json') for k in t['artifact_blob_shas']}
+          assert blobs==t['artifact_blob_shas']
+          assert all(git('rev-parse','HEAD:investigations/INV-000051/'+k+'.json')==v for k,v in blobs.items())
+          for path in ['src','schemas','tools']+[f'information_sources/SRC-{i:06}.json' for i in range(331,341)]:
+              assert git('rev-parse',commit+':'+path)==git('rev-parse','HEAD:'+path)
+          schema=Path('schemas/v2')
+          bodies={k:json.loads((p/v).read_text()) for k,v in m['layer_files'].items()}
+          with tempfile.TemporaryDirectory() as tmp:
+              q=Path(tmp)
+              old=git('ls-tree','--name-only',commit,str(p)+'/').splitlines()
+              assert len(old)==5,old
+              for path in old:
+                  (q/Path(path).name).write_bytes(subprocess.check_output(['git','show',commit+':'+path]))
+                  assert git('rev-parse',commit+':'+path)==git('rev-parse','HEAD:'+path)
+              prepared=prepare_review_cycle('INV-000051',review_dir=q,schema_path=schema,target_commit_sha=commit,artifact_blob_shas=blobs)
+              assert prepared.review_seq==2
+              save_review_cycle(prepared,reviewed_at=m['reviewed_at'],layer_bodies=bodies,current_target_commit_sha=commit,current_artifact_blob_shas=blobs,review_dir=q,schema_path=schema)
+              for f in q.glob('*.json'):
+                  assert json.loads(f.read_text())==json.loads((p/f.name).read_text()),f.name
+          h=load_review_history('INV-000051',review_dir=p,schema_path=schema)
+          assert not h.issues and len(h.records)==2,h.issues
+          r=h.records[-1]
+          assert target_relation_from_blobs(r,blobs)=='exact'
+          proj=plan_review_projection(r,investigation_rows=[{'investigation_id':'INV-000051','url':'https://app.notion.com/p/42ae5855be3981a99c3ee591d217b31d'}],existing_review_rows=[])
+          ctx=json.loads(Path('investigations/INV-000051/00_context.json').read_text())
+          state=reconcile_payload({'current':{'review_status':'再レビュー待','latest_review_seq':1},'review':{'latest':r,'target_relation':'exact'},'context':ctx,'events':{'review_requested':True}})
+          assert state['outcome']=='UPDATE',state
+          print('REVIEW_VALIDATION_PASS')
+          print('PROJECTION_JSON='+json.dumps({'properties':dict(proj.properties),'body_markdown':proj.body_markdown},ensure_ascii=False))
+          print('RECONCILE_JSON='+json.dumps(state,ensure_ascii=False))
+          PY
