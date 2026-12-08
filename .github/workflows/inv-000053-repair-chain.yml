@@ -1,0 +1,44 @@
+name: INV-000053 repaired chain validation
+on:
+  push:
+    branches: [validation/inv-000053-repair-chain]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Validate canonical stages
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD:investigations/INV-000053/00_context.json
+          for stage in 10 20 30; do
+            case "$stage" in
+              10) file=10_evidence.json ;;
+              20) file=20_synthesis.json ;;
+              30) file=30_analysis.json ;;
+            esac
+            if test -f "investigations/INV-000053/$file"; then
+              git rev-parse HEAD:investigations/INV-000053/$file
+              python -m research_atelier.validation.validate_investigation INV-000053 --through "$stage"
+            fi
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          v=Draft202012Validator(json.loads(Path('schemas/v2/information_source.schema.json').read_text()),format_checker=FormatChecker())
+          for i in (357,366,368):
+              p=Path(f'information_sources/SRC-{i:06}.json')
+              v.validate(json.loads(p.read_text()))
+              print(p, 'PASS')
+          PY

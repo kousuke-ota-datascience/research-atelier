@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000053",
   "rq_id": "RQ-000051",
-  "snapshot_at": "2026-12-08T23:13:00+09:00",
+  "snapshot_at": "2026-12-08T16:23:07.646Z",
   "sources": [
     {
       "source_id": "SRC-000333",
@@ -80,10 +80,10 @@
     {
       "source_id": "SRC-000357",
       "source_revision": {
-        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
-        "blob_sha": "639aa574ad10a4db7741d8015394ab357cc74004"
+        "commit_sha": "2ec6256cdaa97eb67580100ff9daeb99be0cccc6",
+        "blob_sha": "42637040cc76e3a80031e0c3ea05ac8a8a072606"
       },
-      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "accessed_at": "2026-12-08T16:23:07.646Z",
       "notion_url": "https://app.notion.com/p/430e5855be398122bf15f4743f9f2a2d"
     },
     {
@@ -161,10 +161,10 @@
     {
       "source_id": "SRC-000366",
       "source_revision": {
-        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
-        "blob_sha": "5f90636bc517abc7044f2510e62444be14196c25"
+        "commit_sha": "2ec6256cdaa97eb67580100ff9daeb99be0cccc6",
+        "blob_sha": "d9ab58720a02a82e0afaf83d52d319ce0a56378c"
       },
-      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "accessed_at": "2026-12-08T16:23:07.646Z",
       "notion_url": "https://app.notion.com/p/430e5855be3981649e55e8d21ecf416b"
     },
     {
@@ -175,6 +175,15 @@
       },
       "accessed_at": "2026-12-08T23:13:00+09:00",
       "notion_url": "https://app.notion.com/p/430e5855be3981d0b6e7d7baa7b5df5b"
+    },
+    {
+      "source_id": "SRC-000368",
+      "source_revision": {
+        "commit_sha": "c9ebe48de5623a84b99f5a5209c9861499391a40",
+        "blob_sha": "f2216ea0eba8cf2aa66bfb0a656bea744f5c0fb9"
+      },
+      "accessed_at": "2026-12-08T16:23:07.646Z",
+      "notion_url": "https://app.notion.com/p/430e5855be3981099143e6af91ae6c48"
     }
   ],
   "evidence_items": [
@@ -1848,7 +1857,7 @@
       "evidence_id": "E0113"
     },
     {
-      "content": "救急部門の業務に食料、住居、交通等の社会的ニーズに関する10項目の電子スクリーニングを導入し、陽性者をUnited Wayの211サービスへ紹介した。",
+      "content": "AHRQ事業概要では、食料・住居・交通等の10項目電子スクリーニングを救急業務に導入し陽性者をUnited Wayの211に紹介する方式と説明している（事業概要の表現）。",
       "source_locator": "Project Summary, R21 HS026505",
       "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
       "note_type": "Method",
@@ -1863,7 +1872,7 @@
       "evidence_id": "E0114"
     },
     {
-      "content": "救急職員が回答を支援し、211担当者はスクリーニング結果を参照し、希望者に48時間以内に連絡して地域資源へ紹介し、7日以内に受領状況を確認した。",
+      "content": "AHRQ事業概要では、救急職員による回答支援、211による希望者への48時間以内の連絡・地域資源紹介、7日以内のフォロー状況確認という運用を説明する。全員について実際に連絡・サービス受領が成立したことを示すものではない。",
       "source_locator": "Project Summary, R21 HS026505",
       "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
       "note_type": "Method",
@@ -1921,6 +1930,306 @@
         }
       },
       "evidence_id": "E0118"
+    },
+    {
+      "evidence_id": "E0119",
+      "content": "対象は人間のfiltererが電子レファレンス質問を特定回答者又は他サービスに割り当てる業務。優良サービス候補24から自己選択型等を除き15サービス（各Coordinator1名）、第1・2回各15、第3回12回答。サービス単位であり全サービスの代表標本ではない。",
+      "source_locator": "Selecting the Respondents; The Survey; Data Analysis, author PDF pp.6–9; https://scottnicholson.com/pubs/triage.pdf",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981ef9e67d882f5e6cc52",
+          "title": "EV-000877"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0120",
+      "content": "文献由来34要因から25、19へ反復。重要+1、不要−1、意見なし0の合計で負値を除外、最終回はゼロ2要因と負値2要因を除いた15正値を採用。追加候補提案も許容した。",
+      "source_locator": "The Survey; Data Analysis, author PDF pp.8–10",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39811693f3e327ff77df6d",
+          "title": "EV-000878"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0121",
+      "content": "一般要因4件（本文降順リストの位置）：質問主題(1)、回答情報源の可用性(11)、質問言語(13)、質問の種類(15)。位置は順位列の順番で同点を区別する得点ではない。",
+      "source_locator": "Results, author PDF pp.10–12, descending score order and grouping",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981f38126c8f8125bd2a4",
+          "title": "EV-000879"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0122",
+      "content": "回答者への割当3要因：回答者の主題専門性(3)、レファレンス経験・技能(7)、接客経験・技能(12)。括弧内は本文降順リスト位置。",
+      "source_locator": "Results, author PDF pp.10–12",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39815199ccde23f245f76a",
+          "title": "EV-000880"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0123",
+      "content": "他サービスへの割当8要因：サービス専門分野(2)、支援の深度(4)、協定による紹介先への単位時間当たり転送枠(5)、回答率(6)、正確かつ完全な回答実績(8)、回答所要時間(9)、紹介元の他機関への単位時間当たり転送枠(10)、所蔵範囲(14)。括弧内は本文降順リスト位置。",
+      "source_locator": "Results, author PDF pp.10–12",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398120bc28ff8f47fcf06e",
+          "title": "EV-000881"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0124",
+      "content": "図3の第3回合計得点（重要+1、不要−1、意見なし0）：一般＝主題8、情報源可用性4、言語3、質問種類2。回答者＝主題専門性8、レファレンス経験技能5、接客経験技能4。他サービス＝専門分野8、支援深度7、紹介先転送枠6、回答率6、正確完全な回答実績5、所要時間5、紹介元転送枠4、所蔵範囲3。いずれも正得点で、重要票だけの件数やモデル重み・実装性能ではない。",
+      "source_locator": "Fig.3, author PDF p.11; Data Analysis p.9. 著者公開版をGitHub Actions run 48104521110で画像化し確認。",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398126b0a0c23c6fdf409f",
+          "title": "EV-000882"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0125",
+      "content": "質問固有の主題・言語・質問種類を明示し、回答者・サービスの名前、稼働日、専門性等のプロフィールをQuIPに反映する提案。QuIPの質問種類要素は当時未実装、DDC/LCSH等の主題体系、文法・回答内容・取引・情報源別の質問分類体系の選定は今後の研究。",
+      "source_locator": "Application of the Results to Triage Automation, author PDF pp.13–14",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39810f9536fefabbac7d74",
+          "title": "EV-000883"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0126",
+      "content": "専用電話で事前確認・予約、図書館職員が日程と運営を調整。NASWボランティア福祉職2～3名が2時間枠内で約20分の個別情報相談・地域資源紹介を行う。継続的なケースワーク契約ではなく追加質問時は再予約可能。",
+      "source_locator": "The SWITL Model, QQML 1:76–77; https://qqml.net/papers/July_Issue/8QQML_Journal_2012_Luo_Estreicher_Lee_Thomas_Thomas_1_73-82.pdf",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981a3b7d7e2cd237c8be8",
+          "title": "EV-000884"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0127",
+      "content": "待機中の書籍・案内・資源ガイド、相談用ガイド・パンフレット・機関連絡先・資料バインダー、PC・ネット・翻訳回線・個室等を整備。図書館側は補足情報・広報・予約調整、福祉職は専門的な相談と紹介を担当する。",
+      "source_locator": "The SWITL Model, QQML pp.76–77",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39811b858cd7c5529149f0",
+          "title": "EV-000885"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0128",
+      "content": "対象には教育、緊急生活支援、雇用、喪失・家族・高齢者問題、健康、移民、住居、食料、識字、法律相談への紹介、支援グループが含まれる。2009年10月〜2011年12月に27開催、電話面接193人、NASW対応116人、電話相談13人、飛び込み10人と報告。",
+      "source_locator": "The SWITL Model; Research Methods, QQML pp.77–78",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39819ba997d92a66c80b9d",
+          "title": "EV-000886"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0129",
+      "content": "匿名自記式アンケート有効41件。有用性平均3.74/4（SD .59）、福祉職の専門性平均4.68/5（SD .79）。相談時間不足が改善要求。自己報告による情報相談の評価で、紹介先サービス実受領又は生活改善の測定ではない。",
+      "source_locator": "Research Methods, QQML p.78",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398151b1e1c459f7e2b37b",
+          "title": "EV-000887"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0130",
+      "content": "職員・福祉職のフォーカスグループでは個室・個別対応・事前確認予約が好評。広報、職員の認知、利用者自身によるニーズ認識支援、資源・FAQ、提供機会の拡張、費用対効果、連携・責任分担等が改善点。個別振り分け規則や自動推論・停止基準は本文で確認できない。",
+      "source_locator": "Research Methods, QQML pp.78–80",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39817daa0df1572762bea9",
+          "title": "EV-000888"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0131",
+      "content": "Utah大学病院救急部門。英西語の低リテラシー向け10二択項目（自己入力又は口頭回答、先行試験平均80秒未満）。研修した受付職員が実施。認知障害、外傷、対象外言語、施設入所等は裁量で除外。ニーズ有無によらず全回答者に211紹介希望を質問。",
+      "source_locator": "Methods — Social needs screening and referral process",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981fb9f74efc29360b3af",
+          "title": "EV-000889"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0132",
+      "content": "希望者の連絡先とニーズ回答・郵便番号をREDCapから211担当者に共有し、退院後48時間以内の連絡を案内。希望チャネル（電話・SMS・メール）で連絡、Mediawareに接触・紹介を記録し一意IDでREDCapに取り込む。属性は病院データウェアハウスから取得。",
+      "source_locator": "Methods — Social needs screening and referral process",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981ab87c5f5c616b8091d",
+          "title": "EV-000890"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0133",
+      "content": "RE-AIMのreach/adoptionを対象に量的記述・t検定・χ²検定と受付職員8人の面接・観察、患者助言グループ10人の質的分析を統合。対象は単一大学病院の救急部門。",
+      "source_locator": "Methods — Design overview; Stakeholder observations and interviews; Analysis",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e2bf45f441319e7030",
+          "title": "EV-000891"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0134",
+      "content": "2019-01-14〜2020-02-29（412日）、4608人に接触、2821人が全項目回答（61.2%）、1660人は未screening（うち拒否43%、重症・外傷16%）。1324/2821（46.9%）が1件以上のニーズを申告。",
+      "source_locator": "Results — Reach, Fig.1",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398194b1e6c7417973733a",
+          "title": "EV-000892"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0135",
+      "content": "ニーズあり1324人中453人（34.2%）が211紹介希望、ニーズなしからも29人が希望し計482人が211へ紹介。211が連絡でき地域機関へ紹介したのは98/482（20.3%）、残384人は当該接続に至らなかった。全screening回答者比98/2821（3.5%）。",
+      "source_locator": "Results — Reach, Fig.1, Tables 2–3",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39812fa7f0ee327750fed8",
+          "title": "EV-000893"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0136",
+      "content": "著者は98/1324（7.4%）も報告するが、分子98はニーズなし紹介希望者29人を含む482人に由来し、98人のニーズ有無別内訳は示されない。厳密なニーズあり群の紹介到達率と解釈できない。紹介先での実受領・ニーズ解決は測定していない。",
+      "source_locator": "Results — Reach; Discussion",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398139b843e3f50fb43cbb",
+          "title": "EV-000894"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0137",
+      "content": "ニーズ申告群1324人で公共料金668（50.5%）、家賃・住宅ローン663（50.1%）、衣服・家具655（49.5%）。地域機関紹介98人で公共料金29（29.6%）、家賃26（26.5%）、食料支援24（24.5%）が多い。",
+      "source_locator": "Results — Reach, Tables 4–5",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39815490bccfee75edec39",
+          "title": "EV-000895"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0138",
+      "content": "受付職員は保険、外見・属性、診断、回答可能性等の直観的判断で質問実施や表現を変更したと報告。患者側は羞恥・信頼・脆弱性と記録が後に残る懸念を表明。選択的観測・自己申告・紹介同意・到達という異なる段階に脱落が生じる。",
+      "source_locator": "Results — Adoption; Discussion",
+      "selection_reason": "Review 000001 F001–F003の不足情報補完。原典における要因、方法、運用、評価及び限界を保持。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000368",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981c58154fd76829a53d6",
+          "title": "EV-000896"
+        }
+      }
     }
   ]
 }
