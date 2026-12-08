@@ -1,0 +1,5489 @@
+{
+  "schema_version": "5.0.0",
+  "artifact_type": "case_assessments",
+  "authority": "derived",
+  "contract": "exploratory_context_categories_v5",
+  "investigation_id": "INV-000053",
+  "rq_id": "RQ-000051",
+  "derived_from": {
+    "analysis_commit_sha": "3fdec31ef6b5106fce1099d7acdb0bc32e08bb57",
+    "analysis_blob_sha": "cb2305d47d17285a3d2a96d8907d2d7469ab0e39",
+    "artifact_blob_shas": {
+      "00_context": "74c8baed9cb5102765a7cdd69842c6ace8b3ba7c",
+      "10_evidence": "7c399be5dced0f461558e7f284138f51fd8667a3",
+      "20_synthesis": "396aedc2854ec2006e312c0320b3d2f3ca4273c0",
+      "30_analysis": "cb2305d47d17285a3d2a96d8907d2d7469ab0e39"
+    },
+    "review_seq": 2,
+    "review_target_commit_sha": "3fdec31ef6b5106fce1099d7acdb0bc32e08bb57",
+    "review_manifest_path": "investigations/INV-000053/reviews/review-000002.json",
+    "review_manifest_blob_sha": "d75542f048e02fa1cdc2935290800d1668e60db1",
+    "projection_log_blob_sha": "68fa61a906ed2e281522a90df1a22bd633512f81"
+  },
+  "factor_framework": {
+    "origin": "frozen_context_assumption",
+    "canonical_assumption": "採択済みの10カテゴリを全事例の固定記述軸とする。採択条件と記述軸は別に扱い、部分技術も含める。",
+    "factor_count": 10,
+    "factor_definitions": [
+      {
+        "factor_id": "D01",
+        "factor_label": "Problem Formulation",
+        "definition_text": "問題設定・入出力。",
+        "canonical_definition": "D01 Problem Formulation：問題設定・入出力。"
+      },
+      {
+        "factor_id": "D02",
+        "factor_label": "Information Sources",
+        "definition_text": "観測情報・外部情報源。",
+        "canonical_definition": "D02 Information Sources：観測情報・外部情報源。"
+      },
+      {
+        "factor_id": "D03",
+        "factor_label": "User Context Modeling",
+        "definition_text": "利用者文脈の構成要素・状態表現。",
+        "canonical_definition": "D03 User Context Modeling：利用者文脈の構成要素・状態表現。"
+      },
+      {
+        "factor_id": "D04",
+        "factor_label": "Knowledge Representation",
+        "definition_text": "推論に用いる背景知識の表現。",
+        "canonical_definition": "D04 Knowledge Representation：推論に用いる背景知識の表現。"
+      },
+      {
+        "factor_id": "D05",
+        "factor_label": "Knowledge Acquisition & Construction",
+        "definition_text": "背景知識の獲得・構築・更新。",
+        "canonical_definition": "D05 Knowledge Acquisition & Construction：背景知識の獲得・構築・更新。"
+      },
+      {
+        "factor_id": "D06",
+        "factor_label": "Context Inference",
+        "definition_text": "利用者文脈の推論機構。",
+        "canonical_definition": "D06 Context Inference：利用者文脈の推論機構。"
+      },
+      {
+        "factor_id": "D07",
+        "factor_label": "Interactive Elicitation",
+        "definition_text": "追加質問・情報取得・状態更新・停止条件。",
+        "canonical_definition": "D07 Interactive Elicitation：追加質問・情報取得・状態更新・停止条件。"
+      },
+      {
+        "factor_id": "D08",
+        "factor_label": "Support Selection & Routing",
+        "definition_text": "支援方法の選択・振り分け。",
+        "canonical_definition": "D08 Support Selection & Routing：支援方法の選択・振り分け。"
+      },
+      {
+        "factor_id": "D09",
+        "factor_label": "Computational Methods & Models",
+        "definition_text": "計算手法・アルゴリズム・モデル。",
+        "canonical_definition": "D09 Computational Methods & Models：計算手法・アルゴリズム・モデル。"
+      },
+      {
+        "factor_id": "D10",
+        "factor_label": "Evaluation & Limitations",
+        "definition_text": "評価方法・評価結果・適用限界。",
+        "canonical_definition": "D10 Evaluation & Limitations：評価方法・評価結果・適用限界。"
+      }
+    ]
+  },
+  "selection_boundary": {
+    "include": [
+      "図書館、書籍探索、対話型情報検索、レファレンスサービス、相談支援、専門機関へのルーティング等。",
+      "利用者文脈の推論または支援方法選択を構成する技術的参照事例。",
+      "重点UC1：曖昧な検索語の下位概念・facet展開による検索意図の具体化（RQ-000049）。",
+      "重点UC2：学習習熟度に応じた教材・書籍探索（RQ-000050）。",
+      "重点UC3：地域依存性が高く電子検索のみでは不十分な情報要求の司書相談への接続（例：自治会防災）。",
+      "重点UC4：利用者と関係者の生活状況に関する情報要求の、必要に応じた司書・福祉・行政等への連携（例：家族の認知症・介護）。",
+      "4つ以外の利用文脈や支援方法も調査対象とする。"
+    ],
+    "exclude": [
+      "利用者文脈を考慮しない単純な書籍検索・推薦。",
+      "選択後の個別支援機能のみを扱い、文脈推論・支援選択との技術的関連性を示さない事例。"
+    ]
+  },
+  "summary": {
+    "case_count": 18,
+    "factor_assessment_count": 180,
+    "case_role_counts": {
+      "adjacent": 7,
+      "direct": 11
+    },
+    "factor_rows_without_explicit_status": 180
+  },
+  "cases": [
+    {
+      "case_id": "C01",
+      "name": "INEX Interactive Social Book Search 2014",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C01 INEX Interactive Social Book Search 2014",
+      "canonical_scope_line": "- 事例区分：直接事例（K0001、K0002）",
+      "scope_analysis_line": 19,
+      "analysis_line": 18,
+      "knowledge_unit_scope": [
+        "K0001",
+        "K0002"
+      ],
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0003",
+        "E0004",
+        "E0005",
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0011",
+        "E0012",
+        "E0013"
+      ],
+      "source_refs": [
+        "SRC-000333"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "目的指向・非目的指向の書籍探索課題で利用者主導の多段階UIを比較する。初期入力から目的を自動分類する研究ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：目的指向・非目的指向の書籍探索課題で利用者主導の多段階UIを比較する。初期入力から目的を自動分類する研究ではない。（K0001、K0002）",
+          "analysis_line": 20,
+          "knowledge_unit_refs": [
+            "K0001",
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0013"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Amazon約150万書籍記述とLibraryThing情報、書誌属性・説明・DDC・件名・タグ・レビュー・評価。クエリ、結果、ファセット選択、詳細閲覧、book-bag操作を時刻付きで記録する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：Amazon約150万書籍記述とLibraryThing情報、書誌属性・説明・DDC・件名・タグ・レビュー・評価。クエリ、結果、ファセット選択、詳細閲覧、book-bag操作を時刻付きで記録する。（K0001、K0002）",
+          "analysis_line": 21,
+          "knowledge_unit_refs": [
+            "K0001",
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0013"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者が選ぶExplore/Focus/Refineの段階、選択ファセット、book-bagの書籍を操作上の状態として利用。潜在的な目的や習熟度の推定は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：利用者が選ぶExplore/Focus/Refineの段階、選択ファセット、book-bagの書籍を操作上の状態として利用。潜在的な目的や習熟度の推定は確認できない。（K0001、K0002）",
+          "analysis_line": 22,
+          "knowledge_unit_refs": [
+            "K0001",
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0013"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ISBN単位XMLに書誌・DDC・Amazon件名カテゴリ・利用者生成情報を分離保持。版違いは複数レコードになり得る。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：ISBN単位XMLに書誌・DDC・Amazon件名カテゴリ・利用者生成情報を分離保持。版違いは複数レコードになり得る。（K0001）",
+          "analysis_line": 23,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0010",
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Amazon記述にLibraryThingを付加し検索インデックスへ。DDC付与61%、件名にノイズあり。分類体系の自動獲得・更新精度は取得範囲では未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：Amazon記述にLibraryThingを付加し検索インデックスへ。DDC付与61%、件名にノイズあり。分類体系の自動獲得・更新精度は取得範囲では未確認。（K0001、K0002）",
+          "analysis_line": 24,
+          "knowledge_unit_refs": [
+            "K0001",
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0003",
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0009",
+            "E0010",
+            "E0011",
+            "E0012",
+            "E0013"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者の段階選択・ファセット・書籍選択を利用する方式で、観測から潜在目的を推論する自動モデルは確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：利用者の段階選択・ファセット・書籍選択を利用する方式で、観測から潜在目的を推論する自動モデルは確認できない。（K0001）",
+          "analysis_line": 25,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0010",
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Exploreは同一クエリの異なるファセット結果を並置、Focusは詳細情報と主題・タグ絞込み、Refineはbook-bag選択済み書籍を基に類似候補提示。質問選択・停止規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：Exploreは同一クエリの異なるファセット結果を並置、Focusは詳細情報と主題・タグ絞込み、Refineはbook-bag選択済み書籍を基に類似候補提示。質問選択・停止規則は未確認。（K0001）",
+          "analysis_line": 26,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0010",
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者が探索段階を切り替え、Refineはbook-bagが1冊以上のとき使用可能。書籍候補の検索・絞込み・類似提示であり、司書相談への自動振り分けは確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：利用者が探索段階を切り替え、Refineはbook-bagが1冊以上のとき使用可能。書籍候補の検索・絞込み・類似提示であり、司書相談への自動振り分けは確認できない。（K0001）",
+          "analysis_line": 27,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0010",
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "PyIRE・Elasticsearch、自由文・ファセット・メタデータ検索。類似書籍の定義・計算の詳細は今回のKnowledge Unit範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：PyIRE・Elasticsearch、自由文・ファセット・メタデータ検索。類似書籍の定義・計算の詳細は今回のKnowledge Unit範囲で未確認。（K0001）",
+          "analysis_line": 28,
+          "knowledge_unit_refs": [
+            "K0001"
+          ],
+          "evidence_refs": [
+            "E0001",
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0008",
+            "E0010",
+            "E0011",
+            "E0012"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "41人（多段階22、基準19）。非目的指向の収集書籍中央値2対1で有意差、目的指向・セッション長・検索数・閲覧数では有意差なし。小標本短期、DDC欠測・件名ノイズ。目的推定精度は未測定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：41人（多段階22、基準19）。非目的指向の収集書籍中央値2対1で有意差、目的指向・セッション長・検索数・閲覧数では有意差なし。小標本短期、DDC欠測・件名ノイズ。目的推定精度は未測定。（K0002）",
+          "analysis_line": 29,
+          "knowledge_unit_refs": [
+            "K0002"
+          ],
+          "evidence_refs": [
+            "E0003",
+            "E0004",
+            "E0005",
+            "E0009",
+            "E0013"
+          ],
+          "source_refs": [
+            "SRC-000333"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C02",
+      "name": "Qulac（Aliannejadiら）",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C02 Qulac（Aliannejadiら）",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0003、K0004）",
+      "scope_analysis_line": 31,
+      "analysis_line": 30,
+      "knowledge_unit_scope": [
+        "K0003",
+        "K0004"
+      ],
+      "evidence_refs": [
+        "E0014",
+        "E0015",
+        "E0016",
+        "E0017",
+        "E0018",
+        "E0019",
+        "E0020",
+        "E0021",
+        "E0022",
+        "E0023",
+        "E0024",
+        "E0025",
+        "E0026"
+      ],
+      "source_refs": [
+        "SRC-000336"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "一般Web検索の曖昧クエリに追加質問を選び、回答後の文書検索を改善する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：一般Web検索の曖昧クエリに追加質問を選び、回答後の文書検索を改善する。（K0003）",
+          "analysis_line": 32,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "TREC 2009–2012の198トピック・762ファセット、1万超の質問回答ペア、検索結果・入力補完候補、ファセット別適合性判定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：TREC 2009–2012の198トピック・762ファセット、1万超の質問回答ペア、検索結果・入力補完候補、ファセット別適合性判定。（K0003）",
+          "analysis_line": 33,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "原クエリ、候補質問、既往質問回答履歴を表現し、過去QAの平均埋込みを用いる。生活状態や支援必要性の真値を推定するものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：原クエリ、候補質問、既往質問回答履歴を表現し、過去QAの平均埋込みを用いる。生活状態や支援必要性の真値を推定するものではない。（K0003）",
+          "analysis_line": 34,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "トピック・ファセット・質問回答ペアと適合性判定、BERTのCLS表現と文書検索スコア・性能予測特徴。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：トピック・ファセット・質問回答ペアと適合性判定、BERTのCLS表現と文書検索スコア・性能予測特徴。（K0003）",
+          "analysis_line": 35,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人手で検索結果等を参照し質問候補を作成しファセット関連性を評価して不足候補を追加。BERT-LeaQuRをQulacで3 epoch微調整。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：人手で検索結果等を参照し質問候補を作成しファセット関連性を評価して不足候補を追加。BERT-LeaQuRをQulacで3 epoch微調整。（K0003）",
+          "analysis_line": 36,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "BERT-LeaQuRで原クエリと質問候補の関連確率を求め、NeuQSでクエリ・候補・過去QA・上位文書スコア・性能予測から質問を順位付けする。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：BERT-LeaQuRで原クエリと質問候補の関連確率を求め、NeuQSでクエリ・候補・過去QA・上位文書スコア・性能予測から質問を順位付けする。（K0003）",
+          "analysis_line": 37,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問候補取得→質問選択→回答後の再検索。未回答の回答情報を選択に用いない。人工的複数ターン評価で実対話の停止判断は今後の課題。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：質問候補取得→質問選択→回答後の再検索。未回答の回答情報を選択に用いない。人工的複数ターン評価で実対話の停止判断は今後の課題。（K0003、K0004）",
+          "analysis_line": 38,
+          "knowledge_unit_refs": [
+            "K0003",
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0020",
+            "E0021",
+            "E0022",
+            "E0023",
+            "E0024",
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "原クエリと回答済みQAを線形補間して文書検索を更新する。検索以外の支援への振り分けは対象外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：原クエリと回答済みQAを線形補間して文書検索を更新する。検索以外の支援への振り分けは対象外。（K0003）",
+          "analysis_line": 39,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "BERT-LeaQuR、NeuQS、言語モデルのDirichlet平滑化、KL-divergenceに基づく文書順位付け。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：BERT-LeaQuR、NeuQS、言語モデルのDirichlet平滑化、KL-divergenceに基づく文書順位付け。（K0003）",
+          "analysis_line": 40,
+          "knowledge_unit_refs": [
+            "K0003"
+          ],
+          "evidence_refs": [
+            "E0014",
+            "E0015",
+            "E0017",
+            "E0018",
+            "E0019",
+            "E0022"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "5-foldのトピック/ファセット分割。質問検索MAP .8349対BM25 .6715、Qulac-T MRR .3625対原クエリ .2715、45%ファセット改善・19%悪化。oracle本文P@1相対158%と抄録170%超は不一致。人工履歴・固定ターン、語彙不一致等の失敗例。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：5-foldのトピック/ファセット分割。質問検索MAP .8349対BM25 .6715、Qulac-T MRR .3625対原クエリ .2715、45%ファセット改善・19%悪化。oracle本文P@1相対158%と抄録170%超は不一致。人工履歴・固定ターン、語彙不一致等の失敗例。（K0004）",
+          "analysis_line": 41,
+          "knowledge_unit_refs": [
+            "K0004"
+          ],
+          "evidence_refs": [
+            "E0016",
+            "E0020",
+            "E0021",
+            "E0023",
+            "E0024",
+            "E0025",
+            "E0026"
+          ],
+          "source_refs": [
+            "SRC-000336"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C03",
+      "name": "CAFT（Choi・McClenen）",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C03 CAFT（Choi・McClenen）",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0005、K0006）",
+      "scope_analysis_line": 43,
+      "analysis_line": 42,
+      "knowledge_unit_scope": [
+        "K0005",
+        "K0006"
+      ],
+      "evidence_refs": [
+        "E0027",
+        "E0028",
+        "E0029",
+        "E0030",
+        "E0031",
+        "E0032",
+        "E0033",
+        "E0034",
+        "E0035",
+        "E0036"
+      ],
+      "source_refs": [
+        "SRC-000346"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "入門統計二標本t検定の適応的形成評価と学習段階推定・次テスト選択。書籍推薦を直接実装するものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：入門統計二標本t検定の適応的形成評価と学習段階推定・次テスト選択。書籍推薦を直接実装するものではない。（K0005、K0006）",
+          "analysis_line": 44,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033",
+            "E0034",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "研究疑問・仮定と性質・検定手続・解釈に関する40項目、410人校正回答、1000人模擬、120人実データ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：研究疑問・仮定と性質・検定手続・解釈に関する40項目、410人校正回答、1000人模擬、120人実データ。（K0005、K0006）",
+          "analysis_line": 45,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033",
+            "E0034",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "IRTの潜在能力と測定標準誤差SEを回答ごとに更新。DBNで時系列の隠れ学習段階を推定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：IRTの潜在能力と測定標準誤差SEを回答ごとに更新。DBNで時系列の隠れ学習段階を推定。（K0005）",
+          "analysis_line": 46,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0030",
+            "E0031",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "校正済み項目難易度・識別力、能力・SE、DBNの初期分布P(X1)、遷移P(Xt|X1:t−1)、観測P(Yt|Xt)。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：校正済み項目難易度・識別力、能力・SE、DBNの初期分布P(X1)、遷移P(Xt|X1:t−1)、観測P(Yt|Xt)。（K0005）",
+          "analysis_line": 47,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0030",
+            "E0031",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "40項目をGRMで校正。EFA/CFA（第1因子69%、CFI .95、RMSEA .04）、Q3全.36未満、S-X² p>.01で適合等を確認したと報告。詳細項目開発は今後の課題。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：40項目をGRMで校正。EFA/CFA（第1因子69%、CFI .95、RMSEA .04）、Q3全.36未満、S-X² p>.01で適合等を確認したと報告。詳細項目開発は今後の課題。（K0005、K0006）",
+          "analysis_line": 48,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033",
+            "E0034",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ML/EAPによる能力推定、DBN平滑化・フィルタリング・予測により過去・現在・将来の学習状態を推定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：ML/EAPによる能力推定、DBN平滑化・フィルタリング・予測により過去・現在・将来の学習状態を推定。（K0005）",
+          "analysis_line": 49,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0030",
+            "E0031",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "最大Fisher情報量、尤度重み付き情報量、最小期待事後分散を次項目選択の候補とし、測定SE又は最大出題数で停止。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：最大Fisher情報量、尤度重み付き情報量、最小期待事後分散を次項目選択の候補とし、測定SE又は最大出題数で停止。（K0005）",
+          "analysis_line": 50,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0030",
+            "E0031",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "項目と次テストの適応選択。外部教材・図書館への振り分け及び教材必要性推論は取得範囲では未実証。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：項目と次テストの適応選択。外部教材・図書館への振り分け及び教材必要性推論は取得範囲では未実証。（K0005、K0006）",
+          "analysis_line": 51,
+          "knowledge_unit_refs": [
+            "K0005",
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0029",
+            "E0030",
+            "E0031",
+            "E0032",
+            "E0033",
+            "E0034",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "CAT、IRT-GRM、ML/EAP、情報量又は期待事後分散、DBN。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：CAT、IRT-GRM、ML/EAP、情報量又は期待事後分散、DBN。（K0005）",
+          "analysis_line": 52,
+          "knowledge_unit_refs": [
+            "K0005"
+          ],
+          "evidence_refs": [
+            "E0027",
+            "E0028",
+            "E0030",
+            "E0031",
+            "E0035",
+            "E0036"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "1000人模擬で停止なし/SE .2/.3/.4未満の平均項目数40/27.67/15.80/11.23、CRMSE .114/.147/.217/.311。120人実適用のSE .3条件平均21.3問、能力推定値相関.97。自由対話少数問の性能を示さない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：1000人模擬で停止なし/SE .2/.3/.4未満の平均項目数40/27.67/15.80/11.23、CRMSE .114/.147/.217/.311。120人実適用のSE .3条件平均21.3問、能力推定値相関.97。自由対話少数問の性能を示さない。（K0006）",
+          "analysis_line": 53,
+          "knowledge_unit_refs": [
+            "K0006"
+          ],
+          "evidence_refs": [
+            "E0029",
+            "E0032",
+            "E0033",
+            "E0034"
+          ],
+          "source_refs": [
+            "SRC-000346"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C04",
+      "name": "Wang・HanのLLM-KG英語学習推薦",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C04 Wang・HanのLLM-KG英語学習推薦",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0007、K0008、K0009）",
+      "scope_analysis_line": 55,
+      "analysis_line": 54,
+      "knowledge_unit_scope": [
+        "K0007",
+        "K0008",
+        "K0009"
+      ],
+      "evidence_refs": [
+        "E0037",
+        "E0038",
+        "E0039",
+        "E0040",
+        "E0041",
+        "E0042",
+        "E0043",
+        "E0044",
+        "E0045",
+        "E0046"
+      ],
+      "source_refs": [
+        "SRC-000347"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "英語の技能状態と教材需要を推論し、教材の適合と前提条件に従って学習経路を推薦する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：英語の技能状態と教材需要を推論し、教材の適合と前提条件に従って学習経路を推薦する。（K0007、K0008）",
+          "analysis_line": 56,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0038",
+            "E0041",
+            "E0042",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "構造化カリキュラム・教材記述、産出テキスト、誤り数、応答時間、完了率、engagement。4大学3214人・12486教材・287653相互作用。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：構造化カリキュラム・教材記述、産出テキスト、誤り数、応答時間、完了率、engagement。4大学3214人・12486教材・287653相互作用。（K0007、K0008、K0009）",
+          "analysis_line": 57,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008",
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0038",
+            "E0039",
+            "E0040",
+            "E0041",
+            "E0042",
+            "E0043",
+            "E0044",
+            "E0045",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "CEFR rubricに基づく技能別0–4評価を0–1に正規化。LLM特徴zと行動特徴xをf(t)=tanh(W_z z(t)+W_x x(t)+b)で融合しattention集約、c(t)=λ(t)c(t−1)+(1−λ(t))ĉ(t)で平滑化。λは経過時間・相互作用密度で条件付け。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：CEFR rubricに基づく技能別0–4評価を0–1に正規化。LLM特徴zと行動特徴xをf(t)=tanh(W_z z(t)+W_x x(t)+b)で融合しattention集約、c(t)=λ(t)c(t−1)+(1−λ(t))ĉ(t)で平滑化。λは経過時間・相互作用密度で条件付け。（K0007）",
+          "analysis_line": 58,
+          "knowledge_unit_refs": [
+            "K0007"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0041",
+            "E0042",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "知識点・教材・技能・評価項目・学習者の5種、12関係、難易度・認知要求・CEFR属性。初期KG8739節点・41562 triple。能力状態cと技能別需要d、教材供給s_jを区別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：知識点・教材・技能・評価項目・学習者の5種、12関係、難易度・認知要求・CEFR属性。初期KG8739節点・41562 triple。能力状態cと技能別需要d、教材供給s_jを区別する。（K0007、K0008）",
+          "analysis_line": 59,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0038",
+            "E0041",
+            "E0042",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "構造化カリキュラムの規則照合と教材Transformer NER、TransR。LLM提案関係はconfidence .85以上かつ前提循環なしで暫定登録し後続観測で削除。6142候補中2968採択は意味的正確性の検証そのものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：構造化カリキュラムの規則照合と教材Transformer NER、TransR。LLM提案関係はconfidence .85以上かつ前提循環なしで暫定登録し後続観測で削除。6142候補中2968採択は意味的正確性の検証そのものではない。（K0007、K0009）",
+          "analysis_line": 60,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0039",
+            "E0040",
+            "E0041",
+            "E0042",
+            "E0043",
+            "E0044",
+            "E0045",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "rubricによる産出評価と行動特徴の融合・更新。cから弱技能を重視する需要dに写像するが具体写像は未確認。KG部分グラフによりLLMの判断を制約する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：rubricによる産出評価と行動特徴の融合・更新。cから弱技能を重視する需要dに写像するが具体写像は未確認。KG部分グラフによりLLMの判断を制約する。（K0007、K0008）",
+          "analysis_line": 61,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0038",
+            "E0041",
+            "E0042",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "rubric出力のJSON不正形式は再問い合わせ（2%未満）。これは利用者への情報価値に基づく追加質問ではない。自由対話の質問選択・停止は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：rubric出力のJSON不正形式は再問い合わせ（2%未満）。これは利用者への情報価値に基づく追加質問ではない。自由対話の質問選択・停止は未確認。（K0007、K0009）",
+          "analysis_line": 62,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0039",
+            "E0040",
+            "E0041",
+            "E0042",
+            "E0043",
+            "E0044",
+            "E0045",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "技能別需要dと教材供給s_jのGaussian proximity F=Σw_i exp(−(d_i−s_ji)^2/(2σ_i²))、O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)で絞込。O下限・D上限の数値は未確認。LLM再評価、前提違反検査付きビーム探索・再計画。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：技能別需要dと教材供給s_jのGaussian proximity F=Σw_i exp(−(d_i−s_ji)^2/(2σ_i²))、O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)で絞込。O下限・D上限の数値は未確認。LLM再評価、前提違反検査付きビーム探索・再計画。（K0008）",
+          "analysis_line": 63,
+          "knowledge_unit_refs": [
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0038"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "LoRA調整LLaMA-2-13B、TransR実体200/関係150次元、ビーム幅5。重みwはengagement二値ラベルの交差エントロピー+L2で学習。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：LoRA調整LLaMA-2-13B、TransR実体200/関係150次元、ビーム幅5。重みwはengagement二値ラベルの交差エントロピー+L2で学習。（K0007、K0008）",
+          "analysis_line": 64,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0008"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0038",
+            "E0041",
+            "E0042",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "70/15/15主評価NDCG@10 .724対RippleNet .658、LLM-Rank .611、適合度除去 .652、LLM除去 .681。主解析の履歴10件以上、教材5 engagement以上。人手rubric一致は能力真値ではない。模擬cold-start履歴50→1で相対低下18.3%。不正確KG属性の伝播、産出不足、出版社配信版との一致未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：70/15/15主評価NDCG@10 .724対RippleNet .658、LLM-Rank .611、適合度除去 .652、LLM除去 .681。主解析の履歴10件以上、教材5 engagement以上。人手rubric一致は能力真値ではない。模擬cold-start履歴50→1で相対低下18.3%。不正確KG属性の伝播、産出不足、出版社配信版との一致未確認。（K0007、K0009）",
+          "analysis_line": 65,
+          "knowledge_unit_refs": [
+            "K0007",
+            "K0009"
+          ],
+          "evidence_refs": [
+            "E0037",
+            "E0039",
+            "E0040",
+            "E0041",
+            "E0042",
+            "E0043",
+            "E0044",
+            "E0045",
+            "E0046"
+          ],
+          "source_refs": [
+            "SRC-000347"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C05",
+      "name": "ACDG（Zhangら）",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C05 ACDG（Zhangら）",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0010、K0011）",
+      "scope_analysis_line": 67,
+      "analysis_line": 66,
+      "knowledge_unit_scope": [
+        "K0010",
+        "K0011"
+      ],
+      "evidence_refs": [
+        "E0047",
+        "E0048",
+        "E0049",
+        "E0050",
+        "E0051",
+        "E0052",
+        "E0053",
+        "E0054",
+        "E0055"
+      ],
+      "source_refs": [
+        "SRC-000350"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話で学習者の知識点選好を収束させ、コースを推薦する。習熟度・必要学習内容の診断とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：対話で学習者の知識点選好を収束させ、コースを推薦する。習熟度・必要学習内容の診断とは異なる。（K0010、K0011）",
+          "analysis_line": 68,
+          "knowledge_unit_refs": [
+            "K0010",
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053",
+            "E0054",
+            "E0055"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "MOOCCubeのコース概要、前提コース、動画、コース概念対応、48640人視聴行動ファイル、対話応答。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：MOOCCubeのコース概要、前提コース、動画、コース概念対応、48640人視聴行動ファイル、対話応答。（K0010）",
+          "analysis_line": 69,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "視聴時間/動画長を選好代理とし、知識点の受容・拒否、候補コース数、肯定知識点数、対話報酬履歴を利用する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：視聴時間/動画長を選好代理とし、知識点の受容・拒否、候補コース数、肯定知識点数、対話報酬履歴を利用する。（K0010）",
+          "analysis_line": 70,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "学習者・知識点・コース関係、埋込み、候補及び受容拒否集合、行動政策の状態。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：学習者・知識点・コース関係、埋込み、候補及び受容拒否集合、行動政策の状態。（K0010）",
+          "analysis_line": 71,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "視聴比率により1–5離散評価し、比率.5以上を評価に利用。既存グラフ関係と知識点・利用者埋込みを利用し新規前提知識構築ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：視聴比率により1–5離散評価し、比率.5以上を評価に利用。既存グラフ関係と知識点・利用者埋込みを利用し新規前提知識構築ではない。（K0010）",
+          "analysis_line": 72,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "知識点選好を共有する学習者・知識点の埋込み類似性で候補を剪定し、既受容拒否を除外。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：知識点選好を共有する学習者・知識点の埋込み類似性で候補を剪定し、既受容拒否を除外。（K0010）",
+          "analysis_line": 73,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "残差DQNによる質問か推薦かの行動選択、受容+.01・拒否−.1・推薦拒否−.1・上限超過−.3、最大15ターン。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：残差DQNによる質問か推薦かの行動選択、受容+.01・拒否−.1・推薦拒否−.1・上限超過−.3、最大15ターン。（K0010、K0011）",
+          "analysis_line": 74,
+          "knowledge_unit_refs": [
+            "K0010",
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053",
+            "E0054",
+            "E0055"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "知識点質問又は内部候補コース推薦を選択。外部書籍・人手紹介の評価は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：知識点質問又は内部候補コース推薦を選択。外部書籍・人手紹介の評価は確認できない。（K0010、K0011）",
+          "analysis_line": 75,
+          "knowledge_unit_refs": [
+            "K0010",
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053",
+            "E0054",
+            "E0055"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "グラフ候補剪定・埋込み・DQN、経験再生50000、batch128、γ=.999、RMSProp、20000反復。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：グラフ候補剪定・埋込み・DQN、経験再生50000、batch128、γ=.999、RMSProp、20000反復。（K0010）",
+          "analysis_line": 76,
+          "knowledge_unit_refs": [
+            "K0010"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "分割7:1.5:1.5。HR@5/10/15=.5091/.6858/.7229対SCPR .4980/.6337/.7275。NDCGも比較し、HR@15は悪化。ロングテール除外可能性、残差除去で一部変動指標改善。リスト長と質問数は異なり、選好順位は能力真値でない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：分割7:1.5:1.5。HR@5/10/15=.5091/.6858/.7229対SCPR .4980/.6337/.7275。NDCGも比較し、HR@15は悪化。ロングテール除外可能性、残差除去で一部変動指標改善。リスト長と質問数は異なり、選好順位は能力真値でない。（K0010、K0011）",
+          "analysis_line": 77,
+          "knowledge_unit_refs": [
+            "K0010",
+            "K0011"
+          ],
+          "evidence_refs": [
+            "E0047",
+            "E0048",
+            "E0049",
+            "E0050",
+            "E0051",
+            "E0052",
+            "E0053",
+            "E0054",
+            "E0055"
+          ],
+          "source_refs": [
+            "SRC-000350"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C06",
+      "name": "韓国国立中央図書館の協同デジタルレファレンス分析",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C06 韓国国立中央図書館の協同デジタルレファレンス分析",
+      "canonical_scope_line": "- 事例区分：直接事例（K0012）",
+      "scope_analysis_line": 79,
+      "analysis_line": 78,
+      "knowledge_unit_scope": [
+        "K0012"
+      ],
+      "evidence_refs": [
+        "E0056",
+        "E0057",
+        "E0058"
+      ],
+      "source_refs": [
+        "SRC-000354"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "協同デジタルレファレンスに登録された質問と対応実態の調査。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：協同デジタルレファレンスに登録された質問と対応実態の調査。（K0012）",
+          "analysis_line": 80,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "2014年前半の質問登録661件、質問者文脈・期待成果物・司書活動・情報資源。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：2014年前半の質問登録661件、質問者文脈・期待成果物・司書活動・情報資源。（K0012）",
+          "analysis_line": 81,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問者の文脈と期待成果物を質問分析軸に含める。潜在状態を自動推論するモデルの記述は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：質問者の文脈と期待成果物を質問分析軸に含める。潜在状態を自動推論するモデルの記述は取得範囲で未確認。（K0012）",
+          "analysis_line": 82,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問分析の分類軸。属性の詳細・機械可読な状態表現は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：質問分析の分類軸。属性の詳細・機械可読な状態表現は未確認。（K0012）",
+          "analysis_line": 83,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "登録質問の分析。分類軸の開発・更新手順は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：登録質問の分析。分類軸の開発・更新手順は取得範囲で未確認。（K0012）",
+          "analysis_line": 84,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "事後的な質問分析。初期発話からの自動推定性能は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：事後的な質問分析。初期発話からの自動推定性能は確認できない。（K0012）",
+          "analysis_line": 85,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "追加質問・停止判断の実装は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：追加質問・停止判断の実装は取得範囲で未確認。（K0012）",
+          "analysis_line": 86,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "司書活動・情報資源の分析。自動割当政策は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：司書活動・情報資源の分析。自動割当政策は取得範囲で未確認。（K0012）",
+          "analysis_line": 87,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "記述的質問分析。自動分類器・最適化モデルは確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：記述的質問分析。自動分類器・最適化モデルは確認できない。（K0012）",
+          "analysis_line": 88,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "平均1.17質問/登録、全質問の77.82%が実質的レファレンス。分類・紹介性能や介入効果の実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：平均1.17質問/登録、全質問の77.82%が実質的レファレンス。分類・紹介性能や介入効果の実証ではない。（K0012）",
+          "analysis_line": 89,
+          "knowledge_unit_refs": [
+            "K0012"
+          ],
+          "evidence_refs": [
+            "E0056",
+            "E0057",
+            "E0058"
+          ],
+          "source_refs": [
+            "SRC-000354"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C07",
+      "name": "CICC",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C07 CICC",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0013、K0014）",
+      "scope_analysis_line": 91,
+      "analysis_line": 90,
+      "knowledge_unit_scope": [
+        "K0013",
+        "K0014"
+      ],
+      "evidence_refs": [
+        "E0059",
+        "E0060",
+        "E0061",
+        "E0062",
+        "E0063",
+        "E0064",
+        "E0065",
+        "E0066",
+        "E0067"
+      ],
+      "source_refs": [
+        "SRC-000355"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "有限意図分類の不確実性に基づき応答、確認、曖昧性通知を選ぶ。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：有限意図分類の不確実性に基づき応答、確認、曖昧性通知を選ぶ。（K0013）",
+          "analysis_line": 92,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0064"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存分類器のスコア、校正用データ、英語公開意図6種・蘭語銀行データ、範囲外サンプルが利用可能な場合はそれも用いる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：既存分類器のスコア、校正用データ、英語公開意図6種・蘭語銀行データ、範囲外サンプルが利用可能な場合はそれも用いる。（K0013、K0014）",
+          "analysis_line": 93,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "潜在文脈全体ではなく予測意図集合。周辺被覆率と個別入力への条件付き確実性を区別。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：潜在文脈全体ではなく予測意図集合。周辺被覆率と個別入力への条件付き確実性を区別。（K0013）",
+          "analysis_line": 94,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0064"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "有限意図クラス・非適合度・経験分位点・候補集合・候補数閾値。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：有限意図クラス・非適合度・経験分位点・候補集合・候補数閾値。（K0013）",
+          "analysis_line": 95,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0064"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存分類器を校正集合でsplit conformal校正。範囲外データがあればF1等で誤り率パラメータ・候補上限を最適化可能。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：既存分類器を校正集合でsplit conformal校正。範囲外データがあればF1等で誤り率パラメータ・候補上限を最適化可能。（K0013、K0014）",
+          "analysis_line": 96,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "非適合度が経験分位点以下の候補集合を算出。交換可能性下の周辺被覆を制御し、特定入力の正答保証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：非適合度が経験分位点以下の候補集合を算出。交換可能性下の周辺被覆を制御し、特定入力の正答保証ではない。（K0013）",
+          "analysis_line": 97,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0064"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "単一候補は応答、複数候補では元発話と候補から確認質問、上限超は曖昧性通知。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：単一候補は応答、複数候補では元発話と候補から確認質問、上限超は曖昧性通知。（K0013）",
+          "analysis_line": 98,
+          "knowledge_unit_refs": [
+            "K0013"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0064"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "応答・確認・曖昧性通知を振り分ける。人手相談先への適切な紹介は評価対象ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：応答・確認・曖昧性通知を振り分ける。人手相談先への適切な紹介は評価対象ではない。（K0013、K0014）",
+          "analysis_line": 99,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "fine-tuned BERT、銀行のBERT類似モデル、B77でDialogflowCXも比較。split conformal predictionと範囲外専用校正。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：fine-tuned BERT、銀行のBERT類似モデル、B77でDialogflowCXも比較。split conformal predictionと範囲外専用校正。（K0013、K0014）",
+          "analysis_line": 100,
+          "knowledge_unit_refs": [
+            "K0013",
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0059",
+            "E0060",
+            "E0061",
+            "E0062",
+            "E0063",
+            "E0064",
+            "E0065",
+            "E0066",
+            "E0067"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "B77/BERT目標被覆.97→実測.98、単一率.73、質問候補平均2.84、曖昧率.04。INDは.90→.91、.25、3.46、.11。C150-OOS通常F1 .07/AUROC .88対専用.91/.97。通常対話の質問負担とのtrade-off、曖昧入力に正解ラベルなし。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：B77/BERT目標被覆.97→実測.98、単一率.73、質問候補平均2.84、曖昧率.04。INDは.90→.91、.25、3.46、.11。C150-OOS通常F1 .07/AUROC .88対専用.91/.97。通常対話の質問負担とのtrade-off、曖昧入力に正解ラベルなし。（K0014）",
+          "analysis_line": 101,
+          "knowledge_unit_refs": [
+            "K0014"
+          ],
+          "evidence_refs": [
+            "E0062",
+            "E0063",
+            "E0065",
+            "E0066",
+            "E0067"
+          ],
+          "source_refs": [
+            "SRC-000355"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C08",
+      "name": "Brown-Sicaらの大学図書館チャット分析",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C08 Brown-Sicaらの大学図書館チャット分析",
+      "canonical_scope_line": "- 事例区分：直接事例（K0015、K0016）",
+      "scope_analysis_line": 103,
+      "analysis_line": 102,
+      "knowledge_unit_scope": [
+        "K0015",
+        "K0016"
+      ],
+      "evidence_refs": [
+        "E0068",
+        "E0069",
+        "E0070",
+        "E0071",
+        "E0072",
+        "E0073",
+        "E0074"
+      ],
+      "source_refs": [
+        "SRC-000356"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "大学図書館チャットの内容と終了後の複雑性の比較調査。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：大学図書館チャットの内容と終了後の複雑性の比較調査。（K0015）",
+          "analysis_line": 104,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "米国R1大学5校の2021–2024年34977匿名チャットから層化抽出1746件。会話時間と総語数。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：米国R1大学5校の2021–2024年34977匿名チャットから層化抽出1746件。会話時間と総語数。（K0015）",
+          "analysis_line": 105,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問取引タイプを最大3コードで記述し、複雑性を時間・語数の三分位の組合せで操作化する。潜在利用者状況の真値とは異なる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：質問取引タイプを最大3コードで記述し、複雑性を時間・語数の三分位の組合せで操作化する。潜在利用者状況の真値とは異なる。（K0015）",
+          "analysis_line": 106,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "42コードと簡単・中程度・複雑の3区分。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：42コードと簡単・中程度・複雑の3区分。（K0015）",
+          "analysis_line": 107,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "演繹・帰納により42コードを策定。4コーダーが最大3コード適用し2回のコーダー間信頼性検証。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：演繹・帰納により42コードを策定。4コーダーが最大3コード適用し2回のコーダー間信頼性検証。（K0015）",
+          "analysis_line": 108,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "会話終了後の内容・時間・語数による分類。初期発話予測は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：会話終了後の内容・時間・語数による分類。初期発話予測は確認できない。（K0015）",
+          "analysis_line": 109,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問政策・停止規則は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：質問政策・停止規則は取得範囲で未確認。（K0015）",
+          "analysis_line": 110,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "取引タイプ別複雑性の傾向を報告。自動割当は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：取引タイプ別複雑性の傾向を報告。自動割当は確認できない。（K0016）",
+          "analysis_line": 111,
+          "knowledge_unit_refs": [
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0071",
+            "E0073",
+            "E0074"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質的コーディングと三分位の組合せ。時間欠測99件には語数のみの別規則。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：質的コーディングと三分位の組合せ。時間欠測99件には語数のみの別規則。（K0015）",
+          "analysis_line": 112,
+          "knowledge_unit_refs": [
+            "K0015"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0072"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "全1746件で簡単37%・中25%・複雑38%、大学別複雑18～74%。既知論文探索・関連資料・相互貸借は複雑傾向、アカウント更新等は簡単傾向。時間・語数は支援必要性や適切な紹介先の真値ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：全1746件で簡単37%・中25%・複雑38%、大学別複雑18～74%。既知論文探索・関連資料・相互貸借は複雑傾向、アカウント更新等は簡単傾向。時間・語数は支援必要性や適切な紹介先の真値ではない。（K0015、K0016）",
+          "analysis_line": 113,
+          "knowledge_unit_refs": [
+            "K0015",
+            "K0016"
+          ],
+          "evidence_refs": [
+            "E0068",
+            "E0069",
+            "E0070",
+            "E0071",
+            "E0072",
+            "E0073",
+            "E0074"
+          ],
+          "source_refs": [
+            "SRC-000356"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C09",
+      "name": "Pomerantzらのレファレンス・トリアージ要因",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C09 Pomerantzらのレファレンス・トリアージ要因",
+      "canonical_scope_line": "- 事例区分：直接事例（K0017）",
+      "scope_analysis_line": 115,
+      "analysis_line": 114,
+      "knowledge_unit_scope": [
+        "K0017"
+      ],
+      "evidence_refs": [
+        "E0075",
+        "E0076",
+        "E0077",
+        "E0078",
+        "E0079",
+        "E0119",
+        "E0120",
+        "E0121",
+        "E0122",
+        "E0123",
+        "E0124",
+        "E0125"
+      ],
+      "source_refs": [
+        "SRC-000357"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人間のfiltererが電子レファレンス質問を特定回答者又は別サービスへ振り分ける際の要因の探索。自動選択器そのものではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：人間のfiltererが電子レファレンス質問を特定回答者又は別サービスへ振り分ける際の要因の探索。自動選択器そのものではない。（K0017）",
+          "analysis_line": 116,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "文献から34要因、優良サービス候補24から最終15サービス各Coordinator1名、第1・2回各15、第3回12回答。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：文献から34要因、優良サービス候補24から最終15サービス各Coordinator1名、第1・2回各15、第3回12回答。（K0017）",
+          "analysis_line": 117,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問固有の主題・言語・種類を明示する設計候補。利用者地理的位置と個人プロフィールは当該Delphiで除外された。地域依存の受付判断一般には外挿できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：質問固有の主題・言語・種類を明示する設計候補。利用者地理的位置と個人プロフィールは当該Delphiで除外された。地域依存の受付判断一般には外挿できない。（K0017）",
+          "analysis_line": 118,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質問属性と回答者・サービスのプロフィールを分ける。サービス名・稼働日・専門性等の属性及び受入・転送枠、回答実績、所蔵などをQuIP等に反映する提案。質問種類要素は当時未実装。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：質問属性と回答者・サービスのプロフィールを分ける。サービス名・稼働日・専門性等の属性及び受入・転送枠、回答実績、所蔵などをQuIP等に反映する提案。質問種類要素は当時未実装。（K0017）",
+          "analysis_line": 119,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "34→25→19要因を反復投票、重要+1・不要−1・意見なし0の合計。追加提案可、負値除外、最終回は負値2・ゼロ2を除き15正値採択。主題・質問タイプ分類体系の選定は今後の課題。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：34→25→19要因を反復投票、重要+1・不要−1・意見なし0の合計。追加提案可、負値除外、最終回は負値2・ゼロ2を除き15正値採択。主題・質問タイプ分類体系の選定は今後の課題。（K0017）",
+          "analysis_line": 120,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専門家の業務判断から振り分け要因を同定する。個々の質問から潜在文脈を推定する学習器・スコア関数は未実証。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：専門家の業務判断から振り分け要因を同定する。個々の質問から潜在文脈を推定する学習器・スコア関数は未実証。（K0017）",
+          "analysis_line": 121,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "初期入力で不足する属性をどう質問・更新するか、停止規則は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：初期入力で不足する属性をどう質問・更新するか、停止規則は取得範囲で未確認。（K0017）",
+          "analysis_line": 122,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Fig.3の第3回得点：一般4要因＝質問主題8、回答情報源の可用性4、質問言語3、質問種類2。回答者3要因＝主題専門性8、レファレンス経験・技能5、接客経験・技能4。他サービス8要因＝専門分野8、支援深度7、協定に基づく紹介先転送枠6、回答率6、正確完全な回答実績5、回答時間5、紹介元転送枠4、所蔵範囲3。得点は票の符号付き合計で、モデルの重み・決定閾値ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：Fig.3の第3回得点：一般4要因＝質問主題8、回答情報源の可用性4、質問言語3、質問種類2。回答者3要因＝主題専門性8、レファレンス経験・技能5、接客経験・技能4。他サービス8要因＝専門分野8、支援深度7、協定に基づく紹介先転送枠6、回答率6、正確完全な回答実績5、回答時間5、紹介元転送枠4、所蔵範囲3。得点は票の符号付き合計で、モデルの重み・決定閾値ではない。（K0017）",
+          "analysis_line": 123,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Delphiの反復専門家投票、要因群の整理とプロフィール連携標準の提案。ルーティング計算モデルを評価したわけではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：Delphiの反復専門家投票、要因群の整理とプロフィール連携標準の提案。ルーティング計算モデルを評価したわけではない。（K0017）",
+          "analysis_line": 124,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "代表標本でない優良サービス15（最終12回答）の合意。最高8点の3要因は同点。実装した選択器の精度・効果、一般の対面紹介への適用は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：代表標本でない優良サービス15（最終12回答）の合意。最高8点の3要因は同点。実装した選択器の精度・効果、一般の対面紹介への適用は確認できない。（K0017）",
+          "analysis_line": 125,
+          "knowledge_unit_refs": [
+            "K0017"
+          ],
+          "evidence_refs": [
+            "E0075",
+            "E0076",
+            "E0077",
+            "E0078",
+            "E0079",
+            "E0119",
+            "E0120",
+            "E0121",
+            "E0122",
+            "E0123",
+            "E0124",
+            "E0125"
+          ],
+          "source_refs": [
+            "SRC-000357"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C10",
+      "name": "Wangのチャット質問二値分類",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C10 Wangのチャット質問二値分類",
+      "canonical_scope_line": "- 事例区分：直接事例（K0018、K0019）",
+      "scope_analysis_line": 127,
+      "analysis_line": 126,
+      "knowledge_unit_scope": [
+        "K0018",
+        "K0019"
+      ],
+      "evidence_refs": [
+        "E0080",
+        "E0081",
+        "E0082",
+        "E0083",
+        "E0084",
+        "E0085",
+        "E0086",
+        "E0087"
+      ],
+      "source_refs": [
+        "SRC-000358"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館チャット冒頭質問が実質的レファレンスか否かを教師あり分類。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館チャット冒頭質問が実質的レファレンスか否かを教師あり分類。（K0018）",
+          "analysis_line": 128,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "2014–2021年Springshareリポジトリ8000取引の原データ、冒頭質問の手動ラベル。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：2014–2021年Springshareリポジトリ8000取引の原データ、冒頭質問の手動ラベル。（K0018）",
+          "analysis_line": 129,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "実質的レファレンス/それ以外の二値ラベル。生活状況・学習状態・適切な相談先とは別の目的変数。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：実質的レファレンス/それ以外の二値ラベル。生活状況・学習状態・適切な相談先とは別の目的変数。（K0018）",
+          "analysis_line": 130,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "TF-IDFテキスト特徴と二値ラベル。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：TF-IDFテキスト特徴と二値ラベル。（K0018）",
+          "analysis_line": 131,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "冒頭質問の抽出・手動ラベル付与・TF-IDF数値化。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：冒頭質問の抽出・手動ラベル付与・TF-IDF数値化。（K0018）",
+          "analysis_line": 132,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "冒頭質問特徴から教師あり二値判定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：冒頭質問特徴から教師あり二値判定。（K0018）",
+          "analysis_line": 133,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "追加質問・停止条件の実装は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：追加質問・停止条件の実装は取得範囲で未確認。（K0018、K0019）",
+          "analysis_line": 134,
+          "knowledge_unit_refs": [
+            "K0018",
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0086",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "実質的レファレンスの見逃しを減らす判定。情報探索・引用・印刷等の多カテゴリ及び部署・担当者振り分けは今後の課題。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：実質的レファレンスの見逃しを減らす判定。情報探索・引用・印刷等の多カテゴリ及び部署・担当者振り分けは今後の課題。（K0019）",
+          "analysis_line": 135,
+          "knowledge_unit_refs": [
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ランダムフォレスト、勾配ブースティング。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：ランダムフォレスト、勾配ブースティング。（K0018）",
+          "analysis_line": 136,
+          "knowledge_unit_refs": [
+            "K0018"
+          ],
+          "evidence_refs": [
+            "E0080",
+            "E0081",
+            "E0082",
+            "E0086"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "RF precision .914、recall .964、accuracy .912、GB .904/.948/.894。偽陰性を重視した二値評価であり実振り分け・紹介成功率ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：RF precision .914、recall .964、accuracy .912、GB .904/.948/.894。偽陰性を重視した二値評価であり実振り分け・紹介成功率ではない。（K0019）",
+          "analysis_line": 137,
+          "knowledge_unit_refs": [
+            "K0019"
+          ],
+          "evidence_refs": [
+            "E0083",
+            "E0084",
+            "E0085",
+            "E0087"
+          ],
+          "source_refs": [
+            "SRC-000358"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C11",
+      "name": "Westbrookの危機状況レファレンスモデル",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C11 Westbrookの危機状況レファレンスモデル",
+      "canonical_scope_line": "- 事例区分：直接事例（K0020）",
+      "scope_analysis_line": 139,
+      "analysis_line": 138,
+      "knowledge_unit_scope": [
+        "K0020"
+      ],
+      "evidence_refs": [
+        "E0088"
+      ],
+      "source_refs": [
+        "SRC-000359"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "危機状況にある利用者への4部分の情報サービスモデルを提案。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：危機状況にある利用者への4部分の情報サービスモデルを提案。（K0020）",
+          "analysis_line": 140,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "危機と自己同一性の関係に着目。観測情報源の詳細は取得できた抄録範囲では未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：危機と自己同一性の関係に着目。観測情報源の詳細は取得できた抄録範囲では未確認。（K0020）",
+          "analysis_line": 141,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者と危機状況との自己同一性の関係を重視。状態変数・測定方法の詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：利用者と危機状況との自己同一性の関係を重視。状態変数・測定方法の詳細は未確認。（K0020）",
+          "analysis_line": 142,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "4部分の概念モデル。各部分の具体定義・機械可読表現は原著本文未取得のため未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：4部分の概念モデル。各部分の具体定義・機械可読表現は原著本文未取得のため未確認。（K0020）",
+          "analysis_line": 143,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "構築方法の詳細は原著本文未取得のため未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：構築方法の詳細は原著本文未取得のため未確認。（K0020）",
+          "analysis_line": 144,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "危機との自己同一性を考慮する概念モデル。自動推定モデルの実装は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：危機との自己同一性を考慮する概念モデル。自動推定モデルの実装は確認できない。（K0020）",
+          "analysis_line": 145,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "追加質問・対話停止の具体手順は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：追加質問・対話停止の具体手順は未確認。（K0020）",
+          "analysis_line": 146,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "危機に配慮したレファレンスの提案。個別紹介規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：危機に配慮したレファレンスの提案。個別紹介規則は未確認。（K0020）",
+          "analysis_line": 147,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "概念提案。計算モデルは取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：概念提案。計算モデルは取得範囲で未確認。（K0020）",
+          "analysis_line": 148,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "原著抄録のみの確認。定量評価・危機推定精度・紹介の効果を推測しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：原著抄録のみの確認。定量評価・危機推定精度・紹介の効果を推測しない。（K0020）",
+          "analysis_line": 149,
+          "knowledge_unit_refs": [
+            "K0020"
+          ],
+          "evidence_refs": [
+            "E0088"
+          ],
+          "source_refs": [
+            "SRC-000359"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C12",
+      "name": "国立国会図書館レファレンス協同DB・災害情報",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C12 国立国会図書館レファレンス協同DB・災害情報",
+      "canonical_scope_line": "- 事例区分：直接事例（K0021）",
+      "scope_analysis_line": 151,
+      "analysis_line": 150,
+      "knowledge_unit_scope": [
+        "K0021"
+      ],
+      "evidence_refs": [
+        "E0089",
+        "E0107",
+        "E0108"
+      ],
+      "source_refs": [
+        "SRC-000360",
+        "SRC-000364"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "全国のレファレンス事例等を共同蓄積・公開し地域依存情報の調査資源を提供。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：全国のレファレンス事例等を共同蓄積・公開し地域依存情報の調査資源を提供。（K0021）",
+          "analysis_line": 152,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "事例、調べ方マニュアル、特別コレクション、参加館プロフィール、都道府県防災計画DB、震災文庫横断検索。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：事例、調べ方マニュアル、特別コレクション、参加館プロフィール、都道府県防災計画DB、震災文庫横断検索。（K0021）",
+          "analysis_line": 153,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "旧熱田西町の1959年浸水、一宮市の被害統計、金沢市の災害伝承等の質問例。利用者プロフィールを自動推論するわけではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：旧熱田西町の1959年浸水、一宮市の被害統計、金沢市の災害伝承等の質問例。利用者プロフィールを自動推論するわけではない。（K0021）",
+          "analysis_line": 154,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "事例・調べ方・コレクション・参加館プロフィールのデータとして保持。機械可読関係構造の詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：事例・調べ方・コレクション・参加館プロフィールのデータとして保持。機械可読関係構造の詳細は未確認。（K0021）",
+          "analysis_line": 155,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "国立国会図書館と参加館による共同蓄積・公開。災害関連の外部資源を案内。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：国立国会図書館と参加館による共同蓄積・公開。災害関連の外部資源を案内。（K0021）",
+          "analysis_line": 156,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人手レファレンスの知識源となる事例。初期質問から地域事情を自動推定する機構は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：人手レファレンスの知識源となる事例。初期質問から地域事情を自動推定する機構は未確認。（K0021）",
+          "analysis_line": 157,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "司書の個別質問・停止判断は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：司書の個別質問・停止判断は取得範囲で未確認。（K0021）",
+          "analysis_line": 158,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "地域固有の事例や防災計画・震災文庫等への探索手掛かりを提供。自動紹介は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：地域固有の事例や防災計画・震災文庫等への探索手掛かりを提供。自動紹介は未確認。（K0021）",
+          "analysis_line": 159,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "協同データベース・検索の運用。文脈推定計算モデルは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：協同データベース・検索の運用。文脈推定計算モデルは未確認。（K0021）",
+          "analysis_line": 160,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "地域依存の質問例と資源が確認できるが、個別回答全文の取得範囲に制約、紹介精度や回答の比較効果は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：地域依存の質問例と資源が確認できるが、個別回答全文の取得範囲に制約、紹介精度や回答の比較効果は未確認。（K0021）",
+          "analysis_line": 161,
+          "knowledge_unit_refs": [
+            "K0021"
+          ],
+          "evidence_refs": [
+            "E0089",
+            "E0107",
+            "E0108"
+          ],
+          "source_refs": [
+            "SRC-000360",
+            "SRC-000364"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C13",
+      "name": "Inform USA Standards for Professional Information and Referral",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C13 Inform USA Standards for Professional Information and Referral",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0022、K0023、K0024）",
+      "scope_analysis_line": 163,
+      "analysis_line": 162,
+      "knowledge_unit_scope": [
+        "K0022",
+        "K0023",
+        "K0024"
+      ],
+      "evidence_refs": [
+        "E0090",
+        "E0091",
+        "E0092",
+        "E0093",
+        "E0094",
+        "E0095",
+        "E0096"
+      ],
+      "source_refs": [
+        "SRC-000361"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "情報・紹介・支援事業の規範。実装比較ではなく技術・業務参照規格。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：情報・紹介・支援事業の規範。実装比較ではなく技術・業務参照規格。（K0022、K0023、K0024）",
+          "analysis_line": 164,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023",
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0091",
+            "E0092",
+            "E0093",
+            "E0094",
+            "E0095",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "対話・傾聴・ニーズ探索、相談接触記録、資源DB、同意下でのフォロー情報。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：対話・傾聴・ニーズ探索、相談接触記録、資源DB、同意下でのフォロー情報。（K0022、K0023、K0024）",
+          "analysis_line": 165,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0023",
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0091",
+            "E0092",
+            "E0093",
+            "E0094",
+            "E0095",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "担当専門職によるニーズ探索と相談段階の記録。固定潜在状態分類の仕様は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：担当専門職によるニーズ探索と相談段階の記録。固定潜在状態分類の仕様は取得範囲で未確認。（K0022）",
+          "analysis_line": 166,
+          "knowledge_unit_refs": [
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0093",
+            "E0095"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "組織・所在地・サービスの階層、資格、受付方法、分類コードと定義、変更履歴。外部提供のHSDS整合を推奨。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：組織・所在地・サービスの階層、資格、受付方法、分類コードと定義、変更履歴。外部提供のHSDS整合を推奨。（K0023）",
+          "analysis_line": 167,
+          "knowledge_unit_refs": [
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "機械可読の分類体系・下位分類・変更履歴・更新管理、211HSIS推奨（必須ではない）。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：機械可読の分類体系・下位分類・変更履歴・更新管理、211HSIS推奨（必須ではない）。（K0023）",
+          "analysis_line": 168,
+          "knowledge_unit_refs": [
+            "K0023"
+          ],
+          "evidence_refs": [
+            "E0091",
+            "E0092"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専門職の対話によるニーズ探索。自動推定アルゴリズムは規格抜粋では未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：専門職の対話によるニーズ探索。自動推定アルゴリズムは規格抜粋では未確認。（K0022）",
+          "analysis_line": 169,
+          "knowledge_unit_refs": [
+            "K0022"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0093",
+            "E0095"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "電話・メール・ライブチャット・テキスト等、傾聴、本人同意・安全を前提に受領や未充足理由を確認。質問選択の計算式は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：電話・メール・ライブチャット・テキスト等、傾聴、本人同意・安全を前提に受領や未充足理由を確認。質問選択の計算式は未確認。（K0022、K0024）",
+          "analysis_line": 170,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0093",
+            "E0094",
+            "E0095",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "情報・紹介・支援、自己サービスにも専門職接続手段を併設し、必要に応じ追加紹介。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：情報・紹介・支援、自己サービスにも専門職接続手段を併設し、必要に応じ追加紹介。（K0022、K0024）",
+          "analysis_line": 171,
+          "knowledge_unit_refs": [
+            "K0022",
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0090",
+            "E0093",
+            "E0094",
+            "E0095",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "資源DB、分類体系、記録・連携の規範。特定分類器・推薦モデルは指定された実証事例ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：資源DB、分類体系、記録・連携の規範。特定分類器・推薦モデルは指定された実証事例ではない。（K0023、K0024）",
+          "analysis_line": 172,
+          "knowledge_unit_refs": [
+            "K0023",
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0091",
+            "E0092",
+            "E0094",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "ニーズ充足・支援後状況改善を指標例としフォローアップ・データ連携・調査で把握。規範であって実測の成功率・因果効果ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：ニーズ充足・支援後状況改善を指標例としフォローアップ・データ連携・調査で把握。規範であって実測の成功率・因果効果ではない。（K0024）",
+          "analysis_line": 173,
+          "knowledge_unit_refs": [
+            "K0024"
+          ],
+          "evidence_refs": [
+            "E0094",
+            "E0096"
+          ],
+          "source_refs": [
+            "SRC-000361"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C14",
+      "name": "Walker・Colemanの冒頭質問からの難易度予測",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C14 Walker・Colemanの冒頭質問からの難易度予測",
+      "canonical_scope_line": "- 事例区分：直接事例（K0025、K0026）",
+      "scope_analysis_line": 175,
+      "analysis_line": 174,
+      "knowledge_unit_scope": [
+        "K0025",
+        "K0026"
+      ],
+      "evidence_refs": [
+        "E0097",
+        "E0098",
+        "E0099",
+        "E0100",
+        "E0101",
+        "E0102"
+      ],
+      "source_refs": [
+        "SRC-000362"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "大学図書館チャットの冒頭発話から相対難易度の容易・困難を識別する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：大学図書館チャットの冒頭発話から相対難易度の容易・困難を識別する。（K0025）",
+          "analysis_line": 176,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Kansas State University Libraries 2013年8月～2018年3月15690チャット、終了時に担当者が原文・Question Type・READ Scale・所要時間等を記録。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：Kansas State University Libraries 2013年8月～2018年3月15690チャット、終了時に担当者が原文・Question Type・READ Scale・所要時間等を記録。（K0025）",
+          "analysis_line": 177,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "READ由来の相対難易度二値を推定。利用者の能力や生活上のニーズではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：READ由来の相対難易度二値を推定。利用者の能力や生活上のニーズではない。（K0025）",
+          "analysis_line": 178,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "TF-IDF、Doc2Vec、専門知識タグ等の特徴量と難易度ラベル。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：TF-IDF、Doc2Vec、専門知識タグ等の特徴量と難易度ラベル。（K0025）",
+          "analysis_line": 179,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "既存業務ログと専門タグ特徴を用い640構成を比較。詳細タグ獲得・更新方式は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：既存業務ログと専門タグ特徴を用い640構成を比較。詳細タグ獲得・更新方式は取得範囲で未確認。（K0025）",
+          "analysis_line": 180,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "冒頭発話を入力とする難易度二値分類。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：冒頭発話を入力とする難易度二値分類。（K0025）",
+          "analysis_line": 181,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "追加質問・停止機構は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：追加質問・停止機構は取得範囲で未確認。（K0025）",
+          "analysis_line": 182,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "難易度の予測は対応者割当の補助候補となり得るが、適切な割当の実運用評価は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：難易度の予測は対応者割当の補助候補となり得るが、適切な割当の実運用評価は確認できない。（K0025、K0026）",
+          "analysis_line": 183,
+          "knowledge_unit_refs": [
+            "K0025",
+            "K0026"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099",
+            "E0100",
+            "E0101",
+            "E0102"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "TF-IDF・Doc2Vec・専門知識タグ等の組合せ640構成、ROC AUC比較。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：TF-IDF・Doc2Vec・専門知識タグ等の組合せ640構成、ROC AUC比較。（K0025）",
+          "analysis_line": 184,
+          "knowledge_unit_refs": [
+            "K0025"
+          ],
+          "evidence_refs": [
+            "E0097",
+            "E0098",
+            "E0099"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "READ有効ラベル学習10162・テスト1753、平均AUC .7700/.6631、最大 .8247/.7174。質問種別差、少数種別のAUCは不安定又は計算不能。紹介到達性・正しい相談先の評価ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：READ有効ラベル学習10162・テスト1753、平均AUC .7700/.6631、最大 .8247/.7174。質問種別差、少数種別のAUCは不安定又は計算不能。紹介到達性・正しい相談先の評価ではない。（K0026）",
+          "analysis_line": 185,
+          "knowledge_unit_refs": [
+            "K0026"
+          ],
+          "evidence_refs": [
+            "E0100",
+            "E0101",
+            "E0102"
+          ],
+          "source_refs": [
+            "SRC-000362"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C15",
+      "name": "横浜市立図書館レファレンス運用",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C15 横浜市立図書館レファレンス運用",
+      "canonical_scope_line": "- 事例区分：直接事例（K0027）",
+      "scope_analysis_line": 187,
+      "analysis_line": 186,
+      "knowledge_unit_scope": [
+        "K0027"
+      ],
+      "evidence_refs": [
+        "E0103",
+        "E0104",
+        "E0105",
+        "E0106"
+      ],
+      "source_refs": [
+        "SRC-000363"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "資料探索相談の受付と地域・所蔵・質問種別に応じた対応。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：資料探索相談の受付と地域・所蔵・質問種別に応じた対応。（K0027）",
+          "analysis_line": 188,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "申込み、在住・在勤・在学条件、横浜関連又は固有所蔵資料への質問、事例・目録。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：申込み、在住・在勤・在学条件、横浜関連又は固有所蔵資料への質問、事例・目録。（K0027）",
+          "analysis_line": 189,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "本人申告等で確認する地域条件・質問対象・相談種別。自動推定プロフィールは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：本人申告等で確認する地域条件・質問対象・相談種別。自動推定プロフィールは未確認。（K0027）",
+          "analysis_line": 190,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "受付資格・例外・直接回答可能範囲、テーマ別リスト・調べ方・目録。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：受付資格・例外・直接回答可能範囲、テーマ別リスト・調べ方・目録。（K0027）",
+          "analysis_line": 191,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "プライバシー配慮して事例編集・公開し、蔵書検索で見つけにくい資料目録等を提供。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：プライバシー配慮して事例編集・公開し、蔵書検索で見つけにくい資料目録等を提供。（K0027）",
+          "analysis_line": 192,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "明示条件による受付判断。初期発話からの自動推定は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：明示条件による受付判断。初期発話からの自動推定は確認できない。（K0027）",
+          "analysis_line": 193,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "来館・電話・手紙・電子申請。対話質問最適化・停止規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：来館・電話・手紙・電子申請。対話質問最適化・停止規則は未確認。（K0027）",
+          "analysis_line": 194,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "市外は原則居住地図書館を案内、横浜関連・固有所蔵資料の例外。医療健康法律等に直接回答できない場合も調査資料を支援する。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：市外は原則居住地図書館を案内、横浜関連・固有所蔵資料の例外。医療健康法律等に直接回答できない場合も調査資料を支援する。（K0027）",
+          "analysis_line": 195,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人手運用の受付・対応規則。自動分類器・ルーティング計算モデルは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：人手運用の受付・対応規則。自動分類器・ルーティング計算モデルは未確認。（K0027）",
+          "analysis_line": 196,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "電子回答の目安1週間を公表。相談先判断の精度・紹介到達率の比較評価は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：電子回答の目安1週間を公表。相談先判断の精度・紹介到達率の比較評価は取得範囲で未確認。（K0027）",
+          "analysis_line": 197,
+          "knowledge_unit_refs": [
+            "K0027"
+          ],
+          "evidence_refs": [
+            "E0103",
+            "E0104",
+            "E0105",
+            "E0106"
+          ],
+          "source_refs": [
+            "SRC-000363"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C16",
+      "name": "Finch・Realの公共図書館ソーシャルワーカー研究",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C16 Finch・Realの公共図書館ソーシャルワーカー研究",
+      "canonical_scope_line": "- 事例区分：直接事例（K0028）",
+      "scope_analysis_line": 199,
+      "analysis_line": 198,
+      "knowledge_unit_scope": [
+        "K0028"
+      ],
+      "evidence_refs": [
+        "E0109",
+        "E0110"
+      ],
+      "source_refs": [
+        "SRC-000365"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "公共図書館と福祉職の協働の在り方を質的に調べる。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：公共図書館と福祉職の協働の在り方を質的に調べる。（K0028）",
+          "analysis_line": 200,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "複数の公共図書館システムに勤務するソーシャルワーカーへのインタビュー。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：複数の公共図書館システムに勤務するソーシャルワーカーへのインタビュー。（K0028）",
+          "analysis_line": 201,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "関与、自己決定、孤立、トラウマへの配慮、安全と包摂の観点。個人ニーズの自動状態表現は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：関与、自己決定、孤立、トラウマへの配慮、安全と包摂の観点。個人ニーズの自動状態表現は確認できない。（K0028）",
+          "analysis_line": 202,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "面接由来の質的テーマ。機械可読な状態表現・資源グラフは原著本文未取得のため未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：面接由来の質的テーマ。機械可読な状態表現・資源グラフは原著本文未取得のため未確認。（K0028）",
+          "analysis_line": 203,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質的面接からテーマ抽出。資源知識構築・更新の詳細は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：質的面接からテーマ抽出。資源知識構築・更新の詳細は未確認。（K0028）",
+          "analysis_line": 204,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "福祉職の観点の分析であり、個別ニーズ推定の性能は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：福祉職の観点の分析であり、個別ニーズ推定の性能は確認できない。（K0028）",
+          "analysis_line": 205,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "具体的な個別相談の質問項目・停止手順は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：具体的な個別相談の質問項目・停止手順は取得範囲で未確認。（K0028）",
+          "analysis_line": 206,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "利用者・連携機関・職員との関与をテーマ化。紹介先選択の具体規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：利用者・連携機関・職員との関与をテーマ化。紹介先選択の具体規則は未確認。（K0028）",
+          "analysis_line": 207,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "質的インタビュー。計算モデルは未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：質的インタビュー。計算モデルは未確認。（K0028）",
+          "analysis_line": 208,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "抄録から5テーマを確認。本文未取得のため標本・詳細手順・実受領や紹介の定量評価は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：抄録から5テーマを確認。本文未取得のため標本・詳細手順・実受領や紹介の定量評価は未確認。（K0028）",
+          "analysis_line": 209,
+          "knowledge_unit_refs": [
+            "K0028"
+          ],
+          "evidence_refs": [
+            "E0109",
+            "E0110"
+          ],
+          "source_refs": [
+            "SRC-000365"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C17",
+      "name": "Social Workers in the Library（SWITL）",
+      "case_role": "direct",
+      "canonical_case_role": "直接事例",
+      "canonical_header": "### C17 Social Workers in the Library（SWITL）",
+      "canonical_scope_line": "- 事例区分：直接事例（K0029）",
+      "scope_analysis_line": 211,
+      "analysis_line": 210,
+      "knowledge_unit_scope": [
+        "K0029"
+      ],
+      "evidence_refs": [
+        "E0111",
+        "E0112",
+        "E0113",
+        "E0126",
+        "E0127",
+        "E0128",
+        "E0129",
+        "E0130"
+      ],
+      "source_refs": [
+        "SRC-000366"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館と福祉職が連携し、住民の社会福祉情報ニーズに対して短時間個別情報相談・地域資源紹介を提供。継続ケースワーク契約ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：図書館と福祉職が連携し、住民の社会福祉情報ニーズに対して短時間個別情報相談・地域資源紹介を提供。継続ケースワーク契約ではない。（K0029）",
+          "analysis_line": 212,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専用電話による事前確認、本人の相談内容、待機時の書籍・資源ガイド、相談用パンフレット・機関連絡先・バインダー、PC・ネット・翻訳回線、利用者アンケート・職員等面接。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：専用電話による事前確認、本人の相談内容、待機時の書籍・資源ガイド、相談用パンフレット・機関連絡先・バインダー、PC・ネット・翻訳回線、利用者アンケート・職員等面接。（K0029）",
+          "analysis_line": 213,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "教育、緊急生活支援、雇用、喪失・家族・高齢者問題、健康、移民、住居、食料、識字、法律、支援グループ等の相談対象。健康状態等の推定クラスではなく情報ニーズの対象領域。個人状態の機械可読表現は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：教育、緊急生活支援、雇用、喪失・家族・高齢者問題、健康、移民、住居、食料、識字、法律、支援グループ等の相談対象。健康状態等の推定クラスではなく情報ニーズの対象領域。個人状態の機械可読表現は未確認。（K0029）",
+          "analysis_line": 214,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "資源ガイド・パンフレット・機関連絡先・資料バインダーと図書館資料。資源間関係・DB構造・資格照合規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：資源ガイド・パンフレット・機関連絡先・資料バインダーと図書館資料。資源間関係・DB構造・資格照合規則は未確認。（K0029）",
+          "analysis_line": 215,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "司書側が補足資料と広報・予約調整、福祉職が専門相談。資源・FAQの充実と職員認知の向上が改善候補。個別資源の検証・更新方法は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：司書側が補足資料と広報・予約調整、福祉職が専門相談。資源・FAQの充実と職員認知の向上が改善候補。個別資源の検証・更新方法は未確認。（K0029）",
+          "analysis_line": 216,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専用電話の事前確認と福祉職の対面相談でニーズを確認。個別質問文、選択基準、モデルによる潜在ニーズ推定は本文で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：専用電話の事前確認と福祉職の対面相談でニーズを確認。個別質問文、選択基準、モデルによる潜在ニーズ推定は本文で未確認。（K0029）",
+          "analysis_line": 217,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "専用電話screeningと予約、2～3名の福祉職が2時間枠で約20分の個別相談、追加質問があれば再予約可能。翻訳回線・個室を整備。自動質問選択・推論停止規則は未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：専用電話screeningと予約、2～3名の福祉職が2時間枠で約20分の個別相談、追加質問があれば再予約可能。翻訳回線・個室を整備。自動質問選択・推論停止規則は未確認。（K0029）",
+          "analysis_line": 218,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "図書館職員が運営・予約・補足情報、NASW福祉職が相談・地域サービスの紹介。法律相談への紹介も対象に含む。個々の紹介先を決める規則・実受領は原著で確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：図書館職員が運営・予約・補足情報、NASW福祉職が相談・地域サービスの紹介。法律相談への紹介も対象に含む。個々の紹介先を決める規則・実受領は原著で確認できない。（K0029）",
+          "analysis_line": 219,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "人間によるscreening、予約調整、専門職の役割分担と情報資源利用。自動推定・最適化アルゴリズムは確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：人間によるscreening、予約調整、専門職の役割分担と情報資源利用。自動推定・最適化アルゴリズムは確認できない。（K0029）",
+          "analysis_line": 220,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "2009年10月～2011年12月27開催、電話面接193人、NASW対応116人、電話相談13人、飛込み10人。匿名アンケート有効41件、有用性平均3.74/4（SD .59）、専門性4.68/5（SD .79）。時間不足、広報、ニーズの自己認識、資源・FAQ、提供機会、費用対効果等の改善要求。自己報告・質的評価で紹介先実受領・生活改善の比較実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：2009年10月～2011年12月27開催、電話面接193人、NASW対応116人、電話相談13人、飛込み10人。匿名アンケート有効41件、有用性平均3.74/4（SD .59）、専門性4.68/5（SD .79）。時間不足、広報、ニーズの自己認識、資源・FAQ、提供機会、費用対効果等の改善要求。自己報告・質的評価で紹介先実受領・生活改善の比較実証ではない。（K0029）",
+          "analysis_line": 221,
+          "knowledge_unit_refs": [
+            "K0029"
+          ],
+          "evidence_refs": [
+            "E0111",
+            "E0112",
+            "E0113",
+            "E0126",
+            "E0127",
+            "E0128",
+            "E0129",
+            "E0130"
+          ],
+          "source_refs": [
+            "SRC-000366"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "C18",
+      "name": "AHRQ/Wallaceらの救急部門から211への社会的ニーズ紹介",
+      "case_role": "adjacent",
+      "canonical_case_role": "隣接事例",
+      "canonical_header": "### C18 AHRQ/Wallaceらの救急部門から211への社会的ニーズ紹介",
+      "canonical_scope_line": "- 事例区分：隣接事例（K0030、K0031）",
+      "scope_analysis_line": 223,
+      "analysis_line": 222,
+      "knowledge_unit_scope": [
+        "K0030",
+        "K0031"
+      ],
+      "evidence_refs": [
+        "E0114",
+        "E0115",
+        "E0116",
+        "E0117",
+        "E0118",
+        "E0131",
+        "E0132",
+        "E0133",
+        "E0134",
+        "E0135",
+        "E0136",
+        "E0137",
+        "E0138"
+      ],
+      "source_refs": [
+        "SRC-000367",
+        "SRC-000368"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "D01",
+          "factor_label": "Problem Formulation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "Utah大学病院救急部門に社会的ニーズのscreening・本人希望による211紹介を導入し、reachとadoptionを評価する。図書館適用の実証ではない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D01 Problem Formulation：Utah大学病院救急部門に社会的ニーズのscreening・本人希望による211紹介を導入し、reachとadoptionを評価する。図書館適用の実証ではない。（K0030、K0031）",
+          "analysis_line": 224,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0131",
+            "E0132",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D02",
+          "factor_label": "Information Sources",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "10項目の自己入力/口頭回答、本人の紹介希望と連絡先・郵便番号、211の接触・紹介記録、病院データウェアハウス、受付職員8人の面接観察、患者助言グループ10人。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D02 Information Sources：10項目の自己入力/口頭回答、本人の紹介希望と連絡先・郵便番号、211の接触・紹介記録、病院データウェアハウス、受付職員8人の面接観察、患者助言グループ10人。（K0030、K0031）",
+          "analysis_line": 225,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0131",
+            "E0132",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D03",
+          "factor_label": "User Context Modeling",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "食料・住居・交通等の自己申告ニーズ、紹介希望、接触可否、地域機関紹介を区別。医療診断又は真の潜在ニーズ測定ではない。保険・外見等による職員の事前判断は選択バイアスの懸念。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D03 User Context Modeling：食料・住居・交通等の自己申告ニーズ、紹介希望、接触可否、地域機関紹介を区別。医療診断又は真の潜在ニーズ測定ではない。保険・外見等による職員の事前判断は選択バイアスの懸念。（K0030、K0031）",
+          "analysis_line": 226,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0131",
+            "E0132",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D04",
+          "factor_label": "Knowledge Representation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "英西語10二択回答、本人選択の連絡先・郵便番号、REDCapとMediawareの接触・紹介記録を一意IDで連結。地域資源DBの詳細・個別適合規則は取得範囲で未確認。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D04 Knowledge Representation：英西語10二択回答、本人選択の連絡先・郵便番号、REDCapとMediawareの接触・紹介記録を一意IDで連結。地域資源DBの詳細・個別適合規則は取得範囲で未確認。（K0030）",
+          "analysis_line": 227,
+          "knowledge_unit_refs": [
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0131",
+            "E0132"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D05",
+          "factor_label": "Knowledge Acquisition & Construction",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "受付職員を研修し業務に10項目を組込む。項目校正・資源の獲得更新の詳細は今回未確認。事業概要と原著の対象条件の記述差を保持。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D05 Knowledge Acquisition & Construction：受付職員を研修し業務に10項目を組込む。項目校正・資源の獲得更新の詳細は今回未確認。事業概要と原著の対象条件の記述差を保持。（K0030）",
+          "analysis_line": 228,
+          "knowledge_unit_refs": [
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0131",
+            "E0132"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D06",
+          "factor_label": "Context Inference",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "本人回答のニーズ有無を集計し、紹介希望を別に尋ねる。認知障害・外傷・対象外言語等は職員裁量で除外。外見・保険・属性等を職員が直観的に使ったことは実証された推定規則ではなく、偏った観測の懸念。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D06 Context Inference：本人回答のニーズ有無を集計し、紹介希望を別に尋ねる。認知障害・外傷・対象外言語等は職員裁量で除外。外見・保険・属性等を職員が直観的に使ったことは実証された推定規則ではなく、偏った観測の懸念。（K0030、K0031）",
+          "analysis_line": 229,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0131",
+            "E0132",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D07",
+          "factor_label": "Interactive Elicitation",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "10の英西語二択項目を自己又は口頭回答（先行試験平均80秒未満）、ニーズ有無によらず211希望を問う。希望者に退院後48時間以内連絡を案内し、AHRQ事業概要では7日以内のフォロー状況確認を説明。全員の連絡完了・実受領を意味しない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D07 Interactive Elicitation：10の英西語二択項目を自己又は口頭回答（先行試験平均80秒未満）、ニーズ有無によらず211希望を問う。希望者に退院後48時間以内連絡を案内し、AHRQ事業概要では7日以内のフォロー状況確認を説明。全員の連絡完了・実受領を意味しない。（K0030）",
+          "analysis_line": 230,
+          "knowledge_unit_refs": [
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0131",
+            "E0132"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D08",
+          "factor_label": "Support Selection & Routing",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "原著はニーズの有無で紹介を自動確定せず、本人希望者の回答・郵便番号・連絡先を211に共有。担当者が希望チャネル（電話・SMS・メール）で連絡し地域資源紹介。ニーズあり453人となし29人の計482人が211紹介を受け、98人が連絡され地域機関へ紹介された。最終機関での受領とは別。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D08 Support Selection & Routing：原著はニーズの有無で紹介を自動確定せず、本人希望者の回答・郵便番号・連絡先を211に共有。担当者が希望チャネル（電話・SMS・メール）で連絡し地域資源紹介。ニーズあり453人となし29人の計482人が211紹介を受け、98人が連絡され地域機関へ紹介された。最終機関での受領とは別。（K0030、K0031）",
+          "analysis_line": 231,
+          "knowledge_unit_refs": [
+            "K0030",
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0131",
+            "E0132",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D09",
+          "factor_label": "Computational Methods & Models",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "REDCap、211 Mediaware、病院データウェアハウス、一意ID連携、構造化screeningと人手業務。予測分類器や個別紹介先の最適化式は確認できない。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D09 Computational Methods & Models：REDCap、211 Mediaware、病院データウェアハウス、一意ID連携、構造化screeningと人手業務。予測分類器や個別紹介先の最適化式は確認できない。（K0030）",
+          "analysis_line": 232,
+          "knowledge_unit_refs": [
+            "K0030"
+          ],
+          "evidence_refs": [
+            "E0114",
+            "E0115",
+            "E0131",
+            "E0132"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        },
+        {
+          "factor_id": "D10",
+          "factor_label": "Evaluation & Limitations",
+          "canonical_status": null,
+          "applicability": null,
+          "epistemic_status": null,
+          "value": null,
+          "assessment_text": "2019-01-14～2020-02-29（412日）4608接触、2821全回答（61.2%）、1660未screening（うち拒否43%、重症外傷16%）。1324/2821（46.9%）ニーズ申告、453/1324（34.2%）紹介希望、なし29も含め482人、98/482（20.3%）地域機関紹介、384人未到達、98/2821（3.5%）。著者報告98/1324（7.4%）は98人のニーズあり群内訳が不明なため厳密な群内率とはいえない。RE-AIM reach/adoption、記述・t検定・χ²・質的分析。技術的障壁が少なくても職員の選択的screening、患者の羞恥・信頼・記録への懸念、紹介の脱落あり。実サービス受領・ニーズ解決未測定。",
+          "limitations": null,
+          "reference_role": "category_scope",
+          "canonical_line": "- D10 Evaluation & Limitations：2019-01-14～2020-02-29（412日）4608接触、2821全回答（61.2%）、1660未screening（うち拒否43%、重症外傷16%）。1324/2821（46.9%）ニーズ申告、453/1324（34.2%）紹介希望、なし29も含め482人、98/482（20.3%）地域機関紹介、384人未到達、98/2821（3.5%）。著者報告98/1324（7.4%）は98人のニーズあり群内訳が不明なため厳密な群内率とはいえない。RE-AIM reach/adoption、記述・t検定・χ²・質的分析。技術的障壁が少なくても職員の選択的screening、患者の羞恥・信頼・記録への懸念、紹介の脱落あり。実サービス受領・ニーズ解決未測定。（K0031）",
+          "analysis_line": 233,
+          "knowledge_unit_refs": [
+            "K0031"
+          ],
+          "evidence_refs": [
+            "E0116",
+            "E0117",
+            "E0118",
+            "E0133",
+            "E0134",
+            "E0135",
+            "E0136",
+            "E0137",
+            "E0138"
+          ],
+          "source_refs": [
+            "SRC-000367",
+            "SRC-000368"
+          ]
+        }
+      ]
+    }
+  ]
+}
