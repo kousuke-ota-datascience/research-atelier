@@ -48,9 +48,12 @@ jobs:
         continue-on-error: true
         run: |
           curl -fL --max-time 15 https://scottnicholson.com/pubs/triage.pdf -o /tmp/triage.pdf
-          pdftoppm -f 11 -l 11 -scale-to 1200 -png -singlefile /tmp/triage.pdf /tmp/triage
+          python -m pip install pymupdf
           python - <<'PY'
-          import base64
-          data=base64.b64encode(open('/tmp/triage.png','rb').read()).decode()
+          import base64, fitz
+          doc=fitz.open('/tmp/triage.pdf')
+          page=doc[10]
+          print('FIG_TEXT:'+repr(page.get_text()))
+          data=base64.b64encode(page.get_pixmap(matrix=fitz.Matrix(2,2)).tobytes('png')).decode()
           for i in range(0,len(data),1000): print('FIG:'+data[i:i+1000])
           PY
