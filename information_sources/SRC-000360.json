@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000360",
+  "notion_url": "https://app.notion.com/p/430e5855be398160931ee3682f1c0be3",
+  "title": "レファレンス協同データベース 事業概要",
+  "source_type": "Web Page",
+  "authors": "国立国会図書館",
+  "year": null,
+  "journal_or_publisher": "国立国会図書館",
+  "url": "https://crd.ndl.go.jp/jp/about/overview/index.html",
+  "doi": null,
+  "reliability_note": "事業運営主体の公式説明。自動ルーティングの評価資料ではない。"
+}

@@ -1,0 +1,27 @@
+name: Validate INV-000053 source metadata
+on:
+  push:
+    branches: [validation/inv-000053-sources]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema
+      - run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          schema=json.loads(Path('schemas/v2/information_source.schema.json').read_text())
+          validator=Draft202012Validator(schema,format_checker=FormatChecker())
+          for n in range(354,362):
+              p=Path(f'information_sources/SRC-{n:06}.json')
+              b=p.read_bytes()
+              validator.validate(json.loads(b))
+              assert json.loads(b)['source_id']==p.stem
+              print(p,hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest(), 'PASS')
+          PY

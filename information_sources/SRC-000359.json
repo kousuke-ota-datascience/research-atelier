@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000359",
+  "notion_url": "https://app.notion.com/p/430e5855be39812e84f6c76dc1ab202d",
+  "title": "“I’m Not a Social Worker”: An Information Service Model for Working with Patrons in Crisis",
+  "source_type": "Journal Article",
+  "authors": "Lynn Westbrook",
+  "year": 2015,
+  "journal_or_publisher": "The Library Quarterly",
+  "url": "https://doi.org/10.1086/679023",
+  "doi": "10.1086/679023",
+  "reliability_note": "出版社抄録確認。提案モデルであり自動推論の実装ではない。"
+}

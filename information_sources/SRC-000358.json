@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000358",
+  "notion_url": "https://app.notion.com/p/430e5855be39815c8fecfb79d0af2615",
+  "title": "Using Machine Learning and Natural Language Processing to Analyze Library Chat Reference Transcripts",
+  "source_type": "Journal Article",
+  "authors": "Yongming Wang",
+  "year": 2022,
+  "journal_or_publisher": "Information Technology and Libraries",
+  "url": "https://doi.org/10.6017/ital.v41i3.14967",
+  "doi": "10.6017/ital.v41i3.14967",
+  "reliability_note": "出版社PDF本文テキスト確認。レファレンス/非レファレンス二値分類の研究で、多分類の振り分けは今後の課題。PDF画像取得不可。"
+}

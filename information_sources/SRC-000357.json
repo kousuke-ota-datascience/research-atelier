@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000357",
+  "notion_url": "https://app.notion.com/p/430e5855be398122bf15f4743f9f2a2d",
+  "title": "Digital Reference Triage: Factors Influencing Question Routing and Assignment",
+  "source_type": "Journal Article",
+  "authors": "Jeffrey Pomerantz; Scott Nicholson; R. David Lankes",
+  "year": 2003,
+  "journal_or_publisher": "The Library Quarterly",
+  "url": "https://doi.org/10.1086/603392",
+  "doi": "10.1086/603392",
+  "reliability_note": "一次論文候補。本文の精査を要する。"
+}
