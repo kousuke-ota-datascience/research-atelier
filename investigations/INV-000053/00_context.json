@@ -42,7 +42,9 @@
     "D07 Interactive Elicitation：追加質問・情報取得・状態更新・停止条件。",
     "D08 Support Selection & Routing：支援方法の選択・振り分け。",
     "D09 Computational Methods & Models：計算手法・アルゴリズム・モデル。",
-    "D10 Evaluation & Limitations：評価方法・評価結果・適用限界。"
+    "D10 Evaluation & Limitations：評価方法・評価結果・適用限界。",
+    "参照Framework: docs/30\\_research\\_methods/case\\_collection/L3\\_frameworks/user\\_context\\_inference\\_and\\_support\\_[selection.md](http://selection.md); commit 946112dc2a3be70ec36eb9815f548ea84462090c; blob d02f1459c8b4a795d366202d4b7eb2077b9e7d7e。2026-12-08 Human採択。",
+    "既存学習者状態・教材要件推論Frameworkを参照し、D03を利用者文脈の表現、D06を文脈推論、D08を支援方法の選択へ再構成した。推論対象と支援方法が教材に限定されないためである。"
   ],
   "frozen_at": "2026-12-08T13:36:07.176Z"
 }
