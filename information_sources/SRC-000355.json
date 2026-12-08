@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000355",
+  "notion_url": "https://app.notion.com/p/430e5855be398146a664cceb406d7c69",
+  "title": "Conformal Intent Classification and Clarification for Fast and Accurate Intent Recognition",
+  "source_type": "Conference Paper",
+  "authors": "Floris den Hengst; Ralf Wolter; Patrick Altmeyer; Arda Kaygan",
+  "year": 2024,
+  "journal_or_publisher": "Findings of NAACL 2024",
+  "url": "https://aclanthology.org/2024.findings-naacl.156/",
+  "doi": "10.18653/v1/2024.findings-naacl.156",
+  "reliability_note": "対話意図分類の隣接事例。図書館適用の検証ではない。"
+}

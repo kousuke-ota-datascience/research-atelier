@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000354",
+  "notion_url": "https://app.notion.com/p/430e5855be3981948b3cc2927d29a012",
+  "title": "Question Analysis of the Collaborative Digital Reference Service at the National Library of Korea",
+  "source_type": "Journal Article",
+  "authors": "Hye Rhan Chang; Kyung Suk Yi",
+  "year": 2014,
+  "journal_or_publisher": "Journal of the Korean Society for Information Management",
+  "url": "https://journal.kci.go.kr/kosim/archive/articleView?artiId=ART001946168",
+  "doi": "10.3743/KOSIM.2014.31.4.007",
+  "reliability_note": "出版社抄録確認。質問分析研究であり自動分類器の実装ではない。"
+}

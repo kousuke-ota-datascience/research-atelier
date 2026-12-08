@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000361",
+  "notion_url": "https://app.notion.com/p/430e5855be3981d98ef6e66b57e1c449",
+  "title": "Standards - Inform USA (formerly AIRS, the Alliance of Information and Referral Systems)",
+  "source_type": "Web Page",
+  "authors": "Inform USA",
+  "year": null,
+  "journal_or_publisher": "Inform USA",
+  "url": "https://www.informusa.org/standards",
+  "doi": null,
+  "reliability_note": "コミュニティ支援の公式規範。特定システムの評価結果ではない。"
+}

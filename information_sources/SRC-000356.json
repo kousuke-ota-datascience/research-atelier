@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000356",
+  "notion_url": "https://app.notion.com/p/430e5855be3981c8a92aec3c1941c9f9",
+  "title": "Understanding academic library virtual reference at scale: a multi-institutional content analysis of chat transcripts",
+  "source_type": "Journal Article",
+  "authors": "Margaret Sinclair Brown-Sica; Rebecca A. Croxton; Jennifer Church-Duran",
+  "year": 2026,
+  "journal_or_publisher": "Reference Services Review",
+  "url": "https://doi.org/10.1108/RSR-04-2026-0078",
+  "doi": "10.1108/RSR-04-2026-0078",
+  "reliability_note": "出版社本文確認。大学図書館のチャット記録分析で公共図書館への一般化に留意。"
+}
