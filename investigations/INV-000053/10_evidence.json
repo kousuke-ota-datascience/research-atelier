@@ -1,0 +1,1926 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000053",
+  "rq_id": "RQ-000051",
+  "snapshot_at": "2026-12-08T23:13:00+09:00",
+  "sources": [
+    {
+      "source_id": "SRC-000333",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "d662d7d349c5d4d1b33dd1a57e263ab21da6dd45"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dbb696c4288f58be29"
+    },
+    {
+      "source_id": "SRC-000336",
+      "source_revision": {
+        "commit_sha": "c975ffca659a6d1ace09b82fc167657d7b269f75",
+        "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    },
+    {
+      "source_id": "SRC-000346",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "20820a3cb769818f927e3a0910cbb1da1a24cabc"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be39814fa512fbd5c00a391d"
+    },
+    {
+      "source_id": "SRC-000347",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "9ef0bf55bed032ce21f17f37a7be2a696ec962da"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193"
+    },
+    {
+      "source_id": "SRC-000350",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "630acdf6ced43fb55928c26ac8cba9ec26a1d95b"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/42ae5855be39819ab63fe9b5f3509bf8"
+    },
+    {
+      "source_id": "SRC-000354",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "0eb360b27a5b78ecefd437fe1754092d73e9cb9d"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981948b3cc2927d29a012"
+    },
+    {
+      "source_id": "SRC-000355",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "e3e8107910dc3bdf56f101f26fa85dc21486dd7d"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be398146a664cceb406d7c69"
+    },
+    {
+      "source_id": "SRC-000356",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "4e636e48982a3403cac389058caca824f36d3e4b"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981c8a92aec3c1941c9f9"
+    },
+    {
+      "source_id": "SRC-000357",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "639aa574ad10a4db7741d8015394ab357cc74004"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be398122bf15f4743f9f2a2d"
+    },
+    {
+      "source_id": "SRC-000358",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "829fb42ae352e2d77c2363f8a65b7b0b3655c56c"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be39815c8fecfb79d0af2615"
+    },
+    {
+      "source_id": "SRC-000359",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "a3b42da21e6b762c666b843122cbced67ccaabb7"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be39812e84f6c76dc1ab202d"
+    },
+    {
+      "source_id": "SRC-000360",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "48096f90e0140ab6e1fd139ff3095cfa8ced2c55"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be398160931ee3682f1c0be3"
+    },
+    {
+      "source_id": "SRC-000361",
+      "source_revision": {
+        "commit_sha": "8bffa78640d0f13196c9ab27ae71d744dcc83731",
+        "blob_sha": "7cb9b33df1d18b18dba4dc7a92b32e0ed647c6fb"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981d98ef6e66b57e1c449"
+    },
+    {
+      "source_id": "SRC-000362",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "5593d55ecb5cdc4ca68d3e67a2c3aa6f6211ca11"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be39819faf73c9879b346d73"
+    },
+    {
+      "source_id": "SRC-000363",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "93a5a5be6a1ffe74d7982fda104dc6cc417055df"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981e78a27e986e0e7a293"
+    },
+    {
+      "source_id": "SRC-000364",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "91ede5774419e0a5447b224f3034e466369ee10f"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981cca5fbc708a787524a"
+    },
+    {
+      "source_id": "SRC-000365",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "24590eb75372336da8bdfcd1350d82c0b2e1509a"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be39812aaa3bc0d4a8a8aae9"
+    },
+    {
+      "source_id": "SRC-000366",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "5f90636bc517abc7044f2510e62444be14196c25"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981649e55e8d21ecf416b"
+    },
+    {
+      "source_id": "SRC-000367",
+      "source_revision": {
+        "commit_sha": "8cd52631a9758f9cad073df67026546a55c37a06",
+        "blob_sha": "cb28a11dff7e64d0526436e9526e6dcc91d358ef"
+      },
+      "accessed_at": "2026-12-08T23:13:00+09:00",
+      "notion_url": "https://app.notion.com/p/430e5855be3981d0b6e7d7baa7b5df5b"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "INEX 2014の書籍探索実験では専門的書誌情報（出版社、ISBN、説明等）と利用者生成情報（タグ、レビュー、評価等）を参照できるインタフェースを使用した。",
+      "source_locator": "§3.1 Social Book Search; §3.4 Interfaces, p.486",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981108529cbdee16a6476",
+          "title": "EV-000608"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "多段階インタフェースはExplore、Focus、Refineを切り替えられる。Exploreでは同じ検索語に対して異なるファセットを適用した結果を二列に並べ、探索範囲を広く見渡せるようにした。",
+      "source_locator": "§3.4 Interfaces, pp.486–489, Fig.4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d8b58fd09cf38eb59a",
+          "title": "EV-000609"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "参加者41名のうち多段階UIを22名、ベースラインUIを19名が使用し、目的指向・非目的指向の探索課題を実施した。",
+      "source_locator": "§3.5 Participants, p.489",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b4acc7d446fca65ce4",
+          "title": "EV-000610"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "非目的指向課題で収集した書籍数の中央値は多段階UIで2冊、ベースラインで1冊となり、有意差が報告された。目的指向課題では有意差が報告されていない。",
+      "source_locator": "§4 Results, Table 5, pp.491–492",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f2a23ffed6b2f8256e",
+          "title": "EV-000611"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "セッション長、検索回数、閲覧書籍数について、UI間の有意な差は報告されなかった。",
+      "source_locator": "§4 Results, Tables 2–4, pp.490–491",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812d876cd3a2437bf4c6",
+          "title": "EV-000612"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "INEX 2014のExplore段階では各列の書籍タイトルとレビュー評価を表示し、書籍選択時のポップアップで専門的メタデータとレビュー・タグを別タブで提示する。",
+      "source_locator": "§3.4 Interfaces, pp.487–488, Figs.4–5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398192adf4c21a1e7eb32d",
+          "title": "EV-000630"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "INEX 2014のFocus段階は書籍の詳細メタデータを検索結果に表示し、左側のFilter by TopicsおよびFilter by User tagsで既存の分類値・利用者タグによる結果の絞り込みを提供する。",
+      "source_locator": "§3.4 Interfaces, p.488, Fig.6",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981859143c58ce2470287",
+          "title": "EV-000631"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "両UIはPyIRE上で構築し、共通のElasticSearchバックエンドで自由文検索・ファセット検索・書籍メタデータ取得を提供する。",
+      "source_locator": "§3.4 System and Interfaces, p.485 (PDF p.6)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810dabcfe39b18521f51",
+          "title": "EV-000639"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "入力クエリ、提示書籍、ページ送り、選択ファセット、詳細閲覧、閲覧メタデータ、book-bagへの追加・削除を時刻付きで記録し、参加者と課題に紐付けた。",
+      "source_locator": "§3.4 System and Interfaces, p.485",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b29543ea5cd8ffe7f4",
+          "title": "EV-000640"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "book-bagは選択書籍の再閲覧・削除を許す。Exploreの利用者は列ごとに適用するフィルタを選択でき、検索履歴や選択書籍のメモも表示される。",
+      "source_locator": "§3.4, pp.485–487, Figs.2,4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398104beffe8ceed3488c6",
+          "title": "EV-000641"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "Refineはbook-bagに1冊以上入れた後に利用でき、選択済み書籍に重点を置く。Focusと同じクエリ・フィルタ・結果の簡略表示に加え、選択書籍に対して類似と定義された書籍を提示し、個別書籍のボタンで対応する類似書籍を強調して一覧上位に移す。",
+      "source_locator": "§3.4, p.489, Fig.7",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981cfae2bde83b891ff8d",
+          "title": "EV-000642"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "Amazonの書籍記述約150万件にLibraryThingの情報を付加したコレクションを使用する。ISBN単位のXMLレコードで書誌属性、DDC、Amazonの件名・カテゴリ、タグ・評価・レビューを別フィールドとして持つ。同一著作の版違いが複数レコードになることがある。",
+      "source_locator": "§3.1, pp.482–483",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398180bc4dfacee7c68ac6",
+          "title": "EV-000676"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "使用データのDDC付与率は61%であり、一部Amazon件名には書籍と関係しないとみられるノイズがある。著者は短いデータ収集期間と少数参加者も制約として明示した。",
+      "source_locator": "§3.1, p.482; §5, p.492",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000333",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811a8329f9774fb71805",
+          "title": "EV-000677"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "QulacはTREC Web Track 2009–2012に基づく198トピック・762ファセットに対する1万件超の質問回答ペアをクラウドソーシングで収集したオフライン評価データセットである。",
+      "source_locator": "Abstract; §1 Introduction",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814d8463df594ffd131e",
+          "title": "EV-000617"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "質問候補検索、質問選択、文書検索からなる枠組みを提案し、原クエリと過去の質問回答履歴をニューラル質問選択モデルの入力とする。利用者の応答後に文書を再検索する。",
+      "source_locator": "§1 Introduction; Fig.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e7bef1fa7d592e52a4",
+          "title": "EV-000618"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "最適な質問を選択できるoracle実験では、一つの良い質問によってP@1が170%以上改善したと著者は報告する。これは実際の自動質問選択器の性能値ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398188b695d4a01e03d3e8",
+          "title": "EV-000619"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "BERT-LeaQuRでは原クエリと既存質問候補をBERTでそれぞれ高次元表現へ変換し、全結合ネットワークとsoftmaxで候補の関連確率を算出する。Wikipediaで事前学習したBERTをQulacで3 epoch微調整する。",
+      "source_locator": "§5.1 Question Retrieval Model, arXiv:1907.06554, PDF p.5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aeac40d24d40936aac",
+          "title": "EV-000645"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "NeuQSは原クエリ、候補質問、過去の質問回答ペアの平均埋め込み、上位文書の検索スコアおよび検索性能予測スコアを結合して質問を順位付けする。表現にはBERT-baseのCLSを用いる。",
+      "source_locator": "§5.2 Question Selection Model, PDF pp.5–6, Eqs.2–3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398155ac9bcfb9a52993a3",
+          "title": "EV-000646"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "原クエリの言語モデルと全質問回答の言語モデルを線形補間し、KL-divergenceに基づく文書順位付けを行う。Dirichlet平滑化を用い、質問選択時には未回答の回答情報を使わない。",
+      "source_locator": "§5.3 Document Retrieval Model, PDF p.6, Eqs.4–5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158bf0bf055a284b01c",
+          "title": "EV-000647"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "5-fold交差検証においてトピック単位のQulac-Tとファセット単位のQulac-Fを区別する。複数ターンは質問組合せから人工的に構成し、907,366候補例・75,200文脈を得た。",
+      "source_locator": "§6.1 Experimental Setup, PDF p.6",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398158b56bfc6e81699982",
+          "title": "EV-000648"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "質問検索でBERT-LeaQuRはMAP 0.8349、Recall@30 0.8630、BM25は0.6715、0.7076であった。表ではBERT-LeaQuRの全比較ベースラインに対する有意差をp<0.001と報告する。",
+      "source_locator": "§6.1, Table 2, PDF p.6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810eb862fa9b8ae99408",
+          "title": "EV-000649"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "TRECのトピック・ファセット別適合性判定を使用する。質問収集では人間が商用検索器の結果・入力補完候補を参照して候補質問を作り、ファセットとの関連性を評価して不足する質問を追加する。",
+      "source_locator": "§4.1–4.3, arXiv:1907.06554, PDF pp.3–4; §7, p.9",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981708088d334bf1b5a6c",
+          "title": "EV-000680"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "Qulac-Tで文書検索MRR・P@1はOriginalQueryが0.2715・0.1842、NeuQSが0.3625・0.2664。Qulac-FのNeuQSは0.3641・0.2682。表ではNeuQSの全比較ベースラインに対する有意差をp<0.001とする。",
+      "source_locator": "§6.2, Table 3, PDF p.7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aaa85be7fdbeb27637",
+          "title": "EV-000681"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "最良質問を1件選ぶoracleの本文報告はP@1が0.1933から0.4986（相対158%改善）、nDCG@1が0.1460から0.3988（相対173%改善）。抄録のP@1 170%超という表現とは数値が一致しない。結論節は両指標150%超としている。",
+      "source_locator": "§6.2, Oracle question selection: performance, PDF p.7; Abstract; §8, PDF p.9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e2a158ce5627235756",
+          "title": "EV-000682"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "NeuQSと原クエリのMRR比較ではファセットの45%で改善し19%で悪化した。著者は回答に追加情報があっても文書との語彙不一致で順位が悪化する例、無関係な質問に否定回答だけが返る失敗例を示す。",
+      "source_locator": "§6.2, Impact of clarifying questions on facets; Table 4, PDF pp.8–9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398168a64dcab7f1a8634e",
+          "title": "EV-000683"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "Qulacは実対話を収集したものではなく、単一質問・回答を基礎にする。候補質問の品質は参照した商用検索結果の多様性に依存し得る。著者は対話ターン数を固定しており、信頼度による停止判断は今後の課題とする。",
+      "source_locator": "§7 Limitations and Future Work, PDF p.9",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
+          "title": "EV-000684"
+        }
+      },
+      "selection_reason": "先行INV-000051の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。"
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "CATでは項目反応理論で難易度・識別力を校正した項目バンクを用い、回答から能力と測定標準誤差を更新して、現在の能力に対する情報量等の大きい次の項目を選ぶ。標準誤差又は最大出題数を停止基準とする。",
+      "source_locator": "§1; §2, Fig. 1",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d1a68dd73c4cc663db",
+          "title": "EV-000720"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "CAFTは項目レベルの適応選択にCATを用い、複数時点の学習段階推定と次のテスト選択に動的ベイジアンネットワークを組み合わせる。",
+      "source_locator": "§2; §3 Materials and Methods",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398137b4e3ca77cf28408b",
+          "title": "EV-000721"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "40項目の校正に410人、シミュレーションに1000人、実適用評価に120人を用いたと報告されている。",
+      "source_locator": "Abstract; §3–4",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981168300c98ce09924e1",
+          "title": "EV-000722"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "入門統計の二標本t検定に関する40項目（研究疑問・仮定と性質・検定手続・結果解釈）を作成。410人の回答でGRM校正。EFA/CFA、Q3、S-X²で評価し、第1因子69%、CFI 0.95、RMSEA 0.04と報告。",
+      "source_locator": "§3.2; §4.1",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981288c17f5d418d3588f",
+          "title": "EV-000733"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "CATの選択肢は最大Fisher情報量、尤度重み付き情報量、最小期待事後分散。能力推定はML/EAP、停止の測定標準誤差には事後分散を利用。DBNは初期・遷移・観測確率に基づく平滑化・フィルタリング・予測。",
+      "source_locator": "§3.5.1–3.5.2",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981629c38cfe574ac245c",
+          "title": "EV-000734"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "真の能力を標準正規分布から生成した1000人のシミュレーション。停止なし／SE 0.2未満／0.3未満／0.4未満の順に、平均項目数40／27.67／15.80／11.23、CBIAS −0.004／0.002／0.006／0.008、CRMSE 0.114／0.147／0.217／0.311、重複率T 1／0.69／0.39／0.28、Cronbach α 0.98／0.95／0.92／0.89、全項目推定との相関1／0.97／0.94／0.91（Tables 2–3）。厳しい停止基準ほど項目数と精度が増す。",
+      "source_locator": "§3.3; §4.2 Table 2–3",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398125a816dea3e1ba7b80",
+          "title": "EV-000735"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "実データ120人を固定40項目と適応SE 0.3の条件に分けた。適応平均21.3項目、著者報告の能力推定値相関0.97。中間試験との相関は固定0.83・適応0.81、期末試験との相関は0.69・0.67。",
+      "source_locator": "§4.3.1–4.3.2 Table 4",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39816fae4df4346bcda1a8",
+          "title": "EV-000736"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "詳細な項目開発機能は未実装で、領域理論・項目設計・分析の結合、妥当な心理測定モデル、適応学習システムとの体系的接続を今後の課題とする。",
+      "source_locator": "§5 Discussion",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981568210c4cd6b3f9c15",
+          "title": "EV-000737"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "DBNは初期隠れ状態分布P(X1)、過去状態から現在への遷移P(Xt\\|X1:t−1)、隠れ状態から観測への条件付き分布P(Yt\\|Xt)を持つ。現在の観測から過去・現在・将来の状態を推論する。",
+      "source_locator": "§3.5.2",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ff8d2bd31e930cd7e4",
+          "title": "EV-000759"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "全40項目のQ3値は0.36未満、S-X²のp値は0.01超と報告され、著者は採用項目の局所独立性と項目適合を確認した。",
+      "source_locator": "§4.1",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000346",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39812894bac0670117dbc9",
+          "title": "EV-000760"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "英語領域の概念・教材・前提関係を知識グラフで表現し、学習者の産出テキストをルーブリック付きLLMプロンプトに入力して能力別評価を得る。誤り数・応答時間・課題完了率と融合し、時系列で更新する。 CEFR rubricに従って下位技能を0–4で評価し0–1に正規化。LLM特徴zと行動特徴xを f(t)=tanh(W_z z(t)+W_x x(t)+b) で融合し、attentionによる集約および時間・履歴密度に依存する平滑化で状態を更新する。 Eq.7はc(t)=λ(t)c(t−1)+(1−λ(t))ĉ(t)、λ(t)は経過時間・相互作用密度で条件付けされ共同学習する。rubric応答をJSONとして解析し、不正形式（2%未満）は再問い合わせする。",
+      "source_locator": "§2.1–2.2, Eqs.4–7; §4.2 Table 6, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626) (https://www.researchgate.net/publication/406954642_Intelligent_english_education_resource_recommendation_via_LLM-knowledge_graph_integration_and_ecological_niche_fitness_modeling)",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b58b4bfafcb32d8195",
+          "title": "EV-000723"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "能力ベクトルと教材要求の適合度で候補を絞り、弱い能力周辺のKG部分グラフと教材説明をLLMへ与えて再評価する。ビーム探索で学習経路を作り、前提関係の違反を検査して、学習者状態の変化に応じ再計画する。 適合度は能力次元ごとの重み付きGaussian proximity F(d,s_j)=Σ_i w_i exp(−(d_i−s_ji)^2/(2σ_i²))。σ_iは次元別許容幅、重みはengagementを用いた最適化で学習する。overlap・separationは別指標。 ここでdは能力そのものではなく、能力状態c(t)から写像する技能別需要強度（弱い技能ほど高値）、s_jはKGの技能・難易度属性から得た教材供給ベクトル。O=Σmin(d_i,s_ji)/Σmax(d_i,s_ji)、D=||d−s_j||_1/Σ(d_i+s_ji)。Oが下限を超えDが上限を下回る候補を通す。適合度重みはengagementの二値ラベルに対する交差エントロピー+L2正則化で学習。報告されたσは語彙約.34、文法約.11。cからdの具体写像・閾値の数値は今回未確認。",
+      "source_locator": "§2.3 Eqs.8–11; §3.1; ResearchGate掲載の同一DOI出版社組版コピー（Scientific Reports 16:26626）",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398146bbd2ce410f4a68fd",
+          "title": "EV-000724"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "3214人、12486教材、287653相互作用のログ評価でNDCG@10=0.724（RippleNet 0.658、LLM-Rank 0.611）と報告された。適合度機構を除くと0.652、LLMを除くと0.681であった。 Table 6のheld-out 1200サンプルの人手rubric scoreとのPearson r / Spearman ρ / weighted κ / MAEは全体能力 .83/.81/.74/.092、下位技能平均 .78/.76/.69/.114、compatibility .80/.78/.71/.103。compatibilityはLLM rubricの評価でありniche fitそのものではない。",
+      "source_locator": "§3–4 Fig.5 Tables 6–7, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d59f37ed8445491881",
+          "title": "EV-000725"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "著者はランキング指標が保持した相互作用の予測を評価するもので、未知学習者・教材種類・難易度への転移は別評価を要すると説明する。10件以上の相互作用を持つ学習者を主解析に用いた。 不正確なKG教材属性の推論への伝播、自己訂正機構の不足、産出テキストが乏しい場合の制約が記される。人手rubricとの一致は潜在能力の独立真値や5問診断の評価ではない。参照は同一DOIの出版社組版コピー（ResearchGate掲載）であり、出版社サイト配信版との完全一致は未確認。",
+      "source_locator": "§2.5; §4 Table 9; §5, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d094e2e0126924ae39",
+          "title": "EV-000726"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "初期KGは構造化カリキュラムへの規則照合と教材記述へのTransformer NERで実体抽出。知識点・教材・技能・評価項目・学習者の5種、12関係、難易度・認知要求・CEFR属性。8739節点、41562 triple。関係別射影を持つTransRを採用。",
+      "source_locator": "§2.1 English education knowledge graph construction; §4.1 Table 3",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398189b059c69418aa8c58",
+          "title": "EV-000727"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "診断時にLLMが推定した概念関係をtriple候補として提案し、confidence 0.85以上かつ前提関係の循環を生じない場合に暫定登録する。後続の学習者証拠に反する関係は削除する。KGは関連部分グラフによってLLMの推論を制約する。",
+      "source_locator": "§3.1 M1/M2 bidirectional exchange",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b0849cfb5ac9d19087",
+          "title": "EV-000728"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "LLM提案6142 triple中2968件（48.3%）がconfidence・整合性条件を通過し、41562から44530 tripleへ増加。NDCG@10は処理ラウンド間で0.021上昇、書き戻し無効化では0.018低下と報告。",
+      "source_locator": "§4.3 Fig. 9",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d4aefded9b41701eb2",
+          "title": "EV-000729"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "70/15/15の主評価と軸別5-fold分割。学習者・教材形式・CEFR難易度を分離したNDCG保持率は順に0.907、0.841、0.846、等重み調和平均0.863（RippleNet 0.799、LLM-Rank 0.766）。",
+      "source_locator": "§3.3 Eq. 16–19; §4.3 Table 8",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398140b681d6548b68c52c",
+          "title": "EV-000730"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "学習者履歴を50から1相互作用へ切り詰める模擬cold-startでNDCG@10相対低下18.3%（MF-CF約41%、NCF-SI約33%）。新規教材側低下0.214対MF-CF 0.387。主評価の履歴下限をなし・5・10・15件としたNDCG@10は0.713、0.719、0.724、0.726。",
+      "source_locator": "Abstract; §4.3 Fig. 8, Eq. 22, Table 9",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f29e53c8835f24fb34",
+          "title": "EV-000731"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。 rubricラベル学習サンプル9500件は評価学習者と分離。訓練済み評価者2名のκ=.79、不一致は第三者が解決した。",
+      "source_locator": "§4.1 Tables 3–5; §4.2 Table 6; Data availability, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f4bae4edf75dfc4bd7",
+          "title": "EV-000732"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "ACDGは対話で学習者の知識点への選好を把握し、コース推薦と質問を反復する方式。知識点候補を剪定して不要な質問・推薦を減らすことを目的とする。",
+      "source_locator": "Abstract; Fig.1",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817cae6cd127b79b5fbb",
+          "title": "EV-000779"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "MOOCCubeのcourse、course concept、user\\_video-actを使用。コースID・題名・概要・前提コース・動画情報、コースと概念の対応、48,640人の動画視聴行動ファイルを用いる。",
+      "source_locator": "Dataset, Tables 1–3",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981259dfcc8cd1ecba8ac",
+          "title": "EV-000780"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "明示的評価がないため視聴時間/動画長を選好の代替指標とし、0.5以上の視聴評価をコースの評価に用いる。視聴比率により1–5へ離散化する。",
+      "source_locator": "Dataset processing Eq.13, Table 4",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39811098edf28230c112d7",
+          "title": "EV-000781"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "グラフで絞った候補に対し、現学習者と選好知識点を共有する学習者の埋込み、当該知識点と他の知識点の埋込みの類似性を使い剪定する。既受容・拒否の知識点を候補から除く。",
+      "source_locator": "Knowledge point clipping, Eqs.6–8",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981978681caea98bf4b63",
+          "title": "EV-000782"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "候補コース数、肯定回答した知識点数、対話履歴の報酬を連結した状態から知識点への質問またはコース推薦の行動を選ぶ。",
+      "source_locator": "Deep residual Q-learning network Eq.9",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981a9b65ed9b503cf1dad",
+          "title": "EV-000783"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "訓練・検証・テスト7:1.5:1.5、推薦リスト長5/10/15、最大対話回数15。質問受容+0.01、質問拒否−0.1、推薦拒否−0.1、最大対話数超過−0.3と報酬設定。",
+      "source_locator": "Experiment settings, Table 5",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981afbf75cf8cf6de1834",
+          "title": "EV-000784"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "DQNは経験再生容量50,000、バッチ128、割引率0.999、RMSProp、20回ごとにtarget network更新、20,000反復。",
+      "source_locator": "Experiment settings",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981bc9140f5e8bbe41cea",
+          "title": "EV-000785"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "ACDGのHR@5/10/15=0.5091/0.6858/0.7229、SCPR=0.4980/0.6337/0.7275。NDCG@5/10/15はACDG 0.7000/0.6381/0.6272、SCPR 0.6784/0.6355/0.6255。 AblationのHR/NDCGをk=5/10/15順に示す：attribute clip除去 .4141/.6749, .5699/.6104, .6910/.5878；positive state除去 .4519/.6787, .6779/.6135, .7023/.6162；residual除去 .4904/.6808, .6794/.6155, .7203/.5843。Fullは .5091/.7000, .6858/.6381, .7229/.6272。",
+      "source_locator": "Tables 8–10, pp.11–12",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39810b8f93e67b5a3bf35c",
+          "title": "EV-000786"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "候補剪定がロングテールの知識点を排除し得ると著者は述べる。HR@15はSCPRを下回る。選好に基づくランキング評価であり、能力診断や5問での必要教材特定の評価ではない。 残差除去ではk=10,15の変動指標の一部が改善するため全指標で安定性改善とはいえない。positive/negative stateの表記揺れがあり表ラベルを保持する。HR@kは推薦リストのhit rateで、質問k回の診断成功率ではない。 Table 9のHR/NDCG標準偏差(%)：Full 5.34/1.01,7.61/2.62,5.54/1.82；clip除去12.68/4.59,12.09/4.33,7.16/4.57；positive state除去11.99/2.10,11.86/3.16,7.98/3.87；residual除去7.88/1.45,5.70/1.70,5.34/1.01（k=5/10/15）。",
+      "source_locator": "Results; Ablation experiment Tables 8–10",
+      "selection_reason": "先行INV-000052の検証・Review済み原典由来Evidenceを再利用。今回のRQにおける文脈・支援選択の参照事例。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000350",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39819fa9c4f720055107f8",
+          "title": "EV-000787"
+        }
+      }
+    },
+    {
+      "content": "韓国国立中央図書館の協同デジタルレファレンスを対象に、2014年上半期の質問登録661件を分析した。",
+      "source_locator": "Abstract",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000354",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39810cbcfff959582f896b",
+          "title": "EV-000814"
+        }
+      },
+      "evidence_id": "E0056"
+    },
+    {
+      "content": "質問分析の軸には質問者の文脈、期待する成果物、司書の活動、使用情報資源が含まれる。",
+      "source_locator": "Abstract",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000354",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39811fa62bc3bfbec42e69",
+          "title": "EV-000815"
+        }
+      },
+      "evidence_id": "E0057"
+    },
+    {
+      "content": "質問登録1件につき平均1.17質問、全質問の77.82%が実質的なレファレンス質問と報告された。",
+      "source_locator": "Abstract",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000354",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e1bd95f96fadbc449d",
+          "title": "EV-000816"
+        }
+      },
+      "evidence_id": "E0058"
+    },
+    {
+      "content": "CICCは既存意図分類器のスコアを校正用データによるconformal predictionで候補集合に変換する。",
+      "source_locator": "§3.2, Algorithm 1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398157910be0caca6dc8eb",
+          "title": "EV-000817"
+        }
+      },
+      "evidence_id": "E0059"
+    },
+    {
+      "content": "候補集合が1件なら対応する応答を返し、規定上限超なら曖昧性を通知し、それ以外では元発話と意図候補を使う確認質問を生成する。",
+      "source_locator": "Algorithm 1, §3.3",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39814783d3e33b96b264af",
+          "title": "EV-000818"
+        }
+      },
+      "evidence_id": "E0060"
+    },
+    {
+      "content": "校正時に範囲外サンプルを利用できる場合、誤り率パラメータと候補数閾値を校正集合上のF1等で最適化できる。",
+      "source_locator": "§3.4",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981abb15ce02857f38d35",
+          "title": "EV-000819"
+        }
+      },
+      "evidence_id": "E0061"
+    },
+    {
+      "content": "6種類の公開英語意図データセットとオランダ語の実業務銀行データセットで比較評価した。",
+      "source_locator": "§4, Table 1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398157a196e00dcb6f8150",
+          "title": "EV-000820"
+        }
+      },
+      "evidence_id": "E0062"
+    },
+    {
+      "content": "公開データではfine-tuned BERT、銀行データではBERT類似モデル、B77ではDialogflowCXも比較に使用した。",
+      "source_locator": "§4 Models",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981d7bf6fd3f029a58f22",
+          "title": "EV-000821"
+        }
+      },
+      "evidence_id": "E0063"
+    },
+    {
+      "content": "split conformal predictionでは事前学習済み分類器の非適合度を校正集合で計算し、経験分位点以下のクラスを予測集合とする。校正データとテストデータの交換可能性の下で平均的な被覆率を制御する。個々の入力についての条件付き保証ではない。",
+      "source_locator": "§3.1, p.2414, Eqs.1–3, Fig.1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981d998bbf6f2cffd9de6",
+          "title": "EV-000842"
+        }
+      },
+      "evidence_id": "E0064"
+    },
+    {
+      "content": "B77/BERTでは目標被覆率0.97に対して実測0.98、単一意図率0.73、確認質問の平均候補数2.84、曖昧すぎる入力の割合0.04だった。INDでは順に目標0.90、実測0.91、単一意図率0.25、平均候補数3.46、曖昧入力割合0.11だった。",
+      "source_locator": "§5, Table 2, p.2418",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39811fa163e9506c6a5c20",
+          "title": "EV-000843"
+        }
+      },
+      "evidence_id": "E0065"
+    },
+    {
+      "content": "範囲外検出のC150-OOSでは通常CICCのF1 0.07、AUROC 0.88に対し専用CICC-OOSは0.91、0.97。専用の設定を通常対話に流用すると質問が多く、候補集合が大きくなると著者らは指摘する。",
+      "source_locator": "§5, Table 3, p.2418",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981ab8eacec57afde48e7",
+          "title": "EV-000844"
+        }
+      },
+      "evidence_id": "E0066"
+    },
+    {
+      "content": "曖昧すぎる入力については正解ラベルが存在しないため、Table 2の当該列に最良判定を付けていない。",
+      "source_locator": "§5, Table 2 caption, p.2418",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981549335f20a3b867e33",
+          "title": "EV-000845"
+        }
+      },
+      "evidence_id": "E0067"
+    },
+    {
+      "content": "米国R1大学5校の匿名化済み2021–2024年チャット34,977件から1,746件を層化抽出した。",
+      "source_locator": "Abstract, Design/methodology/approach",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981c0b2f8cc042b40038d",
+          "title": "EV-000822"
+        }
+      },
+      "evidence_id": "E0068"
+    },
+    {
+      "content": "演繹・帰納的に策定した42コードを4人が1チャット最大3コード適用し、2回のコーダー間信頼性検証を行った。",
+      "source_locator": "Abstract, Design/methodology/approach",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398155bfaad1f9f36f8827",
+          "title": "EV-000823"
+        }
+      },
+      "evidence_id": "E0069"
+    },
+    {
+      "content": "会話時間と語数の三分位で複雑性を簡単・中程度・複雑の3区分に操作化した。",
+      "source_locator": "Abstract, Design/methodology/approach",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981d9b4bfd6b36ccd8c55",
+          "title": "EV-000824"
+        }
+      },
+      "evidence_id": "E0070"
+    },
+    {
+      "content": "既知の学術論文探索、関連資料の探索、相互貸借は全大学で見られ、主に複雑な応答だった。全体の38%を複雑と判定した。",
+      "source_locator": "Abstract, Findings",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398185983bef23b0da3ac1",
+          "title": "EV-000825"
+        }
+      },
+      "evidence_id": "E0071"
+    },
+    {
+      "content": "全対話終了後の所要時間と総語数を三分位化し、組合せで複雑性区分を定めた。時間が欠測する99件には語数を用いた別規則を適用した。",
+      "source_locator": "Complexity classification, Table 4",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398138a63cc8e857d9902f",
+          "title": "EV-000846"
+        }
+      },
+      "evidence_id": "E0072"
+    },
+    {
+      "content": "全1746件で簡単37%、中程度25%、複雑38%。大学別複雑区分の比率は18～74%であった。",
+      "source_locator": "Complexity by institution, Table 7",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39818aa18dfeadba93d8bf",
+          "title": "EV-000847"
+        }
+      },
+      "evidence_id": "E0073"
+    },
+    {
+      "content": "関連資料探索、既知資料探索、相互貸借は複雑傾向、更新手続やアカウント、機器貸出等は簡単傾向と報告された。",
+      "source_locator": "Complexity by transaction type, Table 8",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000356",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981d893dcfc41d158d704",
+          "title": "EV-000848"
+        }
+      },
+      "evidence_id": "E0074"
+    },
+    {
+      "content": "文献から質問振り分けに関係する要因を候補化し、Delphi法による専門家パネルの反復調査で精査した。",
+      "source_locator": "Methodology",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981bd8405eb479c175f76",
+          "title": "EV-000826"
+        }
+      },
+      "evidence_id": "E0075"
+    },
+    {
+      "content": "第3ラウンドで正のスコアを得た15要因が残り、質問主題・サービスの専門分野・回答者の専門分野が最高点だった。",
+      "source_locator": "Results, Fig. 3",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e59766c3dd3ae9bb3a",
+          "title": "EV-000827"
+        }
+      },
+      "evidence_id": "E0076"
+    },
+    {
+      "content": "回答者への割当には主題専門性、レファレンス技能、接客技能が要因となり、他サービスへの振り分けには専門分野・支援水準・応答実績・連携上の処理上限なども関係した。",
+      "source_locator": "Results",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398137b482fbf3dab3fd5e",
+          "title": "EV-000828"
+        }
+      },
+      "evidence_id": "E0077"
+    },
+    {
+      "content": "利用者の地理的位置と個人情報プロフィールは当該Delphi調査の第3ラウンドで負のスコアとなり、候補から除外された。",
+      "source_locator": "Results, round three",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981048b30f81d7cf0152c",
+          "title": "EV-000829"
+        }
+      },
+      "evidence_id": "E0078"
+    },
+    {
+      "content": "著者らは振り分け自動化の前提として回答者・サービスの能力や対応可能性を記述するプロフィールが必要と論じ、QuIP等の標準に要因を反映することを提案した。",
+      "source_locator": "Application of the Results to Triage Automation",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000357",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39816298dbe9451be334a2",
+          "title": "EV-000830"
+        }
+      },
+      "evidence_id": "E0079"
+    },
+    {
+      "content": "図書館チャット質問をレファレンスと非レファレンスの二値分類にする教師ありNLP・MLモデルを構築した。",
+      "source_locator": "Abstract; Methodology",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981ed8887ea378f6b07b9",
+          "title": "EV-000831"
+        }
+      },
+      "evidence_id": "E0080"
+    },
+    {
+      "content": "2014–2021年のSpringshareチャットリポジトリから8,000取引の原データを取得した。",
+      "source_locator": "Methodology",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981dba194ce06a838c31d",
+          "title": "EV-000832"
+        }
+      },
+      "evidence_id": "E0081"
+    },
+    {
+      "content": "TF-IDFでテキストを数値化し、ランダムフォレストと勾配ブースティングを比較した。",
+      "source_locator": "Text Vectorization; Model Building, Testing, and Evaluation",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981a08551e45a8d24b263",
+          "title": "EV-000833"
+        }
+      },
+      "evidence_id": "E0082"
+    },
+    {
+      "content": "ランダムフォレストのprecision 0.914、recall 0.964、accuracy 0.912と報告された。",
+      "source_locator": "Results and Analysis, Table 2",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981b59a49f2318a0f0e4b",
+          "title": "EV-000834"
+        }
+      },
+      "evidence_id": "E0083"
+    },
+    {
+      "content": "本研究は実質的レファレンス質問を非レファレンスと誤判定する偽陰性をより重大とみなし、recallを優先した。",
+      "source_locator": "Model Building, Testing, and Evaluation",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981aa8e50ef42186a71a9",
+          "title": "EV-000835"
+        }
+      },
+      "evidence_id": "E0084"
+    },
+    {
+      "content": "情報探索、引用支援、印刷支援等の複数カテゴリへの拡張と対応部署・担当者への振り分けは今後の課題として提示された。",
+      "source_locator": "Conclusion and Future Work",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Open Question",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398169be37e1aa934f6516",
+          "title": "EV-000836"
+        }
+      },
+      "evidence_id": "E0085"
+    },
+    {
+      "content": "チャット開始時の質問を抽出し、実質的レファレンスかそれ以外かを手動で二値ラベル化して教師あり学習の入力とした。",
+      "source_locator": "Data Collection, p.4, Table 1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981d38f3fdea7b0a9aa66",
+          "title": "EV-000849"
+        }
+      },
+      "evidence_id": "E0086"
+    },
+    {
+      "content": "勾配ブースティングはprecision 0.904、recall 0.948、accuracy 0.894。ランダムフォレストを最終モデルとして選択した。",
+      "source_locator": "Results and Analysis, Table 2, p.8",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000358",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39814d865ff68b27ceb31a",
+          "title": "EV-000850"
+        }
+      },
+      "evidence_id": "E0087"
+    },
+    {
+      "content": "危機に直面する利用者とその危機状況との自己同一性の関係に着目した4部分のレファレンスサービスモデルを提案した。",
+      "source_locator": "Abstract",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000359",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981848d00edfa80671e52",
+          "title": "EV-000837"
+        }
+      },
+      "evidence_id": "E0088"
+    },
+    {
+      "content": "国立国会図書館と全国の図書館等が共同で、レファレンス事例、調べ方マニュアル、特別コレクション、参加館プロファイルのデータを蓄積・公開する事業である。",
+      "source_locator": "事業概要・事業の目的",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000360",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e9a08eed2ee5e56173",
+          "title": "EV-000838"
+        }
+      },
+      "evidence_id": "E0089"
+    },
+    {
+      "content": "Community Resource Specialistが対話、傾聴、ニーズ探索を通じて情報・紹介・支援につなぐサービスを規定する。",
+      "source_locator": "Standard 1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e09241f873262b9ead",
+          "title": "EV-000839"
+        }
+      },
+      "evidence_id": "E0090"
+    },
+    {
+      "content": "資源データベースは組織・所在地・サービスの階層で、所在地や利用資格、受付手続等を保持する。外部提供ではHSDSとの整合を推奨する。",
+      "source_locator": "Standard 8, 8.1–8.3",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398101ad60fd585b05f657",
+          "title": "EV-000840"
+        }
+      },
+      "evidence_id": "E0091"
+    },
+    {
+      "content": "資源分類体系にはコードと定義、変更履歴、機械可読性、下位分類、更新管理を求める。211事業者には211HSISを推奨するが必須ではない。",
+      "source_locator": "Standard 9, 9.1–9.5",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398112b563e4ec0e4cf5fe",
+          "title": "EV-000841"
+        }
+      },
+      "evidence_id": "E0092"
+    },
+    {
+      "content": "相談過程の段階に沿って個人との接触を記録すること、電話・メール・ライブチャット・テキスト等の複数チャネルから利用できることを品質指標とする。",
+      "source_locator": "Standard 1, indicators 1.1–1.2",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981669095e7ca85501984",
+          "title": "EV-000851"
+        }
+      },
+      "evidence_id": "E0093"
+    },
+    {
+      "content": "フォローアップでは本人の同意と安全を条件に、サービス受領や未充足の理由を確認する。必要に応じて追加の紹介を行い、記録をサービス改善に利用する。",
+      "source_locator": "Standard 4, indicators 4.1–4.7",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981369b13fb838d70ae3f",
+          "title": "EV-000852"
+        }
+      },
+      "evidence_id": "E0094"
+    },
+    {
+      "content": "自己サービス方式を提供する場合にも、利用者がCommunity Resource Specialistへ接続する手段を併設する。",
+      "source_locator": "Standard 5, indicator 5.1",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Claim",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398135a849c3045b2bc334",
+          "title": "EV-000853"
+        }
+      },
+      "evidence_id": "E0095"
+    },
+    {
+      "content": "成果指標としてニーズの充足割合や支援後に状況が改善した割合を例示し、フォローアップやデータ連携、調査等で把握する。",
+      "source_locator": "Standard 25, indicator 25.8",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000361",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981869231ecda2a56abc1",
+          "title": "EV-000854"
+        }
+      },
+      "evidence_id": "E0096"
+    },
+    {
+      "content": "Kansas State University Librariesの2013年8月～2018年3月のチャット記録15,690件を使用。担当者が対話終了時に原文とQuestion Type、READ Scale、所要時間等を記録していた。",
+      "source_locator": "Methods, pp.685–686",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981118d3dd2c343b914e5",
+          "title": "EV-000855"
+        }
+      },
+      "evidence_id": "E0097"
+    },
+    {
+      "content": "利用者の冒頭質問・初期発話のみから、受信するチャットの相対的難易度を予測する機械学習モデルを構築・評価した。",
+      "source_locator": "Introduction, p.683",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981e396c8eaacf0a61ae1",
+          "title": "EV-000856"
+        }
+      },
+      "evidence_id": "E0098"
+    },
+    {
+      "content": "TF-IDF、Doc2Vec、専門知識に基づくタグを特徴量候補とし、640通りのモデル構成を評価。難易度を容易・困難の二値識別としてROC AUCで比較した。",
+      "source_locator": "Literature Review; Methods; Model—Evaluation, pp.684–693",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981799e76e357d80f6e0d",
+          "title": "EV-000857"
+        }
+      },
+      "evidence_id": "E0099"
+    },
+    {
+      "content": "有効READラベルを持つ評価対象は学習側10,162件、テスト側1,753件。全モデル平均AUCは学習側0.7700、テスト側0.6631だった。",
+      "source_locator": "Results, Table 4, pp.693–694",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398132990fe7766cdd360c",
+          "title": "EV-000858"
+        }
+      },
+      "evidence_id": "E0100"
+    },
+    {
+      "content": "全640モデルの最大AUCは学習側0.8247、テスト側0.7174。",
+      "source_locator": "Discussion, p.698–699",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981f19b52eadbc05369c3",
+          "title": "EV-000859"
+        }
+      },
+      "evidence_id": "E0101"
+    },
+    {
+      "content": "テスト側で質問種別間の性能分布に差がみられ、少数の質問種別ではAUCが計算不能又は信頼できない場合があった。",
+      "source_locator": "Results, Figs.6–7, pp.695–697",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000362",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398196a39ac776a465eca0",
+          "title": "EV-000860"
+        }
+      },
+      "evidence_id": "E0102"
+    },
+    {
+      "content": "資料探索相談を来館、電話、手紙、電子申請で受け付ける。電子申請の回答期間の目安は1週間。",
+      "source_locator": "レファレンス申込み方法",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000363",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981148018e50ccc1a609b",
+          "title": "EV-000861"
+        }
+      },
+      "evidence_id": "E0103"
+    },
+    {
+      "content": "原則として市内在住・在勤・在学者が利用対象で、市外の人には居住地域の図書館を案内する。ただし横浜関連又は横浜市立図書館固有所蔵資料の質問は市外者も受け付ける。",
+      "source_locator": "レファレンス申込み方法",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000363",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981188e0de9a2abdaf778",
+          "title": "EV-000862"
+        }
+      },
+      "evidence_id": "E0104"
+    },
+    {
+      "content": "医療・健康・法律の相談や宿題等には直接回答できないことがある。その場合は調査の手掛かりとなる資料探索を支援する。",
+      "source_locator": "レファレンス申込み方法",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000363",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39816dacb8dd267b28e637",
+          "title": "EV-000863"
+        }
+      },
+      "evidence_id": "E0105"
+    },
+    {
+      "content": "質問者のプライバシーに配慮して編集した事例を公開し、蔵書検索で見つけにくい資料の目録やテーマ別リスト、調べ方の案内を提供する。",
+      "source_locator": "レファレンス事例集；資料や情報を探すためのツール",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000363",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981ae9db7d64495a8bcbc",
+          "title": "EV-000864"
+        }
+      },
+      "evidence_id": "E0106"
+    },
+    {
+      "content": "地域に依存した実際の質問として、名古屋旧熱田西町の1959年浸水状況、一宮市の被害統計、金沢市の災害伝承などを掲載している。",
+      "source_locator": "地域の災害関連レファレンス事例",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000364",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39819aa61dc97557a1229b",
+          "title": "EV-000865"
+        }
+      },
+      "evidence_id": "E0107"
+    },
+    {
+      "content": "消防庁の都道府県防災計画データベース、複数機関の震災文庫等の横断検索を、災害情報を調べるための外部情報資源として案内している。",
+      "source_locator": "地域防災計画データベース；特別コレクション",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000364",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39818cbf20f4bb89885ef9",
+          "title": "EV-000866"
+        }
+      },
+      "evidence_id": "E0108"
+    },
+    {
+      "content": "複数の公共図書館システムで勤務するソーシャルワーカーへの質的インタビューから、図書館業務と社会福祉の連携について検討した。",
+      "source_locator": "Abstract, institutional research portal",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000365",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398134865de7a21398617e",
+          "title": "EV-000867"
+        }
+      },
+      "evidence_id": "E0109"
+    },
+    {
+      "content": "面接から利用者・連携機関・職員との関与、自己決定権、社会的孤立、トラウマに配慮した対応、安全と包摂の両立という5テーマを得た。",
+      "source_locator": "Abstract, institutional research portal",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000365",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981a7b8edfcfa6f5a206f",
+          "title": "EV-000868"
+        }
+      },
+      "evidence_id": "E0110"
+    },
+    {
+      "content": "SWITLはソーシャルワーカーと公共図書館司書が連携して地域社会福祉サービスの情報相談を提供するプログラムである。",
+      "source_locator": "Abstract, journal issue page",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Definition",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981008c3ff3a6c916fb08",
+          "title": "EV-000869"
+        }
+      },
+      "evidence_id": "E0111"
+    },
+    {
+      "content": "プログラム評価に際し、利用者と図書館職員双方から意見を収集した。",
+      "source_locator": "Abstract, journal issue page",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398109b70feb7b9f5e3441",
+          "title": "EV-000870"
+        }
+      },
+      "evidence_id": "E0112"
+    },
+    {
+      "content": "著者らは専門的で有用なプログラムであることを示唆する結果を報告する一方、改善の余地があると述べた。",
+      "source_locator": "Abstract, journal issue page",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000366",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39818f8819e6ad9b9e4a63",
+          "title": "EV-000871"
+        }
+      },
+      "evidence_id": "E0113"
+    },
+    {
+      "content": "救急部門の業務に食料、住居、交通等の社会的ニーズに関する10項目の電子スクリーニングを導入し、陽性者をUnited Wayの211サービスへ紹介した。",
+      "source_locator": "Project Summary, R21 HS026505",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000367",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398100a04de9dc51f7ef5a",
+          "title": "EV-000872"
+        }
+      },
+      "evidence_id": "E0114"
+    },
+    {
+      "content": "救急職員が回答を支援し、211担当者はスクリーニング結果を参照し、希望者に48時間以内に連絡して地域資源へ紹介し、7日以内に受領状況を確認した。",
+      "source_locator": "Project Summary, R21 HS026505",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000367",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be398174ba31f30f1f6ddc4a",
+          "title": "EV-000873"
+        }
+      },
+      "evidence_id": "E0115"
+    },
+    {
+      "content": "評価では211の紹介データ、病院の電子診療記録、救急スタッフの質的面接、患者フォーカスグループを利用した。",
+      "source_locator": "Project Summary, R21 HS026505",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000367",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981868213e82c6e0d0c22",
+          "title": "EV-000874"
+        }
+      },
+      "evidence_id": "E0116"
+    },
+    {
+      "content": "助成機関の報告では電子スクリーニングの導入に大きな技術・時間・費用障壁はなく、質的データから患者の社会的ニーズに対する理解が増したことが示唆された。",
+      "source_locator": "Project Summary, R21 HS026505",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000367",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be39811a924ee916955df784",
+          "title": "EV-000875"
+        }
+      },
+      "evidence_id": "E0117"
+    },
+    {
+      "content": "社会的ニーズを報告した患者のうち、最終的に地域サービスへの紹介に至った患者は少数だったと報告されている。",
+      "source_locator": "Project Summary, R21 HS026505",
+      "selection_reason": "今回のRQに関係する方法・状態表現・支援選択・評価・制約の原典由来情報。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000367",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/430e5855be3981b0995afa17fcf6f603",
+          "title": "EV-000876"
+        }
+      },
+      "evidence_id": "E0118"
+    }
+  ]
+}
