@@ -1,0 +1,57 @@
+name: INV-000053 Review 2 finalization
+on:
+  push:
+    branches: [validation/inv-000053-finalization-review2]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Validate accepted target and canonical projection
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000053 --through 30
+          python - <<'PY'
+          import json, subprocess, base64, hashlib
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from research_atelier.reviewing.review_state import load_review_history
+          from research_atelier.projection.working_answer import patch_working_answer_section, working_answer_projection_state, build_projection_log_v2
+          from jsonschema import Draft202012Validator, FormatChecker
+          inv='INV-000053'
+          p=Path('investigations')/inv
+          h=load_review_history(inv,review_dir=p/'reviews',schema_path=Path('schemas/v2'))
+          assert not h.issues and h.latest['verdict']=='PASS' and h.latest['review_seq']==2
+          blobs={k:subprocess.check_output(['git','rev-parse',f'HEAD:{p}/{k}.json'],text=True).strip() for k in ('00_context','10_evidence','20_synthesis','30_analysis')}
+          assert blobs==h.latest['target']['artifact_blob_shas']
+          print('REVIEW_GATE: PASS',json.dumps(blobs))
+          a=json.loads((p/'30_analysis.json').read_text())
+          body=Path('projection-check/INV-000053-before.md').read_text()
+          print('BEFORE_STATE:'+working_answer_projection_state(body,a))
+          patch=patch_working_answer_section(body,a)
+          print('PATCH_ACTION:'+patch.action)
+          data=patch.markdown.encode()
+          print('PATCH_SHA256:'+hashlib.sha256(data).hexdigest())
+          def emit(key,data):
+              b=base64.b64encode(data).decode()
+              for i in range(0,len(b),1000): print(key+':'+b[i:i+1000])
+          emit('PATCH_CHUNK',data)
+          after=Path('projection-check/INV-000053-after.md')
+          if after.exists():
+              state=working_answer_projection_state(after.read_text(),a)
+              print('AFTER_STATE:'+state)
+              assert state=='CURRENT'
+              log=build_projection_log_v2(target_rq_url='https://app.notion.com/p/430e5855be398103b539d356ac16ead6',rq_id='RQ-000051',source_investigation_id=inv,source_30_analysis_commit_sha=h.latest['target']['commit_sha'],projection_timestamp=datetime.now(timezone.utc).isoformat(),result='SUCCESS',note='Review 000002 PASS; canonical helper verified Notion readback against accepted Analysis.')
+              Draft202012Validator(json.loads(Path('schemas/v2/projection_log.schema.json').read_text()),format_checker=FormatChecker()).validate(log)
+              emit('LOG_CHUNK',(json.dumps(log,ensure_ascii=False,indent=2)+'\n').encode())
+          PY
