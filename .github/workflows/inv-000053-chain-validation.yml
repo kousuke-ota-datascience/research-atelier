@@ -47,3 +47,21 @@ jobs:
           s=base64.b64encode(data).decode()
           for i in range(0,len(s),1000): print('RENDER_CHUNK:'+s[i:i+1000])
           PY
+      - name: Verify Notion projection and build provenance
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from research_atelier.projection.working_answer import working_answer_projection_state, build_projection_log_v2
+          a=json.loads(Path('investigations/INV-000053/30_analysis.json').read_text())
+          body=Path('projection-check/INV-000053-readback.md').read_text()
+          state=working_answer_projection_state(body,a)
+          print('PROJECTION_STATE:'+state)
+          result='SUCCESS' if state=='CURRENT' else 'FAILURE'
+          log=build_projection_log_v2(target_rq_url='https://app.notion.com/p/430e5855be398103b539d356ac16ead6',rq_id='RQ-000051',source_investigation_id='INV-000053',source_30_analysis_commit_sha='5d45b14e3e891a69e15ff63c8e4f0aa1611fd901',projection_timestamp=datetime.now(timezone.utc).isoformat(),result=result,note='Canonical helper verified Notion readback after write.')
+          print('PROJECTION_LOG:'+json.dumps(log,ensure_ascii=True))
+          assert state=='CURRENT'
+          PY
