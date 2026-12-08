@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "4ab73d2b3bb7b57adba6dc5f3689be571325ed9d",
+  "assessment": "19 Source revisionのcommit上のblob SHA一致を確認。118 Evidenceを点検し、重点Findingに関するNotion Evidence Noteを抽出照合（EV-000828、000869、000876、000732）し一致を確認。全原典・全Noteの独立再照合は未実施。UC1/UC2は詳細な技術Evidenceを再利用しているが、UC3/UC4の中核である振り分け・人的連携・紹介過程について、取得可能な関連情報の重要な欠落を確認。単なる未報告や網羅性不足をFindingとしない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "C09 / SRC-000357 / E0075–E0079 / D03・D04・D08：振り分け要因の情報不足",
+      "evidence": [
+        "E0076は15要因の存在と最高点のみ、E0077は専門性等と処理上限の概括に留まる。EV-000828と一致。",
+        "Pomerantz et al. (2003), Figure 3及びResults, 著者公開版PDF pp.11–12: https://scottnicholson.com/pubs/triage.pdf — 情報源の利用可能性、質問言語・種別、所蔵範囲、応答時間、紹介元・紹介先の処理制約等を確認。"
+      ],
+      "impact": "RQの核心である支援選択の入力変数、サービス能力の表現、制約の設計に利用できる知見が欠落し、K0017とC09/UC3の技術的再利用性を損なう。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原典の15要因を具体的内容・3分類・投票結果・対象範囲とともに収録し、専門家合意と実装済み選択器を区別する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C17 SWITL / SRC-000366 / E0111–E0113 / D02・D03・D04・D07・D08・D10：実運用・評価の欠落",
+      "evidence": [
+        "E0111–E0113は抄録レベル。EV-000869と一致。",
+        "Luo et al. (2012), QQML 1:73–82, §3 The SWITL Model / Research Methods。本文転載 https://studylib.net/doc/18548388/social-workers-in-the-library （出版社PDF直接取得は不可、書誌・本文索引と照合）。専用電話での事前screening・予約、司書による調整、資源ガイド・機関連絡先、相談ニーズ、41有効回答の評価（有用性平均3.74/4、専門性4.68/5）、時間不足等の改善要求を確認。"
+      ],
+      "impact": "UC4に直接関係する実装事例について、相談受付・情報源・役割分担・評価の具体的内容が失われ、単なる事業存在確認に留まる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著本文または版を明示した信頼できるコピーを取得し、受付・screening・相談資源・司書と福祉職の役割・相談対象・評価結果と限界を収録する。未報告の個別判断規則や実受領を推測しない。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C18 / SRC-000367 / E0114–E0118 / D02・D06・D08・D10：紹介プロセスの段階別評価不足",
+      "evidence": [
+        "E0118は地域サービス紹介に至る者が少数とするだけ。EV-000876と一致。",
+        "Wallace et al. (2021), Implement Sci Commun 2:114, Results/Fig.1, https://doi.org/10.1186/s43058-021-00212-y : 4608 approached, 2821 completed, 1324 needs, 453 of those requested 211; 29 no-need participants also requested referral; 98/482 (20.3%) reached and referred to community agencies. 職員の外見・保険状況による選別を報告。地域機関への紹介はサービス実受領と異なる。"
+      ],
+      "impact": "支援選択における脱落段階、観測バイアス、選択後の到達性を評価できず、UC4の設計への含意が弱まる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "同一プロジェクトの原著をSource登録し、screening・ニーズ申告・紹介希望・211への紹介・連絡・地域機関紹介・実受領を区別して収録する。各分母と調査期間を保持し、実受領未確認は明示する。"
+      },
+      "finding_id": "F003"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

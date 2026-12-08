@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "73c43b39cc4c98983990369639aaf7926e53dcd4",
+  "assessment": "31 Knowledge Unitと参照Evidenceを点検。主要な結論・反証（Qulacの悪化、ACDGのHR@15、CICCのtrade-off等）は保持され、独立したunsupported propositionは確認範囲では認めない。下流事例記述に必要な詳細の圧縮は30_analysis transitionで発見したF004のrepair開始層として20_synthesisを指定する。上流F001–F003の修正後は再構築が必要。",
+  "findings": [],
+  "verdict": "PASS"
+}

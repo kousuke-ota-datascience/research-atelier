@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "74c8baed9cb5102765a7cdd69842c6ace8b3ba7c",
+  "assessment": "RQ-000051のNotion bindingとfrozen question、Scope、Exploratory、4重点UC、D01–D10の採択済みFramework（commit 946112dc2a3be70ec36eb9815f548ea84462090c、blob d02f1459c8b4a795d366202d4b7eb2077b9e7d7e）を照合。部分技術・隣接事例を許容し、推論と支援選択を区別するContextは整合。新Investigationを要する欠陥なし。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "beaf548e65ebcbdd0f08b1a22ef9fce791626e49",
+  "assessment": "ExploratoryのRQに対し18事例・D01–D10・4UCを記述し、直接/隣接、規範/実証、代理指標/実受領、設計仮説/実証を概ね分離。網羅性・統合方式の有効性を主張しない点は妥当。ただし複数の技術仕様が参照Knowledge Unitに保持されておらずno-bypass ruleに違反。上流Evidence不足はF001–F003として扱い重複計上しない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "20_synthesis + 00_context → 30_analysis / C01・C02・C03・C04・C08等：Synthesis supportを越えた事例記述",
+      "evidence": [
+        "C01 D04/D05: ISBN XML・Amazon/LibraryThing統合はE0012にあるがK0001にない。",
+        "C02 D09: KL-divergenceはE0019にあるがK0003にない。",
+        "C03 D05/D06: EFA/CFA・Q3・S-X²・ML/EAPはE0030–E0031にあるがK0005/K0006にない。",
+        "C04 D09: LoRA/LLaMA-2-13BはE0046にあるがK0007/K0008にない。EV-000732と一致。",
+        "C08 D05: 演繹・帰納コード開発と2回の信頼性検証はE0069にあるがK0015にない。"
+      ],
+      "impact": "参照Evidenceに記述があってもSynthesisだけではAnalysisの技術的記述を支持できない。D03–D09の設計情報の再利用性とlineageを損なう。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "全18事例×10カテゴリを横断し、Analysisに必要な技術情報（状態表現・更新式・適合度・選択条件・評価方法等）をEvidence-faithfulなKnowledge Unitへ保持する。参照Kだけで支持できる形に30_analysisを再構築し、不要な詳細は削除する。"
+      },
+      "finding_id": "F004"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
