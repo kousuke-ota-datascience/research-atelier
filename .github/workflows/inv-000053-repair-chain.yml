@@ -42,3 +42,36 @@ jobs:
               v.validate(json.loads(p.read_text()))
               print(p, 'PASS')
           PY
+      - name: Reconcile repaired target and verify coverage
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, subprocess, re
+          from pathlib import Path
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          inv='INV-000053'
+          p=Path('investigations')/inv
+          ctx=json.loads((p/'00_context.json').read_text())
+          hist=load_review_history(inv,review_dir=p/'reviews',schema_path='schemas/v2/semantic_review.schema.json')
+          assert not hist.issues, hist.issues
+          blobs={s:subprocess.check_output(['git','rev-parse',f'HEAD:{p}/{s}.json'],text=True).strip() for s in ['00_context','10_evidence','20_synthesis','30_analysis']}
+          print('BLOBS:'+json.dumps(blobs))
+          subprocess.run(['git','merge-base','--is-ancestor',hist.latest['target']['commit_sha'],'HEAD'],check=True)
+          relation=target_relation_from_blobs(hist.latest,blobs)
+          assert relation=='stale', relation
+          payload={'context':ctx,'current':{'review_status':'再作業中','latest_review_seq':1},'review':{'latest':hist.latest,'issues':list(hist.issues),'target_relation':relation},'events':{}}
+          plan=reconcile_payload(payload)
+          print('RECONCILE:'+json.dumps(plan,ensure_ascii=False))
+          assert plan['outcome']=='UPDATE',plan
+          text=json.loads((p/'30_analysis.json').read_text())['working_answer']['text']
+          sections=re.split(r'^### (C\d\d) ',text,flags=re.M)
+          assert len(sections)==37,len(sections)
+          for i in range(1,len(sections),2):
+              assert sections[i]==f'C{(i+1)//2:02d}',sections[i]
+              factors=re.findall(r'^- (D\d\d) ',sections[i+1],re.M)
+              assert factors==[f'D{n:02d}' for n in range(1,11)],(sections[i],factors)
+          print('COVERAGE: 18 cases x 10 factors = 180 rows')
+          PY
