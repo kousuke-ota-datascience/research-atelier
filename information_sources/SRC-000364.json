@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000364",
+  "notion_url": "https://app.notion.com/p/430e5855be3981cca5fbc708a787524a",
+  "title": "レファレンス協同データベース 地震・災害 関連情報",
+  "source_type": "Web Page",
+  "journal_or_publisher": "国立国会図書館",
+  "authors": "国立国会図書館",
+  "year": null,
+  "url": "https://crd.ndl.go.jp/jp/about/data/theme.html",
+  "doi": null,
+  "reliability_note": "公式のテーマ別事例・調べ方・資料案内。個別事例の回答全文は一部アクセス不可。"
+}

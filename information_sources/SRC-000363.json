@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000363",
+  "notion_url": "https://app.notion.com/p/430e5855be3981e78a27e986e0e7a293",
+  "title": "レファレンス",
+  "source_type": "Web Page",
+  "journal_or_publisher": "横浜市立図書館",
+  "authors": "横浜市",
+  "year": 2026,
+  "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/shirabemono/referance.html",
+  "doi": null,
+  "reliability_note": "2026-06-19更新の公式案内。利用条件と相談受付の規定であり分類モデルの評価ではない。"
+}
