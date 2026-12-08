@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "cb2305d47d17285a3d2a96d8907d2d7469ab0e39",
+  "assessment": "18事例×10カテゴリの再構築記述、横断分析、4UC、Judgments・limitationsを点検。F004の従前例は参照Kで支持される。C09/C17/C18は追加Evidence→Kを経由して支援選択と観測、運用と評価、紹介到達と実受領を分ける。推論対象の違い・直接/隣接・規範/実証・設計候補/実証を区別、未確認は明示、統合方式の有効性・網羅性を主張しない。UC3/UC4の技術参照に必要な情報が増強され、残余の限界は探索的RQの結論を損なう必須修正ではない。新規Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "74c8baed9cb5102765a7cdd69842c6ace8b3ba7c",
+  "assessment": "Review 000001からfrozen Context blob不変。RQ-000051、Exploratory、4重点UC、採択済みD01–D10、対象・除外・cutoff・部分技術許容の整合を確認。追加Sourceは既存Context内であり新Investigationを要しない。",
+  "findings": [],
+  "verdict": "PASS"
+}

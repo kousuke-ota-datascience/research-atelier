@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000053",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "396aedc2854ec2006e312c0320b3d2f3ca4273c0",
+  "assessment": "31 Knowledge Unitを点検し138 Evidenceすべてが参照され、詳細記述は参照Evidenceと整合。F001の15要因、F002の運用・評価、F003の段階・分母・選択バイアスと支援実受領未測定をK0017/K0029/K0030/K0031に保持。F004に関係する技術情報（ISBN XML、KL、GRM校正・ML/EAP、LoRA・モデル設定、コード開発等）を保持。詳細Evidenceに近い記述は冗長だが技術事例の再利用性を高め、反証・限定を失わない。新規Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}
