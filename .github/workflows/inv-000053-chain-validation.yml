@@ -1,0 +1,33 @@
+name: Validate INV-000053 canonical stage candidates
+on:
+  push:
+    branches: [validation/inv-000053-chain]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Canonical stage validation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          for stage in 10 20 30; do
+            case "$stage" in
+              10) file=10_evidence.json ;;
+              20) file=20_synthesis.json ;;
+              30) file=30_analysis.json ;;
+            esac
+            if test -f "investigations/INV-000053/$file"; then
+              git rev-parse HEAD:investigations/INV-000053/$file
+              python -m research_atelier.validation.validate_investigation INV-000053 --through "$stage"
+            fi
+          done
