@@ -31,3 +31,19 @@ jobs:
               python -m research_atelier.validation.validate_investigation INV-000053 --through "$stage"
             fi
           done
+      - name: Render accepted analysis with canonical helper
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import base64, json, hashlib
+          from pathlib import Path
+          from research_atelier.projection.working_answer import patch_working_answer_section
+          a=json.loads(Path('investigations/INV-000053/30_analysis.json').read_text())
+          r=patch_working_answer_section('',a)
+          assert r.action == 'CREATE'
+          data=r.markdown.encode('utf-8')
+          print('RENDER_SHA256:'+hashlib.sha256(data).hexdigest())
+          s=base64.b64encode(data).decode()
+          for i in range(0,len(s),1000): print('RENDER_CHUNK:'+s[i:i+1000])
+          PY
