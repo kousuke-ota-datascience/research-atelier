@@ -1,0 +1,486 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "20_synthesis",
+  "investigation_id": "INV-000053",
+  "rq_id": "RQ-000051",
+  "synthesized_at": "2026-12-08T14:18:07.098Z",
+  "knowledge_units": [
+    {
+      "knowledge_unit_id": "K0001",
+      "statement": "INEX：利用者がExplore・Focus・Refineを切り替える書籍探索UI。書誌属性・DDC・件名と利用者タグ・評価・レビューを分けて保持し、約150万件の書籍コレクションを検索・ファセット・選択済み書籍からの類似探索に利用する。",
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0010",
+        "E0011",
+        "E0012"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0002",
+      "statement": "INEX：操作ログを収集し41人で比較。非目的指向課題の収集書籍数中央値2対1で有意差、目的指向課題・検索回数等は有意差なし。DDC付与61%、件名ノイズ、少人数・短期が制約。",
+      "evidence_refs": [
+        "E0003",
+        "E0004",
+        "E0005",
+        "E0009",
+        "E0013"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0003",
+      "statement": "Qulac：198トピック762ファセット、1万超QAペア。クラウドで検索結果等を参照して質問を作成・評価。原クエリ・過去QA・候補質問・文書検索スコア等を用いBERT-LeaQuRで候補検索、NeuQSで質問選択、言語モデル補間で文書検索。",
+      "evidence_refs": [
+        "E0014",
+        "E0015",
+        "E0017",
+        "E0018",
+        "E0019",
+        "E0022"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0004",
+      "statement": "Qulac：トピック分割でNeuQSのMRR .3625対原クエリ .2715、45%のファセットで改善・19%悪化。質問候補検索MAP .8349対BM25 .6715。oracle本文P@1相対158%、抄録170%超と不一致。人工組合せ履歴、固定ターンで停止判断未検証。",
+      "evidence_refs": [
+        "E0016",
+        "E0020",
+        "E0021",
+        "E0023",
+        "E0024",
+        "E0025",
+        "E0026"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0005",
+      "statement": "CAFT：二標本t検定の40校正項目をIRT-GRM、CATとDBNで使用。観測回答から能力・測定SEを更新、Fisher情報量等で項目選択、SE又は上限で停止。DBNで時間的学習段階を推定し次テストを選択。",
+      "evidence_refs": [
+        "E0027",
+        "E0028",
+        "E0030",
+        "E0031",
+        "E0035",
+        "E0036"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0006",
+      "statement": "CAFT：410人で項目校正、1000人シミュレーション、120人実評価。SE .3未満では平均15.80問・CRMSE .217、実適用平均21.3問・能力推定値相関 .97。基準を厳しくすると負担と精度増。項目開発と適応学習との接続は今後の課題。",
+      "evidence_refs": [
+        "E0029",
+        "E0032",
+        "E0033",
+        "E0034"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0007",
+      "statement": "Wang/Han：LLMで産出テキストをCEFR rubricに基づき技能別評価し行動特徴と融合・時間更新。カリキュラム規則・教材NERで5種節点12関係のKGを構築、TransR、confidenceと前提循環制約でLLM提案関係を暫定登録・訂正。",
+      "evidence_refs": [
+        "E0037",
+        "E0041",
+        "E0042",
+        "E0046"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0008",
+      "statement": "Wang/Han：技能別需要と教材供給の重み付きGaussian proximity、overlap・separationで候補選択、関連KG部分グラフとLLMで再評価、前提検査付きビーム探索と再計画。重みはengagementラベルで学習。",
+      "evidence_refs": [
+        "E0038"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0009",
+      "statement": "Wang/Han：3214人・12486教材ログのNDCG@10 .724、機構除去で低下。人手rubric一致は潜在能力の独立真値ではない。KG書き戻し・模擬cold-start・軸別分割の評価あり。履歴下限、属性誤り伝播、少量産出制約、出版社配信版との一致未確認。",
+      "evidence_refs": [
+        "E0039",
+        "E0040",
+        "E0043",
+        "E0044",
+        "E0045"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0010",
+      "statement": "ACDG：MOOCCubeのコース・概念・視聴ログから視聴比率を選好代理に離散化。知識点・利用者・コース関係と埋込みで候補剪定、受容拒否履歴等の状態にDQNを適用して質問又は推薦を選択。最大15ターン。",
+      "evidence_refs": [
+        "E0047",
+        "E0048",
+        "E0049",
+        "E0050",
+        "E0051",
+        "E0052",
+        "E0053"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0011",
+      "statement": "ACDG：HR@5 .5091対SCPR .4980、HR@15 .7229対.7275。NDCG比較・ablationを報告。ロングテール除外可能性。リスト長と質問数は異なり、選好ランキングは習熟度診断ではない。",
+      "evidence_refs": [
+        "E0054",
+        "E0055"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0012",
+      "statement": "韓国国立中央図書館：2014年前半の661質問登録を質問者文脈・期待成果物・司書活動・情報資源等の観点から分析。平均1.17質問／登録、実質的レファレンス77.82%。",
+      "evidence_refs": [
+        "E0056",
+        "E0057",
+        "E0058"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0013",
+      "statement": "CICC：既存分類器の非適合度を校正データの経験分位点で候補集合に変換。単一なら応答、複数なら確認質問、上限超なら曖昧性を通知。校正・テスト交換可能性下の周辺被覆率を制御し、範囲外対応では閾値等を別途最適化可能。",
+      "evidence_refs": [
+        "E0059",
+        "E0060",
+        "E0061",
+        "E0064"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0014",
+      "statement": "CICC：公開英語6種と蘭語銀行データ、fine-tuned BERT等。B77/BERT被覆 .98・単一率 .73、IND .91・.25。範囲外検出は専用型F1 .91対通常型 .07。範囲外最適化と通常質問負担のトレードオフ、曖昧すぎる入力に正解ラベルなし。",
+      "evidence_refs": [
+        "E0062",
+        "E0063",
+        "E0065",
+        "E0066",
+        "E0067"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0015",
+      "statement": "米国大学図書館チャット分析：R1大学5校、34977件から1746件を抽出。42コード・最大3コード・4コーダー。終了後の時間と語数から複雑性を3区分化、欠測時は語数。",
+      "evidence_refs": [
+        "E0068",
+        "E0069",
+        "E0070",
+        "E0072"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0016",
+      "statement": "大学図書館チャット：複雑38%、大学別18～74%。既知論文・関連資料・相互貸借は複雑傾向、アカウント・更新手続・機器貸出は簡単傾向。",
+      "evidence_refs": [
+        "E0071",
+        "E0073",
+        "E0074"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0017",
+      "statement": "Pomerantzら：文献・Delphi専門家パネルの第3ラウンドで15要因が残り、質問主題・サービス専門分野・回答者専門分野が最高。回答者の技能、サービスの支援水準・応答実績・連携処理上限も候補。地理的位置・個人プロフィールは負スコアで除外。自動化に向け能力・対応可能性プロフィールと標準への反映を提案。",
+      "evidence_refs": [
+        "E0075",
+        "E0076",
+        "E0077",
+        "E0078",
+        "E0079"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0018",
+      "statement": "Wang：2014～2021年のチャット8000取引から冒頭質問を抽出し実質的レファレンス／それ以外を手動ラベル化。TF-IDF、RF、勾配ブースティングで二値分類。",
+      "evidence_refs": [
+        "E0080",
+        "E0081",
+        "E0082",
+        "E0086"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0019",
+      "statement": "Wang：RF precision .914、recall .964、accuracy .912、GB .904/.948/.894。偽陰性を重大とみなしrecall優先。多カテゴリ・部署担当振り分けは今後の課題。",
+      "evidence_refs": [
+        "E0083",
+        "E0084",
+        "E0085",
+        "E0087"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0020",
+      "statement": "Westbrook：危機状況と利用者の自己同一性との関係に着目する4部分のレファレンスサービスモデルを提案。",
+      "evidence_refs": [
+        "E0088"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0021",
+      "statement": "NDLレファレンス協同DB：全国図書館等が事例・調べ方・特別コレクション・参加館プロフィールを共同蓄積・公開。旧町域の浸水、一宮市被害統計、金沢災害伝承等の事例と防災計画DB・震災文庫横断検索を案内。",
+      "evidence_refs": [
+        "E0089",
+        "E0107",
+        "E0108"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0022",
+      "statement": "Inform USA規格：担当専門職が対話・傾聴・ニーズ探索、情報・紹介・支援。個人接触の段階別記録と複数チャネルを求め、自己サービスにも専門職への接続手段を併設する。",
+      "evidence_refs": [
+        "E0090",
+        "E0093",
+        "E0095"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0023",
+      "statement": "Inform USA規格：資源DBを組織・所在地・サービスの階層で表し、所在地・資格・受付方法を保持、外部提供でHSDS整合推奨。分類コード・定義・機械可読性・変更履歴・更新管理、211HSIS推奨。",
+      "evidence_refs": [
+        "E0091",
+        "E0092"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0024",
+      "statement": "Inform USA規格：本人同意と安全を条件に受領・未充足理由を確認し必要に応じ追加紹介、記録を改善に利用。ニーズ充足割合・状況改善割合を成果指標例とする。",
+      "evidence_refs": [
+        "E0094",
+        "E0096"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0025",
+      "statement": "Walker/Coleman：大学図書館の15690チャット、終了時のREAD・Question Type・所要時間等を参照。冒頭質問から難易度二値をTF-IDF・Doc2Vec・専門タグ等640モデル構成で予測。",
+      "evidence_refs": [
+        "E0097",
+        "E0098",
+        "E0099"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0026",
+      "statement": "Walker/Coleman：READ有効学習10162・テスト1753、平均AUC .7700対.6631、最大 .8247対.7174。質問種別でテスト性能が異なり、少数種別でAUC不安定又は計算不能。",
+      "evidence_refs": [
+        "E0100",
+        "E0101",
+        "E0102"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0027",
+      "statement": "横浜市立図書館：来館・電話・手紙・電子申請、電子回答目安1週。原則市内在住在勤在学、市外は居住地図書館を案内、横浜関連・固有所蔵資料は例外。医療健康法律等の直接回答ができない場合も資料探索を支援。匿名性に配慮した事例・目録・テーマ別リスト等を公開。",
+      "evidence_refs": [
+        "E0103",
+        "E0104",
+        "E0105",
+        "E0106"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0028",
+      "statement": "Finch/Real：公共図書館ソーシャルワーカーへの質的面接から、利用者・連携機関・職員との関与、自己決定、孤立、トラウマ配慮、安全と包摂の5テーマ。",
+      "evidence_refs": [
+        "E0109",
+        "E0110"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0029",
+      "statement": "SWITL：公共図書館司書とソーシャルワーカーによる地域福祉サービス情報相談。利用者と職員双方の意見を収集し有用性を示唆、改善余地も報告。",
+      "evidence_refs": [
+        "E0111",
+        "E0112",
+        "E0113"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0030",
+      "statement": "AHRQ救急部門事例：10項目の電子社会的ニーズスクリーニング、陽性者を211に紹介。職員回答支援、211が結果参照し希望者へ48時間以内連絡・地域資源紹介・7日以内受領確認。",
+      "evidence_refs": [
+        "E0114",
+        "E0115"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0031",
+      "statement": "AHRQ：紹介データ・EHR・職員面接・患者フォーカスグループで評価。大きな技術時間費用障壁なし、ニーズ理解増を示唆。一方ニーズ報告者のうち地域サービス紹介に至った者は少数。",
+      "evidence_refs": [
+        "E0116",
+        "E0117",
+        "E0118"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R0001",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0003"
+      ],
+      "description": "ファセット操作による探索と質問によるファセット明確化は異なる対話方式。"
+    },
+    {
+      "relation_id": "R0002",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0004"
+      ],
+      "description": "候補選択による改善は全ファセットに及ばず、停止判断も未検証。"
+    },
+    {
+      "relation_id": "R0003",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0005",
+        "K0006"
+      ],
+      "description": "校正項目を用いる能力推定の効率と精度には停止基準依存性がある。"
+    },
+    {
+      "relation_id": "R0004",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0007",
+        "K0008",
+        "K0009"
+      ],
+      "description": "技能推定・教材選択の報告指標はログ及びrubricに基づき、独立真値ではない。"
+    },
+    {
+      "relation_id": "R0005",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0010",
+        "K0011"
+      ],
+      "description": "選好推薦の評価は能力診断に相当しない。"
+    },
+    {
+      "relation_id": "R0006",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0013",
+        "K0014"
+      ],
+      "description": "周辺被覆率と単一応答率・範囲外識別・質問負担は区別される。"
+    },
+    {
+      "relation_id": "R0007",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0012",
+        "K0015",
+        "K0016",
+        "K0017",
+        "K0018",
+        "K0025"
+      ],
+      "description": "図書館の質問分析・難易度予測・専門性による振り分けに関する異なる観測・評価方式。"
+    },
+    {
+      "relation_id": "R0008",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0017",
+        "K0027"
+      ],
+      "description": "特定Delphi調査では地理的位置を除外したが、横浜の運用規則では所在地が受付条件に関係する。対象と判断目的が異なる。"
+    },
+    {
+      "relation_id": "R0009",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0021",
+        "K0027"
+      ],
+      "description": "地域資料・機関の知識と地域に依存したレファレンス受付。"
+    },
+    {
+      "relation_id": "R0010",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0022",
+        "K0023",
+        "K0024",
+        "K0029",
+        "K0030",
+        "K0031"
+      ],
+      "description": "ニーズ探索・資源DB・紹介・受領確認について規格と現場事例が対応。"
+    },
+    {
+      "relation_id": "R0011",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0030",
+        "K0031"
+      ],
+      "description": "スクリーニングと紹介プロセスの導入は地域サービスへの実際の接続を保証しない。"
+    }
+  ],
+  "uncertainties": [
+    {
+      "uncertainty_id": "U0001",
+      "description": "図書館での統合的な文脈推論・支援選択の実証は今回確認できていない。",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0003",
+        "K0008",
+        "K0013",
+        "K0017",
+        "K0018",
+        "K0025",
+        "K0027",
+        "K0030"
+      ]
+    },
+    {
+      "uncertainty_id": "U0002",
+      "description": "地理条件の重要性は判断対象に依存し、一般的な重みは決定できない。",
+      "knowledge_unit_refs": [
+        "K0017",
+        "K0021",
+        "K0027"
+      ]
+    },
+    {
+      "uncertainty_id": "U0003",
+      "description": "評価の目的変数が検索適合、選好、難易度、能力、紹介、受領で異なり直接比較不可。",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0004",
+        "K0006",
+        "K0009",
+        "K0011",
+        "K0014",
+        "K0016",
+        "K0019",
+        "K0026",
+        "K0031"
+      ]
+    },
+    {
+      "uncertainty_id": "U0004",
+      "description": "危機モデル・社会福祉連携の詳細な手続と定量指標は取得資料の範囲では不足。",
+      "knowledge_unit_refs": [
+        "K0020",
+        "K0028",
+        "K0029"
+      ]
+    },
+    {
+      "uncertainty_id": "U0005",
+      "description": "初期入力が乏しい状況での文脈真値・複数ニーズ・質問停止条件の妥当性未確定。",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0006",
+        "K0009",
+        "K0013",
+        "K0026",
+        "K0031"
+      ]
+    }
+  ]
+}
