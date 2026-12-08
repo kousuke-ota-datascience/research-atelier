@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000367",
+  "notion_url": "https://app.notion.com/p/430e5855be3981d0b6e7d7baa7b5df5b",
+  "title": "From Emergency to Community: Implementing a Social Needs Assessment and Referral Infrastructure Using Health Information Technology",
+  "source_type": "Web Page",
+  "journal_or_publisher": "AHRQ Digital Healthcare Research",
+  "authors": "Agency for Healthcare Research and Quality",
+  "year": null,
+  "url": "https://digital.ahrq.gov/ahrq-funded-projects/emergency-community-implementing-social-needs-assessment-and-referral",
+  "doi": null,
+  "reliability_note": "研究助成機関による完了プロジェクト公式報告。図書館ではなく医療機関での隣接事例。"
+}

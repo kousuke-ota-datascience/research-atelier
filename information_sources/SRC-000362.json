@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000362",
+  "notion_url": "https://app.notion.com/p/430e5855be39819faf73c9879b346d73",
+  "title": "Using Machine Learning to Predict Chat Difficulty",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "College & Research Libraries",
+  "authors": "Jeremy Walker; Jason Coleman",
+  "year": 2021,
+  "url": "https://scholarworks.gsu.edu/bitstreams/f7884320-3c6f-41b9-9209-7e1b745f2ee3/download",
+  "doi": "10.5860/crl.82.5.683",
+  "reliability_note": "大学リポジトリ掲載版と本文テキストを参照。予測モデル実験であり自動振り分けの実運用評価ではない。"
+}
