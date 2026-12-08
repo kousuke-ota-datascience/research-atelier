@@ -1,0 +1,56 @@
+name: INV-000053 review repair verification
+on:
+  push:
+    branches: [validation/inv-000053-review-000001-repair]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Canonical validation and review reconciliation
+        env:
+          PYTHONPATH: src
+        run: |
+          set -euo pipefail
+          python -m research_atelier.validation.validate_investigation INV-000053 --through 30
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          inv='INV-000053'
+          p=Path('investigations')/inv
+          ctx=json.loads((p/'00_context.json').read_text())
+          hist=load_review_history(inv,review_dir=p/'reviews',schema_path='schemas/v2/semantic_review.schema.json')
+          assert not hist.issues, hist.issues
+          blobs={s:subprocess.check_output(['git','rev-parse',f'HEAD:{p}/{s}.json'],text=True).strip() for s in ['00_context','10_evidence','20_synthesis','30_analysis']}
+          print('BLOBS:'+json.dumps(blobs))
+          subprocess.run(['git','merge-base','--is-ancestor',hist.latest['target']['commit_sha'],'HEAD'],check=True)
+          relation=target_relation_from_blobs(hist.latest,blobs)
+          payload={'context':ctx,'current':{'review_status':'要修正' if relation=='exact' else '再作業中','latest_review_seq':1},'review':{'latest':hist.latest,'issues':list(hist.issues),'target_relation':relation},'events':{'repair_started':relation=='exact'}}
+          plan=reconcile_payload(payload)
+          print('RECONCILE:'+json.dumps(plan,ensure_ascii=True))
+          assert plan['outcome'] in ('UPDATE','NOOP'),plan
+          v=Draft202012Validator(json.loads(Path('schemas/v2/information_source.schema.json').read_text()),format_checker=FormatChecker())
+          v.validate(json.loads(Path('information_sources/SRC-000368.json').read_text()))
+          print('SRC-000368 PASS')
+          PY
+      - name: Try original figure retrieval
+        continue-on-error: true
+        run: |
+          curl -fL --max-time 15 https://scottnicholson.com/pubs/triage.pdf -o /tmp/triage.pdf
+          pdftoppm -f 11 -l 11 -scale-to 1200 -png -singlefile /tmp/triage.pdf /tmp/triage
+          python - <<'PY'
+          import base64
+          data=base64.b64encode(open('/tmp/triage.png','rb').read()).decode()
+          for i in range(0,len(data),1000): print('FIG:'+data[i:i+1000])
+          PY
