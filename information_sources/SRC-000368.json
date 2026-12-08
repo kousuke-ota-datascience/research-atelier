@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000368",
+  "notion_url": "https://app.notion.com/p/430e5855be3981099143e6af91ae6c48",
+  "title": "Integrating social determinants of health screening and referral during routine emergency department care: evaluation of reach and implementation challenges",
+  "source_type": "Journal Article",
+  "authors": "Andrea S. Wallace; Brenda L. Luther; Shawna M. Sisler; Bob Wong; Jia-Wen Guo",
+  "year": 2021,
+  "journal_or_publisher": "Implementation Science Communications 2:114",
+  "url": "https://link.springer.com/article/10.1186/s43058-021-00212-y",
+  "doi": "10.1186/s43058-021-00212-y",
+  "reliability_note": "出版社version of record本文確認。AHRQ R21 HS026505の同一事業。紹介到達と実受領を区別。"
+}
