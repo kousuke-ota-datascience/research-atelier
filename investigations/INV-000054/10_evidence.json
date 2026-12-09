@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000054",
   "rq_id": "RQ-000052",
-  "snapshot_at": "2026-12-09T00:51:45.035Z",
+  "snapshot_at": "2026-12-09T03:09:24.628Z",
   "sources": [
     {
       "source_id": "SRC-000347",
@@ -183,8 +183,8 @@
     },
     {
       "evidence_id": "E0003",
-      "content": "LLM提案6142 triple中2968件（48.3%）がconfidence・整合性条件を通過し、41562から44530 tripleへ増加。NDCG@10は処理ラウンド間で0.021上昇、書き戻し無効化では0.018低下と報告。",
-      "source_locator": "§4.3 Fig. 9",
+      "content": "【主張（実験条件に限定）】実行時にLLMが提案する知識グラフ関係を整合性制約で選別する場合、KGの拡張と推薦順位指標の改善が報告された。\n【アルゴリズム・システム】規則照合とTransformer NERによる初期KG（8,739節点、41,562 triple）をTransRで表現。LLaMA-2-13BをLoRA調整し、診断時に提案する関係はconfidence 0.85以上、前提関係の非循環を満たす場合に暫定登録。反する学習者証拠で削除。\n【データ・実験設計】4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1。rubricラベル学習9,500件は評価学習者と分離。処理ラウンド間とKG書戻し有無を比較。\n【結果】6142候補中2968件（48.3%）が条件を通過し、KGは41,562→44,530 triple。NDCG@10はラウンド間+0.021、書戻し無効化で−0.018。\n【限定・未検証条件】採用率は独立した関係正確性ではなくconfidence・整合性条件の通過率。実行時のLLM利用を含み、高性能教師を事前処理だけに限定した実証ではない。",
+      "source_locator": "§2.1; §3.1; §4.1 Tables 3–5; §4.2 Table 6; §4.3 Fig. 9",
       "selection_reason": "INV-000052 E0030 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。実行時にLLMでKG更新する関連比較例であり、事前処理のみの直接証拠ではない。",
       "note_type": "Result",
       "direct_quote": null,
@@ -273,8 +273,8 @@
     },
     {
       "evidence_id": "E0009",
-      "content": "参加者の75%がEduBotの質問による対話誘導をChatGPTより評価し、ChatGPTを選んだのは4.2%。自然さも62.5%対4.2%。理解できない単語が多いとの選択はEduBot20.8%、ChatGPT37.5%。 登録survey48人中24人が有効結果を提供。全員が過去1年以内にCollege English 4を受講。Unit 1または2を割り当て、各人4対話（各bot2回、各20発話以上）、bot A/Bはランダム割当。直後に6カテゴリ20基準でA/B/tieの主観評価。質問誘導は18/24対1/24、tie 5/24。",
-      "source_locator": "§4.3 pp.404–405; §5 Table 1",
+      "content": "【主張（実験条件に限定）】教科書に合わせて生成した対話でfine-tuneしたモデルは、特定の英語学習者の主観評価で質問誘導・自然さが高く評価された。\n【アルゴリズム・システム】ChatGPTで教科書主題を関連主題10件へ展開し、persona・単元語彙10語を条件に対話を生成。Vicuna-13Bをfine-tune。実行時は学生選択の単元・persona・テーマ・語彙をプロンプトにする。\n【データ・実験設計】8単元の教科書から7,687合成対話。48人登録、24人有効、過去1年以内にCollege English 4履修。Unit 1/2、各人各bot2対話・各20発話以上、ランダムA/B。比較ChatGPTには教科書関連の逸話・事実・経験、1–2文応答の指示。\n【結果】質問誘導18/24対1/24（75%対4.2%、tie 5/24）、自然さ62.5%対4.2%。理解困難な語彙の選択は20.8%対37.5%。6カテゴリ20項目の主観A/B/tie評価。\n【限定・未検証条件】比較は同一base modelの調整有無ではない。主観選好であり、知識正確性・学習成果・実学習者状態推定の直接測定ではない。",
+      "source_locator": "§3.1–3.3; §4.1–4.3 pp.404–405; §5 Table 1",
       "selection_reason": "INV-000052 E0093 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
       "note_type": "Result",
       "direct_quote": null,
@@ -288,8 +288,8 @@
     },
     {
       "evidence_id": "E0010",
-      "content": "教科書に直接ない関連主題の提示ではEduBot50.0%、ChatGPT16.7%の選択。一方、教科書に関連する逸話・例・質問の項目はEduBot25.0%、ChatGPT41.7%であった。",
-      "source_locator": "§5 Table 1",
+      "content": "【主張（実験条件に限定）】教科書特化対話モデルの主観的優位性は評価項目によって異なった。\n【アルゴリズム・システム】ChatGPTで主題・persona・語彙に条件付けた7,687対話を生成しVicuna-13Bをfine-tune（8単元）。実行時は単元・persona・テーマ・語彙のプロンプト。\n【データ・実験設計】有効24人、Unit 1/2、各bot2対話、各20発話以上、ランダムA/B割当。ChatGPT比較条件は教科書主題に沿った短い応答。対話後にA/B/tie選好を取得。\n【結果】教科書に直接ない関連主題の提示はEduBot 50.0%、ChatGPT 16.7%。教科書に関連する逸話・例・質問は25.0%対41.7%。\n【限定・未検証条件】対象教科書・参加者の主観評価。客観的能力や未見単元への転移を直接測定していない。",
+      "source_locator": "§3.1–3.3; §4.1–4.3; §5 Table 1",
       "selection_reason": "INV-000052 E0094 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
       "note_type": "Result",
       "direct_quote": null,
@@ -378,8 +378,8 @@
     },
     {
       "evidence_id": "E0016",
-      "content": "基礎教育1000 personaのQwen3-4BではRAGによりValidity 39.7→73.8%、Adaptivity 12.5→19.3%、Efficiency 25.8→18.4%、Final Pass 3.2→2.9%。構造適合の改善は総合性能改善を保証しなかった。",
-      "source_locator": "§4 Table 5",
+      "content": "【主張（実験条件に限定）】LLMと専門家で構築したカリキュラム知識をRAGで供給すると、小規模モデルの計画の構造適合性は改善したが、総合合格率は改善しなかった。\n【アルゴリズム・システム】DeepSeek-V3で目次・原子的概念を抽出、階層包含と前提関係を構築し専門家が訂正。Qwen3-4Bにbge-small-zh-v1.5の正規化埋込み・FAISS内積検索top-3の知識chunkを計画プロンプト前に連結。\n【データ・実験設計】77科目、347教科書、1,751単元、4,092概念、2,000合成personaの全体データから、基礎教育1,000 personaでRAGなし/ありを比較。既習習熟値はarchetype、学習中は乱数等で初期化。\n【結果】Validity 39.7→73.8%、Adaptivity 12.5→19.3%、Efficiency 25.8→18.4%、Final Pass 3.2→2.9%。\n【限定・未検証条件】合成personaによる計画評価であり、実利用者の知識状態推定精度ではない。専門家訂正が含まれ、教師生成だけの寄与は分離されていない。",
+      "source_locator": "§3.1–3.4; §4.1 Table 5; Appendix B.4",
       "selection_reason": "INV-000052 E0113 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
       "note_type": "Result",
       "direct_quote": null,
@@ -407,8 +407,8 @@
       "evidence_id": "E0017"
     },
     {
-      "content": "ANLIのラベル付き条件では770M T5が訓練データの80%でfew-shot CoTの540B PaLMを上回り、同サイズの標準fine-tuningは全データでも教師に届かなかった。ラベルなし条件では教師ラベル・根拠を使った11B T5がANLIの50%で教師を上回ったと報告する。",
-      "source_locator": "§4.3, Fig. 8–9; author arXiv HTML [https://arxiv.org/html/2305.02301](https://arxiv.org/html/2305.02301)",
+      "content": "【主張（実験条件に限定）】教師生成の根拠を別タスクとして学習する方式は、特定NLI課題で学生の必要訓練データ・モデルサイズを削減できた。\n【アルゴリズム・システム】540B PaLMをfew-shot CoTで用いてラベル・根拠を取得し、事前学習済みT5で入力にlabel/rationaleのtask prefixを付け、ラベル損失と重み付き根拠損失を共同最適化。推論時はlabel taskのみを用いる。\n【データ・実験設計】e-SNLI、ANLI、CQA、SVAMPの4 benchmark。ANLIで人手ラベル付き条件と教師ラベルのみの条件を区別し、学習データの割合とT5サイズを変え、通常fine-tuning/蒸留およびPaLM few-shot CoTと比較。\n【結果】ANLIで人手ラベル付き770M T5・80%データが540B PaLM few-shot CoTを上回った。同サイズ通常fine-tuningは100%でも未達。教師ラベル条件は11B T5・50%で上回った。\n【限定・未検証条件】比較対象は教師のfew-shot CoTであり、任意課題での教師能力と同等という意味ではない。",
+      "source_locator": "§3.1–3.2 Eqs. 3–4; §4 setup; §4.3 Figs. 8–9; [https://arxiv.org/html/2305.02301](https://arxiv.org/html/2305.02301)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -437,8 +437,8 @@
       "evidence_id": "E0019"
     },
     {
-      "content": "GPT-2 1.5B教師・120M学生のDollyEvalにおけるGPT-4評価はSFT 38.6、word-level KD 40.3、SeqKD 41.2、MiniLLM 44.7、教師58.4であった。Table 1は5 seed平均であり、MiniLLMはほぼすべての評価条件で既存方式を上回ったが個別指標では例外がある。",
-      "source_locator": "§3.2 Table 1; arXiv v6 [https://arxiv.org/html/2306.08543v6](https://arxiv.org/html/2306.08543v6)",
+      "content": "【主張（実験条件に限定）】教師の出力確率を用いたon-policy reverse KL蒸留は、特定instruction-following評価で同一サイズ学生の通常SFTや既存蒸留より高いスコアを得た。\n【アルゴリズム・システム】GPT-2 1.5B教師・120M学生。学生生成系列に対してreverse KLを最適化し、teacher-mixed sampling（α=0.2）、長さ正規化等を使用。教師の条件付き分布にwhite-box accessが必要。\n【データ・実験設計】DollyEvalはdatabricks-dolly-15kから分離した500問。gold responseによるSFT、word-level KD、教師生成系列によるSeqKD、MiniLLMを比較。GPT-4による参照回答との評点比とROUGE-L、temperature 1、5 seedの平均。\n【結果】DollyEval GPT4 score：SFT 38.6、KD 40.3、SeqKD 41.2、MiniLLM 44.7、教師58.4。\n【限定・未検証条件】GPT-4評点比は事実正確性そのものではない。例外指標があり、black-box APIしか使えない教師では同じ蒸留を行えない。",
+      "source_locator": "§2.1–2.3; §3.1–3.2 Table 1; Appendix B; [https://arxiv.org/html/2306.08543v6](https://arxiv.org/html/2306.08543v6)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -467,8 +467,8 @@
       "evidence_id": "E0021"
     },
     {
-      "content": "zero-shot Natural Questionsの精度は7Bのbase/ShareGPT-Mix/NQ-syntheticが17/10/22、13Bでは20/15/27、ChatGPTは31であった。著者は汎用模倣とタスク特化模倣の到達性能を区別している。",
-      "source_locator": "§4, Table 1; arXiv v1 [https://arxiv.org/html/2305.15717v1](https://arxiv.org/html/2305.15717v1)",
+      "content": "【主張（実験条件に限定）】同一サイズの学生に対するChatGPT模倣では、汎用応答データより対象QAに特化した合成データが有利だった。\n【アルゴリズム・システム】LLaMA 7B/13BをChatGPT出力でSFT。ShareGPT-Mixは公開対話・HC3・Discord由来。NQ-syntheticはNatural Questions validation setの10 QAから5例ずつをpromptに抽出し、約6,000単一turn例を生成、重複除去。モデル出力部分のみLM loss、1 epoch、AdamW、batch 32。\n【データ・実験設計】Natural Questionsのbase/汎用模倣/特化模倣/ChatGPTを比較、指標EM。原文§4.1は一般のNQ評価を3-shot、Table 1 captionは当該比較をzero-shot NQと記載するため区別する。\n【結果】7B：17/10/22、13B：20/15/27、ChatGPT：31。汎用データ条件でbaseより低下し、特化データ条件で向上した。\n【限定・未検証条件】特化データはvalidation由来の種を使用。著者は非被覆タスクで性能差が残り、人手選好と事実正確性が乖離することを報告。",
+      "source_locator": "§3–4.1; §4.3–4.4 Table 1; Appendix A; [https://arxiv.org/html/2305.15717v1](https://arxiv.org/html/2305.15717v1)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -497,8 +497,8 @@
       "evidence_id": "E0023"
     },
     {
-      "content": "数学5 benchmarkの平均性能で、long CoT対short CoTによるSFTはQwen2.5-1.5Bで27.0対34.2、3Bで40.3対43.4、32Bで73.0対59.3と報告された。",
-      "source_locator": "§3.2, Table 1, p.25369 [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "content": "【主張（実験条件に限定）】数学推論の蒸留では、長いCoTが小規模学生に必ずしも有利ではない。\n【アルゴリズム・システム】QwQ-32B-Previewで長CoT、Qwen2.5-32B-Instructで短CoTを生成しrejection samplingで問題・解答対を構築。14B未満の学生は全パラメータSFT、最大LR 1e-5、cosine schedule、2 epoch。14B超はLoRA（LR 1e-4）。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。学生サイズごとに長/短CoTデータでfine-tuneし、zero-shot greedy、最大16k tokensで5 benchmark平均を比較。\n【結果】長/短：Qwen2.5-1.5B 27.0/34.2、3B 40.3/43.4、32B 73.0/59.3。\n【限定・未検証条件】長短条件は教師モデル自体も異なるので長さのみの純粋効果とは断定できない。数学以外のタスクの一般化は未評価。",
+      "source_locator": "§3.1–3.2 Table 1; Appendix A, B Table 8; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -512,8 +512,8 @@
       "evidence_id": "E0024"
     },
     {
-      "content": "大教師CoT対小教師CoTで学習した平均性能はQwen2.5-0.5Bで16.9対20.4、1.5Bで32.2対33.0、7Bで48.9対42.3と報告された。",
-      "source_locator": "§3.3, Table 2, p.25369 [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "content": "【主張（実験条件に限定）】数学推論蒸留では大教師由来のCoTの効果は学生サイズに依存し、小さな学生では小教師のデータの方が高い平均精度を得た。\n【アルゴリズム・システム】Qwen2.5-72B-Instruct対Qwen2.5-3B-Instructを教師とし、rejection samplingで生成した解答で学生をfine-tune。14B未満学生は全パラメータSFT、LR 1e-5、2 epoch。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。学生サイズごとに大/小教師データ条件を比較、zero-shot greedy、最大16k tokens。\n【結果】大/小教師：0.5B 16.9/20.4、1.5B 32.2/33.0、7B 48.9/42.3。\n【限定・未検証条件】教師サイズ・データ分布・推論難度が共変し得る。数学の当該条件での結果であり、固定モデル規模閾値を意味しない。",
+      "source_locator": "§3.1–3.3 Table 2; Appendix A, B Table 7; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -557,8 +557,8 @@
       "evidence_id": "E0027"
     },
     {
-      "content": "MT-CoTのStrategyQA accuracyは検索なし59.82%、元質問検索59.10%、probed query検索60.67%、両方57.20%。OpenBookQAでは同順に62.27%、60.87%、68.67%、65.33%で、5 seed平均である。",
-      "source_locator": "§4.3, Table 1, p.13029 [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
+      "content": "【主張（実験条件に限定）】必要知識を明示化した検索クエリを学生に生成させると、単純な原質問検索より知識集約型QAの精度が改善した。\n【アルゴリズム・システム】GPT-3.5-turboの生成した検索クエリ・根拠をT5-base prober/reasonerへ蒸留。BM25（Pyserini）top-3、ラベルと根拠の損失重みλ=0.5のMT-CoT。\n【データ・実験設計】StrategyQAは公式test非公開のためGitHubのtraining 90%/development 10%分割のdevelopmentで評価、OpenBookQAは4,957/500/500問train/dev/test。検索なし、原質問、probed query、両方を比較。最終回答accuracy、5 seed平均。\n【結果】StrategyQA：59.82/59.10/60.67/57.20%。OpenBookQA：62.27/60.87/68.67/65.33%。\n【限定・未検証条件】追加情報を検索すれば常に改善するわけではなく、原質問検索や両方の検索では低下する条件がある。",
+      "source_locator": "§3.5; §4.1–4.3 Table 1; [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -572,8 +572,8 @@
       "evidence_id": "E0028"
     },
     {
-      "content": "probed queryを使う1モデル統合構成と2モデル構成の精度はStrategyQAで59.77%対60.67%、OpenBookQAで68.02%対68.67%。",
-      "source_locator": "§4.4, Table 2, p.13029 [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
+      "content": "【主張（実験条件に限定）】必要知識の検索と回答推論を別の学生モデルに分ける構成は、同一モデルへ両タスクを統合した構成よりわずかに高い精度を報告した。\n【アルゴリズム・システム】GPT-3.5-turbo教師のクエリ・根拠をT5-baseへ蒸留。BM25 top-3、MT-CoTのλ=0.5。1モデル条件はクエリ生成をreasonerの追加subtaskとして学習、2モデル条件は別proberとreasoner。\n【データ・実験設計】StrategyQA GitHub development splitおよびOpenBookQA test、最終回答accuracy、5 seed。いずれもprobed queryで検索。\n【結果】1モデル/2モデル：StrategyQA 59.77±0.28/60.67±0.61%、OpenBookQA 68.02±0.34/68.67±0.77%。\n【限定・未検証条件】報告値は平均±標準偏差。2モデルの常駐メモリ・latencyを揃えた優越の実証ではない。",
+      "source_locator": "§3.5; §4.1–4.4 Table 2; [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -602,8 +602,8 @@
       "evidence_id": "E0030"
     },
     {
-      "content": "オンラインを同じLLaMA3.1-8BとしたCompactRAGの知識ベース生成器8B対GPT-4のaccuracyはHotpotQA 70.4対77.2、2WikiMultiHopQA 53.2対57.2、MuSiQue 41.2対43.6。双方の平均オンラインtoken数は1.9K、Iter-RetGenは4.7Kである。",
-      "source_locator": "§5.1, Table 2; arXiv v1 [https://arxiv.org/html/2602.05728v1](https://arxiv.org/html/2602.05728v1)",
+      "content": "【主張（実験条件に限定）】実行時モデルを固定し、事前のQA知識生成器を8BからGPT-4へ変更することで3多段階QAデータセットのLLM判定Accuracyが改善した。\n【アルゴリズム・システム】文書からatomic QA対を事前生成。オンラインはLLaMA3.1-8B（temperature 0）の部分質問分解・最終合成2回、Contriever top-5、Flan-T5-small 80M（質問書換え）、RoBERTa-base 125M（回答span抽出）。後2者の学習データはGPT-4で生成。\n【データ・実験設計】HotpotQA distractor、2WikiMultiHopQA、MuSiQue answerableの各devから250問、対応文脈を検索コーパスに含む。同一検索設定・オンラインbackboneでQA生成器のみ比較。EM、F1、LLM判定Acc、入出力tokenを測定。\n【結果】8B→GPT-4生成器：HotpotQA Acc 70.4→77.2、EM 45.2→49.6、F1 66.21→69.54。2Wiki Acc 53.2→57.2、MuSiQue 41.2→43.6。平均1.9K tokens/問（両条件）、Iter-RetGen 4.7K。\n【限定・未検証条件】2WikiのGPT-4版Acc 57.2はVanilla RAG 72、Iter-RetGen 61.2を下回る。対応文脈込みの各250問評価。事前生成に初期費用。",
+      "source_locator": "§3.1–3.3; §4.1–4.4; §5.1–5.2 Table 2, Fig. 3; [https://arxiv.org/html/2602.05728v1](https://arxiv.org/html/2602.05728v1)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -647,8 +647,8 @@
       "evidence_id": "E0033"
     },
     {
-      "content": "3Bの8タスク平均はCoT distill 27.72、CoT distill+RAG 28.53、Agent distill 33.60、FTP+SAG 36.60、7B CoT distill 33.54。3BのMATH500単独ではCoT distill 61.8に対しAgent distill 54.0、FTP+SAG 60.2であった。",
-      "source_locator": "§6, Table 2, p.7 [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf](https://proceedings.neurips.cc/paper_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf)",
+      "content": "【主張（実験条件に限定）】検索・計算ツールの利用軌跡を蒸留した3B学生は、CoTのみを蒸留した3B学生より8課題の平均性能が高かったが、数学課題では悪化例もあった。\n【アルゴリズム・システム】Qwen2.5-32B-Instruct教師から検索・Python実行を含むthought/action/observation軌跡を作り、誤答を除いた約2,000例でQwen2.5-Instruct学生0.5–7BをLoRA学習。4 A100 80GB、2 epoch。FTPで教師軌跡生成を改善、SAGでは実行時に最大8行動候補、最大5 step。\n【データ・実験設計】in-domain HotpotQA・MATH500、out-of-domain MuSiQue・Bamboogle・2WikiQA・GSM-Hard・AIME・OlympiadMATH。CoT prompting、CoT蒸留、CoT蒸留+RAG、Agent蒸留、FTP/SAG追加を比較。\n【結果】3Bの8課題平均：CoT蒸留27.72、同+RAG28.53、Agent蒸留33.60、FTP+SAG36.60、7B CoT蒸留33.54。3B MATH500はCoT蒸留61.8、Agent蒸留54.0、FTP+SAG60.2。\n【限定・未検証条件】実行時の検索・コード実行・複数候補生成を含むため、モデル内部の推論能力向上と同一視できない。追加実行時計算を含む。",
+      "source_locator": "§4–6 Tables 1–2, §8 Limitations; [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf](https://proceedings.neurips.cc/paper_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -692,8 +692,8 @@
       "evidence_id": "E0036"
     },
     {
-      "content": "Qwen3.5-4B学生・Qwen3.7-plus教師の5 benchmark macro平均はNo Skill 43.5%、SkillOpt 63.5%、SKILL-KD 66.8%。35B-A3B MoE学生・ChatGPT-5.5教師では同順57.9%、68.6%、74.6%。",
-      "source_locator": "§4 Table 1, held-out test; arXiv v4 [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
+      "content": "【主張（実験条件に限定）】教師・学生の軌跡の差分から抽出した手続き知識の外部ライブラリが、重みを固定した学生の5課題群の成績を改善したと報告された。\n【アルゴリズム・システム】SKILL-KD：学生失敗軌跡と教師軌跡を比較してskill patchを生成、学生再実行で確認し、履歴付き追加・統合・棄却。Qwen3.5-4B/Qwen3.7-plus、Qwen3.6-35B-A3B/ChatGPT-5.5の2群。教師はconsolidationにも使用、学生重みは固定。\n【データ・実験設計】SearchQA、SpreadsheetBench、DocVQA、LiveMath、ALFWorld。既存分割がない場合2:1:7、seed42。skill構築はtrainのみ、held-out testのnative hard-success/exact-match、5課題macro平均。No Skill、EvoSkill、Trace2Skill、SkillGen、SkillOptとの比較。\n【結果】4B学生 No Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%。35B-A3B学生=57.9/68.6/74.6%。4B ALFWorldは30.6→86.6%。\n【限定・未検証条件】preprintの報告。35B-A3Bはactive 3Bでも総パラメータ35B。教師によるライブラリ作成の計算費用と運用時の検索・コンテキスト負荷を別途評価する必要がある。",
+      "source_locator": "§3–4.1 Table 1; Appendix A; [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -722,8 +722,8 @@
       "evidence_id": "E0038"
     },
     {
-      "content": "著者はGPT-4をtool maker、GPT-3.5をtool userとする構成で、両役GPT-4と同等の課題性能および推論費用削減を報告する。小型ローカルモデルによる比較はこのAbstractには記されない。",
-      "source_locator": "Abstract [https://proceedings.iclr.cc/paper\\_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html)",
+      "content": "【主張（実験条件に限定）】事前にGPT-4が作成・検証した汎用Python関数をGPT-3.5 Turboに利用させることで、6種類の形式的推論課題のaccuracyが向上した。\n【アルゴリズム・システム】LATM：tool maker GPT-4が課題群ごとの再利用可能なPython utility functionを作成・検証し、tool userが自然言語入力を関数引数に変換して実行。例：探索、stack、sorting、合同式、区間交差。\n【データ・実験設計】Logical Deduction (5)、Tracking Shuffled Objects (5)、Dyck Language、Word Sorting、Chinese Remainder Theorem、Schedule MeetingでGPT-3.5 Turbo/GPT-4の通常promptingとLATMを比較。\n【結果】GPT-3.5 Turbo通常→LATM：66.4→79.7、61.6→99.6、20.4→92.2、59.2→98.3、0→100、18.9→100%。GPT-4 LATMは86.6、100、87.5、99.1、100、100%。当時のAPI単価に基づくコストモデルはGPT-3.5利用でO(nc+C)、GPT-4利用でO(nC)。\n【限定・未検証条件】GPT-3.5 Turboのパラメータ規模は非公開であり、小型ローカルモデルの直接実証ではない。事前にカバーした課題群が対象。未知課題の動的ツール生成は追加教師呼出を要し得る。",
+      "source_locator": "§4; §5.1–5.4 Tables 1–2; [https://proceedings.iclr.cc/paper\\_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf](https://proceedings.iclr.cc/paper_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf)",
       "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
       "note_type": "Result",
       "direct_quote": null,
@@ -752,8 +752,8 @@
       "evidence_id": "E0040"
     },
     {
-      "content": "教師Qwen2.5-32B、評価judge Qwen2.5-32B-AWQ、各1万問。Qwen2.5-3BのVanilla RAG→TripletRAGでSQuADのjudge correctnessは58.83→70.11、groundedness 85.23→94.06。NQのcorrectnessは38.75→43.28だがfaithfulnessは83.03→80.35。7Bのcorrectnessは両データでほぼ不変。",
-      "source_locator": "§5 Table 1, p.1004 [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "content": "【主張（実験条件に限定）】教師生成の質問・根拠文書・回答の三つ組を例示として検索することで、追加学習なしの3BモデルのQA正確性が改善したが、7Bではほぼ不変だった。\n【アルゴリズム・システム】TripletRAG：Qwen2.5-32B-Instructで事前に合成質問・回答を生成し、検索した支持文書とtripletを構成。推論時は関連tripletと検索文書をSLMのcontextへ投入、学生重みは更新しない。\n【データ・実験設計】SQuADおよびNatural Questions (KILT) 各10,000評価質問。Qwen2.5-3B/7B-InstructでVanilla RAG、TripletRAG、MiniRAGを比較。Qwen2.5-32B-AWQ judgeによるcorrectness、groundedness、faithfulness、token F1等。\n【結果】3B SQuAD correctness 58.83→70.11、groundedness 85.23→94.06、faithfulness 79.42→84.71。NQ correctness 38.75→43.28、faithfulness 83.03→80.35。7B correctness SQuAD 70.51→70.55、NQ 44.36→44.38。\n【限定・未検証条件】評価judgeに依存。独立judgeでcorrectness改善は再現されたがNQのgroundedness改善は再現されなかった。実QA例との比較は未実施。合成例の誤り・生成費用が制約。",
+      "source_locator": "§3–5 Table 1; Limitations; Appendix A.4; [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -767,8 +767,8 @@
       "evidence_id": "E0041"
     },
     {
-      "content": "passage-disjointの4260問によるSQuAD ablationでQwen2.5-3Bのjudge correctnessはVanilla RAG 62.43、無関係triplet 56.61、関連triplet 67.67。直接検索する文書5件を保持して比較した。",
-      "source_locator": "Appendix C.2 Table 5, p.1010 [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "content": "【主張（実験条件に限定）】関連する教師生成tripletを例示する効果は、同じ数の文書を使い無関係なtripletを加えた条件との比較でも確認された。\n【アルゴリズム・システム】TripletRAG：教師Qwen2.5-32B-Instructが事前生成した質問・検索文書・回答の三つ組を学生Qwen2.5-3B-Instructのcontextに供給。重み更新なし。\n【データ・実験設計】SQuADのpassage-disjoint 4,260問。直接検索する文書5件を保持してVanilla RAG、無関係triplet、関連tripletを比較。judge correctnessで測定。\n【結果】Vanilla 62.43、無関係例56.61、関連例67.67。\n【限定・未検証条件】例示の追加自体では改善せず、関連性が重要。passage-disjointは文書重複の制御であり、全種類のデータ汚染や分布外転移を排除する検証ではない。",
+      "source_locator": "§3–5; Appendix C.2 Table 5 p.1010; [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -812,8 +812,8 @@
       "evidence_id": "E0044"
     },
     {
-      "content": "GPT-5-mini教師、4–8B学生4種のzero-shot比accuracy改善はAppWorld/BFCL V3/ToolSandboxで平均27.2/11.2/3.4百分点。Qwen3-4BのAppWorldは14.88→49.40%だがReasoningBankでは10.71%。",
-      "source_locator": "§4.2 Table 1, p.51698 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "content": "【主張（実験条件に限定）】成功した教師軌跡から抽出した3階層手続きメモリを用いると、4–8Bの学生エージェントのツール利用課題の成績が向上したと報告された。\n【アルゴリズム・システム】AMD：GPT-5-mini教師の成功軌跡をworkflow戦略・subtask例・function知識に分解。最初の2種は開始時、function memoryはツール失敗時に検索。OpenAI text-embedding-3-small、cosine閾値、各種top-1、学生が最大6 subtaskへ分解。追加学習なし。\n【データ・実験設計】AppWorld test\\_normal 168課題（Python API、DB state unit test）、BFCL V3 multi-turn base 200課題（関数・引数・状態）、ToolSandbox base 129シナリオ（JSON tool call、milestone/minefield、GPT-5-mini user simulator）。zero-shot、ReasoningBank等と比較。\n【結果】4–8B学生4種の平均改善：27.2、11.2、3.4百分点。Qwen3-4B AppWorld 14.88→49.40%、ReasoningBank 10.71%。\n【限定・未検証条件】主実験は同benchmark内でメモリ構築・評価、自軌跡検索の可能性あり（別の分離評価を参照）。外部embedding APIを使用し、ToolSandbox評価には教師と同じモデルのユーザーシミュレータを使用する。完全ローカル環境の実証ではない。",
+      "source_locator": "§3–4.2 Table 1; Appendix C; [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -827,8 +827,8 @@
       "evidence_id": "E0045"
     },
     {
-      "content": "主実験は同じbenchmark内のメモリ構築・評価。Qwen3-4Bの7:3分離評価ではzero-shot→3階層メモリでAppWorld 16.07→41.07%、BFCL V3 16.13→30.65%、ToolSandbox 16.67→22.92%。",
-      "source_locator": "Appendix B.3 Table 6 pp.51707–51708 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "content": "【主張（実験条件に限定）】教師メモリの構築用課題と評価用課題を分離した条件でも、階層メモリによる学生のツール利用成績の改善が報告された。\n【アルゴリズム・システム】GPT-5-mini教師の成功軌跡から3階層メモリを作成し、Qwen3-4B学生が開始時とツール呼出エラー時に検索する。学生重みは変更しない。OpenAI text-embedding-3-smallを利用。\n【データ・実験設計】AppWorld、BFCL V3、ToolSandboxで7:3分離評価。zero-shotとAMDを比較しaccuracyを測定。主実験とは異なり、構築と評価の分離によって自己軌跡の検索を制限。\n【結果】AppWorld 16.07→41.07%、BFCL V3 16.13→30.65%、ToolSandbox 16.67→22.92%。\n【限定・未検証条件】同一benchmark内の分離であり、未知ツール・未知業務領域への一般化を直接確認した実験ではない。外部embedding API等の実行環境の依存も残る。",
+      "source_locator": "§3–4.2; Appendix B.3 Table 6 pp.51707–51708; Appendix C; [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -872,8 +872,8 @@
       "evidence_id": "E0048"
     },
     {
-      "content": "phi-1はHumanEval pass@1 50.6%、MBPP 55.5%、同じpipelineで訓練した350M phi-1-smallはHumanEval 45%と報告された。",
-      "source_locator": "Abstract; arXiv v2 [https://arxiv.org/abs/2306.11644v2](https://arxiv.org/abs/2306.11644v2)",
+      "content": "【主張（実験条件に限定）】選別Webデータと教師生成の教材・演習を用いて学習した小型コードモデルがHumanEval・MBPPで報告された性能を達成した。\n【アルゴリズム・システム】phi-1はdecoder-only Transformer、1.3B、24層・hidden 2048、sequence length 2048、FlashAttention、fp16/AdamW。選別Webコード・テキストとGPT-3.5生成教材で事前学習し、GPT-3.5生成Python関数完成演習でfine-tune。8 A100で事前学習約4日、fine-tune追加7時間。\n【データ・実験設計】Webデータ約6B tokens、合成教材・演習約1B tokens（教材1B未満、演習180M未満）。CodeTextbook事前学習、CodeExercises調整。HumanEval/MBPPのpass@1を評価、350M版も同pipelineで学習。\n【結果】1.3B phi-1：HumanEval 50.6%、MBPP 55.5%。350M phi-1-small：HumanEval 45%。\n【限定・未検証条件】教師生成データのみの独立効果ではなく、選別Webデータと学習構成の組合せの結果。コード生成課題に限定。類似問題を除いた再学習の検討はあるが生成手順の一部非公開。",
+      "source_locator": "Abstract; §2.1–2.3; §3; §5; [https://arxiv.org/html/2306.11644v2](https://arxiv.org/html/2306.11644v2)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -917,8 +917,8 @@
       "evidence_id": "E0051"
     },
     {
-      "content": "著者は分類・固有表現抽出の予備評価を実施したと報告する。Abstractには小規模LLMと組み合わせた性能比較は記載されない。",
-      "source_locator": "Abstract [https://aclanthology.org/2026.groundlm-1.41/](https://aclanthology.org/2026.groundlm-1.41/)",
+      "content": "【主張（実験条件に限定）】教師LLMが事前生成した実行可能ルールのみでNERを処理する方式は、表層形式で識別可能なentityでは高いF1と短い処理時間を示したが、意味依存entityでは再現率が低かった。\n【アルゴリズム・システム】RuleChef：タスク記述・ラベル付き例からルールを生成し、dev失敗・feedbackで反復修正。TAB実験ではKimi-K2.6、agentic coordinator、3 refinement、20% dev holdout、実行時はルールのみ。\n【データ・実験設計】Text Anonymization Benchmark、欧州人権裁判所1,268決定文、最大600文字chunk、train 1,000/test 600、8 entity typesを形式群と意味群に分ける。直接LLM prompting、GLiNER2 (205M) label/schemaと比較。\n【結果】形式群F1：RuleChef 78.7、LLM 74.8、GLiNER2 labels 71.8/schema 74.4。意味群F1：47.8、57.4、37.6/40.8。意味群RuleChef precision 75.7/recall 34.9。ms/doc 0.6対約1,500（LLM）・190（GLiNER2）。公式127文書評価で22 rules P=.738/Rall=.719、fine-tuned Longformer .836/.919。\n【限定・未検証条件】小規模LLMとの併用性能を比較していない。ルールによる代替機構の関連証拠。意味依存・未被覆の例で再現率が課題。Observation modeのLLM fallbackとは区別する。",
+      "source_locator": "§3–4.1; §5.1 Tables 1–2 p.517; [https://aclanthology.org/2026.groundlm-1.41.pdf](https://aclanthology.org/2026.groundlm-1.41.pdf)",
       "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
       "note_type": "Result",
       "direct_quote": null,
