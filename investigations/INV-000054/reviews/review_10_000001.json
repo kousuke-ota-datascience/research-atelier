@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "a4f2856b9e46b61b0f81225316823ef7b3b6ede1",
+  "assessment": "16 Source revisionの指定commit・blobを取得し、全16件のblob SHA一致を確認。全52 Evidence NoteのEvidence本文、Location、Source relationをfrozen snapshotと照合し、改行表現の正規化後に一致。原著照合では取得できた本文の主要実験条件・比較・結果を確認したが、SRC-000376の指定arXiv v4、SRC-000353・000378・000379・000381の指定出版版全文等は取得制約があり、全Evidenceの原典忠実性を保証しない。別版・abstractによる確認は直接の指定版確認と区別する。LATMの比較条件と教師能力による事前ツール生成成功率の選択不足を確認した。SKILL-KD・AMDの教師信号や利用機構に関連する追加比較は指定版で再確認が必要。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0039 (SRC-000377 LATM); Source -> Evidence selection / comparator",
+      "evidence": [
+        "investigations/INV-000054/10_evidence.json E0038, E0039",
+        "information_sources/SRC-000377.json; ICLR 2024 paper §5.1, §5.3 Table 2, §5.5 Table 3: https://proceedings.iclr.cc/paper_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf",
+        "Table 2 caption: 最初の4課題はfew-shot CoT、残り2課題はCoTなしfew-shot prompting。Table 3: GPT-3.5 Turbo/GPT-4のツール生成成功率はLogical Deduction 0/5対3/5、Tracking Shuffled Objects 0/5対4/5、Dyck Language、Word Sorting、Chinese Remainder Theorem各5/5対5/5、Schedule Meeting 0/5対3/5。"
+      ],
+      "impact": "通常promptingという要約では比較条件を識別できない。教師の違いにより生成成功率が異なる課題と、低コスト教師でも十分な課題を区別する重要な実験が欠落し、RQ固有の事前教師選択・適用条件の根拠が弱まる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "登録済み原著のTable 2比較条件およびTable 3の教師別ツール生成成功率・試行条件をEvidenceへ明示し、教師の強さを必要とする範囲と限定を区別する。10 repair後に20/30をinvalidateし再構築する。"
+      },
+      "finding_id": "F001"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

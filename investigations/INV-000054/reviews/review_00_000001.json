@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ed6e385a9374a5b94bdf0f622373baa548f183b4",
+  "assessment": "frozen RQ wording、Scope、Include/Exclude、Assumptions、Exploratory question typeは意味論的に整合する。知識不足と推論不足、モデル能力移転と外部資源によるシステム補完、主対象と関連比較対象、図書館応用と具体的実装の境界が明確である。規模・資源閾値を未確定とする前提は探索段階に適合する。Context-defining changeを要求するfindingはない。Notion INV-000054のRQ relationと00_contextのrq_id・question URLも一致。",
+  "findings": [],
+  "verdict": "PASS"
+}

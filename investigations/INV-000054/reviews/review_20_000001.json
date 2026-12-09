@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "ea8ea6a1c3fae8cf8641766e3873e11dcb3e0be6",
+  "assessment": "18 knowledge unitsをfrozen Evidenceと照合。主要数値、否定的結果、比較条件、主観評価と客観評価、モデル内部能力とシステム成功率、動的KG・LATM・RuleChefの関連事例としての限定は概ね保持されている。K0007においてE0026に存在する混合蒸留の有効性が提案のみへ縮約され、RQ固有の技術的対処法を落としている。Evidence層の追加findingはこの層で直接補完しない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "20_synthesis K0007; 10_evidence E0026 -> 20_synthesis",
+      "evidence": [
+        "investigations/INV-000054/10_evidence.json E0026: 長短CoTまたは大小教師データを混合し、一方のみの学習より小型学生の性能改善が報告されている。",
+        "investigations/INV-000054/20_synthesis.json K0007: Mix Distillationは混合を提案、との記述に縮約。",
+        "Small Models Struggle to Learn from Strong Reasoners, ACL 2025 §4: https://aclanthology.org/2025.findings-acl.1301/ ; https://arxiv.org/html/2502.12143"
+      ],
+      "impact": "小型学生への強教師由来信号の適合という中心的な課題について、負の結果は保持される一方、対処する方式の実験的有効性が失われ、Working Answerの候補技術・適用判断が不十分になる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "E0026が支持する混合蒸留の有効性を限定付きでK0007または独立knowledge unitへ保持する。詳細数値・混合比・実験条件を追加する場合は先に10_evidenceを修正し、20/30を再構築する。"
+      },
+      "finding_id": "F002"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

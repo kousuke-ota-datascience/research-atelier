@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "53b0d386901b22eb2c3ecd4c7592c82ad598a56a",
+  "assessment": "Exploratory profileはpatterns、candidate hypotheses、anomalies、evidence gapsを区別し、主要結論は個別方式の実現可能性に限定している。図書館への応用は仮説とし、モデル内部能力の向上、完全ローカル実行、教師生成信号の独立効果、全方式の順位を断定していない。LATM・RuleChef・動的KGの関連証拠としての限定も妥当。ただしSKILL-KDの検索機構の非支持、CoT長比較の交絡限定の脱落を確認。これらは結論全体の否定ではなく、方式分類と適用条件の修正を要する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "30_analysis Working Answer『検索可能な推論例・手続き知識』および適用前提; 20_synthesis K0014",
+      "evidence": [
+        "investigations/INV-000054/30_analysis.json working_answer: 教師と学生の軌跡差に基づくskill patchを保持し、実行時に関連資源を検索すると記述。",
+        "investigations/INV-000054/20_synthesis.json K0014、10_evidence E0036/E0037: skill library構築、学生再実行、重み固定を支持するが、held-out実行時の選択的skill retrieval/routingを支持しない。",
+        "独立確認したarXiv v2 Appendix Aではbenchmarkごとのskill file全体をpromptへ投入し、学習済みskill retrieval/routingは対象外と明記: https://arxiv.org/html/2607.28048v2 。登録locatorのv4は本文取得できず、同版の具体条件は再確認が必要。"
+      ],
+      "impact": "保持形式と利用機構を別軸にするという分類方針に反し、SKILL-KDと検索型メモリを混同する。context消費、検索負荷、拡張性、実装条件を誤解させる。現行Synthesisのsupport境界違反は別版の取得可否と独立に成立する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "登録されたarXiv v4 Appendix Aの実行時skill供給条件を確認し、全体prompt投入か検索/routingか、何が評価されたかを記録する。20/30をinvalidateし、TripletRAG・AMDの選択的検索と区別して分類・適用条件を再構築する。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Moderate",
+      "target": "30_analysis Working Answer『確率分布・根拠・行動の蒸留』; K0007のqualifier",
+      "evidence": [
+        "investigations/INV-000054/30_analysis.json working_answer: 数学課題の1.5B学生では長いCoTより短いCoTが有利だった（27.0対34.2）。",
+        "investigations/INV-000054/20_synthesis.json K0007 qualifier: 長短条件で教師モデルも異なり、長さのみの効果とはいえない。",
+        "10_evidence E0024: QwQ-32B-PreviewとQwen2.5-32B-Instructを比較; https://aclanthology.org/2025.findings-acl.1301/ ; https://arxiv.org/html/2502.12143 Table 1"
+      ],
+      "impact": "観測された性能差がCoT長の独立した因果効果として解釈され得る。教師の違い・生成分布・推論難度を分離しておらず、根拠難度・教師選択について誤った因果的適用判断を誘発する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "同一学生に対する異なる教師生成データ条件の比較であることを明記し、CoT長の独立効果と区別する。長いCoTを無条件に優先しないという限定付き判断は保持する。"
+      },
+      "finding_id": "F004"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
