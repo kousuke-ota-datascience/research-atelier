@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000380",
+  "notion_url": "https://app.notion.com/p/431e5855be39815794e8d6ef3a9a10aa",
+  "title": "Textbooks Are All You Need",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Suriya Gunasekar et al.",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2306.11644",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "GPT-3.5生成教材とWebデータを組み合わせてphi-1を学習した研究。合成データ単独の効果と他の要因を区別する必要がある。Abstract確認。"
+}

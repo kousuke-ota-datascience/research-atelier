@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000381",
+  "notion_url": "https://app.notion.com/p/431e5855be398128932eca8b324bda84",
+  "title": "RuleChef: Grounding LLM Task Knowledge in Human-Editable Rules",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "GroundLM 2026",
+  "authors": "Ádám Kovács, Nadia Verdha, Gabor Recski",
+  "year": 2026,
+  "url": "https://aclanthology.org/2026.groundlm-1.41/",
+  "doi": "10.18653/2026.groundlm-1.41",
+  "version_or_edition": null,
+  "reliability_note": "事前にLLMで実行可能な規則を生成・修正する方式。小規模LLMとの併用による効果は未確認のため関連・比較候補として扱う。Abstract確認。"
+}

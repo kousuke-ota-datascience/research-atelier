@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000377",
+  "notion_url": "https://app.notion.com/p/431e5855be398149ae1bd4acb2070a4e",
+  "title": "Large Language Models as Tool Makers",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ICLR 2024",
+  "authors": "Tianle Cai, Xuezhi Wang, Tengyu Ma, Xinyun Chen, Denny Zhou",
+  "year": 2024,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "GPT-4とGPT-3.5の比較。後者のローカル小規模実行の直接証拠ではない。"
+}

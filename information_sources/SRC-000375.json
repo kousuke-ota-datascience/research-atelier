@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000375",
+  "notion_url": "https://app.notion.com/p/431e5855be3981e0a184f3dfb2e3b085",
+  "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NeurIPS 2025",
+  "authors": "Minki Kang, Jongwon Jeong, Seanie Lee, Jaewoong Cho, Sung Ju Hwang",
+  "year": 2025,
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/99263f9bf46874e2b8b7f104b5063864-Abstract-Conference.html",
+  "doi": "10.52202/085713-3553",
+  "version_or_edition": null,
+  "reliability_note": "検索・コード実行を伴うエージェント蒸留。"
+}

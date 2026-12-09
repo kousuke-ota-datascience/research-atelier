@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000378",
+  "notion_url": "https://app.notion.com/p/431e5855be398182bcdde5790d7b5ffd",
+  "title": "Enhancing Small Language Models in RAG via Triplet-Guided In-Context Distillation",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "GroundLM 2026",
+  "authors": "Ilia Tambovtsev, Maria Molchanova, Anna Mikhailova, Alexey Korotkov, Ivan Sgibnev, Iurii Vizilter, Andrey Savchenko",
+  "year": 2026,
+  "url": "https://aclanthology.org/2026.groundlm-1.72/",
+  "doi": "10.18653/2026.groundlm-1.72",
+  "version_or_edition": null,
+  "reliability_note": "教師が事前生成した質問・検索文書・回答の組を推論時の例示に使用。1–3Bと7B以上で効果が異なるとの報告。Abstract確認、本文・実験条件の精査待ち。"
+}

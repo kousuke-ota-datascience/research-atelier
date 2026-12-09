@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000379",
+  "notion_url": "https://app.notion.com/p/431e5855be3981ce94b9e42833607969",
+  "title": "Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Findings of EMNLP 2026",
+  "authors": "Taeil Kim, Kangsan Kim, Sung Ju Hwang",
+  "year": 2026,
+  "url": "https://aclanthology.org/2026.findings-emnlp.2407/",
+  "doi": "10.18653/2026.findings-emnlp.2407",
+  "version_or_edition": null,
+  "reliability_note": "教師エージェントの成功履歴から階層化した手続的メモリを構築する学習不要の方式。Abstract確認、本文・実行時の依存性・評価条件の精査待ち。"
+}

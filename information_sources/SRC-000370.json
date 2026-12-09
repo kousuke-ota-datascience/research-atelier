@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000370",
+  "notion_url": "https://app.notion.com/p/431e5855be3981328c95e507560ab42c",
+  "title": "MiniLLM: Knowledge Distillation of Large Language Models",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ICLR 2024",
+  "authors": "Yuxian Gu, Li Dong, Furu Wei, Minlie Huang",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2306.08543",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "教師の出力分布へのアクセスを要する蒸留。"
+}

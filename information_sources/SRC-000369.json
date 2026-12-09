@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000369",
+  "notion_url": "https://app.notion.com/p/431e5855be39813aaaf2ce7665bf10ed",
+  "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Findings of ACL 2023",
+  "authors": "Cheng-Yu Hsieh, Chun-Liang Li, Chih-Kuan Yeh, Hootan Nakhost, Yasuhisa Fujii, Alexander Ratner, Ranjay Krishna, Chen-Yu Lee, Tomas Pfister",
+  "year": 2023,
+  "url": "https://aclanthology.org/2023.findings-acl.507/",
+  "doi": "10.18653/v1/2023.findings-acl.507",
+  "version_or_edition": null,
+  "reliability_note": "教師のrationaleとラベルを利用する蒸留。実験条件別に評価する。"
+}

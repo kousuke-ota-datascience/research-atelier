@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000374",
+  "notion_url": "https://app.notion.com/p/431e5855be39815a9208cf7449517f51",
+  "title": "CompactRAG: Reducing LLM Calls and Token Overhead in Multi-Hop Question Answering",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Hao Yang, Zhiyu Yang, Xupeng Zhang, Wei Wei, Yunjie Zhang, Lin Yang",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2602.05728",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "プレプリント。限定された評価コーパスでの実験。"
+}

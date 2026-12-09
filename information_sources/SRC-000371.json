@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000371",
+  "notion_url": "https://app.notion.com/p/431e5855be3981cf8444f07f8b97edf4",
+  "title": "The False Promise of Imitating Proprietary LLMs",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Arnav Gudibande, Eric Wallace, Charlie Snell, Xinyang Geng, Hao Liu, Pieter Abbeel, Sergey Levine, Dawn Song",
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2305.15717",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著arXiv版。模倣の限界を扱う。"
+}

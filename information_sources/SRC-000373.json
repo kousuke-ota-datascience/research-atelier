@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000373",
+  "notion_url": "https://app.notion.com/p/431e5855be398197ab21eef60b15ac52",
+  "title": "Probe Then Retrieve and Reason: Distilling Probing and Reasoning Capabilities into Smaller Language Models",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "LREC-COLING 2024",
+  "authors": "Yichun Zhao, Shuheng Zhou, Huijia Zhu",
+  "year": 2024,
+  "url": "https://aclanthology.org/2024.lrec-main.1140/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "2種類のT5-baseと検索を組み合わせた原著研究。"
+}

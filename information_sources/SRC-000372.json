@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000372",
+  "notion_url": "https://app.notion.com/p/431e5855be39810fa4c8fb987f760297",
+  "title": "Small Models Struggle to Learn from Strong Reasoners",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Findings of ACL 2025",
+  "authors": "Yuetai Li, Xiang Yue, Zhangchen Xu, Fengqing Jiang, Luyao Niu, Bill Yuchen Lin, Bhaskar Ramasubramanian, Radha Poovendran",
+  "year": 2025,
+  "url": "https://aclanthology.org/2025.findings-acl.1301/",
+  "doi": "10.18653/v1/2025.findings-acl.1301",
+  "version_or_edition": null,
+  "reliability_note": "小規模モデルと長い推論トレースの適合性を評価。"
+}

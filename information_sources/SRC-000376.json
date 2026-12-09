@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000376",
+  "notion_url": "https://app.notion.com/p/431e5855be3981c6831fc608b90e7fe3",
+  "title": "SKILL-KD: Contrastive Skill Distillation for LLM Agents",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Qiming Shi, Yibo Dou, Jiawen Zhu, Yulong Tao, Linbo Jin, Zhaolu Kang, Yunfan Zhou, Di Weng",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2607.28048",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "プレプリント。重みを固定した学生へのスキルライブラリの蒸留。"
+}
