@@ -3,18 +3,18 @@
   "artifact_type": "20_synthesis",
   "investigation_id": "INV-000054",
   "rq_id": "RQ-000052",
-  "synthesized_at": "2026-12-09T00:54:24.818Z",
+  "synthesized_at": "2026-12-09T03:11:17.891Z",
   "knowledge_units": [
     {
       "knowledge_unit_id": "K0001",
-      "statement": "GPT-3.5生成の教材・演習1B tokensと選別Webデータ6B tokensでphi-1(1.3B)を訓練し、HumanEval pass@1 50.6%、MBPP 55.5%を報告。350M版はHumanEval 45%。",
+      "statement": "phi-1は選別Webコード・テキストとGPT-3.5生成教材のCodeTextbookで事前学習し、教師生成のPython関数完成演習CodeExercisesでfine-tuneした1.3B decoder-only Transformer。HumanEval pass@1 50.6%、MBPP 55.5%、350M版HumanEval 45%。",
       "evidence_refs": [
         "E0048",
         "E0049",
         "E0050"
       ],
       "qualifiers": [
-        "コード課題に限定された結果。教師生成データ単独の寄与は同定されていない。類似例除外の検討はあるが生成詳細の一部は非公開。訓練は8 A100で4日。"
+        "Web約6B tokens、合成教材・演習約1B tokens。8 A100、事前学習約4日、fine-tune追加7時間。教師生成データ単独の寄与は同定されていない。コード課題に限定、生成詳細の一部非公開。"
       ]
     },
     {
@@ -32,83 +32,83 @@
     },
     {
       "knowledge_unit_id": "K0003",
-      "statement": "EduBotの対話誘導は有効回答24人中18人が選択し、ChatGPT選択は1人。教科書外の関連主題提示でもEduBot選択50.0%対16.7%だが、関連逸話・例・質問は25.0%対41.7%。",
+      "statement": "EduBotは有効24人（College English 4履修者）、教科書Unit 1/2、各bot2対話・各20発話以上のランダムA/B選好評価で質問誘導18/24対ChatGPT1/24。教科書外関連主題50.0%対16.7%、教科書関連逸話・例・質問25.0%対41.7%。",
       "evidence_refs": [
         "E0009",
         "E0010"
       ],
       "qualifiers": [
-        "主観比較・特定単元・小標本。知識正確性、推論能力、学習成果の直接測定ではない。"
+        "特定教科書・小標本・主観選好。知識正確性、推論能力、学習成果、実利用者状態推定の直接測定ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0004",
-      "statement": "MiniLLMは教師条件付き出力分布にアクセスして学生分布から教師分布へのreverse KLをon-policyで最小化。GPT-2 1.5B→120MのDollyEvalで44.7、SFT38.6、SeqKD41.2、教師58.4を報告。",
+      "statement": "MiniLLMは教師の条件付き分布にアクセスし、学生生成系列に対してreverse KLをon-policy最適化（teacher mix-in α=0.2）。GPT-2 1.5B教師・120M学生のDollyEval 500問でGPT-4評点比SFT38.6、word-level KD40.3、SeqKD41.2、MiniLLM44.7、教師58.4。",
       "evidence_refs": [
         "E0019",
         "E0020"
       ],
       "qualifiers": [
-        "white-box accessが必要。GPT-4 judge、5 seed平均。例外指標あり。"
+        "white-box accessが必要。temperature 1、5 seed平均。GPT-4評点比は事実正確性そのものではなく、指標によって例外あり。"
       ]
     },
     {
       "knowledge_unit_id": "K0005",
-      "statement": "Distilling Step-by-Stepは教師ラベルと根拠を別の出力タスクとして学習する。ANLIラベル付き条件の770M T5は80%の学習データで540B PaLM few-shot CoTを上回ったと報告。ラベルなしの教師ラベル・根拠条件は11B T5で50%。",
+      "statement": "Distilling Step-by-Stepは540B PaLMのラベル・根拠を得てT5のlabel/rationale task prefixで共同学習する。e-SNLI、ANLI、CQA、SVAMPで評価し、ANLIラベル付き770M T5・80%データがPaLM few-shot CoTを上回る。教師ラベルのみの11B T5・50%データ条件でも上回る。",
       "evidence_refs": [
         "E0017",
         "E0018"
       ],
       "qualifiers": [
-        "特定benchmark・教師のfew-shot条件との比較。推論時に教師の根拠生成は不要。"
+        "ラベル付き通常fine-tuningは770M・100%でも未達。特定benchmark・教師few-shot比較。推論時の教師根拠生成不要。"
       ]
     },
     {
       "knowledge_unit_id": "K0006",
-      "statement": "ChatGPT模倣でNatural Questionsの7B base/汎用ShareGPT-Mix/タスク特化合成データは17/10/22、13Bは20/15/27、ChatGPTは31。人手品質評価で競合しても模倣データ非被覆タスクの性能差は残る。",
+      "statement": "ChatGPT模倣のLLaMA 7B/13Bで、公開対話由来ShareGPT-Mixと、NQ validation由来10 QAを種に約6000例を生成したNQ-syntheticによるSFTを比較。NQ EMは7B base/汎用/特化=17/10/22、13B=20/15/27、ChatGPT31。人手品質評価で競合しても非被覆タスクの性能差は残る。",
       "evidence_refs": [
         "E0021",
         "E0022",
         "E0023"
       ],
       "qualifiers": [
-        "タスク特化データはvalidation setから10種のQAを選び生成。人手選好と事実正確性を区別する。"
+        "原文§4.1の一般NQ評価は3-shot、Table 1 captionは当該比較をzero-shotと記載。人手選好と事実正確性を区別する。"
       ]
     },
     {
       "knowledge_unit_id": "K0007",
-      "statement": "数学5 benchmark平均では長いCoTより短いCoTがQwen2.5-1.5B・3Bに有利（27.0対34.2、40.3対43.4）、32Bでは逆（73.0対59.3）。大教師対小教師の効果も0.5B・1.5Bと7Bで異なる。Mix Distillationは混合を提案。",
+      "statement": "数学5 benchmarkでQwQ-32B-Preview長CoTとQwen2.5-32B-Instruct短CoT、別比較でQwen2.5-72B対3B教師を使用。Qwen2.5学生の長/短は1.5B=27.0/34.2、3B=40.3/43.4、32B=73.0/59.3。大/小教師は0.5B=16.9/20.4、1.5B=32.2/33.0、7B=48.9/42.3。Mix Distillationは混合を提案。",
       "evidence_refs": [
         "E0024",
         "E0025",
         "E0026"
       ],
       "qualifiers": [
-        "当該モデル群・学習条件・数学benchmarkに依存。"
+        "数学5 benchmark、zero-shot greedy最大16k tokens。14B未満は全パラメータSFT、2 epoch。長短比較で教師モデルも異なり、長さのみの効果とはいえない。"
       ]
     },
     {
       "knowledge_unit_id": "K0008",
-      "statement": "PRRはGPT-3.5-turboから蒸留したT5-base proberで検索クエリを生成し、BM25上位3件とT5-base reasonerを用いる。StrategyQAで検索なし59.82、原質問59.10、probed60.67、両方57.20%、OpenBookQAでは62.27、60.87、68.67、65.33%。",
+      "statement": "PRRはGPT-3.5-turboから蒸留したT5-base prober/reasoner、BM25 top-3、MT-CoT λ=0.5を用いる。StrategyQA GitHub development、OpenBookQA testの最終回答accuracyを比較。検索なし/原質問/probed/両方はStrategyQA59.82/59.10/60.67/57.20%、OpenBookQA62.27/60.87/68.67/65.33%。",
       "evidence_refs": [
         "E0027",
         "E0028",
         "E0029"
       ],
       "qualifiers": [
-        "5 seed平均。1モデル統合と2モデル分離の比較もある。検索の追加自体は単調改善しない。"
+        "5 seed平均。1モデル/2モデルはStrategyQA59.77±0.28/60.67±0.61%、OpenBookQA68.02±0.34/68.67±0.77%。追加検索は単調改善せず、2モデルの資源費用を揃えた比較ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0009",
-      "statement": "CompactRAGは文書を事前QA化し、オンラインで8B分解・合成2回と小型書換え・抽出・検索を使用。オンライン固定でQA生成器8B→GPT-4のaccuracyはHotpotQA70.4→77.2、2Wiki53.2→57.2、MuSiQue41.2→43.6。オンライン平均1.9K tokens対Iter-RetGen4.7K。",
+      "statement": "CompactRAGは事前atomic QA、実行時LLaMA3.1-8Bの分解・合成2回、Contriever top-5、Flan-T5-small 80M書換え、RoBERTa-base 125M抽出。後2者の学習データはGPT-4生成。各dev250問の評価で実行時backbone固定・事前QA生成器8B→GPT-4とするとLLM判定AccはHotpotQA70.4→77.2、2Wiki53.2→57.2、MuSiQue41.2→43.6、平均オンライン1.9K tokens対Iter-RetGen4.7K。",
       "evidence_refs": [
         "E0030",
         "E0031",
         "E0032"
       ],
       "qualifiers": [
-        "GPT-4版2Wiki57.2はIter-RetGen61.2・Vanilla RAG72より低い。事前構築コストは問い合わせ数で償却する必要。"
+        "検索コーパスに対応文脈を含む。GPT-4版2Wiki57.2はIter-RetGen61.2・Vanilla RAG72未満。事前構築費が必要。"
       ]
     },
     {
@@ -126,18 +126,18 @@
     },
     {
       "knowledge_unit_id": "K0011",
-      "statement": "PersonaPathのQwen3-4BではRAGによりValidity39.7→73.8%、Adaptivity12.5→19.3%、Efficiency25.8→18.4%、Final Pass3.2→2.9%。",
+      "statement": "PersonaPathはDeepSeek-V3と専門家で作成したカリキュラム知識に対しQwen3-4B、bge-small-zh-v1.5、FAISS内積top-3検索を用いる。基礎教育1000合成personaでRAGなし→ありのValidity39.7→73.8%、Adaptivity12.5→19.3%、Efficiency25.8→18.4%、Final Pass3.2→2.9%。",
       "evidence_refs": [
         "E0015",
         "E0016"
       ],
       "qualifiers": [
-        "基礎教育1000合成persona。bge-smallとFAISSによるtop3検索。構造整合性改善は総合性能改善を保証しない。"
+        "専門家訂正を含む知識構築。合成personaによる計画評価であり実利用者状態推定ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0012",
-      "statement": "TripletRAGは教師生成質問・回答・支持文書の三つ組を関連例として実行時に検索し、学生重みを更新しない。3BのSQuAD correctness58.83→70.11、NQ38.75→43.28。passage-disjoint比較ではvanilla62.43、無関係例56.61、関連例67.67。",
+      "statement": "TripletRAGはQwen2.5-32B教師生成質問・支持文書・回答の三つ組を検索し学生重みを更新しない。SQuAD/NQ各1万問でQwen2.5-3B correctness58.83→70.11、38.75→43.28。SQuAD passage-disjoint 4260問、直接検索5件を固定した比較ではvanilla62.43、無関係例56.61、関連例67.67。",
       "evidence_refs": [
         "E0040",
         "E0041",
@@ -150,30 +150,30 @@
     },
     {
       "knowledge_unit_id": "K0013",
-      "statement": "Agent distillは32B教師の検索・Pythonを含む成功軌跡約2000例を0.5B–7B学生へLoRA蒸留し、実行時候補生成も併用。3Bの8タスク平均はCoT27.72、CoT+RAG28.53、Agent33.60、FTP+SAG36.60。",
+      "statement": "Agent distillはQwen2.5-32B教師の検索・Pythonを含む成功軌跡約2000例を0.5B–7B学生へLoRA蒸留。HotpotQA、MATH500等in-domain/out-of-domain計8課題で3B CoT蒸留27.72、CoT+RAG28.53、Agent蒸留33.60、FTP+SAG36.60。",
       "evidence_refs": [
         "E0033",
         "E0034",
         "E0035"
       ],
       "qualifiers": [
-        "MATH500ではCoT61.8対Agent54.0・FTP+SAG60.2。著者はcore reasoning直接改善ではないと明記。4 A100 80GBで2epoch、SAG N=8・最大5 step。"
+        "MATH500は61.8対54.0・60.2。著者はcore reasoning直接改善ではないと明記。4 A100 80GBで2 epoch、SAG N=8・最大5 stepの追加実行時計算。"
       ]
     },
     {
       "knowledge_unit_id": "K0014",
-      "statement": "SKILL-KDは学習課題の教師・学生軌跡の差からテキストskill patchを作り、学生再実行で確認してlibraryへ統合。4B学生の5 benchmark macro平均はNo Skill43.5%、SkillOpt63.5%、SKILL-KD66.8%。35B-A3B学生でも57.9、68.6、74.6%。",
+      "statement": "SKILL-KDは学習課題の学生失敗と教師軌跡の差からskill patchを生成、学生再実行で確認しlibraryへ統合。教師Qwen3.7-plus→Qwen3.5-4BおよびChatGPT-5.5→Qwen3.6-35B-A3Bで、SearchQA等5課題のheld-out native hard-success/exact-match macro平均はNo Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%、57.9/68.6/74.6%。",
       "evidence_refs": [
         "E0036",
         "E0037"
       ],
       "qualifiers": [
-        "preprintの報告。35B-A3Bは総parameter35Bであり、active数だけでメモリ小規模性を判断できない。"
+        "preprint。既存分割なしは2:1:7 seed42、構築はtrainのみ。学生重み固定。35B-A3Bは総35B。"
       ]
     },
     {
       "knowledge_unit_id": "K0015",
-      "statement": "Agent Memory Distillationは教師成功軌跡を全体戦略・subtask例・関数呼出知識に分け、学生が開始時および呼出失敗時に検索する。4–8B学生4種のzero-shot比改善は3 benchmarkで平均27.2、11.2、3.4百分点。4Bの7:3分離評価も改善を報告。",
+      "statement": "AMDはGPT-5-mini成功軌跡をworkflow戦略・subtask例・function知識へ分解し、学生が開始時・ツール失敗時に検索。AppWorld168課題、BFCL V3 200課題、ToolSandbox129シナリオで4–8B学生4種のzero-shot比accuracy改善は平均27.2/11.2/3.4百分点。Qwen3-4B AppWorld14.88→49.40%、ReasoningBank10.71%、7:3分離条件16.07→41.07%。",
       "evidence_refs": [
         "E0044",
         "E0045",
@@ -181,34 +181,34 @@
         "E0047"
       ],
       "qualifiers": [
-        "AppWorld14.88→49.40%に対しReasoningBank10.71%。分離評価は16.07→41.07%。外部OpenAI embedding使用。学生の重み更新なし、完全ローカル動作の証拠ではない。"
+        "主実験は同benchmark構築・評価。分離は同一benchmark内。学生重み更新なし、外部OpenAI embedding使用、ToolSandboxはGPT-5-mini user simulatorを評価環境に使用。完全ローカル運用の証拠ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0016",
-      "statement": "LATMは強いLLMが再利用可能なPython utilityを生成し軽量LLMが選択・実行する役割分離を提案。GPT-4 maker/GPT-3.5 userで両役GPT-4相当の課題性能と費用削減を報告。",
+      "statement": "LATMはGPT-4で作成・検証した再利用可能なPython関数をGPT-3.5 Turboに使わせる。6形式推論課題で通常prompting対LATMを比較し、例としてDyck Language20.4→92.2%、Word Sorting59.2→98.3%、Schedule Meeting18.9→100%。GPT-4 LATMの同3課題は87.5、99.1、100%。当時のコストモデルはO(nc+C)対O(nC)。",
       "evidence_refs": [
         "E0038",
         "E0039"
       ],
       "qualifiers": [
-        "Abstractの範囲。未知要求時の新規ツール生成を含む。小型ローカル学生や未知課題で教師呼出不要という直接証拠ではない。"
+        "事前カバーした課題群。GPT-3.5 Turboは規模非公開で小型ローカル学生の直接証拠ではない。未知要求時の新規ツール生成は追加教師呼出を要し得る。"
       ]
     },
     {
       "knowledge_unit_id": "K0017",
-      "statement": "RuleChefはLLMがタスク記述・ラベル・人間feedbackから実行可能な規則を生成・改訂する。学習時のみLLMを使用し、検査可能な決定論的規則を出力。分類・NERの予備評価を報告。",
+      "statement": "RuleChefはKimi-K2.6、agentic coordinator、3 refinement、20% dev holdoutでラベル付き例から規則を生成し、実行時は規則のみ。TABのtrain1000/test600 chunkで形式entity F1は規則78.7対LLM74.8、意味entity47.8対57.4、意味群precision75.7/recall34.9。処理時間0.6対約1500 ms/doc。",
       "evidence_refs": [
         "E0051",
         "E0052"
       ],
       "qualifiers": [
-        "Abstractの範囲。小規模LLMとの組合せの比較は記載なし。"
+        "規則による代替処理の関連証拠。GLiNER2 205Mと比較するが小規模LLMとの併用性能は未比較。Observation modeのLLM fallbackとは区別。"
       ]
     },
     {
       "knowledge_unit_id": "K0018",
-      "statement": "Wang & HanのKG推薦事例は初期KGを規則照合・NERで構築し、LLaMA-2-13B LoRAによる診断時の候補tripleをconfidence・循環制約で選別し、後続証拠で削除する。6142候補中2968件採用、書戻し無効化ではNDCG@10が0.018低下と報告。",
+      "statement": "Wang & HanのKG推薦は規則照合・NER初期KGとLLaMA-2-13B LoRAによる診断時のtriple提案を用い、confidence 0.85以上・非循環制約で6142候補中2968件を採用。NDCG@10はラウンド間+0.021、書戻し無効化−0.018。",
       "evidence_refs": [
         "E0001",
         "E0002",
@@ -216,7 +216,7 @@
         "E0004"
       ],
       "qualifiers": [
-        "4大学のログによる評価。KG更新は実行時にも行われ、別の高性能教師の事前処理のみの直接証拠ではない。"
+        "4大学ログ、2022年9月–2023年6月、CEFR A2–C1。採用率は制約通過率。実行時KG更新を含み別教師の事前処理のみの直接証拠ではない。"
       ]
     }
   ],
