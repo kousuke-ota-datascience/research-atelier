@@ -1,0 +1,935 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000054",
+  "rq_id": "RQ-000052",
+  "snapshot_at": "2026-12-09T00:51:45.035Z",
+  "sources": [
+    {
+      "source_id": "SRC-000347",
+      "source_revision": {
+        "commit_sha": "cd062659db3f4ce8f81dbc797a4cc82344b6e15d",
+        "blob_sha": "9ef0bf55bed032ce21f17f37a7be2a696ec962da"
+      },
+      "accessed_at": "2026-12-09T00:51:45.035Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be398143ab83dab621387193"
+    },
+    {
+      "source_id": "SRC-000351",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "36a55b65ae9b31b3a8bdd82fd45e753c743d16af"
+      },
+      "accessed_at": "2026-12-09T00:51:45.035Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be398133af3ec52e914ecc24"
+    },
+    {
+      "source_id": "SRC-000353",
+      "source_revision": {
+        "commit_sha": "26103424e70a5314632cb69f477ed14b9e5f767c",
+        "blob_sha": "bc23ec81db052091506c5e2206f99b108cabec34"
+      },
+      "accessed_at": "2026-12-09T00:51:45.035Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981e0bedeffc4beb9607f"
+    },
+    {
+      "source_id": "SRC-000369",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "23acadf539c9d5d3cce559bebdcc374aa5d2e9e5"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be39813aaaf2ce7665bf10ed"
+    },
+    {
+      "source_id": "SRC-000370",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "a4403a5205d867028406878aa9c242895a42a7b6"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be3981328c95e507560ab42c"
+    },
+    {
+      "source_id": "SRC-000371",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "a4fd179c43cc37fc20199eee59be74299ca52f5a"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be3981cf8444f07f8b97edf4"
+    },
+    {
+      "source_id": "SRC-000372",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "202a04854d8fd85ceaefdee661f4d4caac2731bc"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be39810fa4c8fb987f760297"
+    },
+    {
+      "source_id": "SRC-000373",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "6987b605de2443932292e4fe474df7fe63c4ecb4"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be398197ab21eef60b15ac52"
+    },
+    {
+      "source_id": "SRC-000374",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "6970854e632c7745d7d73e0c93ebba725b4d2033"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be39815a9208cf7449517f51"
+    },
+    {
+      "source_id": "SRC-000375",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "80515ad645e4e8c16e257191bc93ef54e1c50e77"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be3981e0a184f3dfb2e3b085"
+    },
+    {
+      "source_id": "SRC-000376",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "4067d3a599348a911e30abef388a63c2d83b5f7b"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be3981c6831fc608b90e7fe3"
+    },
+    {
+      "source_id": "SRC-000377",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "fa2dce6ed06b15288ea00a8ae14ee37f07929a5b"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be398149ae1bd4acb2070a4e"
+    },
+    {
+      "source_id": "SRC-000378",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "d812d6f25e1c31ade65d26a8879b94bdd4ece22e"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be398182bcdde5790d7b5ffd"
+    },
+    {
+      "source_id": "SRC-000379",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "f62339e8117188154d725fc0883caf7f14d39202"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be3981ce94b9e42833607969"
+    },
+    {
+      "source_id": "SRC-000380",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "5b648629b96062baa13f0b9e06eccd697630c067"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be39815794e8d6ef3a9a10aa"
+    },
+    {
+      "source_id": "SRC-000381",
+      "source_revision": {
+        "commit_sha": "0fdf99b989ac7c8762f6fda37b33b415fc45c5c4",
+        "blob_sha": "b10d37896500ad7f4ff4a43ad5b4fde737361865"
+      },
+      "accessed_at": "2026-12-09T00:51:18.510Z",
+      "notion_url": "https://app.notion.com/p/431e5855be398128932eca8b324bda84"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "初期KGは構造化カリキュラムへの規則照合と教材記述へのTransformer NERで実体抽出。知識点・教材・技能・評価項目・学習者の5種、12関係、難易度・認知要求・CEFR属性。8739節点、41562 triple。関係別射影を持つTransRを採用。",
+      "source_locator": "§2.1 English education knowledge graph construction; §4.1 Table 3",
+      "selection_reason": "INV-000052 E0028 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。実行時にLLMでKG更新する関連比較例であり、事前処理のみの直接証拠ではない。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398189b059c69418aa8c58",
+          "title": "EV-000727"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "診断時にLLMが推定した概念関係をtriple候補として提案し、confidence 0.85以上かつ前提関係の循環を生じない場合に暫定登録する。後続の学習者証拠に反する関係は削除する。KGは関連部分グラフによってLLMの推論を制約する。",
+      "source_locator": "§3.1 M1/M2 bidirectional exchange",
+      "selection_reason": "INV-000052 E0029 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。実行時にLLMでKG更新する関連比較例であり、事前処理のみの直接証拠ではない。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b0849cfb5ac9d19087",
+          "title": "EV-000728"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "LLM提案6142 triple中2968件（48.3%）がconfidence・整合性条件を通過し、41562から44530 tripleへ増加。NDCG@10は処理ラウンド間で0.021上昇、書き戻し無効化では0.018低下と報告。",
+      "source_locator": "§4.3 Fig. 9",
+      "selection_reason": "INV-000052 E0030 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。実行時にLLMでKG更新する関連比較例であり、事前処理のみの直接証拠ではない。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981d4aefded9b41701eb2",
+          "title": "EV-000729"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "4大学の英語学習ログ（2022年9月–2023年6月）、CEFR A2–C1の6教材形式。教材5 engagement未満も主評価から除外。LLaMA-2-13BをLoRA調整、TransR（実体200・関係150次元）、ビーム幅5。データは著者への合理的要請により取得可とする。 rubricラベル学習サンプル9500件は評価学習者と分離。訓練済み評価者2名のκ=.79、不一致は第三者が解決した。",
+      "source_locator": "§4.1 Tables 3–5; §4.2 Table 6; Data availability, same-DOI publisher-formatted copy on ResearchGate (Scientific Reports 16:26626)",
+      "selection_reason": "INV-000052 E0033 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。実行時にLLMでKG更新する関連比較例であり、事前処理のみの直接証拠ではない。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000347",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981f4bae4edf75dfc4bd7",
+          "title": "EV-000732"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "New College English第3版の第3レベルのAudiovisual Said Tutorial（8単元）を使い、主題ごとに関連主題10件、単元語彙から10語を抽出して7,687合成対話を生成。",
+      "source_locator": "§4.1",
+      "selection_reason": "INV-000052 E0089 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813cb6a0d8b3e0ca76e5",
+          "title": "EV-000788"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "教科書主題を抽出しChatGPTで関連する下位主題に展開することで、単元に基づくが内容を多様化した対話テーマを得る。",
+      "source_locator": "§3.1.1; Appendix A.1.1",
+      "selection_reason": "INV-000052 E0090 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981b9bf04e148def586a1",
+          "title": "EV-000789"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "一方を対象教科書の典型的学生に固定し、もう一方の背景を多様に生成する。主題・persona・単元語彙を条件にChatGPTで対話を生成し、bot役が対話を主導するよう指示する。",
+      "source_locator": "§3.1.2–3.1.3",
+      "selection_reason": "INV-000052 E0091 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398107b8f3d90fba0565df",
+          "title": "EV-000790"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "全単元の合成対話でVicuna-13Bをfine-tuneし、運用時には学生が選んだ単元、bot persona、テーマ、抽出語彙をプロンプトにする。 比較は同一base modelのfine-tuning有無ではない。ChatGPTには教科書主題について会話し関連する逸話・事実・経験を示し各応答1–2文に制限するpromptを与える。",
+      "source_locator": "§3.2–3.3; §4.2–4.3 pp.404–405",
+      "selection_reason": "INV-000052 E0092 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39815cbd9ecd44b737af8c",
+          "title": "EV-000791"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "参加者の75%がEduBotの質問による対話誘導をChatGPTより評価し、ChatGPTを選んだのは4.2%。自然さも62.5%対4.2%。理解できない単語が多いとの選択はEduBot20.8%、ChatGPT37.5%。 登録survey48人中24人が有効結果を提供。全員が過去1年以内にCollege English 4を受講。Unit 1または2を割り当て、各人4対話（各bot2回、各20発話以上）、bot A/Bはランダム割当。直後に6カテゴリ20基準でA/B/tieの主観評価。質問誘導は18/24対1/24、tie 5/24。",
+      "source_locator": "§4.3 pp.404–405; §5 Table 1",
+      "selection_reason": "INV-000052 E0093 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981c08a84d382dbfbf28f",
+          "title": "EV-000792"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "教科書に直接ない関連主題の提示ではEduBot50.0%、ChatGPT16.7%の選択。一方、教科書に関連する逸話・例・質問の項目はEduBot25.0%、ChatGPT41.7%であった。",
+      "source_locator": "§5 Table 1",
+      "selection_reason": "INV-000052 E0094 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000351",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39813db899c61e7f4d3d44",
+          "title": "EV-000793"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "人民教育出版社の基礎教育教科書とSmart Education of Chinaの高等教育資料を用い、77科目、347教科書、1751単元、4092概念、2000合成personaを構成した。",
+      "source_locator": "§3.2; Table 2",
+      "selection_reason": "INV-000052 E0105 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981ed81eed19489283a47",
+          "title": "EV-000804"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "DeepSeek-V3で目次を解析して教科書・単元階層を作り、各単元の原子的概念を抽出する。専門家が構造誤りと抽出誤りを修正するHuman-AI方式。 階層包含Hと前提Eを区別し、教科書レベルの前提と包含構造から単元・概念の前提関係を誘導する。各資料の順序は標準教育課程等を参照して構築。",
+      "source_locator": "§3.1–3.2 Knowledge Space Construction",
+      "selection_reason": "INV-000052 E0106 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39817a86efc33b1b584125",
+          "title": "EV-000805"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "学習済み・学習中・未学習を現在学年で区切り、既習の習熟値を能力archetype、学習中を区間(0,1)の乱数で初期化する。新教科書への初期習熟は前提科目の習熟から設定。",
+      "source_locator": "§3.2 Persona Initialization",
+      "selection_reason": "INV-000052 E0107 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e0b3eae668412fe2ee",
+          "title": "EV-000806"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "グラフ循環検査と2専門家による前提関係・生成実体の確認、personaの学年順序と習熟のsanity checkを行う。347教科書411前提辺でDAG、検証部分のCohen κ 0.93、専門家訂正後precision 99.5%と報告。",
+      "source_locator": "§3.3–3.4",
+      "selection_reason": "INV-000052 E0108 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398109b541d96f6f88dfbf",
+          "title": "EV-000807"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "Qwen3-4BのRAG条件はbge-small-zh-v1.5のL2正規化埋込みとFAISS内積検索で上位3知識chunkを取得し、計画プロンプトの前に連結する。",
+      "source_locator": "§4.1; Appendix B.4",
+      "selection_reason": "INV-000052 E0111 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dc80b7d4e57a511468",
+          "title": "EV-000810"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "基礎教育1000 personaのQwen3-4BではRAGによりValidity 39.7→73.8%、Adaptivity 12.5→19.3%、Efficiency 25.8→18.4%、Final Pass 3.2→2.9%。構造適合の改善は総合性能改善を保証しなかった。",
+      "source_locator": "§4 Table 5",
+      "selection_reason": "INV-000052 E0113 (10_evidence blob 188fcaa729c16321053bc66978248ae9c20c1a90) から原典由来の記録を再利用。本RQの知識構築・学習データ生成・小規模モデルの利用と評価条件に関連。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000353",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981dc8487f0321ee6b010",
+          "title": "EV-000812"
+        }
+      }
+    },
+    {
+      "content": "入力からラベルと教師LLMが生成した根拠を別の出力タスクとして学習する。損失はラベル予測損失と重み付き根拠生成損失の和であり、推論時のラベル予測に教師LLMによる根拠生成を必要としない。",
+      "source_locator": "§3.2, Eqs. 3–4; author arXiv HTML [https://arxiv.org/html/2305.02301](https://arxiv.org/html/2305.02301)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000369",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398110bfc9d519922ca1d7",
+          "title": "EV-000897"
+        }
+      },
+      "evidence_id": "E0017"
+    },
+    {
+      "content": "ANLIのラベル付き条件では770M T5が訓練データの80%でfew-shot CoTの540B PaLMを上回り、同サイズの標準fine-tuningは全データでも教師に届かなかった。ラベルなし条件では教師ラベル・根拠を使った11B T5がANLIの50%で教師を上回ったと報告する。",
+      "source_locator": "§4.3, Fig. 8–9; author arXiv HTML [https://arxiv.org/html/2305.02301](https://arxiv.org/html/2305.02301)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000369",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981aeb629eca365a6f500",
+          "title": "EV-000898"
+        }
+      },
+      "evidence_id": "E0018"
+    },
+    {
+      "content": "MiniLLMは教師の条件付き出力分布を参照できるwhite-box蒸留であり、学生分布から教師分布へのreverse KLをon-policyで最小化する。学生の表現能力が限られるとき、教師分布の低確率領域への過剰な確率割当を抑えることを目的とする。",
+      "source_locator": "§1, §2.1–2.3, Eq.1; arXiv v6 [https://arxiv.org/html/2306.08543v6](https://arxiv.org/html/2306.08543v6)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000370",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981cea5f3f4b839445423",
+          "title": "EV-000899"
+        }
+      },
+      "evidence_id": "E0019"
+    },
+    {
+      "content": "GPT-2 1.5B教師・120M学生のDollyEvalにおけるGPT-4評価はSFT 38.6、word-level KD 40.3、SeqKD 41.2、MiniLLM 44.7、教師58.4であった。Table 1は5 seed平均であり、MiniLLMはほぼすべての評価条件で既存方式を上回ったが個別指標では例外がある。",
+      "source_locator": "§3.2 Table 1; arXiv v6 [https://arxiv.org/html/2306.08543v6](https://arxiv.org/html/2306.08543v6)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000370",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398191a48aff7bee363678",
+          "title": "EV-000900"
+        }
+      },
+      "evidence_id": "E0020"
+    },
+    {
+      "content": "1.5B–13Bのbase LMをChatGPT出力でfine-tuneし、汎用模倣データとタスク特化データを比較した。NQ-syntheticはNatural Questionsのvalidation setから選んだ10個のQA種を基にChatGPTで約6000例を生成した。",
+      "source_locator": "§3–4, Appendix A; arXiv v1 [https://arxiv.org/html/2305.15717v1](https://arxiv.org/html/2305.15717v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000371",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398130ab9cd8fb90a47355",
+          "title": "EV-000901"
+        }
+      },
+      "evidence_id": "E0021"
+    },
+    {
+      "content": "zero-shot Natural Questionsの精度は7Bのbase/ShareGPT-Mix/NQ-syntheticが17/10/22、13Bでは20/15/27、ChatGPTは31であった。著者は汎用模倣とタスク特化模倣の到達性能を区別している。",
+      "source_locator": "§4, Table 1; arXiv v1 [https://arxiv.org/html/2305.15717v1](https://arxiv.org/html/2305.15717v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000371",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981d7b08de773874526cb",
+          "title": "EV-000902"
+        }
+      },
+      "evidence_id": "E0022"
+    },
+    {
+      "content": "人手による回答品質比較で模倣モデルがChatGPTと競合しても、自動評価では模倣データが十分にカバーしないタスクの性能差がほとんど縮まらないと報告する。著者は回答の様式への適応と事実正確性の隔たりを指摘している。",
+      "source_locator": "Abstract; Fig. 1; §4; arXiv v1 [https://arxiv.org/html/2305.15717v1](https://arxiv.org/html/2305.15717v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000371",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398125a1b6e7eafbb31421",
+          "title": "EV-000903"
+        }
+      },
+      "evidence_id": "E0023"
+    },
+    {
+      "content": "数学5 benchmarkの平均性能で、long CoT対short CoTによるSFTはQwen2.5-1.5Bで27.0対34.2、3Bで40.3対43.4、32Bで73.0対59.3と報告された。",
+      "source_locator": "§3.2, Table 1, p.25369 [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000372",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981adbaa4df41217ebf72",
+          "title": "EV-000904"
+        }
+      },
+      "evidence_id": "E0024"
+    },
+    {
+      "content": "大教師CoT対小教師CoTで学習した平均性能はQwen2.5-0.5Bで16.9対20.4、1.5Bで32.2対33.0、7Bで48.9対42.3と報告された。",
+      "source_locator": "§3.3, Table 2, p.25369 [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000372",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398197b586e6f4f8164111",
+          "title": "EV-000905"
+        }
+      },
+      "evidence_id": "E0025"
+    },
+    {
+      "content": "Mix Distillationは長短のCoT例または大小の教師が生成した推論例を混合する手法で、著者は一方のみで学習する条件に比べ小型学生の推論性能が改善したと報告する。",
+      "source_locator": "Abstract [https://aclanthology.org/2025.findings-acl.1301/](https://aclanthology.org/2025.findings-acl.1301/)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000372",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981169481dac88a5e0773",
+          "title": "EV-000906"
+        }
+      },
+      "evidence_id": "E0026"
+    },
+    {
+      "content": "GPT-3.5-turboから蒸留したT5-baseのproberが必要知識の検索クエリを生成し、BM25で取得した知識をT5-baseのreasonerへ与える。reasonerはラベルと根拠をマルチタスク学習する。検索パラメータk=3、損失重み0.5。",
+      "source_locator": "§4.2; §3; p.13029 [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000373",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39810e9158dddeb431f31f",
+          "title": "EV-000907"
+        }
+      },
+      "evidence_id": "E0027"
+    },
+    {
+      "content": "MT-CoTのStrategyQA accuracyは検索なし59.82%、元質問検索59.10%、probed query検索60.67%、両方57.20%。OpenBookQAでは同順に62.27%、60.87%、68.67%、65.33%で、5 seed平均である。",
+      "source_locator": "§4.3, Table 1, p.13029 [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000373",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398127b123c903ec53fba0",
+          "title": "EV-000908"
+        }
+      },
+      "evidence_id": "E0028"
+    },
+    {
+      "content": "probed queryを使う1モデル統合構成と2モデル構成の精度はStrategyQAで59.77%対60.67%、OpenBookQAで68.02%対68.67%。",
+      "source_locator": "§4.4, Table 2, p.13029 [https://aclanthology.org/2024.lrec-main.1140.pdf](https://aclanthology.org/2024.lrec-main.1140.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000373",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981dc9d64f7e8a5f0d4f7",
+          "title": "EV-000909"
+        }
+      },
+      "evidence_id": "E0029"
+    },
+    {
+      "content": "CompactRAGは事前に文書を原子的QA対へ変換し、オンラインはLLaMA3.1-8Bの部分質問分解・最終合成の2回の呼出、Contriever検索、Flan-T5-smallによる書換え、RoBERTa-baseによる抽出を使う。後二者の訓練データはGPT-4で生成し、QA知識ベースもGPT-4で作る比較条件を設ける。",
+      "source_locator": "§4.4; Abstract; arXiv v1 [https://arxiv.org/html/2602.05728v1](https://arxiv.org/html/2602.05728v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000374",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398165860ef106cd69d2a8",
+          "title": "EV-000910"
+        }
+      },
+      "evidence_id": "E0030"
+    },
+    {
+      "content": "オンラインを同じLLaMA3.1-8BとしたCompactRAGの知識ベース生成器8B対GPT-4のaccuracyはHotpotQA 70.4対77.2、2WikiMultiHopQA 53.2対57.2、MuSiQue 41.2対43.6。双方の平均オンラインtoken数は1.9K、Iter-RetGenは4.7Kである。",
+      "source_locator": "§5.1, Table 2; arXiv v1 [https://arxiv.org/html/2602.05728v1](https://arxiv.org/html/2602.05728v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000374",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981c1b54cdecedaec6db6",
+          "title": "EV-000911"
+        }
+      },
+      "evidence_id": "E0031"
+    },
+    {
+      "content": "GPT-4読解版でも2WikiMultiHopQAのaccuracy 57.2はIter-RetGen 61.2、Vanilla-RAG 72より低い。オフライン知識構築には初期token費用がかかり、著者は多数の問い合わせでの償却を論じている。",
+      "source_locator": "§5.1–5.2, Table 2, Fig.3; arXiv v1 [https://arxiv.org/html/2602.05728v1](https://arxiv.org/html/2602.05728v1)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000374",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981d4b128c3ee4a17a13e",
+          "title": "EV-000912"
+        }
+      },
+      "evidence_id": "E0032"
+    },
+    {
+      "content": "Qwen2.5-32B-Instruct教師から、検索とPython実行を含むthought/action/observationの軌跡を生成し、誤答を除いた約2000例を0.5B–7B学生へLoRA蒸留する。学習は4枚のA100 80GBで2 epoch。実行時SAGは学生が複数行動候補を生成し、main実験はN=8・最大5 step。",
+      "source_locator": "§4–5, Table 1, p.6 [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf](https://proceedings.neurips.cc/paper_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000375",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398126acdbc5a3def8a06a",
+          "title": "EV-000913"
+        }
+      },
+      "evidence_id": "E0033"
+    },
+    {
+      "content": "3Bの8タスク平均はCoT distill 27.72、CoT distill+RAG 28.53、Agent distill 33.60、FTP+SAG 36.60、7B CoT distill 33.54。3BのMATH500単独ではCoT distill 61.8に対しAgent distill 54.0、FTP+SAG 60.2であった。",
+      "source_locator": "§6, Table 2, p.7 [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf](https://proceedings.neurips.cc/paper_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000375",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39818e932de66b8d3a04f2",
+          "title": "EV-000914"
+        }
+      },
+      "evidence_id": "E0034"
+    },
+    {
+      "content": "著者はエージェントとしての能力改善が学生のcore reasoning能力自体の直接改善ではないと明記する。FTPはツール検索よりも内部知識による事実生成を促し、一部タスクで性能を低下させ得る。",
+      "source_locator": "§8 Limitations, p.10 [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf](https://proceedings.neurips.cc/paper_files/paper/2025/file/99263f9bf46874e2b8b7f104b5063864-Paper-Conference.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000375",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39810180d4e7ed6b09f158",
+          "title": "EV-000915"
+        }
+      },
+      "evidence_id": "E0035"
+    },
+    {
+      "content": "SKILL-KDは同一課題の学生の失敗軌跡と教師軌跡を比較してテキストskill patchを生成し、学生再実行で確認する。patchを履歴付きで追加・統合・棄却し、学習分割のみからskill libraryを作る。",
+      "source_locator": "§3, §4 setting; arXiv v4 [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000376",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981acbe24eda6e8e9c724",
+          "title": "EV-000916"
+        }
+      },
+      "evidence_id": "E0036"
+    },
+    {
+      "content": "Qwen3.5-4B学生・Qwen3.7-plus教師の5 benchmark macro平均はNo Skill 43.5%、SkillOpt 63.5%、SKILL-KD 66.8%。35B-A3B MoE学生・ChatGPT-5.5教師では同順57.9%、68.6%、74.6%。",
+      "source_locator": "§4 Table 1, held-out test; arXiv v4 [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000376",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39811e9acbc69134d7a102",
+          "title": "EV-000917"
+        }
+      },
+      "evidence_id": "E0037"
+    },
+    {
+      "content": "LATMは強いLLMが課題群の再利用可能なPython utility functionを作り、別の軽量LLMが既存ツールを選択・実行する役割分離を提案する。未知の要求に対する新規ツール生成・キャッシュも枠組みに含む。",
+      "source_locator": "Abstract [https://proceedings.iclr.cc/paper\\_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html)",
+      "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000377",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981e988c6d91acf98e791",
+          "title": "EV-000918"
+        }
+      },
+      "evidence_id": "E0038"
+    },
+    {
+      "content": "著者はGPT-4をtool maker、GPT-3.5をtool userとする構成で、両役GPT-4と同等の課題性能および推論費用削減を報告する。小型ローカルモデルによる比較はこのAbstractには記されない。",
+      "source_locator": "Abstract [https://proceedings.iclr.cc/paper\\_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/ed91353f700d113e5d848c7e04a858b0-Abstract-Conference.html)",
+      "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000377",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981439a7ed229cce0b5ef",
+          "title": "EV-000919"
+        }
+      },
+      "evidence_id": "E0039"
+    },
+    {
+      "content": "TripletRAGは事前に教師LLMで合成質問と回答を生成し、取得した支持文書と三つ組を構成する。推論時に検索した関連三つ組を学生への例示に用い、学生パラメータは更新しない。",
+      "source_locator": "§3, Abstract [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000378",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981838311e46779f9dc7c",
+          "title": "EV-000920"
+        }
+      },
+      "evidence_id": "E0040"
+    },
+    {
+      "content": "教師Qwen2.5-32B、評価judge Qwen2.5-32B-AWQ、各1万問。Qwen2.5-3BのVanilla RAG→TripletRAGでSQuADのjudge correctnessは58.83→70.11、groundedness 85.23→94.06。NQのcorrectnessは38.75→43.28だがfaithfulnessは83.03→80.35。7Bのcorrectnessは両データでほぼ不変。",
+      "source_locator": "§5 Table 1, p.1004 [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000378",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981a1bd5ad212b29bd183",
+          "title": "EV-000921"
+        }
+      },
+      "evidence_id": "E0041"
+    },
+    {
+      "content": "passage-disjointの4260問によるSQuAD ablationでQwen2.5-3Bのjudge correctnessはVanilla RAG 62.43、無関係triplet 56.61、関連triplet 67.67。直接検索する文書5件を保持して比較した。",
+      "source_locator": "Appendix C.2 Table 5, p.1010 [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000378",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981598689f48e716174d0",
+          "title": "EV-000922"
+        }
+      },
+      "evidence_id": "E0042"
+    },
+    {
+      "content": "著者は大規模コーパスでの事前生成費用、合成回答の幻覚・有害性リスク、データ・モデル規模依存を挙げる。独立judgeはcorrectness改善を再現したがNQのgroundedness改善は再現せず、実QA例を検索するdynamic few-shotとの比較は未実施。",
+      "source_locator": "Limitations p.1005 [https://aclanthology.org/2026.groundlm-1.72.pdf](https://aclanthology.org/2026.groundlm-1.72.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000378",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39818abbdac3dbb57cdb50",
+          "title": "EV-000923"
+        }
+      },
+      "evidence_id": "E0043"
+    },
+    {
+      "content": "Agent Memory Distillationは成功した教師軌跡から全体戦略、サブタスクの実行例、関数呼出知識を3階層に構成する。学生はタスク開始時に前二者を参照し、ツール呼出失敗時に関数メモリを検索する。学生重みの追加学習は不要。",
+      "source_locator": "Abstract; Appendix C pp.51707–51708 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000379",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981f29207ebbbf56e81d0",
+          "title": "EV-000924"
+        }
+      },
+      "evidence_id": "E0044"
+    },
+    {
+      "content": "GPT-5-mini教師、4–8B学生4種のzero-shot比accuracy改善はAppWorld/BFCL V3/ToolSandboxで平均27.2/11.2/3.4百分点。Qwen3-4BのAppWorldは14.88→49.40%だがReasoningBankでは10.71%。",
+      "source_locator": "§4.2 Table 1, p.51698 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000379",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981a2a464ce9feb97f289",
+          "title": "EV-000925"
+        }
+      },
+      "evidence_id": "E0045"
+    },
+    {
+      "content": "主実験は同じbenchmark内のメモリ構築・評価。Qwen3-4Bの7:3分離評価ではzero-shot→3階層メモリでAppWorld 16.07→41.07%、BFCL V3 16.13→30.65%、ToolSandbox 16.67→22.92%。",
+      "source_locator": "Appendix B.3 Table 6 pp.51707–51708 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000379",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39812f9e30dd5410aaa3b3",
+          "title": "EV-000926"
+        }
+      },
+      "evidence_id": "E0046"
+    },
+    {
+      "content": "メモリ埋込みはOpenAI text-embedding-3-smallを用い、cosine similarityの閾値を設けて各種類top-1を検索する。学生自身が開始時に最大6 subtaskへ分解し検索クエリとする。",
+      "source_locator": "Appendix C Memory Retrieval p.51708 [https://aclanthology.org/2026.findings-emnlp.2407.pdf](https://aclanthology.org/2026.findings-emnlp.2407.pdf)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000379",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981a8914ae1c20a5de91d",
+          "title": "EV-000927"
+        }
+      },
+      "evidence_id": "E0047"
+    },
+    {
+      "content": "phi-1は1.3Bのコード用モデルで、選別Webデータ6B tokensとGPT-3.5で生成した教材・演習1B tokensを利用し、8枚のA100で4日間訓練した。",
+      "source_locator": "Abstract; arXiv v2 [https://arxiv.org/abs/2306.11644v2](https://arxiv.org/abs/2306.11644v2)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Data",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000380",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39816d87cac4267df75158",
+          "title": "EV-000928"
+        }
+      },
+      "evidence_id": "E0048"
+    },
+    {
+      "content": "phi-1はHumanEval pass@1 50.6%、MBPP 55.5%、同じpipelineで訓練した350M phi-1-smallはHumanEval 45%と報告された。",
+      "source_locator": "Abstract; arXiv v2 [https://arxiv.org/abs/2306.11644v2](https://arxiv.org/abs/2306.11644v2)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000380",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981b192d4f670c7eb4950",
+          "title": "EV-000929"
+        }
+      },
+      "evidence_id": "E0049"
+    },
+    {
+      "content": "著者はCodeExercisesとHumanEvalのn-gram重複及び埋込み・構文距離を調べ、類似例を除いた再訓練でもStarCoderを上回ると報告する。合成データ生成詳細の一部は非公開とする。",
+      "source_locator": "§5; arXiv v2 [https://arxiv.org/html/2306.11644v2](https://arxiv.org/html/2306.11644v2)",
+      "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
+      "note_type": "Limitation",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000380",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be39814a980bd8d8923dbc1c",
+          "title": "EV-000930"
+        }
+      },
+      "evidence_id": "E0050"
+    },
+    {
+      "content": "RuleChefはタスク記述・ラベル付き例からLLMで実行可能なルールを生成し、追加例や人間のfeedback、held-out splitで観測した失敗を用いて改訂する。学習時のみLLMを用い、決定論的で検査可能なルールシステムを生成する。",
+      "source_locator": "Abstract [https://aclanthology.org/2026.groundlm-1.41/](https://aclanthology.org/2026.groundlm-1.41/)",
+      "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
+      "note_type": "Method",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000381",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be3981399010e845900545e5",
+          "title": "EV-000931"
+        }
+      },
+      "evidence_id": "E0051"
+    },
+    {
+      "content": "著者は分類・固有表現抽出の予備評価を実施したと報告する。Abstractには小規模LLMと組み合わせた性能比較は記載されない。",
+      "source_locator": "Abstract [https://aclanthology.org/2026.groundlm-1.41/](https://aclanthology.org/2026.groundlm-1.41/)",
+      "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
+      "note_type": "Result",
+      "direct_quote": null,
+      "provenance": {
+        "source_id": "SRC-000381",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/431e5855be398179b7c7f51a891d4148",
+          "title": "EV-000932"
+        }
+      },
+      "evidence_id": "E0052"
+    }
+  ]
+}
