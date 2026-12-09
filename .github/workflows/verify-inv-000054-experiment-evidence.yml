@@ -1,0 +1,28 @@
+name: Verify INV-000054 experiment evidence repair
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: |
+          PYTHONPATH=src python - <<'PY'
+          import json
+          from pathlib import Path
+          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
+          c=json.loads(Path('investigations/INV-000054/00_context.json').read_text())
+          result=decide_investigation_allocation_payload({'intent':'repair','existing':{'investigation_id':'INV-000054','context':c},'requested_context':{'rq_id':'RQ-000052','question_type':'Exploratory'},'evidence_population_changed':False})
+          print(json.dumps(result,ensure_ascii=False))
+          assert result['decision']=='reuse_existing' and not result['new_investigation_allocated']
+          PY
+          git rev-parse HEAD:investigations/INV-000054/10_evidence.json
+          PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000054 --through 10
