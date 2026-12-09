@@ -3,7 +3,7 @@
   "artifact_type": "20_synthesis",
   "investigation_id": "INV-000054",
   "rq_id": "RQ-000052",
-  "synthesized_at": "2026-12-09T03:11:17.891Z",
+  "synthesized_at": "2026-12-09T08:43:30.590Z",
   "knowledge_units": [
     {
       "knowledge_unit_id": "K0001",
@@ -77,14 +77,14 @@
     },
     {
       "knowledge_unit_id": "K0007",
-      "statement": "数学5 benchmarkでQwQ-32B-Preview長CoTとQwen2.5-32B-Instruct短CoT、別比較でQwen2.5-72B対3B教師を使用。Qwen2.5学生の長/短は1.5B=27.0/34.2、3B=40.3/43.4、32B=73.0/59.3。大/小教師は0.5B=16.9/20.4、1.5B=32.2/33.0、7B=48.9/42.3。Mix Distillationは混合を提案。",
+      "statement": "数学5 benchmarkで同一学生初期モデルをQwQ-32B-Preview由来長CoTとQwen2.5-32B-Instruct由来短CoTで別々に調整した平均は1.5B=27.0/34.2、3B=40.3/43.4、32B=73.0/59.3。別比較のQwen2.5大/小教師CoTでは0.5B=16.9/20.4、1.5B=32.2/33.0、7B=48.9/42.3。Mix DistillationはMATH 7,500問の学習で長/短または強/弱教師CoTを1:4で混合。Qwen2.5-3B-Instructの平均は長/短40.3/43.4、強/弱39.7/39.4、Mix-Long45.9、Mix-Large45.8%。Llama3.2-3B-Instructでは長/短32.5/33.1、強/弱32.8/31.2、Mix-Long35.1、Mix-Large34.7%。",
       "evidence_refs": [
         "E0024",
         "E0025",
         "E0026"
       ],
       "qualifiers": [
-        "数学5 benchmark、zero-shot greedy最大16k tokens。14B未満は全パラメータSFT、2 epoch。長短比較で教師モデルも異なり、長さのみの効果とはいえない。"
+        "長短比較は教師モデル自体が異なり、長さ単独の因果効果を同定しない。数学5 benchmark、zero-shot greedy最大16k tokens、14B未満全パラメータSFT・2 epoch。Mixは5 benchmark平均の改善であり全指標ではない。Qwen2.5-3Bで試した混合重み中0.2が両方式の平均最大だが一般的最適比ではない。"
       ]
     },
     {
@@ -162,13 +162,13 @@
     },
     {
       "knowledge_unit_id": "K0014",
-      "statement": "SKILL-KDは学習課題の学生失敗と教師軌跡の差からskill patchを生成、学生再実行で確認しlibraryへ統合。教師Qwen3.7-plus→Qwen3.5-4BおよびChatGPT-5.5→Qwen3.6-35B-A3Bで、SearchQA等5課題のheld-out native hard-success/exact-match macro平均はNo Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%、57.9/68.6/74.6%。",
+      "statement": "SKILL-KDは学習課題の学生失敗と教師軌跡の差からskill patchを生成、学生再実行で確認し、trace-linked edit historyを使ってbenchmark別Markdown libraryへ統合する。学生重み固定。構築時再実行・held-out評価時は当該benchmarkのskillファイルのtitle/content全体をpromptへ供給する。Qwen3.5-4B/Qwen3.7-plus、Qwen3.6-35B-A3B/ChatGPT-5.5の2群で、5 benchmarkのheld-out native score macro平均No Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%、57.9/68.6/74.6%。",
       "evidence_refs": [
         "E0036",
         "E0037"
       ],
       "qualifiers": [
-        "preprint。既存分割なしは2:1:7 seed42、構築はtrainのみ。学生重み固定。35B-A3Bは総35B。"
+        "arXiv v4 Appendix A（p.11）で全ファイル投入を確認。学習済みskill retrieval/routingは対象外。構築時consolidation agentのtrace-linkによる履歴検索は実行時の学生のskill選択検索とは別。既存分割なしは2:1:7 seed42、trainのみで構築。学生は4 A100 80GBサーバでlocal serving、教師・consolidationは公式API、各test評価1回。35B-A3Bは総35B。preprint。"
       ]
     },
     {
@@ -186,13 +186,13 @@
     },
     {
       "knowledge_unit_id": "K0016",
-      "statement": "LATMはGPT-4で作成・検証した再利用可能なPython関数をGPT-3.5 Turboに使わせる。6形式推論課題で通常prompting対LATMを比較し、例としてDyck Language20.4→92.2%、Word Sorting59.2→98.3%、Schedule Meeting18.9→100%。GPT-4 LATMの同3課題は87.5、99.1、100%。当時のコストモデルはO(nc+C)対O(nC)。",
+      "statement": "LATMは3訓練例でPython関数を生成し3 validation例のunit testで検証、呼出例と包装する（提案・検証retry各3、temperature 0.3）。Table 2の6課題（各test240）ではGPT-4生成済みtoolをGPT-3.5 TurboとGPT-4が使用。直接比較は最初4課題few-shot CoT、最後2課題CoTなしfew-shot。GPT-3.5直接→LATM accuracyは66.4→79.7、61.6→99.6、20.4→92.2、59.2→98.3、0→100、18.9→100%。Table 3のtool maker GPT-3.5/GPT-4の検証通過はLogical Deduction 0/5対3/5、Tracking Shuffled Objects 0/5対4/5、Dyck Language・Word Sorting・Chinese Remainder Theorem各5/5対5/5、Schedule Meeting 0/5対3/5。",
       "evidence_refs": [
         "E0038",
         "E0039"
       ],
       "qualifiers": [
-        "事前カバーした課題群。GPT-3.5 Turboは規模非公開で小型ローカル学生の直接証拠ではない。未知要求時の新規ツール生成は追加教師呼出を要し得る。"
+        "各教師・課題5試行で、3 validation例の通過率は全入力に対する関数正確性とは異なる。課題によって高性能教師の生成上の利点が異なり、GPT-4も失敗する。GPT-3.5 Turboの規模非公開、既知課題の関連証拠。未知要求の新規生成は教師再呼出を要し得る。コストモデルはGPT-3.5利用O(nc+C)対GPT-4利用O(nC)。"
       ]
     },
     {
@@ -244,13 +244,14 @@
         "K0006",
         "K0007"
       ],
-      "description": "特定課題での根拠学習の改善は汎用模倣による知識獲得や大教師・長い根拠の単調な優越を保証しない。評価条件は異なるため直接対立とはみなさない。",
+      "description": "特定課題での根拠学習の改善は汎用模倣や強教師由来CoT・長CoTデータ条件の単調優越を保証しない。長短条件は教師も異なる。数学3B学生の混合学習は各単独条件より平均を改善したが、評価条件は異なり一般的な混合比を示さない。",
       "evidence_refs": [
         "E0018",
         "E0022",
         "E0023",
         "E0024",
-        "E0025"
+        "E0025",
+        "E0026"
       ]
     },
     {
@@ -325,11 +326,13 @@
         "K0014",
         "K0015"
       ],
-      "description": "教師の行動軌跡を学生重み、テキストskill、階層メモリとして再利用する異なる表現が観測される。",
+      "description": "教師軌跡の利用機構は学生重みへの蒸留、benchmark別テキストskill全体のprompt投入、階層メモリの選択検索と異なる。SKILL-KDの構築時trace-link検索を実行時skill検索と混同しない。",
       "evidence_refs": [
         "E0033",
         "E0036",
-        "E0044"
+        "E0037",
+        "E0044",
+        "E0047"
       ]
     },
     {
@@ -439,7 +442,7 @@
     },
     {
       "uncertainty_id": "U0003",
-      "description": "教師・生成物の誤り、検索失敗、分布外転移への頑健性、更新の長期運用成績は十分に比較されていない。",
+      "description": "教師・生成物の誤り、検索型方式の検索失敗、分布外転移、長期運用は十分に比較されていない。SKILL-KDはbenchmark別全skill投入の評価であり、選択的routingの効果・拡張性は未評価。",
       "knowledge_unit_refs": [
         "K0006",
         "K0009",
@@ -456,7 +459,8 @@
         "E0016",
         "E0043",
         "E0036",
-        "E0046"
+        "E0046",
+        "E0037"
       ]
     },
     {
@@ -503,7 +507,7 @@
     },
     {
       "uncertainty_id": "U0006",
-      "description": "関連例LATM・RuleChef・動的KGの厳密な教師事前処理条件への適合や小規模学生での比較は未確立。",
+      "description": "LATMのtool maker比較は課題ごと5試行・3 validation例の通過を測る。任意課題での教師選択閾値・生成関数の汎用性は未確立。LATM・RuleChef・動的KGの厳密な教師事前処理条件への適合や小規模学生での比較は未確立。",
       "knowledge_unit_refs": [
         "K0016",
         "K0017",
