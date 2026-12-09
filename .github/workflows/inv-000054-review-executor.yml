@@ -1,0 +1,63 @@
+name: Review INV-000054 cycle 000001 (temporary executor)
+on:
+  push:
+    branches:
+      - 'review-executor/inv-000054-000001'
+permissions:
+  contents: read
+jobs:
+  canonical-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Execute canonical Review helpers against fixed main target
+        run: |
+          git checkout --detach 5bbb297cc41f877f2a56f91e26e0b8c5d7adcd15
+          PYTHONPATH=src python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from dataclasses import asdict
+          from research_atelier.reviewing.review_writer import prepare_review_cycle, save_review_cycle
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          from research_atelier.projection.review import plan_review_projection, reconcile_latest_review_relation
+          d=json.loads(r'''{"target":"5bbb297cc41f877f2a56f91e26e0b8c5d7adcd15","bodies":{"00_context":{"assessment":"frozen RQ wording、Scope、Include/Exclude、Assumptions、Exploratory question typeは意味論的に整合する。知識不足と推論不足、モデル能力移転と外部資源によるシステム補完、主対象と関連比較対象、図書館応用と具体的実装の境界が明確である。規模・資源閾値を未確定とする前提は探索段階に適合する。Context-defining changeを要求するfindingはない。Notion INV-000054のRQ relationと00_contextのrq_id・question URLも一致。","findings":[]},"10_evidence":{"assessment":"16 Source revisionの指定commit・blobを取得し、全16件のblob SHA一致を確認。全52 Evidence NoteのEvidence本文、Location、Source relationをfrozen snapshotと照合し、改行表現の正規化後に一致。原著照合では取得できた本文の主要実験条件・比較・結果を確認したが、SRC-000376の指定arXiv v4、SRC-000353・000378・000379・000381の指定出版版全文等は取得制約があり、全Evidenceの原典忠実性を保証しない。別版・abstractによる確認は直接の指定版確認と区別する。LATMの比較条件と教師能力による事前ツール生成成功率の選択不足を確認した。SKILL-KD・AMDの教師信号や利用機構に関連する追加比較は指定版で再確認が必要。","findings":[{"severity":"Moderate","target":"10_evidence E0039 (SRC-000377 LATM); Source -> Evidence selection / comparator","evidence":["investigations/INV-000054/10_evidence.json E0038, E0039","information_sources/SRC-000377.json; ICLR 2024 paper §5.1, §5.3 Table 2, §5.5 Table 3: https://proceedings.iclr.cc/paper_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf","Table 2 caption: 最初の4課題はfew-shot CoT、残り2課題はCoTなしfew-shot prompting。Table 3: GPT-3.5 Turbo/GPT-4のツール生成成功率はLogical Deduction 0/5対3/5、Tracking Shuffled Objects 0/5対4/5、Dyck Language、Word Sorting、Chinese Remainder Theorem各5/5対5/5、Schedule Meeting 0/5対3/5。"],"impact":"通常promptingという要約では比較条件を識別できない。教師の違いにより生成成功率が異なる課題と、低コスト教師でも十分な課題を区別する重要な実験が欠落し、RQ固有の事前教師選択・適用条件の根拠が弱まる。","repair_direction":{"mode":"same_investigation","affected_layer":"10_evidence","instruction":"登録済み原著のTable 2比較条件およびTable 3の教師別ツール生成成功率・試行条件をEvidenceへ明示し、教師の強さを必要とする範囲と限定を区別する。10 repair後に20/30をinvalidateし再構築する。"}}]},"20_synthesis":{"assessment":"18 knowledge unitsをfrozen Evidenceと照合。主要数値、否定的結果、比較条件、主観評価と客観評価、モデル内部能力とシステム成功率、動的KG・LATM・RuleChefの関連事例としての限定は概ね保持されている。K0007においてE0026に存在する混合蒸留の有効性が提案のみへ縮約され、RQ固有の技術的対処法を落としている。Evidence層の追加findingはこの層で直接補完しない。","findings":[{"severity":"Moderate","target":"20_synthesis K0007; 10_evidence E0026 -> 20_synthesis","evidence":["investigations/INV-000054/10_evidence.json E0026: 長短CoTまたは大小教師データを混合し、一方のみの学習より小型学生の性能改善が報告されている。","investigations/INV-000054/20_synthesis.json K0007: Mix Distillationは混合を提案、との記述に縮約。","Small Models Struggle to Learn from Strong Reasoners, ACL 2025 §4: https://aclanthology.org/2025.findings-acl.1301/ ; https://arxiv.org/html/2502.12143"],"impact":"小型学生への強教師由来信号の適合という中心的な課題について、負の結果は保持される一方、対処する方式の実験的有効性が失われ、Working Answerの候補技術・適用判断が不十分になる。","repair_direction":{"mode":"same_investigation","affected_layer":"20_synthesis","instruction":"E0026が支持する混合蒸留の有効性を限定付きでK0007または独立knowledge unitへ保持する。詳細数値・混合比・実験条件を追加する場合は先に10_evidenceを修正し、20/30を再構築する。"}}]},"30_analysis":{"assessment":"Exploratory profileはpatterns、candidate hypotheses、anomalies、evidence gapsを区別し、主要結論は個別方式の実現可能性に限定している。図書館への応用は仮説とし、モデル内部能力の向上、完全ローカル実行、教師生成信号の独立効果、全方式の順位を断定していない。LATM・RuleChef・動的KGの関連証拠としての限定も妥当。ただしSKILL-KDの検索機構の非支持、CoT長比較の交絡限定の脱落を確認。これらは結論全体の否定ではなく、方式分類と適用条件の修正を要する。","findings":[{"severity":"Moderate","target":"30_analysis Working Answer『検索可能な推論例・手続き知識』および適用前提; 20_synthesis K0014","evidence":["investigations/INV-000054/30_analysis.json working_answer: 教師と学生の軌跡差に基づくskill patchを保持し、実行時に関連資源を検索すると記述。","investigations/INV-000054/20_synthesis.json K0014、10_evidence E0036/E0037: skill library構築、学生再実行、重み固定を支持するが、held-out実行時の選択的skill retrieval/routingを支持しない。","独立確認したarXiv v2 Appendix Aではbenchmarkごとのskill file全体をpromptへ投入し、学習済みskill retrieval/routingは対象外と明記: https://arxiv.org/html/2607.28048v2 。登録locatorのv4は本文取得できず、同版の具体条件は再確認が必要。"],"impact":"保持形式と利用機構を別軸にするという分類方針に反し、SKILL-KDと検索型メモリを混同する。context消費、検索負荷、拡張性、実装条件を誤解させる。現行Synthesisのsupport境界違反は別版の取得可否と独立に成立する。","repair_direction":{"mode":"same_investigation","affected_layer":"10_evidence","instruction":"登録されたarXiv v4 Appendix Aの実行時skill供給条件を確認し、全体prompt投入か検索/routingか、何が評価されたかを記録する。20/30をinvalidateし、TripletRAG・AMDの選択的検索と区別して分類・適用条件を再構築する。"}},{"severity":"Moderate","target":"30_analysis Working Answer『確率分布・根拠・行動の蒸留』; K0007のqualifier","evidence":["investigations/INV-000054/30_analysis.json working_answer: 数学課題の1.5B学生では長いCoTより短いCoTが有利だった（27.0対34.2）。","investigations/INV-000054/20_synthesis.json K0007 qualifier: 長短条件で教師モデルも異なり、長さのみの効果とはいえない。","10_evidence E0024: QwQ-32B-PreviewとQwen2.5-32B-Instructを比較; https://aclanthology.org/2025.findings-acl.1301/ ; https://arxiv.org/html/2502.12143 Table 1"],"impact":"観測された性能差がCoT長の独立した因果効果として解釈され得る。教師の違い・生成分布・推論難度を分離しておらず、根拠難度・教師選択について誤った因果的適用判断を誘発する。","repair_direction":{"mode":"same_investigation","affected_layer":"30_analysis","instruction":"同一学生に対する異なる教師生成データ条件の比較であることを明記し、CoT長の独立効果と区別する。長いCoTを無条件に優先しないという限定付き判断は保持する。"}}]}},"blobShas":{"00_context":"ed6e385a9374a5b94bdf0f622373baa548f183b4","10_evidence":"a4f2856b9e46b61b0f81225316823ef7b3b6ede1","20_synthesis":"ea8ea6a1c3fae8cf8641766e3873e11dcb3e0be6","30_analysis":"53b0d386901b22eb2c3ecd4c7592c82ad598a56a"},"inv_url":"https://app.notion.com/p/430e5855be398112bab4d3e6384e0d0d"}''')
+          inv="INV-000054"
+          p=Path("investigations")/inv
+          schemas=Path("schemas/v2/review_manifest.schema.json")
+          def git(*a): return subprocess.check_output(["git",*a],text=True).strip()
+          def snapshot():
+              head=git("ls-remote","origin","refs/heads/main").split()[0]
+              assert head==d["target"], ("main target changed",head)
+              blobs={k:git("rev-parse",f"{head}:{p}/{k}.json") for k in d["blobShas"]}
+              assert blobs==d["blobShas"],("blob mismatch",blobs)
+              return head,blobs
+          head,blobs=snapshot()
+          assert git("rev-parse","HEAD")==head
+          prepared=prepare_review_cycle(inv,review_dir=p/"reviews",schema_path=schemas,target_commit_sha=head,artifact_blob_shas=blobs)
+          assert prepared.review_seq==1
+          head,blobs=snapshot()
+          manifest=save_review_cycle(prepared,reviewed_at=datetime.now(timezone.utc).isoformat(),layer_bodies=d["bodies"],current_target_commit_sha=head,current_artifact_blob_shas=blobs,review_dir=p/"reviews",schema_path=schemas)
+          history=load_review_history(inv,review_dir=p/"reviews",schema_path=schemas)
+          assert not history.issues and len(history.records)==1
+          latest=history.records[-1]
+          relation=target_relation_from_blobs(latest,blobs)
+          assert relation=="exact"
+          ctx=json.loads((p/"00_context.json").read_text())
+          plan=plan_review_projection(latest,investigation_rows=[{"investigation_id":inv,"url":d["inv_url"]}],existing_review_rows=[])
+          rec=reconcile_payload({"current":{"review_status":None,"latest_review_seq":None},"context":ctx,"review":{"latest":latest,"issues":list(history.issues),"target_relation":relation},"events":{"review_requested":True}})
+          assert rec["outcome"]=="UPDATE"
+          pointer=reconcile_latest_review_relation(current_latest_review_url=None,latest_review_url="REVIEW_ROW_URL_FROM_VERIFIED_PROJECTION",latest_review_exists=True)
+          snapshot()
+          files={str(f):f.read_text(encoding="utf-8") for f in sorted((p/"reviews").glob("*.json"))}
+          assert len(files)==5
+          print("REVIEW_EXECUTOR_RESULT "+json.dumps({"files":files,"plan":asdict(plan),"reconcile":rec,"pointer":pointer,"target":head,"blobs":blobs,"verdict":latest["verdict"],"review_seq":latest["review_seq"]},ensure_ascii=True))
+          
+          PY
