@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000054",
   "rq_id": "RQ-000052",
-  "snapshot_at": "2026-12-09T08:41:31.617Z",
+  "snapshot_at": "2026-12-09T11:14:54.682Z",
   "sources": [
     {
       "source_id": "SRC-000347",
@@ -497,8 +497,8 @@
       "evidence_id": "E0023"
     },
     {
-      "content": "【主張（実験条件に限定）】同一サイズの学生を異なる教師が生成した長/短CoTデータで調整した数学実験では、1.5B・3B学生は短CoT条件で高い5 benchmark平均を得た。\n【アルゴリズム・システム】QwQ-32B-Previewで長CoT、Qwen2.5-32B-Instructで短CoTを生成しrejection samplingで問題・解答対を構築。14B未満の学生は全パラメータSFT、最大LR 1e-5、cosine schedule、2 epoch。14B超はLoRA（LR 1e-4）。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。同一学生の初期モデルから教師の異なる長/短CoTデータで別々にfine-tuneし、zero-shot greedy、最大16k tokensで5 benchmark平均を比較。\n【結果】長/短：Qwen2.5-1.5B 27.0/34.2、3B 40.3/43.4、32B 73.0/59.3。\n【限定・未検証条件】長短条件は教師モデル自体も異なるので長さのみの純粋効果とは断定できない。数学以外のタスクの一般化は未評価。",
-      "source_locator": "§3.1–3.2 Table 1; Appendix A.1–A.3; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "content": "【主張（実験条件に限定）】同一学生初期モデルを異なる教師の長/短CoTデータで調整した数学実験では、汎用1.5B・3B学生で短CoT条件が優位であったが、同規模の数学特化モデルではその不利が縮小した。Base/Instructの初期調整状態でも相対成績が異なった。\n【アルゴリズム・システム】QwQ-32B-Preview（長CoT）、Qwen2.5-32B-Instruct（短CoT）の生成解答をrejection samplingしSFT。14B未満学生は全パラメータ、最大LR 1e-5、cosine schedule、2 epoch。14B超はLoRA（LR 1e-4）。\n【データ・実験設計】MATH 7,500問で学習、MATH/GSM8K/AMC 2023/AIME 2024/英語OlympiadBenchの5 benchmark平均、zero-shot greedy、最大16k tokens。Fig.4(a)はQwen2.5-1.5B-InstructとQwen2.5-Math-1.5B-Instruct、Fig.5(a)(c)はQwen2.5-1.5B/3B各々のBaseとInstructを学生初期モデルとし、長/短教師生成データで別々に調整した際の成績差ΔLong=P\\_Long−P\\_Short（百分点）を比較。\n【結果】Table 1 長/短平均（%）：汎用1.5B 27.0/34.2、3B 40.3/43.4、32B 73.0/59.3。Fig.4(a)の平均ΔLongは汎用1.5B −7.1（Table 1）に対し数学特化1.5Bはほぼ0（図からの概読）。Fig.5(a)(c)の平均ΔLongは1.5B Instruct −7.1→Base 約−18、3B Instruct −3.1→Base 約−9（Base値は図からの概読）。負値は長CoT条件の相対的不利を示す。全benchmarkで同じ傾向ではない。\n【著者の説明仮説】小規模学生の領域内知識不足が強い推論教師からの学習を妨げる一因と著者は推測する。Base条件の不利も報告。\n【限定・未検証条件】長短条件の教師は異なるため長さ単独の因果効果は未同定。数学特化/汎用、Base/Instructは学習履歴・知識・指示追従性等が異なる。領域知識量を単独で操作した実験ではない。gapは同一初期モデルに対する二つの学習条件間の差であり、蒸留前後の絶対改善量や特化モデルの一律優越ではない。図中平均の概読値は精密な表値ではない。数学以外の一般化は未評価。",
+      "source_locator": "§3.1–3.2 Table 1 pp.25367–25369; §3.4 pp.25370–25371, Figs.4(a),5(a)(c); Appendix A; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -512,8 +512,8 @@
       "evidence_id": "E0024"
     },
     {
-      "content": "【主張（実験条件に限定）】数学推論蒸留では大教師由来のCoTの効果は学生サイズに依存し、小さな学生では小教師のデータの方が高い平均精度を得た。\n【アルゴリズム・システム】Qwen2.5-72B-Instruct対Qwen2.5-3B-Instructを教師とし、rejection samplingで生成した解答で学生をfine-tune。14B未満学生は全パラメータSFT、LR 1e-5、2 epoch。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。学生サイズごとに大/小教師データ条件を比較、zero-shot greedy、最大16k tokens。\n【結果】大/小教師：0.5B 16.9/20.4、1.5B 32.2/33.0、7B 48.9/42.3。\n【限定・未検証条件】教師サイズ・データ分布・推論難度が共変し得る。数学の当該条件での結果であり、固定モデル規模閾値を意味しない。",
-      "source_locator": "§3.1–3.3 Table 2; Appendix A, B Table 7; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "content": "【主張（実験条件に限定）】数学推論蒸留の大/小教師由来CoTの相対効果は、学生サイズだけでなく同規模学生の領域特化・初期調整状態によって異なる。大小教師の比較では平均CoT長が近い短CoTを用いた。\n【アルゴリズム・システム】Qwen2.5-72B-Instruct対Qwen2.5-3B-Instructを教師とし、rejection samplingで生成した短CoT解答で学生をSFT。14B未満学生は全パラメータ、最大LR 1e-5、cosine schedule、2 epoch。§3.3で著者は72B/3B教師の平均token長432.98/440.70と報告。\n【データ・実験設計】MATH 7,500問で学習、MATH/GSM8K/AMC 2023/AIME 2024/英語OlympiadBenchの5 benchmark平均、zero-shot greedy、最大16k tokens。Fig.4(b–d)はQwen2.5-1.5B-InstructとQwen2.5-Math-1.5B-Instructを学生とし、Gemma2、Llama3.1-70B/8B、Qwen2.5-72B/3Bの各大小教師対で調整した成績差ΔLarge=P\\_Large−P\\_Small（百分点）を比較。Fig.5(b)(d)はQwen2.5-1.5B/3B各々のBaseとInstructを学生初期モデルとして同様に比較。\n【結果】Table 2 大/小教師平均（%）：汎用0.5B 16.9/20.4、1.5B 32.2/33.0、7B 48.9/42.3。Fig.4(b–d)はいずれも数学特化1.5B側で平均ΔLargeが高い。Qwen教師対では汎用1.5B −0.8（Table 2）に対し数学特化1.5B 約+1.2（図からの概読）。Fig.5(b)(d)の平均ΔLargeは1.5B Instruct −0.8→Base 約−2、3B Instruct +0.3→Base 約−4（Base値は図からの概読）。負値は大教師条件の相対的不利。個別benchmarkでは例外がある。\n【著者の説明仮説】領域内知識不足はlearnability gapの原因候補。著者は大小教師の平均長が近いことにより長さの交絡を抑えたと説明する。\n【限定・未検証条件】平均長が近くても長さ分布・内容・推論難度・生成データ品質・教師自体の差は統制されない。領域特化/汎用、Base/Instructの学習履歴も異なるため知識量単独の因果効果や特化学習の一律優越は未同定。gapは大/小教師条件間の相対差であって蒸留前後の改善量ではない。図の概読値は精密値ではない。Fig.4(b)の大Gemma教師表記は24B、§3.1および§3.3は27Bで不一致のため規模の確定値として用いない。数学以外の一般化は未評価。",
+      "source_locator": "§3.1–3.3 Table 2 pp.25367–25370; §3.4 pp.25370–25371, Figs.4(b–d),5(b)(d); Appendix A/B; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
