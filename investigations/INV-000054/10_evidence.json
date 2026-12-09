@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000054",
   "rq_id": "RQ-000052",
-  "snapshot_at": "2026-12-09T03:09:24.628Z",
+  "snapshot_at": "2026-12-09T08:41:31.617Z",
   "sources": [
     {
       "source_id": "SRC-000347",
@@ -497,8 +497,8 @@
       "evidence_id": "E0023"
     },
     {
-      "content": "【主張（実験条件に限定）】数学推論の蒸留では、長いCoTが小規模学生に必ずしも有利ではない。\n【アルゴリズム・システム】QwQ-32B-Previewで長CoT、Qwen2.5-32B-Instructで短CoTを生成しrejection samplingで問題・解答対を構築。14B未満の学生は全パラメータSFT、最大LR 1e-5、cosine schedule、2 epoch。14B超はLoRA（LR 1e-4）。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。学生サイズごとに長/短CoTデータでfine-tuneし、zero-shot greedy、最大16k tokensで5 benchmark平均を比較。\n【結果】長/短：Qwen2.5-1.5B 27.0/34.2、3B 40.3/43.4、32B 73.0/59.3。\n【限定・未検証条件】長短条件は教師モデル自体も異なるので長さのみの純粋効果とは断定できない。数学以外のタスクの一般化は未評価。",
-      "source_locator": "§3.1–3.2 Table 1; Appendix A, B Table 8; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
+      "content": "【主張（実験条件に限定）】同一サイズの学生を異なる教師が生成した長/短CoTデータで調整した数学実験では、1.5B・3B学生は短CoT条件で高い5 benchmark平均を得た。\n【アルゴリズム・システム】QwQ-32B-Previewで長CoT、Qwen2.5-32B-Instructで短CoTを生成しrejection samplingで問題・解答対を構築。14B未満の学生は全パラメータSFT、最大LR 1e-5、cosine schedule、2 epoch。14B超はLoRA（LR 1e-4）。\n【データ・実験設計】MATH、GSM8K、AMC 2023、AIME 2024、英語OlympiadBench。同一学生の初期モデルから教師の異なる長/短CoTデータで別々にfine-tuneし、zero-shot greedy、最大16k tokensで5 benchmark平均を比較。\n【結果】長/短：Qwen2.5-1.5B 27.0/34.2、3B 40.3/43.4、32B 73.0/59.3。\n【限定・未検証条件】長短条件は教師モデル自体も異なるので長さのみの純粋効果とは断定できない。数学以外のタスクの一般化は未評価。",
+      "source_locator": "§3.1–3.2 Table 1; Appendix A.1–A.3; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -527,8 +527,8 @@
       "evidence_id": "E0025"
     },
     {
-      "content": "Mix Distillationは長短のCoT例または大小の教師が生成した推論例を混合する手法で、著者は一方のみで学習する条件に比べ小型学生の推論性能が改善したと報告する。",
-      "source_locator": "Abstract [https://aclanthology.org/2025.findings-acl.1301/](https://aclanthology.org/2025.findings-acl.1301/)",
+      "content": "【主張（実験条件に限定）】Mix Distillationは、長短CoTまたは強弱教師由来CoTを混合して学習することで、3B学生の数学5 benchmark平均を各単独条件より改善した。\n【アルゴリズム・システム】Mix-LongはQwQ-32B由来の長CoTとQwen2.5-32B由来の短CoT、Mix-Largeは強教師と弱教師由来CoTを混合し、学生をSFT。Qwen系の強/弱教師はQwen2.5-72B/3B-Instruct。混合重みα=0.2（長CoTまたは強教師20%、もう一方80%、1:4）。\n【データ・実験設計】MATHの7,500問を学習用とし、Qwen2.5-3B-Instruct、Llama3.2-3B-Instructを評価。長/短/強/弱教師CoT単独、DeepSeek-R1-32B生成CoT、Mix-Long/Mix-Largeを比較。MATH、AMC 2023、GSM8K、英語OlympiadBench、AIME 2024の平均。Qwen2.5-3Bで混合重みも比較（Fig. 6）。\n【結果】Table 3のQwen2.5-3B平均：長40.3、短43.4、強39.7、弱39.4、DeepSeek-R1長33.5、Mix-Long45.9、Mix-Large45.8%。Llama3.2-3B：32.5、33.1、32.8、31.2、33.3、35.1、34.7%。全指標一律に改善したわけではない。Fig. 6のQwen2.5-3Bでは試した混合重みのうちα=0.2で両方式の平均が最大。\n【限定・未検証条件】上記の学生・教師・数学データおよび混合比での比較。最適な混合比の一般性、CoT長単独の因果効果、他領域への一般化を示さない。",
+      "source_locator": "§3.1, Table 3 p.25370; §4.1–4.2, Fig. 6 p.25372; Appendix A; [https://aclanthology.org/2025.findings-acl.1301.pdf](https://aclanthology.org/2025.findings-acl.1301.pdf)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Method",
       "direct_quote": null,
@@ -677,8 +677,8 @@
       "evidence_id": "E0035"
     },
     {
-      "content": "SKILL-KDは同一課題の学生の失敗軌跡と教師軌跡を比較してテキストskill patchを生成し、学生再実行で確認する。patchを履歴付きで追加・統合・棄却し、学習分割のみからskill libraryを作る。",
-      "source_locator": "§3, §4 setting; arXiv v4 [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
+      "content": "SKILL-KDは同一課題の学生の失敗軌跡と教師軌跡の差からテキストskill patchを生成し、学生再実行で検証する。成功したpatchのみを追加・変更・削除・統合等で反映し、構築用train partitionのみを用いる（既定最大3 adaptive rounds）。保持形式はbenchmark別の構造化Markdown。学生・教師にはskill titleとcontentを提示し、whyとtraceはconsolidation agent専用の内部edit historyに保持する。構築時の再実行とheld-out評価時には当該benchmarkのskillファイル全体をpromptに供給する。学習済みskill retrieval/routingは評価対象外。構築中にconsolidation agentが履歴から軌跡を取得するtrace-link検索は存在するが、評価時に学生が関連skillを選択検索する機構とは異なる。",
+      "source_locator": "arXiv:2607.28048v4 (2026-10-13), §3.1–3.3; Appendix A p.11; [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Method",
       "direct_quote": null,
@@ -692,8 +692,8 @@
       "evidence_id": "E0036"
     },
     {
-      "content": "【主張（実験条件に限定）】教師・学生の軌跡の差分から抽出した手続き知識の外部ライブラリが、重みを固定した学生の5課題群の成績を改善したと報告された。\n【アルゴリズム・システム】SKILL-KD：学生失敗軌跡と教師軌跡を比較してskill patchを生成、学生再実行で確認し、履歴付き追加・統合・棄却。Qwen3.5-4B/Qwen3.7-plus、Qwen3.6-35B-A3B/ChatGPT-5.5の2群。教師はconsolidationにも使用、学生重みは固定。\n【データ・実験設計】SearchQA、SpreadsheetBench、DocVQA、LiveMath、ALFWorld。既存分割がない場合2:1:7、seed42。skill構築はtrainのみ、held-out testのnative hard-success/exact-match、5課題macro平均。No Skill、EvoSkill、Trace2Skill、SkillGen、SkillOptとの比較。\n【結果】4B学生 No Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%。35B-A3B学生=57.9/68.6/74.6%。4B ALFWorldは30.6→86.6%。\n【限定・未検証条件】preprintの報告。35B-A3Bはactive 3Bでも総パラメータ35B。教師によるライブラリ作成の計算費用と運用時の検索・コンテキスト負荷を別途評価する必要がある。",
-      "source_locator": "§3–4.1 Table 1; Appendix A; [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
+      "content": "【主張（実験条件に限定）】教師・学生の軌跡の差分から抽出した手続き知識の外部ライブラリが、重みを固定した学生の5課題群の成績を改善したと報告された。\n【アルゴリズム・システム】SKILL-KD：学生失敗軌跡と教師軌跡を比較してskill patchを生成、学生再実行で確認し、履歴付き追加・統合・棄却。Qwen3.5-4B/Qwen3.7-plus、Qwen3.6-35B-A3B/ChatGPT-5.5の2群。教師はconsolidationにも使用、学生重みは固定。各benchmark別skillファイルのtitle/content全体をpromptへ投入する（選択検索・routingなし）。\n【データ・実験設計】SearchQA、SpreadsheetBench、DocVQA、LiveMath、ALFWorld。既存分割がない場合2:1:7、seed42。skill構築はtrainのみ、held-out testのnative hard-success/exact-match、5課題macro平均。No Skill、EvoSkill、Trace2Skill、SkillGen、SkillOptとの比較。各スコアは固定test splitの1回の完全評価。学生は4 A100 80GB搭載サーバでlocal serving、教師・consolidationは公式API。\n【結果】4B学生 No Skill/SkillOpt/SKILL-KD=43.5/63.5/66.8%。35B-A3B学生=57.9/68.6/74.6%。4B ALFWorldは30.6→86.6%。\n【限定・未検証条件】preprintの報告。35B-A3Bはactive 3Bでも総パラメータ35B。教師によるライブラリ構築費用と運用時の全skillファイル投入によるcontext負荷は区別する。実行時の選択的skill retrieval/routingやその性能・検索費用は評価していない。",
+      "source_locator": "arXiv:2607.28048v4 (2026-10-13), §3–4.1 Table 1; Appendix A p.11; [https://arxiv.org/html/2607.28048v4](https://arxiv.org/html/2607.28048v4)",
       "selection_reason": "高性能教師の事前処理による知識・推論能力補完の方法、評価結果または適用制約を把握するため。",
       "note_type": "Result",
       "direct_quote": null,
@@ -722,8 +722,8 @@
       "evidence_id": "E0038"
     },
     {
-      "content": "【主張（実験条件に限定）】事前にGPT-4が作成・検証した汎用Python関数をGPT-3.5 Turboに利用させることで、6種類の形式的推論課題のaccuracyが向上した。\n【アルゴリズム・システム】LATM：tool maker GPT-4が課題群ごとの再利用可能なPython utility functionを作成・検証し、tool userが自然言語入力を関数引数に変換して実行。例：探索、stack、sorting、合同式、区間交差。\n【データ・実験設計】Logical Deduction (5)、Tracking Shuffled Objects (5)、Dyck Language、Word Sorting、Chinese Remainder Theorem、Schedule MeetingでGPT-3.5 Turbo/GPT-4の通常promptingとLATMを比較。\n【結果】GPT-3.5 Turbo通常→LATM：66.4→79.7、61.6→99.6、20.4→92.2、59.2→98.3、0→100、18.9→100%。GPT-4 LATMは86.6、100、87.5、99.1、100、100%。当時のAPI単価に基づくコストモデルはGPT-3.5利用でO(nc+C)、GPT-4利用でO(nC)。\n【限定・未検証条件】GPT-3.5 Turboのパラメータ規模は非公開であり、小型ローカルモデルの直接実証ではない。事前にカバーした課題群が対象。未知課題の動的ツール生成は追加教師呼出を要し得る。",
-      "source_locator": "§4; §5.1–5.4 Tables 1–2; [https://proceedings.iclr.cc/paper\\_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf](https://proceedings.iclr.cc/paper_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf)",
+      "content": "【主張（実験条件に限定）】事前にGPT-4が作成・検証した汎用Python関数をGPT-3.5 Turboに利用させると、評価した6課題のaccuracyが直接few-shot promptingより向上した。ツール生成段階での教師モデル差は課題によって異なる。\n【アルゴリズム・システム】LATM：tool makerが3訓練例から関数を生成し、3 validation例に対するunit testを作成・実行、関数と呼出例を包装する。生成と検証段階の最大retry各3、temperature 0.3。検証段階の再試行はunit test内の呼出を修正し関数自体は修正しない。tool userは関数と呼出例を用いて入力を引数に変換し実行（LLM呼出1回、temperature 0）。\n【データ・実験設計】Logical Deduction (5)、Tracking Shuffled Objects (5)、Dyck Language、Word Sorting、Chinese Remainder Theorem、Schedule Meetingの順。各dataset train/validation/test=3/3/240。最初の5課題はBIG-Bench、最後は著者作成。Table 2：両tool userともGPT-4生成済みtoolを利用するLATMと直接promptingを比較。対照は最初の4課題がfew-shot CoT、残り2課題がCoTなしfew-shot。Table 3：同じ生成・検証パイプラインでGPT-3.5 Turbo対GPT-4をtool makerとして各課題・モデル5試行、unit test検証を通過した関数の生成成功数を比較。\n【結果】Table 2：GPT-3.5 Turbo直接→LATM accuracy（%）=66.4→79.7、61.6→99.6、20.4→92.2、59.2→98.3、0→100、18.9→100。GPT-4直接→LATM=88.8→86.6、100→100、63.6→87.5、90.9→99.1、0→100、55.6→100。当時の単価によるGPT-3.5利用O(nc+C)、GPT-4利用O(nC)。Table 3：GPT-3.5/GPT-4の成功数=0/5対3/5、0/5対4/5、5/5対5/5、5/5対5/5、5/5対5/5、0/5対3/5。\n【限定・未検証条件】生成成功は3 validation例での検証通過であり汎用的正しさの保証ではない。課題によって両教師5/5であり、高性能教師の一律必要性を示さない。GPT-4も失敗があり各条件5試行。著者は生成時のcontext length制約も指摘。GPT-3.5 Turboの規模は非公開、小型ローカル学生の直接実証ではない。未知課題での動的新規ツール生成は教師再呼出を要し得る。",
+      "source_locator": "ICLR 2024, §3.1; §5.1–5.3 Table 2 p.7; §5.5 Table 3 p.8; [https://proceedings.iclr.cc/paper\\_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf](https://proceedings.iclr.cc/paper_files/paper/2024/file/ed91353f700d113e5d848c7e04a858b0-Paper-Conference.pdf)",
       "selection_reason": "プログラム・規則の事前生成という関連比較例。小規模LLMの能力補完を直接実証する証拠とは区別。",
       "note_type": "Result",
       "direct_quote": null,
