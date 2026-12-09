@@ -1,0 +1,42 @@
+name: Verify INV-000054 review repair start
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: |
+          PYTHONPATH=src python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
+          from research_atelier.reviewing.review_state import load_review_history,target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=Path('investigations/INV-000054')
+          c=json.loads((p/'00_context.json').read_text())
+          h=load_review_history('INV-000054',review_dir=p/'reviews',schema_path='schemas/v2/review_cycle.schema.json')
+          assert not h.issues,h.issues
+          r=h.latest
+          assert r['review_seq']==1 and r['verdict']=='FINDINGS'
+          assert {f['finding_id'] for l in r['layers'].values() for f in l['findings']}=={'F001','F002','F003','F004'}
+          assert all(f['repair_direction']['mode']=='same_investigation' for l in r['layers'].values() for f in l['findings'])
+          blobs={k:subprocess.check_output(['git','rev-parse',f'HEAD:{p}/{k}.json'],text=True).strip() for k in ('00_context','10_evidence','20_synthesis','30_analysis')}
+          assert subprocess.run(['git','merge-base','--is-ancestor',r['target']['commit_sha'],'HEAD']).returncode==0
+          rel=target_relation_from_blobs(r,blobs)
+          assert rel=='exact'
+          d=decide_investigation_allocation_payload({'intent':'repair','existing':{'investigation_id':'INV-000054','context':c},'requested_context':{'rq_id':'RQ-000052'},'evidence_population_changed':False})
+          assert d['decision']=='reuse_existing' and not d['new_investigation_allocated']
+          print('ALLOCATION='+json.dumps(d,ensure_ascii=False))
+          plan=reconcile_payload({'current':{'review_status':'要修正','latest_review_seq':1},'context':c,'review':{'latest':r,'issues':list(h.issues),'target_relation':rel},'events':{'repair_started':True}})
+          assert plan['outcome']=='UPDATE'
+          print('RECONCILE='+json.dumps(plan,ensure_ascii=False))
+          PY
