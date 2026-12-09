@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "9f18fb05f3e07a929077c085d719dd0f79dc0b71",
+  "assessment": "変更K0007/K0014/K0016とそれらのrelations/uncertaintiesを修正Evidenceに照合した。Mix Distillationの単独/混合比較、一般最適比でない限定、長短教師の違い、SKILL-KDの全ファイルprompt供給と構築時trace-link、LATMの教師別検証成功数と試行の限定が保持されている。旧F002は解消し、他の変更も参照Evidenceのsupport境界内。未変更のknowledge unitsも現在のEvidenceとの意味の不整合を認めない。新たな10_evidence Findingの欠落はこの層で直接補わず、上流repair後に再構築する。",
+  "findings": [],
+  "verdict": "PASS"
+}

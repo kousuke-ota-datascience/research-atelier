@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "4bdb2c63b719cfd78565b7b6afbbf061f296bc45",
+  "assessment": "Review 000001のfrozen targetと比較し、16 Source revisionは全て同一、52 EvidenceのうちE0024/E0026/E0036/E0037/E0039の5件のみ変更、他47件は内容・provenanceとも不変。変更5件のNotion Evidence Note本文、locator、Source relationを再照合し全件一致。LATM E0039のTable 2/3、試行数、対照条件、検証通過の限定を原著で再確認し旧F001は解消。Mix Distillation E0026のTable 3/Fig. 6の値・混合重みとE0024の教師差を原著で再確認し旧F002/F004に対応するEvidenceは妥当。SKILL-KD E0036/E0037の全skillファイル供給、学習済みskill retrieval/routingが評価外である点、構築時trace-linkとの差、計算条件は独立取得できたv2で支持される。登録されたv4 HTML/PDFは独立取得不可のため、同版固有の記載・ページを直接再検証したとはしない。未変更の原典確認は前回の範囲を継承し、今回全16原著全文を再精査したものではない。新たにSRC-000372 §3.3–3.4の、学生の事前領域特化・初期調整状態によるlearnability gap差および大小教師の平均CoT長の比較が、frozen RQの知識と推論の区別・適用条件に直接関係するにもかかわらずE0024–E0026にないことを確認した。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0024–E0026 / SRC-000372: 小規模学生の事前領域知識・初期調整状態に関する重要な比較実験の未捕捉",
+      "evidence": [
+        "investigations/INV-000054/00_context.json scope: 知識不足と推論能力不足を区別し、技術の適用条件を整理する。",
+        "investigations/INV-000054/10_evidence.json E0024/E0025/E0026: 学生規模別の長短・大小教師CoTおよび混合蒸留を捕捉するが、領域特化学生と汎用学生、baseとInstructの比較は捕捉していない。",
+        "SRC-000372 Li et al., Small Models Struggle to Learn from Strong Reasoners, Findings ACL 2025, §3.3–3.4, pp.25370–25371, Figs. 4–5: https://aclanthology.org/2025.findings-acl.1301.pdf 。Qwen2.5-Math-1.5B-Instructと同規模汎用Qwen2.5-1.5B-Instructの比較では、数学特化側で長CoT gapが小さく、大教師CoTの相対効果も高いと報告。baseモデルはInstructモデルより概して大きいgapを示す。著者の領域知識不足による説明は仮説であり、学習履歴等が異なるため知識量単独の因果効果ではない。",
+        "同原著 §3.3 p.25370: 大小教師とも短CoTを生成し、平均token長は72B教師432.98、3B教師440.70と近い。教師差と長短比較を区別する追加の比較条件であり、分布等の全交絡を排除するものではない。",
+        "investigations/INV-000054/30_analysis.json alternative_interpretations: 事前学習・データ難度等の影響を可能性として挙げるが、現行Evidence/Synthesisには上記比較がない。"
+      ],
+      "impact": "学生の規模だけでなく既有の領域能力・初期学習状態が強教師由来の推論データの適合性と関係するという直接的観測が落ちている。知識不足と推論不足の相互作用を単なる未検証の代替仮説として扱い、教師・学生・蒸留方式の適用判断を弱める。主要結論を反転させないが、RQに明示された重要な適用条件の根拠を欠く。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "SRC-000372 §3.3–3.4 Figs.4–5の同規模数学特化/汎用学生、base/Instruct比較、および大小教師の短CoT平均token長を、比較条件・観測結果・著者の説明仮説・因果的限定を区別してEvidence Noteと10_evidenceへ捕捉する。知識量単独の因果効果や特化学習の一律優越としない。20/30をinvalidateし、学生の事前領域能力・初期調整状態を蒸留適用条件としてSynthesis/Analysisに反映して再構築・through-30 validationする。"
+      },
+      "finding_id": "F001"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

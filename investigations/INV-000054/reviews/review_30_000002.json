@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "92312f06f997a8a6718706fb4affdcd44d6547e7",
+  "assessment": "Exploratory profile・Working Answer・Judgments・limitations・alternative interpretationsをSynthesisとContextに照合。旧F003の検索型と全ファイル供給の混同は解消し、旧F004の長短条件の教師差と独立因果効果の区別も解消。LATMとMix Distillationの比較・適用条件を取り込む修正は支持範囲内。主要結論は個別条件の実現可能性であり、内部推論能力一般・完全ローカル運用・図書館の有効性は断定しない。現行Synthesisに対する新たな下流独自のFindingは認めない。学生の領域特化・初期学習状態に関する情報不足は10_evidenceに記録した上流Findingに由来し、Analysisで原典から直接補わない。",
+  "findings": [],
+  "verdict": "PASS"
+}
