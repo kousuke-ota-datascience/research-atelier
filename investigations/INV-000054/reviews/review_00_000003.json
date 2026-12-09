@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 3,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "ed6e385a9374a5b94bdf0f622373baa548f183b4",
+  "assessment": "Review 000001/000002と00_context blobは同一。frozen RQ、Scope、Include/Exclude、Assumptions、Exploratory typeは整合している。知識不足と推論能力不足、モデル能力移転とシステム能力補完、教師事前処理と実行時依存、図書館応用可能性と設計決定の境界は適切。RQ bindingは維持。新規Investigationを要求するContext-defining defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

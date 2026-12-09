@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 3,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "8a792916190446bffd65be14bdf2307c134eed44",
+  "assessment": "18 knowledge unitsとrelations/uncertaintiesをcurrent Evidenceに照合し、特に変更K0007/R0002/U0002を重点確認。数学5 benchmarkの蒸留条件比較、領域特化/汎用およびBase/Instructの相対差、大小教師の平均token長、概読値・因果的限定がE0024/E0025/E0026から保持されている。混合蒸留の結果と20:80の非一般性も維持。その他の17 KUは前回targetから不変。関連事例の直接証拠との区別、負の結果、異質指標、教師由来信号単独効果の不確実性が保持されている。知識量の独立効果を断定するsupport-boundary violationや新規Findingを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

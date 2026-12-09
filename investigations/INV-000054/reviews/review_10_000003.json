@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000054",
+  "review_seq": 3,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "4e64cc10adab1ac97b99fca0078e9e8ea22873b2",
+  "assessment": "16 Source revisionの指定commit・blobを再取得し全16件一致。52 Evidence Noteの本文、Location、Source relationを現行snapshotと再照合し全件一致（改行表現のみ正規化）。Review 000002対象との比較でE0024/E0025のみ内容を修正、他50件および16 Sourceは不変。SRC-000372 Li et al. ACL Findings 2025の原著PDF §3.1–3.4 Table 1/2、pp.25369–25371 Figure 4/5を本文・図表画像で独立確認した。E0024/E0025は同規模数学特化/汎用モデル、Base/Instruct、大小教師の短CoT平均token長432.98/440.70を捕捉し、平均gapの方向と概読値も図に整合する。Table 1のΔLong −7.1と丸め済み個別値との差は原表に従ったものである。gapを学習条件間相対差とし、領域知識単独の因果効果ではないと限定。Fig.4(b)のGemma2規模の図・本文の不一致を確定値として扱わない。旧Review 000002 F001は解消。Review 000001のLATM・混合蒸留・SKILL-KD・長短CoTに関する修正も維持。SKILL-KDの指定arXiv v4 HTMLは今回も独立取得できず、取得可能なv2による支持と指定版の直接確認は区別する。変更されていないSource/Evidenceの原著忠実性については過去2回の確認範囲と不変性を利用し、全16原著全文の再精査や網羅的literature searchは行っていない。取得制約は不一致の証拠ではない。探索的なfrozen scope内で主要結論・重要な適用条件を歪める未解決の欠陥は確認しなかった。",
+  "findings": [],
+  "verdict": "PASS"
+}
