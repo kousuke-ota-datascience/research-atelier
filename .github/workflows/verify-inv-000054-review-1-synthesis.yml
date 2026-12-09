@@ -1,0 +1,19 @@
+name: Verify INV-000054 review 1 synthesis repair
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: |
+          git rev-parse HEAD:investigations/INV-000054/20_synthesis.json
+          PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000054 --through 20
