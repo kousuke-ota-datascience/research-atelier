@@ -1,0 +1,522 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "20_synthesis",
+  "investigation_id": "INV-000054",
+  "rq_id": "RQ-000052",
+  "synthesized_at": "2026-12-09T00:54:24.818Z",
+  "knowledge_units": [
+    {
+      "knowledge_unit_id": "K0001",
+      "statement": "GPT-3.5生成の教材・演習1B tokensと選別Webデータ6B tokensでphi-1(1.3B)を訓練し、HumanEval pass@1 50.6%、MBPP 55.5%を報告。350M版はHumanEval 45%。",
+      "evidence_refs": [
+        "E0048",
+        "E0049",
+        "E0050"
+      ],
+      "qualifiers": [
+        "コード課題に限定された結果。教師生成データ単独の寄与は同定されていない。類似例除外の検討はあるが生成詳細の一部は非公開。訓練は8 A100で4日。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0002",
+      "statement": "EduBotは教科書主題・persona・語彙を条件にChatGPTで7687対話を生成し、Vicuna-13Bをfine-tuneする。実行時は単元・persona・テーマ・語彙のプロンプトを使用する。",
+      "evidence_refs": [
+        "E0005",
+        "E0006",
+        "E0007",
+        "E0008"
+      ],
+      "qualifiers": [
+        "同一base modelのfine-tuning有無を比較していない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0003",
+      "statement": "EduBotの対話誘導は有効回答24人中18人が選択し、ChatGPT選択は1人。教科書外の関連主題提示でもEduBot選択50.0%対16.7%だが、関連逸話・例・質問は25.0%対41.7%。",
+      "evidence_refs": [
+        "E0009",
+        "E0010"
+      ],
+      "qualifiers": [
+        "主観比較・特定単元・小標本。知識正確性、推論能力、学習成果の直接測定ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0004",
+      "statement": "MiniLLMは教師条件付き出力分布にアクセスして学生分布から教師分布へのreverse KLをon-policyで最小化。GPT-2 1.5B→120MのDollyEvalで44.7、SFT38.6、SeqKD41.2、教師58.4を報告。",
+      "evidence_refs": [
+        "E0019",
+        "E0020"
+      ],
+      "qualifiers": [
+        "white-box accessが必要。GPT-4 judge、5 seed平均。例外指標あり。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0005",
+      "statement": "Distilling Step-by-Stepは教師ラベルと根拠を別の出力タスクとして学習する。ANLIラベル付き条件の770M T5は80%の学習データで540B PaLM few-shot CoTを上回ったと報告。ラベルなしの教師ラベル・根拠条件は11B T5で50%。",
+      "evidence_refs": [
+        "E0017",
+        "E0018"
+      ],
+      "qualifiers": [
+        "特定benchmark・教師のfew-shot条件との比較。推論時に教師の根拠生成は不要。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0006",
+      "statement": "ChatGPT模倣でNatural Questionsの7B base/汎用ShareGPT-Mix/タスク特化合成データは17/10/22、13Bは20/15/27、ChatGPTは31。人手品質評価で競合しても模倣データ非被覆タスクの性能差は残る。",
+      "evidence_refs": [
+        "E0021",
+        "E0022",
+        "E0023"
+      ],
+      "qualifiers": [
+        "タスク特化データはvalidation setから10種のQAを選び生成。人手選好と事実正確性を区別する。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0007",
+      "statement": "数学5 benchmark平均では長いCoTより短いCoTがQwen2.5-1.5B・3Bに有利（27.0対34.2、40.3対43.4）、32Bでは逆（73.0対59.3）。大教師対小教師の効果も0.5B・1.5Bと7Bで異なる。Mix Distillationは混合を提案。",
+      "evidence_refs": [
+        "E0024",
+        "E0025",
+        "E0026"
+      ],
+      "qualifiers": [
+        "当該モデル群・学習条件・数学benchmarkに依存。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0008",
+      "statement": "PRRはGPT-3.5-turboから蒸留したT5-base proberで検索クエリを生成し、BM25上位3件とT5-base reasonerを用いる。StrategyQAで検索なし59.82、原質問59.10、probed60.67、両方57.20%、OpenBookQAでは62.27、60.87、68.67、65.33%。",
+      "evidence_refs": [
+        "E0027",
+        "E0028",
+        "E0029"
+      ],
+      "qualifiers": [
+        "5 seed平均。1モデル統合と2モデル分離の比較もある。検索の追加自体は単調改善しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0009",
+      "statement": "CompactRAGは文書を事前QA化し、オンラインで8B分解・合成2回と小型書換え・抽出・検索を使用。オンライン固定でQA生成器8B→GPT-4のaccuracyはHotpotQA70.4→77.2、2Wiki53.2→57.2、MuSiQue41.2→43.6。オンライン平均1.9K tokens対Iter-RetGen4.7K。",
+      "evidence_refs": [
+        "E0030",
+        "E0031",
+        "E0032"
+      ],
+      "qualifiers": [
+        "GPT-4版2Wiki57.2はIter-RetGen61.2・Vanilla RAG72より低い。事前構築コストは問い合わせ数で償却する必要。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0010",
+      "statement": "PersonaPathはDeepSeek-V3と専門家の訂正で教科書階層・概念・前提関係を構築し、77科目・347教科書・4092概念と2000合成personaを作る。検証部分のκ0.93、訂正後precision99.5%、循環検査を報告。",
+      "evidence_refs": [
+        "E0011",
+        "E0012",
+        "E0013",
+        "E0014"
+      ],
+      "qualifiers": [
+        "専門家介入を含む。合成persona習熟値は規則・乱数等に基づき、実学習者の状態推定精度とは異なる。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0011",
+      "statement": "PersonaPathのQwen3-4BではRAGによりValidity39.7→73.8%、Adaptivity12.5→19.3%、Efficiency25.8→18.4%、Final Pass3.2→2.9%。",
+      "evidence_refs": [
+        "E0015",
+        "E0016"
+      ],
+      "qualifiers": [
+        "基礎教育1000合成persona。bge-smallとFAISSによるtop3検索。構造整合性改善は総合性能改善を保証しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0012",
+      "statement": "TripletRAGは教師生成質問・回答・支持文書の三つ組を関連例として実行時に検索し、学生重みを更新しない。3BのSQuAD correctness58.83→70.11、NQ38.75→43.28。passage-disjoint比較ではvanilla62.43、無関係例56.61、関連例67.67。",
+      "evidence_refs": [
+        "E0040",
+        "E0041",
+        "E0042",
+        "E0043"
+      ],
+      "qualifiers": [
+        "judge-based評価。NQ faithfulness83.03→80.35、7B correctnessほぼ不変。独立judgeはcorrectness改善を再現したがNQ groundedness改善を再現せず。実QA例との比較なし。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0013",
+      "statement": "Agent distillは32B教師の検索・Pythonを含む成功軌跡約2000例を0.5B–7B学生へLoRA蒸留し、実行時候補生成も併用。3Bの8タスク平均はCoT27.72、CoT+RAG28.53、Agent33.60、FTP+SAG36.60。",
+      "evidence_refs": [
+        "E0033",
+        "E0034",
+        "E0035"
+      ],
+      "qualifiers": [
+        "MATH500ではCoT61.8対Agent54.0・FTP+SAG60.2。著者はcore reasoning直接改善ではないと明記。4 A100 80GBで2epoch、SAG N=8・最大5 step。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0014",
+      "statement": "SKILL-KDは学習課題の教師・学生軌跡の差からテキストskill patchを作り、学生再実行で確認してlibraryへ統合。4B学生の5 benchmark macro平均はNo Skill43.5%、SkillOpt63.5%、SKILL-KD66.8%。35B-A3B学生でも57.9、68.6、74.6%。",
+      "evidence_refs": [
+        "E0036",
+        "E0037"
+      ],
+      "qualifiers": [
+        "preprintの報告。35B-A3Bは総parameter35Bであり、active数だけでメモリ小規模性を判断できない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0015",
+      "statement": "Agent Memory Distillationは教師成功軌跡を全体戦略・subtask例・関数呼出知識に分け、学生が開始時および呼出失敗時に検索する。4–8B学生4種のzero-shot比改善は3 benchmarkで平均27.2、11.2、3.4百分点。4Bの7:3分離評価も改善を報告。",
+      "evidence_refs": [
+        "E0044",
+        "E0045",
+        "E0046",
+        "E0047"
+      ],
+      "qualifiers": [
+        "AppWorld14.88→49.40%に対しReasoningBank10.71%。分離評価は16.07→41.07%。外部OpenAI embedding使用。学生の重み更新なし、完全ローカル動作の証拠ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0016",
+      "statement": "LATMは強いLLMが再利用可能なPython utilityを生成し軽量LLMが選択・実行する役割分離を提案。GPT-4 maker/GPT-3.5 userで両役GPT-4相当の課題性能と費用削減を報告。",
+      "evidence_refs": [
+        "E0038",
+        "E0039"
+      ],
+      "qualifiers": [
+        "Abstractの範囲。未知要求時の新規ツール生成を含む。小型ローカル学生や未知課題で教師呼出不要という直接証拠ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0017",
+      "statement": "RuleChefはLLMがタスク記述・ラベル・人間feedbackから実行可能な規則を生成・改訂する。学習時のみLLMを使用し、検査可能な決定論的規則を出力。分類・NERの予備評価を報告。",
+      "evidence_refs": [
+        "E0051",
+        "E0052"
+      ],
+      "qualifiers": [
+        "Abstractの範囲。小規模LLMとの組合せの比較は記載なし。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0018",
+      "statement": "Wang & HanのKG推薦事例は初期KGを規則照合・NERで構築し、LLaMA-2-13B LoRAによる診断時の候補tripleをconfidence・循環制約で選別し、後続証拠で削除する。6142候補中2968件採用、書戻し無効化ではNDCG@10が0.018低下と報告。",
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0003",
+        "E0004"
+      ],
+      "qualifiers": [
+        "4大学のログによる評価。KG更新は実行時にも行われ、別の高性能教師の事前処理のみの直接証拠ではない。"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R0001",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0002",
+        "K0005"
+      ],
+      "description": "教師生成コンテンツを学習データとして学生重みへ取り込む点が共通するが、コード、対話、ラベル推論で教師信号と評価対象が異なる。",
+      "evidence_refs": [
+        "E0048",
+        "E0005",
+        "E0017"
+      ]
+    },
+    {
+      "relation_id": "R0002",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0005",
+        "K0006",
+        "K0007"
+      ],
+      "description": "特定課題での根拠学習の改善は汎用模倣による知識獲得や大教師・長い根拠の単調な優越を保証しない。評価条件は異なるため直接対立とはみなさない。",
+      "evidence_refs": [
+        "E0018",
+        "E0022",
+        "E0023",
+        "E0024",
+        "E0025"
+      ]
+    },
+    {
+      "relation_id": "R0003",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0005",
+        "K0006"
+      ],
+      "description": "教師確率分布へのアクセス、教師生成根拠、教師生成ラベル・応答は異なる蒸留信号である。",
+      "evidence_refs": [
+        "E0019",
+        "E0017",
+        "E0021"
+      ]
+    },
+    {
+      "relation_id": "R0004",
+      "relation_type": "agreement",
+      "knowledge_unit_refs": [
+        "K0008",
+        "K0009",
+        "K0012"
+      ],
+      "description": "検索・補助知識を用いる方法で正の改善が観測される条件があり、検索対象・事前構造化・例示の内容が比較されている。",
+      "evidence_refs": [
+        "E0028",
+        "E0031",
+        "E0041",
+        "E0042"
+      ]
+    },
+    {
+      "relation_id": "R0005",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0008",
+        "K0009",
+        "K0011",
+        "K0012"
+      ],
+      "description": "追加検索や教師生成知識による改善は全タスク・全指標に共通しない。",
+      "evidence_refs": [
+        "E0028",
+        "E0032",
+        "E0016",
+        "E0041",
+        "E0043"
+      ]
+    },
+    {
+      "relation_id": "R0006",
+      "relation_type": "dependency",
+      "knowledge_unit_refs": [
+        "K0010",
+        "K0011"
+      ],
+      "description": "知識体系の事前構築とその検索による小規模学生の利用が区別される。",
+      "evidence_refs": [
+        "E0012",
+        "E0014",
+        "E0015",
+        "E0016"
+      ]
+    },
+    {
+      "relation_id": "R0007",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0013",
+        "K0014",
+        "K0015"
+      ],
+      "description": "教師の行動軌跡を学生重み、テキストskill、階層メモリとして再利用する異なる表現が観測される。",
+      "evidence_refs": [
+        "E0033",
+        "E0036",
+        "E0044"
+      ]
+    },
+    {
+      "relation_id": "R0008",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0013",
+        "K0015"
+      ],
+      "description": "ツール環境の成功率と学生のcore reasoning改善は同一ではなく、検索・候補生成・実行環境を含む評価となる。",
+      "evidence_refs": [
+        "E0034",
+        "E0035",
+        "E0045",
+        "E0047"
+      ]
+    },
+    {
+      "relation_id": "R0009",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0016",
+        "K0017"
+      ],
+      "description": "教師出力が実行可能なコード・規則である関連方式。学生による利用の証拠範囲は異なる。",
+      "evidence_refs": [
+        "E0038",
+        "E0039",
+        "E0051",
+        "E0052"
+      ]
+    },
+    {
+      "relation_id": "R0010",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0010",
+        "K0018"
+      ],
+      "description": "事前構築・専門家訂正と実行時KG更新は異なる処理境界を持つ。",
+      "evidence_refs": [
+        "E0012",
+        "E0014",
+        "E0002",
+        "E0003"
+      ]
+    },
+    {
+      "relation_id": "R0011",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0003",
+        "K0006"
+      ],
+      "description": "対話選好の改善とタスク知識正確性の改善を区別する。",
+      "evidence_refs": [
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0023"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "uncertainty_id": "U0001",
+      "description": "各研究の指標・教師・学生・データセット・比較条件が異なるため効果量の横断順位や統合平均は不明。",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0003",
+        "K0004",
+        "K0005",
+        "K0006",
+        "K0007",
+        "K0008",
+        "K0009",
+        "K0011",
+        "K0012",
+        "K0013",
+        "K0014",
+        "K0015"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "uncertainty_id": "U0002",
+      "description": "教師生成データと同等量の非教師データ・人手データ、学生の追加計算などの寄与を切り分けられない比較が残る。",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0002",
+        "K0003",
+        "K0005",
+        "K0006",
+        "K0012",
+        "K0013"
+      ],
+      "evidence_refs": [
+        "E0008",
+        "E0018",
+        "E0023",
+        "E0043",
+        "E0034",
+        "E0048",
+        "E0050"
+      ]
+    },
+    {
+      "uncertainty_id": "U0003",
+      "description": "教師・生成物の誤り、検索失敗、分布外転移への頑健性、更新の長期運用成績は十分に比較されていない。",
+      "knowledge_unit_refs": [
+        "K0006",
+        "K0009",
+        "K0010",
+        "K0011",
+        "K0012",
+        "K0014",
+        "K0015"
+      ],
+      "evidence_refs": [
+        "E0023",
+        "E0032",
+        "E0014",
+        "E0016",
+        "E0043",
+        "E0036",
+        "E0046"
+      ]
+    },
+    {
+      "uncertainty_id": "U0004",
+      "description": "初期構築費・訓練費・実行時tokens・モデル常駐メモリ・検索/ツール費を揃えた総費用比較がない。",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0004",
+        "K0009",
+        "K0013",
+        "K0014",
+        "K0015",
+        "K0016"
+      ],
+      "evidence_refs": [
+        "E0048",
+        "E0019",
+        "E0031",
+        "E0032",
+        "E0033",
+        "E0037",
+        "E0047",
+        "E0039"
+      ]
+    },
+    {
+      "uncertainty_id": "U0005",
+      "description": "教科書・学習課題の結果は図書館相談の利用者状態推定やルーティングの直接評価ではない。",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0003",
+        "K0010",
+        "K0011",
+        "K0018"
+      ],
+      "evidence_refs": [
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0013",
+        "E0016",
+        "E0004"
+      ]
+    },
+    {
+      "uncertainty_id": "U0006",
+      "description": "関連例LATM・RuleChef・動的KGの厳密な教師事前処理条件への適合や小規模学生での比較は未確立。",
+      "knowledge_unit_refs": [
+        "K0016",
+        "K0017",
+        "K0018"
+      ],
+      "evidence_refs": [
+        "E0038",
+        "E0039",
+        "E0051",
+        "E0052",
+        "E0002",
+        "E0004"
+      ]
+    }
+  ]
+}
