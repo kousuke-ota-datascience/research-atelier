@@ -1,0 +1,68 @@
+name: Review INV-000054 cycle 000002 (temporary executor)
+on:
+  push:
+    branches:
+      - 'review-executor/inv-000054-000002'
+permissions:
+  contents: read
+jobs:
+  canonical-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'jsonschema>=4.18'
+      - name: Execute canonical Review helpers against fixed main target
+        run: |
+          git checkout --detach c8fdceb0a7de70fe3c3de4e64b68ee108ef0f0ef
+          PYTHONPATH=src python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from dataclasses import asdict
+          from research_atelier.reviewing.review_writer import prepare_review_cycle, save_review_cycle
+          from research_atelier.reviewing.review_state import load_review_history, target_relation_from_blobs
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          from research_atelier.projection.review import plan_review_projection, reconcile_latest_review_relation
+          d=json.loads(r'''{"target":"c8fdceb0a7de70fe3c3de4e64b68ee108ef0f0ef","bodies":{"00_context":{"assessment":"前回Review 000001と00_context blobは同一。frozen RQ、Scope、Include/Exclude、Assumptions、Exploratory typeは引き続き整合する。特に知識不足と推論能力不足の区別、モデル能力移転とシステム能力補完の区別、実行時の高性能LLM依存の除外、図書館への応用可能性と設計決定の境界は適切である。RQ bindingは維持され、Context-defining changeを要するFindingはない。","findings":[]},"10_evidence":{"assessment":"Review 000001のfrozen targetと比較し、16 Source revisionは全て同一、52 EvidenceのうちE0024/E0026/E0036/E0037/E0039の5件のみ変更、他47件は内容・provenanceとも不変。変更5件のNotion Evidence Note本文、locator、Source relationを再照合し全件一致。LATM E0039のTable 2/3、試行数、対照条件、検証通過の限定を原著で再確認し旧F001は解消。Mix Distillation E0026のTable 3/Fig. 6の値・混合重みとE0024の教師差を原著で再確認し旧F002/F004に対応するEvidenceは妥当。SKILL-KD E0036/E0037の全skillファイル供給、学習済みskill retrieval/routingが評価外である点、構築時trace-linkとの差、計算条件は独立取得できたv2で支持される。登録されたv4 HTML/PDFは独立取得不可のため、同版固有の記載・ページを直接再検証したとはしない。未変更の原典確認は前回の範囲を継承し、今回全16原著全文を再精査したものではない。新たにSRC-000372 §3.3–3.4の、学生の事前領域特化・初期調整状態によるlearnability gap差および大小教師の平均CoT長の比較が、frozen RQの知識と推論の区別・適用条件に直接関係するにもかかわらずE0024–E0026にないことを確認した。","findings":[{"severity":"Moderate","target":"10_evidence E0024–E0026 / SRC-000372: 小規模学生の事前領域知識・初期調整状態に関する重要な比較実験の未捕捉","evidence":["investigations/INV-000054/00_context.json scope: 知識不足と推論能力不足を区別し、技術の適用条件を整理する。","investigations/INV-000054/10_evidence.json E0024/E0025/E0026: 学生規模別の長短・大小教師CoTおよび混合蒸留を捕捉するが、領域特化学生と汎用学生、baseとInstructの比較は捕捉していない。","SRC-000372 Li et al., Small Models Struggle to Learn from Strong Reasoners, Findings ACL 2025, §3.3–3.4, pp.25370–25371, Figs. 4–5: https://aclanthology.org/2025.findings-acl.1301.pdf 。Qwen2.5-Math-1.5B-Instructと同規模汎用Qwen2.5-1.5B-Instructの比較では、数学特化側で長CoT gapが小さく、大教師CoTの相対効果も高いと報告。baseモデルはInstructモデルより概して大きいgapを示す。著者の領域知識不足による説明は仮説であり、学習履歴等が異なるため知識量単独の因果効果ではない。","同原著 §3.3 p.25370: 大小教師とも短CoTを生成し、平均token長は72B教師432.98、3B教師440.70と近い。教師差と長短比較を区別する追加の比較条件であり、分布等の全交絡を排除するものではない。","investigations/INV-000054/30_analysis.json alternative_interpretations: 事前学習・データ難度等の影響を可能性として挙げるが、現行Evidence/Synthesisには上記比較がない。"],"impact":"学生の規模だけでなく既有の領域能力・初期学習状態が強教師由来の推論データの適合性と関係するという直接的観測が落ちている。知識不足と推論不足の相互作用を単なる未検証の代替仮説として扱い、教師・学生・蒸留方式の適用判断を弱める。主要結論を反転させないが、RQに明示された重要な適用条件の根拠を欠く。","repair_direction":{"mode":"same_investigation","affected_layer":"10_evidence","instruction":"SRC-000372 §3.3–3.4 Figs.4–5の同規模数学特化/汎用学生、base/Instruct比較、および大小教師の短CoT平均token長を、比較条件・観測結果・著者の説明仮説・因果的限定を区別してEvidence Noteと10_evidenceへ捕捉する。知識量単独の因果効果や特化学習の一律優越としない。20/30をinvalidateし、学生の事前領域能力・初期調整状態を蒸留適用条件としてSynthesis/Analysisに反映して再構築・through-30 validationする。"}}]},"20_synthesis":{"assessment":"変更K0007/K0014/K0016とそれらのrelations/uncertaintiesを修正Evidenceに照合した。Mix Distillationの単独/混合比較、一般最適比でない限定、長短教師の違い、SKILL-KDの全ファイルprompt供給と構築時trace-link、LATMの教師別検証成功数と試行の限定が保持されている。旧F002は解消し、他の変更も参照Evidenceのsupport境界内。未変更のknowledge unitsも現在のEvidenceとの意味の不整合を認めない。新たな10_evidence Findingの欠落はこの層で直接補わず、上流repair後に再構築する。","findings":[]},"30_analysis":{"assessment":"Exploratory profile・Working Answer・Judgments・limitations・alternative interpretationsをSynthesisとContextに照合。旧F003の検索型と全ファイル供給の混同は解消し、旧F004の長短条件の教師差と独立因果効果の区別も解消。LATMとMix Distillationの比較・適用条件を取り込む修正は支持範囲内。主要結論は個別条件の実現可能性であり、内部推論能力一般・完全ローカル運用・図書館の有効性は断定しない。現行Synthesisに対する新たな下流独自のFindingは認めない。学生の領域特化・初期学習状態に関する情報不足は10_evidenceに記録した上流Findingに由来し、Analysisで原典から直接補わない。","findings":[]}},"blobShas":{"00_context":"ed6e385a9374a5b94bdf0f622373baa548f183b4","10_evidence":"4bdb2c63b719cfd78565b7b6afbbf061f296bc45","20_synthesis":"9f18fb05f3e07a929077c085d719dd0f79dc0b71","30_analysis":"92312f06f997a8a6718706fb4affdcd44d6547e7"},"inv_url":"https://app.notion.com/p/430e5855be398112bab4d3e6384e0d0d","old_url":"https://app.notion.com/p/431e5855be39811fadadfbfee61890fd","old_target":"5bbb297cc41f877f2a56f91e26e0b8c5d7adcd15"}''')
+          inv="INV-000054"
+          p=Path("investigations")/inv
+          schemas=Path("schemas/v2/review_manifest.schema.json")
+          def git(*a): return subprocess.check_output(["git",*a],text=True).strip()
+          def snapshot():
+              head=git("ls-remote","origin","refs/heads/main").split()[0]
+              assert head==d["target"], ("main target changed",head)
+              blobs={k:git("rev-parse",f"{head}:{p}/{k}.json") for k in d["blobShas"]}
+              assert blobs==d["blobShas"],("blob mismatch",blobs)
+              return head,blobs
+          head,blobs=snapshot()
+          assert git("rev-parse","HEAD")==head
+          subprocess.run(["git","merge-base","--is-ancestor",d["old_target"],head],check=True)
+          before=load_review_history(inv,review_dir=p/"reviews",schema_path=schemas)
+          assert not before.issues and len(before.records)==1 and before.records[0]["review_seq"]==1
+          assert before.records[0]["target"]["commit_sha"]==d["old_target"]
+          assert target_relation_from_blobs(before.records[0],blobs)=="stale"
+          prepared=prepare_review_cycle(inv,review_dir=p/"reviews",schema_path=schemas,target_commit_sha=head,artifact_blob_shas=blobs)
+          assert prepared.review_seq==2
+          head,blobs=snapshot()
+          manifest=save_review_cycle(prepared,reviewed_at=datetime.now(timezone.utc).isoformat(),layer_bodies=d["bodies"],current_target_commit_sha=head,current_artifact_blob_shas=blobs,review_dir=p/"reviews",schema_path=schemas)
+          history=load_review_history(inv,review_dir=p/"reviews",schema_path=schemas)
+          assert not history.issues and len(history.records)==2 and history.records[0]==before.records[0]
+          latest=history.records[-1]
+          relation=target_relation_from_blobs(latest,blobs)
+          assert relation=="exact"
+          ctx=json.loads((p/"00_context.json").read_text())
+          plan=plan_review_projection(latest,investigation_rows=[{"investigation_id":inv,"url":d["inv_url"]}],existing_review_rows=[{"investigation_id":inv,"review_seq":1,"url":d["old_url"]}])
+          rec=reconcile_payload({"current":{"review_status":"再レビュー待","latest_review_seq":1},"context":ctx,"review":{"latest":latest,"issues":list(history.issues),"target_relation":relation},"events":{"review_requested":True}})
+          assert rec["outcome"]=="UPDATE" and not rec["issues"]
+          pointer=reconcile_latest_review_relation(current_latest_review_url=d["old_url"],latest_review_url="REVIEW_ROW_URL_FROM_VERIFIED_PROJECTION",latest_review_exists=True)
+          snapshot()
+          files={str(f):f.read_text(encoding="utf-8") for f in sorted((p/"reviews").glob("*.json")) if "000002" in f.name}
+          assert len(files)==5
+          print("REVIEW_EXECUTOR_RESULT "+json.dumps({"files":files,"plan":asdict(plan),"reconcile":rec,"pointer":pointer,"target":head,"blobs":blobs,"verdict":latest["verdict"],"review_seq":latest["review_seq"]},ensure_ascii=True))
+          
+          PY
