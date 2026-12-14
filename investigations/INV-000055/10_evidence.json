@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000055",
   "rq_id": "RQ-000053",
-  "snapshot_at": "2026-12-14T10:20:55.351Z",
+  "snapshot_at": "2026-12-14T15:56:40.420Z",
   "sources": [
     {
       "source_id": "SRC-000382",
@@ -110,7 +110,7 @@
         "commit_sha": "d61acf0bcbc1a66caa90506c5023981f75c02e6b",
         "blob_sha": "c8104700c240529eba6cf97c9c802f0f57fdcb50"
       },
-      "accessed_at": "2026-12-14T10:20:55.351Z",
+      "accessed_at": "2026-12-14T15:56:40.420Z",
       "notion_url": "https://app.notion.com/p/436e5855be398126b7e0d08c6661263d"
     },
     {
@@ -119,7 +119,7 @@
         "commit_sha": "d61acf0bcbc1a66caa90506c5023981f75c02e6b",
         "blob_sha": "74f00dff5f17c289bb08401b7f23d343795e4b6e"
       },
-      "accessed_at": "2026-12-14T10:20:55.351Z",
+      "accessed_at": "2026-12-14T15:56:40.420Z",
       "notion_url": "https://app.notion.com/p/436e5855be3981828f5df0a1a57b39d8"
     },
     {
@@ -2249,6 +2249,123 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be39812f98e2ea258a1b8c0e",
           "title": "EV-001116"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0184",
+      "content": "全20セルの公称試験温度は750 ℃。source 8セルの水蒸気濃度は40–50%、target 12セルは50–80%。PWMは1.3 Vと1.7 Vの矩形波である。",
+      "source_locator": "Version of record Table 1 (p.3)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819097c8fb70bc91c1e3",
+          "title": "EV-001117"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0185",
+      "content": "source 8セルの試験期間は表の順に500、500、950、950、950、1119、543、271 h（範囲271–1119 h）。target 12セルは478、478、747、500、835、747、950、950、430、543、550、1007 h（範囲430–1007 h）。",
+      "source_locator": "Version of record Table 1 (p.3), Duration (h)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398101a2c2cd9774211f53",
+          "title": "EV-001118"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0186",
+      "content": "時間特徴量はt\\_norm=t\\_hourly/T\\_max、T\\_max=3000 hという固定定数で正規化する。各系列の実測最長時間で正規化する方式ではない。",
+      "source_locator": "Version of record §2.2, Eq. (6) (p.4)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814b95bdde6aa594b0e7",
+          "title": "EV-001119"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0187",
+      "content": "Model Bの潜在パラメータ変化軌跡には、重みの非負制約と単調活性化関数による構造的な単調性のhard constraintを設ける。交換電流密度変化Δi0の出力には固定係数−1を掛け、減少方向にする。",
+      "source_locator": "Version of record §5.2 (p.10)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398170a390dfe0705ce212",
+          "title": "EV-001120"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0188",
+      "content": "第二物理層の直前にsigmoid変換を置き、潜在パラメータ変化量を各上下限内へ写像する。これらの構造的制約はEoT情報あり・なし両方式に共通する。",
+      "source_locator": "Version of record §5.2 (p.10), Table A.2 (p.17)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e38c61c59bd5180bd1",
+          "title": "EV-001121"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0189",
+      "content": "EoT情報なし方式もBoT基準の仮想境界を設定するため、完全な無制約モデルではない。BoT側の境界には初期特性測定から10%改善する余地を設け、測定から運転開始までの状態変化を許容する。EoT情報あり方式は終期のパラメータ範囲の追加知識を使用する。",
+      "source_locator": "Version of record §5.3 (p.11), Table A.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398161a3c4e3f88abda454",
+          "title": "EV-001122"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0190",
+      "content": "パラメータ変化の上下限：Δb（V/dec）はEoT情報なしで\\[−0.1b\\_BoT, b\\_BoT\\]、ありで\\[−0.1b\\_BoT, 0\\]。Δi0（A/cm²）はなしで\\[−i0\\_BoT+10⁻¹², 0.1i0\\_BoT\\]、ありで\\[−1.65×10⁻⁷, 0.1i0\\_BoT\\]。なし方式の下限への10⁻¹²加算は数値安定化のため。",
+      "source_locator": "Version of record Table A.2, Δb(t) and Δi0(t)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d7808dffdb872bdfe3",
+          "title": "EV-001123"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0191",
+      "content": "r\\*=ri(t\\_BoT, i=3.6 A/cm²)、η\\*=ηres(t\\_BoT, i=3.6 A/cm²)とすると、Δri（Ω cm²）の上下限はEoT情報なしで\\[−0.1r\\*, r\\*\\]、ありで\\[−0.1r\\*, 0.071\\]。Δηres（V）はなしで\\[−0.1η\\*, η\\*\\]、ありで\\[−0.1η\\*, 0.064\\]。",
+      "source_locator": "Version of record Table A.2, Δri(t,i) and Δηres(t,i)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39811e9cd0ff119b30eacd",
+          "title": "EV-001124"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0192",
+      "content": "潜在パラメータの桁差に対処するため成分別の勾配スケーリングを導入し、勾配ノルムを1.0に制限する。",
+      "source_locator": "Version of record §5.2 (p.10)",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d6be9edbc05d72b0ca",
+          "title": "EV-001125"
         }
       }
     }
