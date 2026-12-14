@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "6cd0c8b78d33d82d1a82ceff5100770869c07073",
+  "assessment": "全25 Source revisionのcommit/blobを独立取得し一致、全47 Evidence Noteの本文・Location・Title・Note Type・Source relationを正規Evidenceと照合し一致した。全47 Evidenceを読み、直接予測・診断・計測・実保全・反証を区別した上で原典の公開本文・抄録を重点再確認。原典の全25件全文・全図表の独立再検証は未完（NASA資料の図表等、アクセス制限された出版社本文を含む）。以下は公開範囲で確認できる情報の欠落または解釈上の問題であり、未取得情報を捏造したものではない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "C02 / SRC-000384 / E0007–E0009 / K0003：D06予測時間の意味",
+      "evidence": [
+        "10_evidence E0009および30_analysis C02 D06：1000時間先という記述。",
+        "原典 https://www.sciencedirect.com/science/article/pii/S2666546824000867 ：定常・起動停止条件の1000 h経過時の劣化を報告する公開抄録。経過時間と予測起点からのホライズンは別の量。"
+      ],
+      "impact": "1000 hの予測リードタイムが実証されたと誤読され、異なる事例との時間性能比較を誤る。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原典で経過時間、学習・観測区間、予測起点、予測ホライズンを分離して確認・記録する。公開範囲で確認不能なら未確認とし、1000時間先という断定を撤回する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C04 / SRC-000386 / E0013–E0015 / K0005：D01/D03–D06/D09の実験・評価条件",
+      "evidence": [
+        "原典 https://pmc.ncbi.nlm.nih.gov/articles/PMC12676296/ §2.1–2.3, Tables 1–2, §4.1–4.2：3セル、0.5分サンプリング、定常543.5 h・動的530.2 h、定常RUL推定176.36 h対178.11 h、動的181.27 h対174.39 h。",
+        "現行Evidenceは定常側の1.75 hの差と代理閾値を記載するが動的側6.88 hの差と具体的実験条件を捕捉していない。"
+      ],
+      "impact": "負荷変動下の評価結果を落とし、適用条件間の性能差とRUL代理ラベルの意味を比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原典の定常・動的条件、監視変数と実入力の区別、サンプリング、閾値・予測起点・分割、両条件の評価値をEvidence Noteへ追加する。実測寿命ではなく推定系列に基づく代理評価であることを維持し、未確認のリーケージ対策は断定しない。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C07 / SRC-000389 / E0020–E0021 / K0008：D03/D05/D07/D09のクラス定義と評価",
+      "evidence": [
+        "原典 https://pmc.ncbi.nlm.nih.gov/articles/PMC12944486/ §2.1 Table 2、§3.3：8 health indicators、閾値から得るA–Dの健全度段階、625合成サンプル。",
+        "現行Evidenceの合成故障データ・MLP分類だけでは、物理的故障モードの正解と健全度段階の正解を区別できない。"
+      ],
+      "impact": "閾値ベースの健全度分類を実故障モード識別の実証と取り違え、合成データ分類精度を現場診断性能と比較する危険がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "8指標と閾値・ラベル生成規則、A–Dの意味、データの合成条件と分割・クラス数、評価対象を原典に即して補う。ラベル生成と入力の関係を明示し、実故障識別・独立実証と区別する。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Minor",
+      "target": "C10 / SRC-000392 / E0025–E0026 / K0011：D07/D09の指標",
+      "evidence": [
+        "原典 https://www.sciencedirect.com/search?qs=electrolyzer%20electrode%20diaphragm%20defect%20diagnosis ：登録Sourceの公開抄録はdefect detection accuracy 99.7%およびelectrode–diaphragm residual gap推定のuncertainty <10%を報告。",
+        "現行E0026の検出率99.7%はaccuracyとrecallの区別を明示せず、ギャップ推定性能も記載しない。"
+      ],
+      "impact": "異常検出の指標定義と定量推定性能を混同する可能性がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "登録Sourceの原典で99.7%の指標名・分母を確認し、accuracyとrecallを区別する。残留ギャップ推定の評価・単位・不確かさを取得可能な範囲で追加する。"
+      },
+      "finding_id": "F004"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C11 / SRC-000393 / E0027–E0028 / K0012：D01/D05/D06/D09の独立セル評価",
+      "evidence": [
+        "原典 https://www.sciencedirect.com/science/article/pii/S2666546826001473 ：8 source cells、異なる条件で独立試験した12 target cells、leave-one-cell-out、中央値RMSE 0.0105・R²約0.97、初期10%のデータを使ったtransferでRMSE 0.0588→0.0130。",
+        "現行Evidenceは初期データでの改善を中心とし、source/target母集団、独立セル評価設計と基本性能を十分捕捉していない。"
+      ],
+      "impact": "未知セルへの汎化と同一セル内評価を比較できず、少量観測での適応条件の評価を弱める。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "source/targetセル数・条件、leave-one-cell-outとtransfer評価の対応、初期10%の意味、各性能指標・単位・集計方法を原典に即して記録する。未確認単位は補わない。"
+      },
+      "finding_id": "F005"
+    },
+    {
+      "severity": "Minor",
+      "target": "C14 / SRC-000396 / E0031–E0032 / K0015：D03/D05/D06/D09の漏洩検査条件",
+      "evidence": [
+        "登録Sourceの公開原典：室温でのアルコール浸透検査（3–5分）、高温cross bubbling、Nernst電圧とOCVの比較（20 mV超の差が漏れの指標）、大規模スタックでの不確かさ。",
+        "現行Evidenceの室温検査・OCVの一般的説明は、判定条件と検査の違いを十分記載しない。"
+      ],
+      "impact": "漏洩・シール状態の観測技術としての適用可能性、温度制約・判定しきい値が比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "各検査の条件、観測・判定量、所要時間、OCV判定の前提・非一意性、大規模スタックへの限界を原典から追加する。実寿命予測・オンライン検知と混同しない。"
+      },
+      "finding_id": "F006"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C18 / SRC-000401 / E0040–E0041 / K0020：D02/D05/D07/D09の診断識別",
+      "evidence": [
+        "登録Sourceの公開抄録：UKFの拡張状態でsteam/hydrogen inlet deviationを推定し、蒸気不足では総抵抗が増加、水素不足ではほぼ一定という応答差。",
+        "E0040–E0041の供給不足診断・応答差の記述では、識別に用いる観測と推定対象、FM03とFM04の関係が十分具体化されない。"
+      ],
+      "impact": "流路閉塞そのものではない供給不足の識別可能性と抵抗増加の意味を比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "観測変数、推定状態、供給不足の区別、抵抗応答差、評価条件を原典の確認可能範囲から追加する。推定状態を直接センサ計測と扱わず、物理閉塞の直接同定と区別する。"
+      },
+      "finding_id": "F007"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C21 / SRC-000406 / E0047 / K0025：D03/D04/D09の膜小欠陥の観測限界",
+      "evidence": [
+        "登録Sourceの公開抄録：人工ピンホール4–113 µm、欠陥径・差圧等に依存して追加クロスオーバーが検出されない条件と、大きな欠陥での劣化・クロスオーバー増大を報告。",
+        "E0047は小欠陥の見逃し可能性のみの定性的記載で、定量的な条件境界が不足。"
+      ],
+      "impact": "ガス組成監視を用いたFM02早期検知の適用条件と見逃し限界を評価できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "ピンホール径・差圧・breakthrough条件と観測結果を原典に即して追加し、試験条件外に一般化しない。オンライン公開日もcutoffと照合する。"
+      },
+      "finding_id": "F008"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

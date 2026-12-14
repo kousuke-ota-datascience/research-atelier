@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "fdab51813ef394004d63638dfa088669ff31883b",
+  "assessment": "25 Knowledge Unit、6 relation、5 uncertaintyをEvidence参照と照合。予測代理量と故障時刻、実保全判断と統計性能、診断と予測、可逆劣化と不可逆劣化を区別しており、現行Evidenceに対する独立した重大な統合不整合は確認しなかった。ただし10_evidenceのFindingに依存するK0003/K0005/K0008/K0011/K0012/K0015/K0020/K0025および関連relations/uncertaintiesは上流修正後に再統合が必要。PASSは現行入力に対する評価であり、上流修復後の再利用許可ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

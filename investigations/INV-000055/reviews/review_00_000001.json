@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "5f38b2bbbfde16186aaa3a923273d0f9df5ab6f6",
+  "assessment": "Frozen ContextのRQ-000053、Exploratory、月面ISRU水電解への適用目的、直接・隣接事例の区別、FM01–05、DT01–08、D01–D10および横断比較の要求は整合する。指定データは全事例の必須要件ではない。全カテゴリに記述があることと情報充足は異なる。新規Investigationを要するContext変更は認めない。Finalizationには独立Review PASSが必要であり、case_assessmentsはFinalization後の成果物である。",
+  "findings": [],
+  "verdict": "PASS"
+}

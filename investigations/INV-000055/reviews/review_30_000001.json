@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "b435c2358277a2e4b17c21db3ba76d8686299553",
+  "assessment": "21事例のD01–D10全210記述、FM/DT、7 judgments、5 limitations、4 unresolved questions、3 alternative interpretationsをContextおよびSynthesisと照合。事例数・参照先の存在、予測対象の代理性と保全効果の留保は妥当。形式的記述完備は情報充足を意味せず、Evidence Findingの影響が複数事例に及ぶ。さらにC07の正解意味とDT充足判定に独立の修正が必要。D08の提案は実運用効果と区別し、未確認は非該当と区別して維持する。既存Evidenceから確認できない原典情報はAnalysisに直接追加しない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "C07 D03/D07：健全度分類を故障モード分類として記述",
+      "evidence": [
+        "30_analysis C07 D03：合成故障クラス、D07：故障分類。",
+        "K0008 / E0020–E0021およびSRC-000389 §3.3：合成データのhealth state classification、A–Dの健全度ラベル。"
+      ],
+      "impact": "事例の出力と正解の意味が変わり、FM別の診断事例として誤集計され得る。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "10_evidence修正・Synthesis再構築後に、健全度分類と故障モード識別を明示的に区別し、D03/D07/D09、事例横断比較を修正する。"
+      },
+      "finding_id": "F009"
+    },
+    {
+      "severity": "Moderate",
+      "target": "J0006 / Working Answer：DT01・DT07の充足判定",
+      "evidence": [
+        "J0006：指定8種類に対応する観測・運用情報は調査全体で得られた。",
+        "K0002のISS監視・保全履歴、K0022の局所温度観測は、セル別温度の取得および物理的故障発生時刻ラベルの取得と同義ではない。"
+      ],
+      "impact": "全指定データの充足が確認されたとの誤読を招き、実装時の観測粒度および真値ラベル不足を過小評価する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "DT01をセル別電圧/セル別温度、DT07を保全イベント/実故障発生時刻に分解して判定する。関連情報のみ、確認済、未確認を区別し、予測入力・診断用観測・評価ラベルの役割を分ける。横断比較にも反映する。"
+      },
+      "finding_id": "F010"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
