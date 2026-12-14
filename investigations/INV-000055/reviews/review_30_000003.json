@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "022541b922d5f549c7002909062502fa97b17fb8",
+  "assessment": "21事例×10カテゴリ=210項目を確認。直接7・隣接14、146事例関連Evidence・8背景Evidence。Review 000002の修正はC11/C12のD04–D10等と横断比較へ反映。RMSE中央値0.05935→0.01640および11/12改善は独立再計算で一致。平均は0.07445→0.030275（表の丸め値に基づく）。主たるRQ・FM/DT・適用限界は保持。残存欠落はEvidence修正に伴い20/30を再構築するため、独立した下流Findingとして二重計上しない。through-30 PASSはHuman報告およびtarget commit messageを確認。独立CLI再実行・該当Actions run確認は未実施。",
+  "findings": [],
+  "verdict": "PASS"
+}

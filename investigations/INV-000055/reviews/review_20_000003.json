@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "da82e73e837cfd999a14a81f419141fd42b5a5fd",
+  "assessment": "88 Knowledge Units、8 relations、7 uncertainties。154 EvidenceはすべてKUから参照されている。C11の相対電流密度劣化量・個別評価と集約・11/12改善、C12のデータ被覆と間引き・EoT条件・逆問題の不定性が主要修正として反映。残存欠落は10_evidenceのFindingとして帰属し、このlayerに重複計上しない。",
+  "findings": [],
+  "verdict": "PASS"
+}

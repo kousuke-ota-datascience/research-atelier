@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "5f38b2bbbfde16186aaa3a923273d0f9df5ab6f6",
+  "assessment": "Frozen ContextはReview 000002から同一blob。RQ-000053、Exploratory、電解設備、直接/隣接、FM/DT、固定D01–D10とReview前提は保持。Contextレベルの追加Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 3,
+  "report_type": "semantic_review_layer",
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "a0678c9d7f4b44a3ae17d36d0f53d849936bbb5e",
+  "assessment": "Review 000002 F001/F002の主要指摘は解消。154 Evidence・27 Sources。前cycleから119件同一、7件除外、35件追加(E0149–E0183)。追加35件のNotion Evidence Noteの名称・本文・locator・type・Source relation・URLを照合、E0160/E0161のMarkdown escape以外一致。新規/更新Source 3件(SRC-000393/394/408)はpinned revisionのblob SHA一致。旧119件および旧24 Sourceは前cycleとの差分を中心に確認し、全原典の再通読は実施していない。C11の温度・時間範囲・固定正規化値、C12の共通単調性制約に関する追加Findingを記録。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Minor",
+      "target": "C11 / SRC-000393 / E0149–E0164 / D04・D06（10_evidence）",
+      "evidence": [
+        "Sahin et al. (2026), DOI: 10.1016/j.egyai.2026.100821, Table 1: 20セルは750 °C、source試験期間271–1119 h、target試験期間430–1007 h。Eq. (6) の時間正規化は固定値T_max=3000 h。",
+        "E0150・E0155及びK0057・C11 D06は上記の温度・試験期間・固定正規化値を十分に記録していない。target初期10%という記述から時間範囲の概算は可能だが厳密なサンプル境界は別途確認が必要。"
+      ],
+      "impact": "実験条件・観測期間・予測期間の比較可能性を低下させ、固定正規化値とデータ依存の統計量を区別したリーケージ評価ができない。前回の予測対象・評価単位の誤り自体は解消済み。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "Table 1の温度とsource/target試験期間、時間正規化定義をEvidenceへ追加し、初期10%観測と残りの評価期間の関係を概算と厳密な境界に分ける。固定値とデータ依存の前処理統計量を区別してK0057およびC11 D04/D06へ反映する。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "C12 / SRC-000394 / E0177–E0181 / K0087–K0088 / D10（10_evidence）",
+      "evidence": [
+        "Woelke et al., Bridging information gaps in degradation forecasting for PEM water electrolysis, §5.2: Model Bは非負重みと単調な活性化関数等により潜在パラメータの単調性を構造的に保証する。EoT情報あり/なし双方に共通し、情報なし版にも擬似的な境界が設定される。原著URL: https://www.researchgate.net/publication/408035705_Bridging_information_gaps_in_degradation_forecasting_for_PEM_water_electrolysis_From_physical_consistency_to_latent_parameter_inference_via_physics-embedded_residual_networks",
+        "E0177–E0181、K0087–K0088、C12 D10はEoT条件を区別する一方、共通の単調性制約と潜在パラメータの境界設定を十分に説明していない。"
+      ],
+      "impact": "モデルの表現能力を規定する仮定が欠落し、EoT制約なしを構造的制約なしと誤解する余地がある。非単調な潜在劣化パラメータの挙動や可逆変化を含む設備への適用可能性を比較評価できない。前回指摘した被覆・反証・逆問題の主要欠落は解消済み。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著§5.2から単調性保証のネットワーク構造、パラメータごとの方向・境界、EoT情報あり/なしに共通する制約を抽出し、K0087–K0088とC12 D10へ反映する。単調制約が潜在変数の非単調挙動に与える制限を明示し、EoT情報を用いる制約とは区別する。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}
