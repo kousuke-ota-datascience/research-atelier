@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000407",
+  "notion_url": "https://app.notion.com/p/436e5855be3981828389ff484148ba5f",
+  "title": "Dynamic fault detection and diagnosis of industrial alkaline water electrolyzer process with variational Bayesian dictionary learning",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": null,
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2404.09524",
+  "doi": null,
+  "version_or_edition": "arXiv:2404.09524 (author manuscript)",
+  "reliability_note": "同題出版社版SRC-000391とは別版として扱う。arXiv HTML §§2–5を確認。"
+}
