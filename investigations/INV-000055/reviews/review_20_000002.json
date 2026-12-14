@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "035506a1a586d2a43cd613606360ae475267f9ef",
+  "assessment": "82 Knowledge Unit全件、7 relation、6 uncertaintyを点検。126 Evidence全件がKUから参照される。現行Evidenceの情報を詳細KUと要約KUに展開し、合成ラベル・診断・予測・設計信頼性の区別、運用イベントと自然故障時刻の区別を保持する。K0012/K0057等およびR0001の電圧予測表現は上流E0027の誤りを継承するため10_evidenceのF001に集約。K0013の不足はF002に集約。現行入力に対する独立した別Findingなし。PASSは上流修正後の再利用許可ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

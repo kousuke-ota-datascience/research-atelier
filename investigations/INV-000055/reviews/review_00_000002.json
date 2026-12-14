@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "5f38b2bbbfde16186aaa3a923273d0f9df5ab6f6",
+  "assessment": "Review 000001のfrozen Context blobと同一。RQ-000053、Exploratory、採択済D01–D10、FM01–05、DT01–08、直接・隣接事例区分、cutoff、横断比較要求は整合。Context変更を要するdefectなし。through-30 PASS run 49201307328、job 151359286478、checkout 05f8ed3ed6a6f7e1c395087fddc74e66ddbe8d67とtargetの4 artifact・26 Source JSON・schema・validator計60 blob一致を確認した。",
+  "findings": [],
+  "verdict": "PASS"
+}

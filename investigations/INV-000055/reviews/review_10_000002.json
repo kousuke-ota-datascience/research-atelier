@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "dcc8c6e1a23124aec7576abd73c5c5bce8cba875",
+  "assessment": "126 Evidence全件と26 Source revisionを確認。旧47件のうち25件同一、22件除外、101件追加。26 Sourceのpinned revision blob一致。Notion Evidence Note 126件の本文、Location、Name、Note Type、Source relationを照合し、E0089/E0090の不等号Markdown escapeを除き一致、意味変質なし。全Evidenceを読み、既存指摘への対応と21事例のD01–D10を横断点検した。Review 000001 F001/F003/F004/F006/F007/F008は実質解消、F002は条件別RUL・実験条件の主要欠落を解消し、最終入力・定常閾値・前処理は未確認として残る。F005は8/12セルとLOCO/transfer区別を解消したが、原著本文により予測対象と評価値に残存defectを確認した。C12/C17が各2件であること自体はFindingではない。C12は公開著者掲載本文で比較に必要な具体情報が得られたためFindingとする。C17等の未確認項目は、取得可能な重要情報の欠落を実証できない限り追加Findingにしない。全26 Sourceの全文・図表全点の再読は未完であり、重点原典照合の範囲で判定した。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "C11 / SRC-000393 / E0027・E0110–E0113 / K0012・K0056–K0058 / D02–D07・D09：予測対象と評価単位の誤り（Review 000001 F005残存）",
+      "evidence": [
+        "E0027は電圧劣化軌跡と記載。C11 D03/D05/D07および横断表も将来電圧・セル電圧系列とする。E0113の0.0588→0.0130はtarget転移結果とだけ記載。",
+        "Sahin et al., Energy and AI 25 (2026) 100821, DOI https://doi.org/10.1016/j.egyai.2026.100821 ; 著者掲載の出版版本文 https://www.researchgate.net/publication/407600292_Data-Driven_Forecasting_of_Solid_Oxide_Electrolysis_Cell_Degradation_Using_Deep_Transfer_Learning §2.1–2.2, Eq. (5)–(6): 時系列電流密度をKalman filterで処理し1時間間隔に集約、教師はd(t)=1−J(t)/J0（無次元の相対劣化量）、入力は正規化時間と劣化量の10点窓、連続温度・湿度・印加電圧ログなし。",
+        "同論文Table 5: RMSE [-] 0.0588→0.0130は4-BC-10のzero-shot対transfer。target全セル集計値ではない。§3のsource LOCOとtarget適応は区別される。"
+      ],
+      "impact": "電圧予測と相対電流密度低下予測は観測・教師・適用条件が異なる。DT02の利用、D03/D05/D06/D07/D09と手法横断比較が誤り、単一セル改善値を全target性能と誤読し得る。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "出版版本文§2・§3、Table 1/4/5を用いE0027を置換し、電流密度由来の無次元劣化量、固定/変動印加条件、入力窓・サンプリング・予測起点、前処理とリーケージ留保、source/target評価単位・個別値と集計値を追加する。K0012/K0056–K0058とR0001等の関係、C11全カテゴリ・FM/DT/手法横断表を再構築する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "C12 / SRC-000394 / E0114–E0115 / K0013 / D03–D06・D09–D10：公開本文にあるデータ要件・評価・反証の未抽出",
+      "evidence": [
+        "現行Evidenceは2モデル構成と潜在パラメータ推定のみ。C12 D05/D06/D09/D10は具体条件・評価・構造をほぼ未確認とする。",
+        "Woelke et al., Energy and AI 25 (2026) 100814, 出版社 https://www.sciencedirect.com/science/article/pii/S2666546826001400 ; 著者掲載出版版本文 https://www.researchgate.net/publication/408035705_Bridging_information_gaps_in_degradation_forecasting_for_PEM_water_electrolysis_From_physical_consistency_to_latent_parameter_inference_via_physics-embedded_residual_networks §4.4 Table 3/Fig. 6: 学習点0.9/1.8/2.7/3.6 A/cm²から被覆範囲を制限して外挿評価。単一点では適切なモデルを構成できず中央値の追加偏差が+46/−13 percentage pointsに達した。",
+        "同論文§5.1–5.3、Table 2/Figs. 9–12: Model Bは複数離散運転点のセル電圧を学習し、将来分極曲線と損失内訳を出力。BoTパラメータ基準の逆推定。EoT制約あり/なし両構成を比較し、残差損失の電流密度依存性の学習に限界。潜在パラメータの比較真値は分極曲線の損失分解由来で直接測定ではない。"
+      ],
+      "impact": "情報不足を扱う手法の核心である観測点の必要数・外挿限界・パラメータ識別可能性が欠落。RQのデータ要件と手法選定に直接関係する反証が横断比較に反映されない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "同一出版版本文をEvidenceとして取得し、AST・設備条件、Model A/Bの学習情報とSoH出力、時間分割、運転点被覆条件別の定量比較・不確実性、潜在パラメータの評価とEoT情報利用の区別を抽出する。単一運転点の失敗と残差損失の限界を残し、C12 D01–D10と横断比較を再構築する。"
+      },
+      "finding_id": "F002"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

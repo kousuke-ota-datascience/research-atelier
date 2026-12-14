@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000055",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "82272a6e9eda475ab25327a340d4ba900f089a72",
+  "assessment": "21事例×D01–D10の210項目を確認。各カテゴリのKU参照は当該事例に属し、未存在参照なし。事例固有Evidence 118件、背景/限定8件。件数だけで充足を判定しない。旧F009健全度分類とF010 DT01a/b・DT07a/b区分は解消。C04の代理RULと実寿命、C07の入力と閾値ラベル重複、C10のaccuracy/recall、C18の計測/推定状態、C21の人工欠陥条件を区別。C11/C12の重要欠陥は上流F001/F002として記録し、Analysisを直接補完しない。C17の設計期間故障確率は運用個体RULと明示的に区別されており、分類名称だけをFindingにしない。未確認項目を確認済とせず、既存探索の網羅性も主張しない。上流Findingを除いて新たな独立したAnalysis defectを確認しなかった。",
+  "findings": [],
+  "verdict": "PASS"
+}
