@@ -1,0 +1,45 @@
+name: INV-000055 repair 02 validation
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000055 --through 30
+      - name: Check case structure without finalization
+        run: |
+          PYTHONPATH=tools/case_collection/case_assessments python - <<'PY'
+          import json
+          from pathlib import Path
+          from exploratory_category_adapter import definitions, parse_cases
+          p=Path('investigations/INV-000055')
+          ctx=json.loads((p/'00_context.json').read_text())
+          a=json.loads((p/'30_analysis.json').read_text())
+          s=json.loads((p/'20_synthesis.json').read_text())
+          e=json.loads((p/'10_evidence.json').read_text())
+          kus={x['knowledge_unit_id']:x for x in s['knowledge_units']}
+          ev={x['evidence_id']:x for x in e['evidence_items']}
+          sources={x['source_id']:x for x in e['sources']}
+          def req(c,msg):
+              if not c: raise ValueError(msg)
+          def lineage(refs,kus,evidence,sources):
+              es=list(dict.fromkeys(q for k in refs for q in kus[k]['evidence_refs']))
+              ss=list(dict.fromkeys(evidence[q]['provenance']['source_id'] for q in es))
+              assert all(x in sources for x in ss)
+              return {'knowledge_unit_refs':refs,'evidence_refs':es,'source_refs':ss}
+          cases=parse_cases(a['working_answer']['text'],definitions(ctx,req),a['working_answer']['knowledge_unit_refs'],kus,ev,sources,require=req,lineage=lineage)
+          assert len(cases)==21 and sum(len(c['factor_assessments']) for c in cases)==210
+          print('Case structure PASS:',len(cases),'cases,',sum(len(c['factor_assessments']) for c in cases),'factors')
+          PY
