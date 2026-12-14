@@ -239,6 +239,32 @@ class WorkingAnswerPatchTests(unittest.TestCase):
             self.assertEqual(working_answer_projection_state(
                 render_working_answer_section(a).replace("^2", r"\^2"), a), "STALE")
 
+
+    def test_aligned_plain_table_and_following_prose(self):
+        raw = "| A | B |\n|---|---:|\n| x | 2 |\nSummary."
+        a = {"working_answer": {"text": raw}}
+        expected = "# Working Answer\n## Answer\n| A | B |\n| --- | --- |\n| x | 2 |\n\nSummary."
+        self.assertEqual(render_working_answer_section(a), expected)
+        self.assertEqual(a["working_answer"]["text"], raw)
+        self.assertEqual(working_answer_projection_state(expected, a), "CURRENT")
+        self.assertEqual(working_answer_projection_state(expected.replace("Summary.", "| Summary. |  |"), a), "STALE")
+
+    def test_notion_numeric_comparison_in_valid_plain_table(self):
+        a = {"working_answer": {"text": "| A | B |\n| --- | --- |\n| error<10% | value |"}}
+        rendered = render_working_answer_section(a)
+        readback = rendered.replace("error<", r"error\<")
+        self.assertEqual(working_answer_projection_state(readback, a), "CURRENT")
+        self.assertEqual(working_answer_projection_state(readback.replace("10%", "20%"), a), "STALE")
+        self.assertEqual(working_answer_projection_state(readback.replace("value", r"\[C]"), a), "STALE")
+
+    def test_notion_literal_formula_asterisks(self):
+        a = {"working_answer": {"text": "r*=1, [r*,2], η*=3."}}
+        readback = render_working_answer_section(a).replace("*", r"\*")
+        self.assertEqual(working_answer_projection_state(readback, a), "CURRENT")
+        self.assertEqual(working_answer_projection_state(readback.replace("=1", "=2"), a), "STALE")
+        a = {"working_answer": {"text": "**emphasis**"}}
+        self.assertEqual(working_answer_projection_state(render_working_answer_section(a).replace("*", r"\*"), a), "STALE")
+
     def test_duplicate_target_heading_blocks_projection(self):
         body = "# Working Answer\nold one\n\n# Notes\nkeep\n\n# Working Answer\nold two"
         with self.assertRaises(DuplicateWorkingAnswerSectionError):

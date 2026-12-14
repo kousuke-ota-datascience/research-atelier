@@ -1,0 +1,34 @@
+name: INV-000055 finalization
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: PYTHONPATH=src python -m unittest discover -s tests -p test_working_answer_projection.py
+      - run: PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000055 --through 30
+      - name: Render corrected projection
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from research_atelier.projection.working_answer import render_working_answer_section
+          section=render_working_answer_section(json.loads(Path('investigations/INV-000055/30_analysis.json').read_text()))
+          for i,line in enumerate(section.splitlines()):
+              print('RENDER_LINE '+json.dumps([i,line],ensure_ascii=False))
+          print('RENDER_COUNT',len(section.splitlines()))
+          PY

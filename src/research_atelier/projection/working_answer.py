@@ -62,9 +62,11 @@ def _string_items(items: Any, *, field: str) -> list[str]:
 def _render_plain_table_delimiters(text: str) -> str:
     """Normalize plain GFM delimiter spacing and a surplus cell for presentation only.
 
-    Require a plain header, a correctly sized or one-surplus unaligned delimiter, and
-    one or more consecutive data rows all matching the header width. Leave
-    ambiguous tables, escaped pipes, alignment syntax and code fences alone.
+    Require a plain header, a correctly sized delimiter (including alignment)
+    or one-surplus unaligned delimiter, and data rows matching the header width.
+    Notion plain tables do not preserve alignment. Separate following prose
+    from the table to prevent GFM lazy continuation. Leave ambiguous tables,
+    escaped pipes and code fences alone.
     The accepted analysis itself is never mutated.
     """
     lines = text.split("\n")
@@ -88,11 +90,16 @@ def _render_plain_table_delimiters(text: str) -> str:
             width = len(cells[0])
             if (
                 width >= 2 and all(c.strip() for c in cells[0])
-                and len(cells[1]) in {width, width + 1}
-                and all(c.strip() == "---" for c in cells[1])
+                and (
+                    (len(cells[1]) in {width, width + 1} and all(c.strip() == "---" for c in cells[1]))
+                    or (len(cells[1]) == width and all(re.fullmatch(r":?-{3,}:?", c.strip()) for c in cells[1]))
+                )
                 and all(len(row) == width for row in cells[2:])
             ):
                 lines[index + 1] = "| " + " | ".join(["---"] * width) + " |"
+                if end < len(lines) and lines[end].strip() and not lines[end].startswith("#"):
+                    lines.insert(end, "")
+                    end += 1
         index = end
     return "\n".join(lines)
 
@@ -168,6 +175,31 @@ def _notion_block_sequence(markdown: str, *, notion_readback: bool = False) -> s
     return "\n".join(lines).rstrip()
 
 
+def _plain_table_row_indices(lines: Sequence[str]) -> set[int]:
+    """Locate rows in well-formed plain tables, not isolated pipes or fenced code."""
+    result: set[int] = set()
+    index = 0
+    in_fence = False
+    while index < len(lines):
+        line = lines[index]
+        if line.strip().startswith(("```", "~~~")):
+            in_fence = not in_fence
+        if in_fence or not line.startswith("|"):
+            index += 1
+            continue
+        end = index + 1
+        while end < len(lines) and lines[end].startswith("|"):
+            end += 1
+        rows = lines[index:end]
+        if len(rows) >= 3 and all(row.endswith("|") and "\\" not in row and "`" not in row for row in rows):
+            cells = [row.split("|")[1:-1] for row in rows]
+            width = len(cells[0])
+            if width >= 2 and all(len(row) == width for row in cells) and all(c.strip() == "---" for c in cells[1]):
+                result.update(range(index + 2, end))
+        index = end
+    return result
+
+
 def _notion_sections_equal(readback: str, rendered: str) -> bool:
     """Compare block text, allowing narrow Notion-only prose serialization.
 
@@ -181,11 +213,18 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
     if len(actual) != len(expected):
         return False
     in_fence = False
-    for observed, wanted in zip(actual, expected):
+    table_rows = _plain_table_row_indices(expected)
+    for index, (observed, wanted) in enumerate(zip(actual, expected)):
         fence = wanted.strip().startswith("```")
         if observed != wanted:
-            if in_fence or fence or wanted.lstrip().startswith("|") or "`" in wanted:
+            if in_fence or fence or "`" in wanted:
                 return False
+            if wanted.lstrip().startswith("|"):
+                # Accept only the observed numeric-comparison escape in a
+                # well-formed table data row; all cell text must still match.
+                if index not in table_rows or re.sub(r"\\<(?=\d|\.\d)", "<", observed) != wanted:
+                    return False
+                continue
             # Only a literal label linked to itself is an auto-link candidate.
             # Keep explicit canonical Markdown links unchanged where possible.
             def plain_autolink(match: re.Match[str]) -> str:
@@ -202,6 +241,10 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
             if observed != wanted:
                 # A literal numeric exponent can also be escaped by Notion.
                 observed = re.sub(r"\\\^(?=[+-]?\d)", "^", observed)
+            if observed != wanted:
+                # Notion escapes literal asterisks in prose formulas such
+                # as r*=... or [r*, ...]. Do not unescape emphasis markers.
+                observed = re.sub(r"(?<=[\w])\\\*(?=[=,\]）)])", "*", observed)
             if observed != wanted:
                 return False
         if fence:
