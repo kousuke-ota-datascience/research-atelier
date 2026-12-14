@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000391",
+  "notion_url": "https://app.notion.com/p/436e5855be3981cbbc45e0104a2454ec",
+  "title": "Dynamic fault detection and diagnosis of industrial alkaline water electrolyzer process with variational Bayesian dictionary learning",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": null,
+  "year": null,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319923015409",
+  "doi": "10.1016/j.ijhydene.2023.03.373",
+  "reliability_note": "出版社Highlightsと公開本文抜粋。実験評価詳細未確認。"
+}

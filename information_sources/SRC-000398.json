@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000398",
+  "notion_url": "https://app.notion.com/p/436e5855be3981899167c861c91b86b2",
+  "title": "A review of portability of fault diagnosis methods from PEM fuel cells to PEM water electrolyzers",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Discover Applied Sciences",
+  "authors": null,
+  "year": 2025,
+  "url": "https://link.springer.com/article/10.1007/s42452-025-07318-1",
+  "doi": "10.1007/s42452-025-07318-1",
+  "reliability_note": "レビュー。原著探索の補助。"
+}

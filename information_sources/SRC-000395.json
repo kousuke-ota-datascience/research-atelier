@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000395",
+  "notion_url": "https://app.notion.com/p/436e5855be3981f59505d3a7aa97dce2",
+  "title": "Fault diagnosis of cells in PEM electrolyzer stack under fluctuating power source",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": null,
+  "year": null,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360319924051152",
+  "doi": null,
+  "reliability_note": "出版社Abstract/Highlightsを確認。出版年は巻号確認を要する。"
+}

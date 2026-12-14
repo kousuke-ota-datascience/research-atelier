@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000389",
+  "notion_url": "https://app.notion.com/p/436e5855be3981689b7de31c3e31ae1b",
+  "title": "An Intelligent Condition-Monitoring Framework for Alkaline Water Electrolyzers Based on Hybrid Physics-Informed Health Indicators",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Sensors",
+  "authors": null,
+  "year": 2026,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944486/",
+  "doi": "10.3390/s26041090",
+  "reliability_note": "原著。CFD実験検証と合成データでの分類評価を区別。"
+}

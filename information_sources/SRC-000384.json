@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000384",
+  "notion_url": "https://app.notion.com/p/436e5855be39812d93e0f6bfc987808e",
+  "title": "Degradation prediction of PEM water electrolyzer under constant and start-stop loads based on CNN-LSTM",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energy and AI",
+  "authors": null,
+  "year": 2024,
+  "url": "https://www.sciencedirect.com/science/article/pii/S2666546824000867",
+  "doi": "10.1016/j.egyai.2024.100420",
+  "reliability_note": "出版社の公開Abstract/Highlightsを確認。本文詳細未確認。"
+}

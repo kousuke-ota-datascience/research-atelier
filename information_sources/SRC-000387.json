@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000387",
+  "notion_url": "https://app.notion.com/p/436e5855be3981e6aef6db532ae84cb4",
+  "title": "Development of Model-Based PEM Water Electrolysis HILS (Hardware-in-the-Loop Simulation) System for State Evaluation and Fault Detection",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energies",
+  "authors": null,
+  "year": 2023,
+  "url": "https://www.mdpi.com/1996-1073/16/8/3379",
+  "doi": "10.3390/en16083379",
+  "reliability_note": "原著のConclusionを確認。HILSの故障検知であり将来予測ではない。"
+}

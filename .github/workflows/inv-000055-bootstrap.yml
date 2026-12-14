@@ -17,21 +17,18 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install 'jsonschema>=4.18'
-      - name: Canonical allocation guard
-        env:
-          PYTHONPATH: src
+      - name: Validate new sources against canonical schema
         run: |
           python - <<'PY'
           import json
-          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
-          result=decide_investigation_allocation_payload({'intent':'retry_completion','existing':{},'requested_context':{'rq_id':'RQ-000053','question_type':'Exploratory'}})
-          print(json.dumps(result,ensure_ascii=False,indent=2))
-          assert result['decision']=='allocate_new'
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          schema=json.loads(Path('schemas/v2/information_source.schema.json').read_text())
+          validator=Draft202012Validator(schema,format_checker=FormatChecker())
+          for i in range(382,399):
+              p=Path(f'information_sources/SRC-{i:06d}.json')
+              obj=json.loads(p.read_text())
+              validator.validate(obj)
+              assert obj['source_id']==p.stem
+              print(p, 'PASS')
           PY
-      - name: Validate context candidate if present
-        env:
-          PYTHONPATH: src
-        run: |
-          if test -f investigations/INV-000055/00_context.json; then
-            python -m research_atelier.validation.validate_investigation INV-000055 --through 00 --new-freeze
-          fi

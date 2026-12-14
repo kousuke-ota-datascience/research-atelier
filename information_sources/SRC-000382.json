@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000382",
+  "notion_url": "https://app.notion.com/p/436e5855be3981d1b3b2d0581034507b",
+  "title": "Technology Assessment for Producing Propellant From Lunar Water",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NASA NTRS",
+  "authors": null,
+  "year": 2023,
+  "url": "https://ntrs.nasa.gov/citations/20230005189",
+  "doi": null,
+  "reliability_note": "NASA技術評価。ISRU設備条件の背景資料であり、故障予測の実証ではない。"
+}

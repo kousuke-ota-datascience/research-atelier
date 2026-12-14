@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000388",
+  "notion_url": "https://app.notion.com/p/436e5855be3981d1ae02f7373fda491b",
+  "title": "A Non-Intrusive Signal-Based Fault Diagnosis Method for Proton Exchange Membrane Water Electrolyzer Using Empirical Mode Decomposition",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energies",
+  "authors": null,
+  "year": 2021,
+  "url": "https://www.mdpi.com/1996-1073/14/15/4458",
+  "doi": "10.3390/en14154458",
+  "reliability_note": "Abstractを確認。流量変動の診断。"
+}

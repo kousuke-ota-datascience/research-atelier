@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000393",
+  "notion_url": "https://app.notion.com/p/436e5855be398126b7e0d08c6661263d",
+  "title": "Data-driven forecasting of solid oxide electrolysis cell degradation using deep transfer learning",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energy and AI",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S2666546826001473",
+  "doi": null,
+  "reliability_note": "出版社Abstract/Highlightsを確認。"
+}
