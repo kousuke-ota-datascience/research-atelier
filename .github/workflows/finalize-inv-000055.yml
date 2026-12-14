@@ -1,0 +1,39 @@
+name: INV-000055 finalization
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: python tools/case_collection/case_assessments/build.py INV-000055
+      - run: python tools/case_collection/case_assessments/build.py INV-000055 --check
+      - name: Verify counts and persist derivative on temporary branch
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path('investigations/INV-000055/derived/case_assessments.json')
+          d=json.loads(p.read_text())
+          assert len(d['cases'])==21
+          assert sum(len(c['factor_assessments']) for c in d['cases'])==210
+          print('DERIVED_SUMMARY',json.dumps(d['summary'],ensure_ascii=False))
+          print('DERIVED_SHA256',hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add investigations/INV-000055/derived/case_assessments.json
+          git commit -m 'Generate verified INV-000055 case assessments'
+          git push origin HEAD:refs/heads/finalize-inv-000055
+          git rev-parse HEAD:investigations/INV-000055/derived/case_assessments.json
