@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000392",
+  "notion_url": "https://app.notion.com/p/436e5855be3981369589edccf9c84eab",
+  "title": "An assembly defection diagnostic method for alkaline water electrolyzer awared by ohmic resistance based on physical-informed statistical analytics",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319926005896",
+  "doi": null,
+  "reliability_note": "出版社Abstract/Methods抜粋。制御された組立欠陥の診断。"
+}

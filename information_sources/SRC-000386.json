@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000386",
+  "notion_url": "https://app.notion.com/p/436e5855be3981309464f362cac45dce",
+  "title": "Research on Remaining Useful Life Prediction of PEMWE Stack Based on the LSTM-iTransformer Model",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "ACS Omega",
+  "authors": null,
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12676296/",
+  "doi": "10.1021/acsomega.5c10432",
+  "reliability_note": "原著本文の該当節を確認。完全寿命サイクル未観測。"
+}

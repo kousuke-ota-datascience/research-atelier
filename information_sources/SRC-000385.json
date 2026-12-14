@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000385",
+  "notion_url": "https://app.notion.com/p/436e5855be3981d6a708cb840ed457ee",
+  "title": "Development and validation of a layer-unspecific physical model for voltage degradation to predict the remaining useful life of proton exchange membrane water electrolyzers",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Power Sources",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0378775325029593",
+  "doi": "10.1016/j.jpowsour.2025.239122",
+  "reliability_note": "出版社Abstract/Highlightsを確認。合成と実験データを区別。"
+}

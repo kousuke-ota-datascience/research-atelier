@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000394",
+  "notion_url": "https://app.notion.com/p/436e5855be3981828f5df0a1a57b39d8",
+  "title": "Bridging information gaps in degradation forecasting for PEM water electrolysis: From physical consistency to latent parameter inference via physics-embedded residual networks",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energy and AI",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S2666546826001400",
+  "doi": null,
+  "reliability_note": "出版社Abstract/Highlightsを確認。"
+}

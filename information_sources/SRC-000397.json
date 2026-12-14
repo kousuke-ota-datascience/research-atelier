@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000397",
+  "notion_url": "https://app.notion.com/p/436e5855be3981da81e2e5c30728e4c7",
+  "title": "Hydrogen cross-over monitoring in water electrolysis: A review of sensing technologies and a long-term field-stability study",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319926044733",
+  "doi": null,
+  "reliability_note": "レビューに含まれるフィールド比較研究。公開Highlightsを確認。"
+}

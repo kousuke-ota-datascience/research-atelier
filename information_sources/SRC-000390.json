@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000390",
+  "notion_url": "https://app.notion.com/p/436e5855be398126ac17d0b56d85c839",
+  "title": "Analysis of PEM Water Electrolyzer Failure Due to Induced Hydrogen Crossover in Catalyst-Coated PFSA Membranes",
+  "source_type": "Journal Article",
+  "journal_or_publisher": null,
+  "authors": null,
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10053853/",
+  "doi": null,
+  "reliability_note": "原著AST。予測技術ではなく観測・劣化機構の候補背景。"
+}
