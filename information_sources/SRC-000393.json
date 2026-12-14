@@ -6,9 +6,9 @@
   "title": "Data-driven forecasting of solid oxide electrolysis cell degradation using deep transfer learning",
   "source_type": "Journal Article",
   "journal_or_publisher": "Energy and AI",
-  "authors": null,
+  "authors": "Elvan Sahin; Nicholas Kane; Joseph Barton; Jeremy Hartvigsen; Meng Li; Temitayo Olowu; Micah Casteel",
   "year": 2026,
   "url": "https://www.sciencedirect.com/science/article/pii/S2666546826001473",
-  "doi": null,
-  "reliability_note": "出版社Abstract/Highlightsを確認。"
+  "doi": "10.1016/j.egyai.2026.100821",
+  "reliability_note": "Energy and AI 25 (2026) 100821, online 2026-06-23。出版社抄録と著者掲載の同一出版版本文の検索取得箇所（https://www.researchgate.net/publication/407600292_Data-Driven_Forecasting_of_Solid_Oxide_Electrolysis_Cell_Degradation_Using_Deep_Transfer_Learning）を照合。全PDF図表の直接閲覧は不可。"
 }

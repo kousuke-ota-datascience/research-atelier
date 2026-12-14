@@ -6,9 +6,9 @@
   "title": "Bridging information gaps in degradation forecasting for PEM water electrolysis: From physical consistency to latent parameter inference via physics-embedded residual networks",
   "source_type": "Journal Article",
   "journal_or_publisher": "Energy and AI",
-  "authors": null,
+  "authors": "Janis Woelke; Lukas Koenemann; Christoph Eckert; Boris Bensmann; Richard Hanke-Rauschenbach",
   "year": 2026,
   "url": "https://www.sciencedirect.com/science/article/pii/S2666546826001400",
-  "doi": null,
-  "reliability_note": "出版社Abstract/Highlightsを確認。"
+  "doi": "10.1016/j.egyai.2026.100814",
+  "reliability_note": "Energy and AI 25 (2026) 100814, online 2026-06-24。著者掲載の同一出版版本文の検索取得箇所（https://www.researchgate.net/publication/408035705_Bridging_information_gaps_in_degradation_forecasting_for_PEM_water_electrolysis_From_physical_consistency_to_latent_parameter_inference_via_physics-embedded_residual_networks）を照合。全PDF図表の直接閲覧は不可。元データSRC-000408。"
 }

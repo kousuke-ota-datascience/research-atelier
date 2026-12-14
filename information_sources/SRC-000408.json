@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000408",
+  "notion_url": "https://app.notion.com/p/436e5855be39812c8adcc78feddafd05",
+  "title": "PEMWE Single Cell Dataset under AST Protocol: Electrochemical and Operational Data (1402 h)",
+  "source_type": "Dataset",
+  "journal_or_publisher": "Leibniz Universität Hannover / LUIS",
+  "authors": "Alexander Rex; Boris Bensmann; Richard Hanke-Rauschenbach",
+  "year": 2024,
+  "url": "https://data.uni-hannover.de/dataset/pemwe-single-cell-dataset-under-ast-protocol",
+  "doi": "10.25835/yun7znp0",
+  "version_or_edition": "1.0",
+  "reliability_note": "SRC-000394が参照する実験データ。リポジトリのメタデータのみ確認。677 MBのCSV自体の解析は未実施。"
+}
