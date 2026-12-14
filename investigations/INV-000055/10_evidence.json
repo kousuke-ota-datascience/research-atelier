@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000055",
   "rq_id": "RQ-000053",
-  "snapshot_at": "2026-12-14T02:12:38.856Z",
+  "snapshot_at": "2026-12-14T02:44:26.904Z",
   "sources": [
     {
       "source_id": "SRC-000382",
@@ -224,27 +224,23 @@
     {
       "source_id": "SRC-000406",
       "source_revision": {
-        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
-        "blob_sha": "b3a82ac80e087c5549332bd4d85c648cec038145"
+        "commit_sha": "f6a3d91d8a0d89419379af63683190257cefdf0e",
+        "blob_sha": "1d1c98074f915d65d88863f1b9b00510ea21a029"
       },
-      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "accessed_at": "2026-12-14T02:44:26.904Z",
       "notion_url": "https://app.notion.com/p/436e5855be39810dac0bd74f5526c1bc"
+    },
+    {
+      "source_id": "SRC-000407",
+      "source_revision": {
+        "commit_sha": "f6a3d91d8a0d89419379af63683190257cefdf0e",
+        "blob_sha": "a3d3692d1a58488347fe4a1d10a936a9ef77f0f5"
+      },
+      "accessed_at": "2026-12-14T02:44:26.904Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981828389ff484148ba5f"
     }
   ],
   "evidence_items": [
-    {
-      "evidence_id": "E0001",
-      "content": "月面の水から推進剤を製造する技術評価であり、採掘・水回収・精製・電気分解等のプロセスを検討する。故障予測の実証資料ではない。",
-      "source_locator": "Abstract",
-      "note_type": "Claim",
-      "provenance": {
-        "source_id": "SRC-000382",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39815db064cc822527ded9",
-          "title": "EV-000933"
-        }
-      }
-    },
     {
       "evidence_id": "E0002",
       "content": "ISSの水電解酸素生成装置は個別セル電圧、電流、温度、圧力等を監視し、運転・待機を区別して運用している。",
@@ -281,19 +277,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be3981b3a4d8dc401c7c4ab1",
           "title": "EV-000936"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0005",
-      "content": "2024年の事例は監視に基づく予防的交換であり、将来故障確率・RUL・予測モデルの外部検証を報告していない。",
-      "source_locator": "pp. 3–5, OGA anomaly",
-      "note_type": "Limitation",
-      "provenance": {
-        "source_id": "SRC-000383",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39814cb308d9a74625b420",
-          "title": "EV-000937"
         }
       }
     },
@@ -337,45 +320,6 @@
       }
     },
     {
-      "evidence_id": "E0009",
-      "content": "著者は試験でR²が0.98を超えると報告し、1000時間先の劣化推定も提示した。長期外挿と試験データでの適合評価は区別が必要。",
-      "source_locator": "Abstract",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000384",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398100a1f7f7500c82f01e",
-          "title": "EV-000941"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0010",
-      "content": "準定常の電流・電圧データから分極モデルの抵抗・交換電流密度等の劣化パラメータを推定し、モンテカルロ回帰で不確実性を扱う。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000385",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981358ee4cc18f286d10f",
-          "title": "EV-000942"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0011",
-      "content": "26200時間の合成データと6セルスタックの2200時間の実験データで評価している。",
-      "source_locator": "Abstract",
-      "note_type": "Data",
-      "provenance": {
-        "source_id": "SRC-000385",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981abbad8e7b06fbffa35",
-          "title": "EV-000943"
-        }
-      }
-    },
-    {
       "evidence_id": "E0012",
       "content": "電圧劣化予測のmVオーダーの誤差を報告するが、実故障時刻を観測した現場RUL検証とは異なる。",
       "source_locator": "Abstract",
@@ -385,19 +329,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be39814e99a6e270f0ee8f2e",
           "title": "EV-000944"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0013",
-      "content": "PEM電解スタックのデータを平滑化し、LightGBMによる特徴量重要度とLSTM-iTransformerで水素生成速度を予測する。",
-      "source_locator": "Methods / model",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000386",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398162af9ccfda718f7e81",
-          "title": "EV-000945"
         }
       }
     },
@@ -428,19 +359,6 @@
       }
     },
     {
-      "evidence_id": "E0016",
-      "content": "PEM電解スタックおよび補機のモデルを構築し、スタック電圧・温度のモデル出力と実測の比較で異常検知する。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000387",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981aebf85de8ea7f15164",
-          "title": "EV-000948"
-        }
-      }
-    },
-    {
       "evidence_id": "E0017",
       "content": "モデル検証の誤差は10%以内と報告され、故障検知は発生後約10分である。故障前予測のリードタイムではない。",
       "source_locator": "Abstract",
@@ -463,58 +381,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be3981289278f7198d751d40",
           "title": "EV-000950"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0019",
-      "content": "流量変化の診断は流路閉塞そのものの実証や将来の閉塞時刻予測ではない。",
-      "source_locator": "Abstract",
-      "note_type": "Limitation",
-      "provenance": {
-        "source_id": "SRC-000388",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39818fa1e1ed36124ab3c9",
-          "title": "EV-000951"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0020",
-      "content": "アルカリ電解のマルチフィジックスCFDを実験装置で検証し、故障条件の合成データと物理に基づく健康指標を構築する。",
-      "source_locator": "Abstract / methods",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000389",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398172bf93c2254d6525de",
-          "title": "EV-000952"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0021",
-      "content": "合成データ由来の8健康指標を用いたMLP分類の正解率90.43%を報告する。実プラント故障データに対する精度ではない。",
-      "source_locator": "Abstract / results",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000389",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981a3b91ce503251949a0",
-          "title": "EV-000953"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0022",
-      "content": "PFSA膜の単セルについて非対称のガス・水条件でアイドル劣化試験を行い、60℃と80℃の条件を比較した。",
-      "source_locator": "Abstract",
-      "note_type": "Data",
-      "provenance": {
-        "source_id": "SRC-000390",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398129aa03df33c1d5a2de",
-          "title": "EV-000954"
         }
       }
     },
@@ -545,32 +411,6 @@
       }
     },
     {
-      "evidence_id": "E0025",
-      "content": "セル電圧・電流等を用いた物理情報付き統計モデルでオーム抵抗を推定し、流量変動時の電圧変動も診断に利用する。",
-      "source_locator": "Abstract / methods",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000392",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39818883f1e3d63109cef2",
-          "title": "EV-000957"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0026",
-      "content": "10セル8 kWのアルカリ電解装置で制御された組立異常を検証し、検出率99.7%を報告する。組立不良の識別であり経年故障の予測ではない。",
-      "source_locator": "Abstract",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000392",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981ac8fe0fe31dcf7e79e",
-          "title": "EV-000958"
-        }
-      }
-    },
-    {
       "evidence_id": "E0027",
       "content": "SOECの電圧劣化軌跡の予測にCNN・LSTM・Attentionと転移学習を適用する。",
       "source_locator": "Abstract",
@@ -584,32 +424,6 @@
       }
     },
     {
-      "evidence_id": "E0028",
-      "content": "未知セルに対して初期10%のデータを利用した転移によりRMSEが0.0588から0.0130へ減少したと報告する。ここで参照した記述では単位未確認。",
-      "source_locator": "Abstract",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981d4bed4fbc429ff9d86",
-          "title": "EV-000960"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0029",
-      "content": "PEM電解の運転データを用い、物理モデルを組み込んだ残差ネットワークで潜在パラメータと将来の分極曲線を推定する。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000394",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398115b4bcea012c16f653",
-          "title": "EV-000961"
-        }
-      }
-    },
-    {
       "evidence_id": "E0030",
       "content": "変動電力下のPEM電解スタックでセル電圧のVMD分解・波形特徴とセル間差を利用し、電解セル異常とセンサ異常を識別する。",
       "source_locator": "Abstract",
@@ -619,19 +433,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be3981a58b62ee1e6333335f",
           "title": "EV-000962"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0031",
-      "content": "SOFC/SOECの漏れ検査として室温での検査と、既知のガス条件で測定した開回路電圧を用いる方法を検討する。",
-      "source_locator": "Methods / OCV method",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000396",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398105b0edd5bb98e40535",
-          "title": "EV-000963"
         }
       }
     },
@@ -658,19 +459,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be398198ab0efa6d1c48a2c4",
           "title": "EV-000965"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0034",
-      "content": "PEM燃料電池の故障診断方法のPEM電解への移植可能性を論じるレビューであり、個別予測モデルの実証とは区別する。",
-      "source_locator": "Abstract",
-      "note_type": "Claim",
-      "provenance": {
-        "source_id": "SRC-000398",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981438831f47dd3ef0f7e",
-          "title": "EV-000966"
         }
       }
     },
@@ -714,32 +502,6 @@
       }
     },
     {
-      "evidence_id": "E0038",
-      "content": "短期の定電流試験であり実故障時刻は対象外。平滑化の実時間適用で将来データを使わないか、独立の検証分割とともに確認が必要。",
-      "source_locator": "Methods / evaluation",
-      "note_type": "Limitation",
-      "provenance": {
-        "source_id": "SRC-000399",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398115ad75d004b6e53bf4",
-          "title": "EV-000970"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0039",
-      "content": "PEM燃料電池の劣化情報を補正してPEM電解の部品信頼性に転用し、故障確率をベイジアンネットワークで統合する設計段階の方法を提示する。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000400",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981649687fe600aba5c69",
-          "title": "EV-000971"
-        }
-      }
-    },
-    {
       "evidence_id": "E0040",
       "content": "SOECの集中定数モデルと平方根UKFにスタック電圧、出口空気温度、水素流量等を入力し、推定残差と動的閾値で供給不足を診断する。",
       "source_locator": "Abstract",
@@ -749,32 +511,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be398144923dd7b4516607ec",
           "title": "EV-000972"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0041",
-      "content": "実験による供給不足のリアルタイム検知を報告する。蒸気不足と水素不足の応答は異なる。物理的な閉塞や未来の発生時刻の予測とは異なる。",
-      "source_locator": "Abstract",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000401",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398150bcabf8998f0d27b3",
-          "title": "EV-000973"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0042",
-      "content": "SOFC/SOECの高温金属シールについて時間依存の有限要素力学場と漏洩率の関係をモデル化し、履歴・形状等の条件で校正・検証する。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000402",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981cd8833d6c781a67ef7",
-          "title": "EV-000974"
         }
       }
     },
@@ -831,15 +567,1315 @@
       }
     },
     {
-      "evidence_id": "E0047",
-      "content": "人工ピンホールを含むPEM電解試験で差圧に対するクロスオーバーと劣化を評価し、小さなピンホールでは追加クロスオーバーを検出できない条件が報告された。",
+      "evidence_id": "E0048",
+      "content": "RESOURCEプロジェクトは氷含有レゴリスからの水抽出・回収・精製と電気分解による乾燥・高純度酸素生成を評価する。",
       "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000382",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b0962accff41e9adce",
+          "title": "EV-000980"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "AOGAの改良目的には交換用予備品質量と乗員保全作業時間の削減が含まれる。",
+      "source_locator": "Abstract, AOGA improvements",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398127bf7ac26c05a80098",
+          "title": "EV-000981"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "再設計対象に電解スタック、水素ドーム、水素センサ、脱イオンベッドが含まれる。",
+      "source_locator": "Abstract, AOGA improvements",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39810dbec2f1b9432db0a0",
+          "title": "EV-000982"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "停止・休眠運用に対する改良として窒素パージと水フラッシュを扱う。",
+      "source_locator": "Abstract, dormancy",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981c28bc7c8630910c189",
+          "title": "EV-000983"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "報告時点でフライトハードウェアを製造中で、ISSで少なくとも3年間の実証を計画している。",
+      "source_locator": "Abstract, demonstration plan",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398129bcb4cd3ef5374d5b",
+          "title": "EV-000984"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "CNN-LSTMの決定係数R²が0.98を超えると報告される。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000384",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981078976ccf4754289dd",
+          "title": "EV-000985"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "1000時間運転後の劣化は定常条件4.5%、起動停止条件2.5%と報告される。1000時間は運転経過時間である。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000384",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981dba41cd3e9b89840ae",
+          "title": "EV-000986"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "合成データは3年間（26,256時間）の10分間隔風力データに基づき、3 MW風車と700 kW電解槽4基を想定する。",
+      "source_locator": "§2.3.1, synthetic data",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981728a8eddcaae8b2c1f",
+          "title": "EV-000987"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "合成条件では55℃、カソード大気圧、アノード20 barを設定し、最大電流密度で10 μV/hの線形電圧劣化を仮定する。",
+      "source_locator": "§2.3.1, synthetic data",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981068568e555a9afe022",
+          "title": "EV-000988"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "合成電圧データに相対ノイズ0%、1%、3%を与えた。温度・圧力の系統的変動を模擬したものではない。",
+      "source_locator": "§2.3.1, noise",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981639a79ddeaf348cc26",
+          "title": "EV-000989"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "150 cm²の6セルPEMスタック、Nafion 117膜を使用し、60℃、大気圧、1 A/cm²で約2200時間運転する。",
+      "source_locator": "§2.3, experimental stack",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d5b1bacb993d6b450a",
+          "title": "EV-000990"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "分極曲線測定では電流密度0.05–2 A/cm²を各3分保持する。実験は約500時間ずつの4区間に分けられる。",
+      "source_locator": "§2.3, polarization measurements",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818d9fbfe745a5fcd624",
+          "title": "EV-000991"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "計測には温度、圧力、水素クロスオーバー、水導電率、スタックおよびセル電圧が含まれる。",
+      "source_locator": "§2.3, instrumentation",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398128bf29f4fcaef1cc11",
+          "title": "EV-000992"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "水導電率は0.1 μS/cm未満、アノード流量3 kg/min、カソード流量は2.4 kg/minから1090時間時点で2 kg/minに変更された。",
+      "source_locator": "§2.3, experimental conditions",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39813abfdcda7e0ec39aca",
+          "title": "EV-000993"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "モデルは平均セル電圧と電流密度を用い、温度・アノードとカソード圧力を条件とする。Tafel勾配を固定し、見掛け抵抗・交換電流密度を推定する。",
+      "source_locator": "§2.1–2.2, model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d79489fb5c1e516e88",
+          "title": "EV-000994"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "Monte Carlo法でRULの不確実性を評価し95%区間を扱う。EOL電圧閾値はシステム依存である。",
+      "source_locator": "§2.2, RUL estimation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ec84fefe08fb20a186",
+          "title": "EV-000995"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "合成データ分割は300–2000点、電流密度の広がり1.6 A/cm²を要求し、約125–130時間の区間から199–208本の分極曲線を構成する。",
+      "source_locator": "§2.3.1, segmentation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39816a86acce79dc960a27",
+          "title": "EV-000996"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "定常負荷では分極曲線再構成に必要な電流密度の広がりを得にくく、推定の不確実性が増す。",
+      "source_locator": "Discussion",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818db4d4fa50f8ae17f4",
+          "title": "EV-000997"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "予後評価としてprognostic horizon、alpha-lambda、relative accuracyの収束を扱う。prognostic horizonは許容範囲を満たす予測起点に基づく。",
+      "source_locator": "Methods, prognostic evaluation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818e8df1ddadf1d4b164",
+          "title": "EV-000998"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "PEMWEスタックは3セル。定常試験543.5時間、動的試験530.2時間、サンプリング間隔0.5分。",
+      "source_locator": "§2.1–2.2, experimental platform",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ceb901cf1c219fc636",
+          "title": "EV-000999"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "監視変数に個別セル電圧U1–U3、スタック電圧Utot、電流、電流密度、電力、時間を含む。",
+      "source_locator": "Table 1, monitored variables",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981098d3ee1f7ea25dab0",
+          "title": "EV-001000"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "温度変数は水素・酸素出口、水入口、プレート内部、スタック内部の温度。流量変数は水素・酸素出口、水入口。",
+      "source_locator": "Table 1, monitored variables",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ec91d2eefe4f3a11d7",
+          "title": "EV-001001"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "定常試験の電流密度1 A/cm²、水素生成流量0.39–0.52 L/min。",
+      "source_locator": "§2.2, steady test",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812f9c03e2f1066cdc1e",
+          "title": "EV-001002"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "動的試験の電流密度0.75–1.25 A/cm²、水素生成流量0.16–0.64 L/min。",
+      "source_locator": "§2.2, dynamic test",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398154bc97d41da2b9a25d",
+          "title": "EV-001003"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "Savitzky–Golay平滑化でノイズを低減し、LightGBMで水素生成速度の予測に関する特徴量重要度を評価する。",
+      "source_locator": "§3, preprocessing",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981289df1ecfd626196ae",
+          "title": "EV-001004"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "LSTMとiTransformerを組み合わせ、ベイズ最適化でハイパーパラメータを調整する。",
+      "source_locator": "§3–4, prediction model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981788f9fc6df27407b2f",
+          "title": "EV-001005"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "定常・動的試験をそれぞれ学習・テスト7:3に分割し、入力窓80サンプルとして評価する。",
+      "source_locator": "§4.1–4.2, evaluation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981aa8713f4c164fd6684",
+          "title": "EV-001006"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "動的条件で20 A時の水素生成速度346.69067 mL/minを寿命評価閾値に用い、テスト区間の実測・予測系列の線形近似から閾値到達を評価する。",
+      "source_locator": "§4.2, dynamic threshold",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398115b27dc06c226ff484",
+          "title": "EV-001007"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "動的試験では予測系列からのRUL181.27時間、実測系列からの推定174.39時間であり、差は6.88時間。",
+      "source_locator": "§4.2, dynamic RUL comparison",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398156bf31cfa47a3370b7",
+          "title": "EV-001008"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "定常試験は想定寿命5000時間の約10.9%を観測。動的条件でも完全寿命を観測していない。",
+      "source_locator": "§2.2, lifetime",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815f83e9f2c21776063f",
+          "title": "EV-001009"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "同一制御信号を実機とSimulinkモデルに入力し、実機とモデルの出力差で異常を検知する。",
+      "source_locator": "Experimental setup, HILS",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981298406f86cee32a765",
+          "title": "EV-001010"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "温度測定にはスタック前後の熱電対を用い、スタック電圧も比較する。",
+      "source_locator": "Experimental setup, temperature measurement",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398132bbdac2fe91bda595",
+          "title": "EV-001011"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "電流20→40 A等の変化を含む過渡状態および40→20→30→10 Aの段階変化でモデルを評価する。",
+      "source_locator": "Results, transient operation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398187b88ec1922c3aa85c",
+          "title": "EV-001012"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "異常実験は補機ヒータを強制停止して実施する。",
+      "source_locator": "Results, forced fault",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398120b940f37f4f265cd2",
+          "title": "EV-001013"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "ヒータ強制停止後約10分で異常を検知したと報告する。",
+      "source_locator": "Results, fault detection",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ff83a3cd050beacfcd",
+          "title": "EV-001014"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "電流信号を3 Hzで取得し400秒のスライディング窓でEMDを行う。",
+      "source_locator": "Signal processing, sliding window",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981dabbc4cee8f3ed3cdb",
+          "title": "EV-001015"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "6個のIMFと残差に分解し、IMF5のエネルギーを特徴量とする。エネルギーは平均電圧・電流で正規化する。",
+      "source_locator": "Signal processing, IMF features",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981948e5fe2fedce451f0",
+          "title": "EV-001016"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "アノード水流量0.15→0.03 L/minの変化を含む試験で診断信号を評価する。",
+      "source_locator": "Experimental results, water flow",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818180cedcd82464213e",
+          "title": "EV-001017"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "外部励振や定常化待ちを必要としないオンラインの給水ポンプ異常診断法として提案する。",
+      "source_locator": "Conclusion",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981dda935f13d22c8080c",
+          "title": "EV-001018"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "8入力指標はセル電圧、電流密度、温度、圧力、pH、気泡速度、クーロン効率、電力負荷。",
+      "source_locator": "Physics-informed health indicators",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e9ae2afb5523226720",
+          "title": "EV-001019"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "A–D（良好から不良）は温度、圧力、pH、クーロン効率、気泡速度、電力負荷の6指標の閾値で判定し、最も悪い指標の段階を採用する。",
+      "source_locator": "Table 2, health label construction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b39721f9eeb11d0f45",
+          "title": "EV-001020"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "温度A 67≤T\\<71、B 71≤T\\<73、C T\\<67、D T≥73（℃）。圧力A 0.96≤P\\<1.02、B 0.93≤P\\<0.96、C 0.90≤P\\<0.93、D P\\<0.90。pH A 14.77≤pH\\<14.80、B ≥14.80、C 14.75≤pH\\<14.77、D \\<14.75。",
+      "source_locator": "Table 2, temperature/pressure/pH",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398171a663c07fd7a00d75",
+          "title": "EV-001021"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "クーロン効率A≥40%、B 35–\\<40%、C 30–\\<35%、D\\<30%。気泡速度A≤0.15、B >0.15–0.18、C >0.18–2、D>2 m/s。電力負荷A≥0.15、B 0.10–\\<0.15、C 0.05–\\<0.10、D\\<0.05 W。",
+      "source_locator": "Table 2, efficiency/bubble velocity/power",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981438603ecc35e6e5d68",
+          "title": "EV-001022"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "合成データ625件のラベル内訳A 294、B 199、C 105、D 27。",
+      "source_locator": "Results, synthetic dataset",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981abbd14d6edd79df738",
+          "title": "EV-001023"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "COMSOL 6.1の2次元単セルモデル、固定気泡径、基準入口流速0.1 m/sで合成データを生成する。",
+      "source_locator": "Methods, CFD",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815388d9d0ddce64884d",
+          "title": "EV-001024"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "min-max正規化後Polynomial、SVM、MLPを比較する。MLPは8ニューロンの隠れ層10層、ReLU、Adam、500 epoch、L2正則化。",
+      "source_locator": "Methods, classification",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e493a6dfeca6572610",
+          "title": "EV-001025"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "MLP正解率90.43%は合成データのA–D健全度分類についての値である。",
+      "source_locator": "Results, classification",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398121acb5f116ee647950",
+          "title": "EV-001026"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "CFDの実験検証は全体的な定常運転挙動を対象とし、内部の局所ガス分率、気泡径、空間温度分布の独立検証は含まない。",
+      "source_locator": "Model validation, discussion",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981969c1cd196b995b3bf",
+          "title": "EV-001027"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "60℃および80℃で開回路条件の非対称供給（カソードH2、アノードO2/H2O）の加速劣化試験を行う。",
+      "source_locator": "Methods, idle accelerated stress test",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000390",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818d8fccde883608c38c",
+          "title": "EV-001028"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "水素クロスオーバーはmicro-GC、膜の化学的劣化はフッ化物放出率（FER）で評価する。",
+      "source_locator": "Methods, chemical diagnostics",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000390",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981fd84e7c11745bc5f51",
+          "title": "EV-001029"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0098",
+      "content": "フッ化物放出率と水素クロスオーバーの相関を報告する。",
+      "source_locator": "Results, crossover/FER",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000390",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981aebbdcfca77f5611f4",
+          "title": "EV-001030"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0099",
+      "content": "10 CVにはH2/O2質量流量、分離器液面、戻り水・KOH流量、電極電流、総電圧、電解液濃度、入口流量が含まれる。",
+      "source_locator": "§3, Tables 2–3, controlled variables",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398172bd19f1837bc3c33c",
+          "title": "EV-001031"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0100",
+      "content": "22 PVには電解槽温度、設備温度、液面、圧力、ガス純度、分離器圧力、凝縮器温度、乾燥器湿度・圧力、戻り配管圧力、タンク液面、電解液濃度、精製器圧力・純度等が含まれる。",
+      "source_locator": "§3, Tables 2–3, process variables",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398100a967faae83619cbe",
+          "title": "EV-001032"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0101",
+      "content": "時間相関を低ランクVARで表現し、変分ベイズ辞書学習で動的および静的成分を扱う。",
+      "source_locator": "§2, dynamic dictionary learning",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398118a78fe0f86a76e23a",
+          "title": "EV-001033"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0102",
+      "content": "オフラインで辞書を学習し、OMPで再構成した残差に基づく統計量の管理限界をKDEで設定する。",
+      "source_locator": "§4, monitoring statistic",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ea85b0ea82369e4206",
+          "title": "EV-001034"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0103",
+      "content": "再構成ベースの寄与度で異常に寄与するプロセス変数を診断する。",
+      "source_locator": "§4, fault diagnosis",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398113a83bfe700186fb2a",
+          "title": "EV-001035"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0104",
+      "content": "試験では201番目のサンプルから電圧上昇、H2/O2分離器液面差、温度上昇の各異常を導入する。",
+      "source_locator": "§5, fault tests",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b183d3d3d359932667",
+          "title": "EV-001036"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0105",
+      "content": "DPCA、DiPCA、DiCCA、RDVDLとの比較において、著者は小変化の検出とノイズによる誤警報抑制について提案法の優位性を報告する。",
+      "source_locator": "§5, comparative results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000407",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398180b83aec7ef04cda30",
+          "title": "EV-001037"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0106",
+      "content": "10セル、8 kWのアルカリ水電解装置を用い、組立時の欠陥を制御して試験する。",
+      "source_locator": "Abstract, experimental system",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981c283efc525c24451bf",
+          "title": "EV-001038"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0107",
+      "content": "セル電圧、スタック電流、電解液流量を同期測定し、オーム抵抗を推定する。",
+      "source_locator": "Abstract, measurement variables",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818e8bcadd693314e9bc",
+          "title": "EV-001039"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0108",
+      "content": "静的分極特性と流量変化時の電圧変動を用い、基準セルとの比較から電極・隔膜の接触不良や残留ギャップを識別する。",
+      "source_locator": "Methods excerpt, defect identification",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398111bf69fd89021d9f5e",
+          "title": "EV-001040"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0109",
+      "content": "欠陥検出accuracyは99.7%、残留ギャップ推定の不確実性は10%未満と報告される。",
+      "source_locator": "Abstract, validation",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39817d802afc6cc8c26524",
+          "title": "EV-001041"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0110",
+      "content": "source側8セル、独立した異なる条件のtarget側12セルを用いる。",
+      "source_locator": "Abstract, dataset",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814fa47ddeb0580e56dc",
+          "title": "EV-001042"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0111",
+      "content": "source側leave-one-cell-out評価で中央値RMSE 0.0105、R²約0.97を報告する。",
+      "source_locator": "Abstract, source validation",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981fcad44df135c75cd8f",
+          "title": "EV-001043"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0112",
+      "content": "targetセルの初期10%の観測データを用いてattention層と出力層をfine-tuneする。",
+      "source_locator": "Abstract, transfer learning",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39813e8534c66bf3744ce8",
+          "title": "EV-001044"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0113",
+      "content": "target側の転移学習でRMSE 0.0588から0.0130へ減少したと報告する。",
+      "source_locator": "Abstract, target validation",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39816485a2f46f179e6d54",
+          "title": "EV-001045"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0114",
+      "content": "利用可能なデータの違いに対応する2種類のモデル構成を扱い、物理整合性を残差ネットワークに組み込む。",
+      "source_locator": "Abstract, information-gap design",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398184a179e40e713e3b8b",
+          "title": "EV-001046"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0115",
+      "content": "情報不足条件では潜在的物理パラメータを推定し、電圧損失の内訳と将来分極曲線を推定する。",
+      "source_locator": "Abstract, latent parameters",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819eb31fc3d9246a1db7",
+          "title": "EV-001047"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0116",
+      "content": "交互配置したセル電圧測定を用いてセンサ異常とセル異常を区別する。",
+      "source_locator": "Methods, voltage acquisition",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000395",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812b869dd4959a93700c",
+          "title": "EV-001048"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0117",
+      "content": "改良VMDでセル間の低周波不一致を除き、高周波成分を用いる。crest factorと隣接セル間差をしきい値判定に利用する。",
+      "source_locator": "Methods, feature extraction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000395",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398109aa49ca01e0918753",
+          "title": "EV-001049"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0118",
+      "content": "改良相関係数を用いて短絡、水不足、低締付圧を識別する。",
+      "source_locator": "Methods, fault identification",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000395",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819aa4b6e31b9929d6de",
+          "title": "EV-001050"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0119",
+      "content": "水不足による触媒層・膜の脱水はプロトン伝導抵抗を増し、締付圧低下は接触抵抗増加に関係する。",
+      "source_locator": "Fault mechanism discussion",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000395",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39811b9b8fcdfc93cfebf2",
+          "title": "EV-001051"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0120",
+      "content": "室温でアルコール浸透を観察する定性的検査は3–5分程度。セラミックの亀裂・孔も漏洩経路となり得る。",
+      "source_locator": "§Leak testing at room temperature",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981298e2cc5d3817007a9",
+          "title": "EV-001052"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0121",
+      "content": "未還元の単セルまたは3–5セルの短スタックで高温クロスバブリング試験を行う。例示条件800℃、両側空気。気泡数による半定量評価。",
+      "source_locator": "§Cross bubbling test",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981f7a7cbe5f278c6bf64",
+          "title": "EV-001053"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0122",
+      "content": "完全還元後、既知の酸素分圧・温度で流量を約30分安定化させ、Nernst電圧と実測OCVとの差20 mV超を漏れの指標とする。",
+      "source_locator": "§OCV leak testing",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981cea927ef8ae7e6438f",
+          "title": "EV-001054"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0123",
+      "content": "総電圧10 V超の大規模スタックでは個別セルの小さなOCV低下が隠れ得る。セル別または2–3セル単位の電圧タップ、セル近傍温度、1 mV分解能を論じる。",
+      "source_locator": "§OCV leak testing, stack scale",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a8ba3fcc9b946a64d9",
+          "title": "EV-001055"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0124",
+      "content": "同一ガスを測る自製電気化学センサと市販分析計の長期比較は103日、1 Hzの8,041,007サンプルを対象とする。",
+      "source_locator": "Abstract, field study",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000397",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d7b9bfdc4fc2848d43",
+          "title": "EV-001056"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0125",
+      "content": "休止運転時には自製センサが安定したゼロ値を示す一方、市販分析計と異なる応答が観測された。",
+      "source_locator": "Abstract, idle operation",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000397",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e4bedbe5c72743cd53",
+          "title": "EV-001057"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0126",
+      "content": "PEMFCからPEMWEへの診断技術の移植可能性をグレーボックス・ブラックボックス手法と共通・相違故障機構に分けて検討する。",
+      "source_locator": "Review, portability",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000398",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b69c1fe623a385b27e",
+          "title": "EV-001058"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0127",
+      "content": "各試験をグループとするleave-one-group-out分割を用い、24時間観測窓、3・6・12・18・24時間先の予測を比較する。",
+      "source_locator": "Methods, evaluation setup",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39810c9346fb0b8a171bd2",
+          "title": "EV-001059"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0128",
+      "content": "24時間先MAEは浅いNN 1.000 cV、LSTM 1.063 cV、ridge 1.909 cVと報告される。",
+      "source_locator": "Table I, forecast horizons",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398198ab30c7dc6139039b",
+          "title": "EV-001060"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0129",
+      "content": "LSTMは1層8ユニット、dropout 0.2、4ユニットの全結合ReLU層を用いる。",
+      "source_locator": "Methods, LSTM architecture",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a6a972f55ff0a389dd",
+          "title": "EV-001061"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0130",
+      "content": "短期予測ではridgeが良好で、モデル容量を増すことで性能が必ずしも向上しないと報告する。",
+      "source_locator": "Results, model capacity",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815990d6e007f9fe6516",
+          "title": "EV-001062"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0131",
+      "content": "燃料電池の劣化軌跡を電解槽部品の条件に合わせ補正し、所定運用期間に対する部品故障率・故障確率を推定する。",
+      "source_locator": "Abstract, heterogeneous degradation data",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000400",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812cb0d1e9fee90435a6",
+          "title": "EV-001063"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0132",
+      "content": "部品レベルの故障確率をベイジアンネットワークで統合し、システム信頼性を評価する。",
+      "source_locator": "Abstract, system reliability",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000400",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398152a690f37bd3be0485",
+          "title": "EV-001064"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0133",
+      "content": "UKFの観測量にスタック電圧、出口空気温度、出口水素流量が含まれる。",
+      "source_locator": "Abstract, measured variables",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981799f29f7251c0b90c7",
+          "title": "EV-001065"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0134",
+      "content": "拡張状態として入口蒸気流量および入口水素流量の公称値からの偏差を推定する。ガス分圧・スタック温度もモデル内部状態として扱う。",
+      "source_locator": "Abstract, augmented states",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398100b0ededa96d76a429",
+          "title": "EV-001066"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0135",
+      "content": "移動窓の公称運転予測に基づき適応的なしきい値を設定し、推定残差で供給不足を識別する。",
+      "source_locator": "Abstract, adaptive threshold",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d99be6f586276e736d",
+          "title": "EV-001067"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0136",
+      "content": "蒸気不足では総抵抗が増加する一方、水素不足時にはほぼ一定の抵抗応答が報告される。",
+      "source_locator": "Abstract, resistance response",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b4ba00c85c47644c80",
+          "title": "EV-001068"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0137",
+      "content": "0.3 mmのFecralloyシートをUdimet 720ニッケル合金の弾性支持体間に配置し、シール形状を変えて高温漏洩試験を行う。",
+      "source_locator": "Abstract/experimental setup",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000402",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a48cf5c4cc407ae93c",
+          "title": "EV-001069"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0138",
+      "content": "ひずみ速度依存の巨視的有限要素力学場を計算し、時間依存の機械応答を漏洩率と関連付ける。",
+      "source_locator": "Abstract, mechanical leakage model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000402",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d0b968f045591a9178",
+          "title": "EV-001070"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0139",
+      "content": "荷重制御試験で校正・検証し、形状、荷重履歴、ガス圧・組成を変えた条件を扱う。",
+      "source_locator": "Abstract, validation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000402",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a281f6dbb17b7b971a",
+          "title": "EV-001071"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0140",
+      "content": "異なる負荷条件の表面温度分布を赤外線熱画像で測定し、単セル・スタック数値解析と運転後構造検査を組み合わせる。",
+      "source_locator": "Abstract, spatial evaluation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000403",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b1a977de5bd7b1c42f",
+          "title": "EV-001072"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0141",
+      "content": "水前処理要求の削減と、酸素生成1.1 kg/hを想定した所要エネルギーの削減が開発目標に含まれる。1.1 kg/hは目標条件。",
+      "source_locator": "TechPort, project objectives",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000404",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819a90d2cac97b6abff9",
+          "title": "EV-001073"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0142",
+      "content": "Teledyneのアルカリ電解スタックで模擬月面水の汚染物質を含む条件を検討し、事前処理要求の削減を扱う。",
+      "source_locator": "TechPort, project description",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000404",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39817cb1cacc486b95e796",
+          "title": "EV-001074"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0143",
+      "content": "1 M支持電解液を用い、定常・変動負荷・停止を含む運転プロファイルを比較する。",
+      "source_locator": "Abstract, operational profiles",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000405",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39810ead07c9b87eaba200",
+          "title": "EV-001075"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0144",
+      "content": "電圧損失の一部がサイクル・診断後に回復することを報告する。",
+      "source_locator": "Abstract, reversible losses",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000405",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e9b568fa81e5ab4970",
+          "title": "EV-001076"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0145",
+      "content": "Nafion N115のMEAに4–113 μmの人工ピンホールを形成した試験を行う。",
+      "source_locator": "Abstract, artificial defects",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000406",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981fa909be2a2c875db37",
+          "title": "EV-001077"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0146",
+      "content": "4.4×4.4 cm²の単セルで加速劣化前後の電圧・水素クロスオーバーを調べ、SEM、SECM、イオンクロマトグラフィー、ICP-MS、µCTで評価する。",
+      "source_locator": "Methods excerpt, cell and characterization",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000406",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981f0bab1f43244349431",
+          "title": "EV-001078"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0147",
+      "content": "試験条件下で約8 μm以下のピンホールは影響が小さく、より大きな欠陥では性能低下が観測されてもbreakthrough圧力まで追加クロスオーバーが現れない場合がある。",
+      "source_locator": "Abstract, small pinholes",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000406",
         "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39817495b8c5f31bc82dc4",
-          "title": "EV-000979"
+          "notion_url": "https://app.notion.com/p/436e5855be3981e1beeffe91d872a9aa",
+          "title": "EV-001079"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0148",
+      "content": "約62 μm以上の大きなピンホールではMEA劣化および水素クロスオーバーの増大が報告される。",
+      "source_locator": "Abstract, large pinholes",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000406",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818685aaf414ab8b7cae",
+          "title": "EV-001080"
         }
       }
     }
