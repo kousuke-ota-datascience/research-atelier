@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000406",
+  "notion_url": "https://app.notion.com/p/436e5855be39810dac0bd74f5526c1bc",
+  "title": "Experimental investigation of gas crossover and degradation induced by pinholes in PEM electrolyzers",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Fuel",
+  "authors": null,
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0016236126034022",
+  "doi": null,
+  "reliability_note": "出版社Abstract/本文抜粋。人工欠陥の観測限界の検討。"
+}

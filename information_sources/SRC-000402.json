@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000402",
+  "notion_url": "https://app.notion.com/p/436e5855be3981e8a215f638bdc6461b",
+  "title": "A leakage model to design seals for solid oxide fuel and electrolyser cell stacks",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": "L. Peigat, M. Reytier, F. Ledrappier, J. Besson",
+  "year": 2014,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319914004959",
+  "doi": "10.1016/j.ijhydene.2014.02.097",
+  "reliability_note": "高温シール設計向けの漏洩モデル。Abstractと本文抜粋を確認。"
+}

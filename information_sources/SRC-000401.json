@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000401",
+  "notion_url": "https://app.notion.com/p/436e5855be3981d9aba1cd148dc14066",
+  "title": "System-level monitoring and diagnosis of starvation faults in solid oxide electrolyzers",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "International Journal of Hydrogen Energy",
+  "authors": "Zaman Yazbeck, Federico Bribiesca-Argomedo, Minh Tu Pham, Bertrand Morel, Vincent Dimitriou",
+  "year": null,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0360319925058112",
+  "doi": "10.1016/j.ijhydene.2025.152808",
+  "reliability_note": "出版社Abstract。実験検証した現在故障診断。"
+}
