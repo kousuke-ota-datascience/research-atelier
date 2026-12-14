@@ -19,16 +19,26 @@ jobs:
       - run: pip install 'jsonschema>=4.18'
       - run: PYTHONPATH=src python -m unittest discover -s tests -p test_working_answer_projection.py
       - run: PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000055 --through 30
-      - name: Render corrected projection
+      - name: Verify fresh Notion readback and build projection log
         env:
           PYTHONPATH: src
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
-          from research_atelier.projection.working_answer import render_working_answer_section
-          section=render_working_answer_section(json.loads(Path('investigations/INV-000055/30_analysis.json').read_text()))
-          for i,line in enumerate(section.splitlines()):
-              print('RENDER_LINE '+json.dumps([i,line],ensure_ascii=False))
-          print('RENDER_COUNT',len(section.splitlines()))
+          from jsonschema import Draft202012Validator,FormatChecker
+          from research_atelier.projection.working_answer import working_answer_projection_state,build_projection_log_v2,render_working_answer_section,_notion_block_sequence
+          p=Path('investigations/INV-000055')
+          a=json.loads((p/'30_analysis.json').read_text())
+          body=Path('.tmp-inv-000055-readback.md').read_text()
+          state=working_answer_projection_state(body,a)
+          print('Projection state:',state)
+          if state!='CURRENT':
+              import difflib
+              for line in difflib.unified_diff(_notion_block_sequence(render_working_answer_section(a)).splitlines(),_notion_block_sequence(body,notion_readback=True).splitlines()):
+                  print(line)
+              raise AssertionError(state)
+          log=build_projection_log_v2(target_rq_url='https://app.notion.com/p/436e5855be39810b8161cce6bfdf201b',rq_id='RQ-000053',source_investigation_id='INV-000055',source_30_analysis_commit_sha='e710dd8ec5e4e6de2c6c120bc78f673ff0233d19',projection_timestamp="2026-12-14T16:28:12.620Z",result='SUCCESS',note='Review 000004 PASS; exact artifact blobs and through-30 PASS. Notion Working Answer fresh readback CURRENT using regression-tested projection normalization. Legacy property and RQ status unchanged.')
+          Draft202012Validator(json.loads(Path('schemas/v2/projection_log.schema.json').read_text()),format_checker=FormatChecker()).validate(log)
+          print('PROJECTION_LOG '+json.dumps(log,ensure_ascii=False))
           PY
