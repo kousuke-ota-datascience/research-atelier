@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000055",
   "rq_id": "RQ-000053",
-  "snapshot_at": "2026-12-14T02:44:26.904Z",
+  "snapshot_at": "2026-12-14T10:20:55.351Z",
   "sources": [
     {
       "source_id": "SRC-000382",
@@ -107,19 +107,19 @@
     {
       "source_id": "SRC-000393",
       "source_revision": {
-        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
-        "blob_sha": "a21c3663955a14a546b606e8daf0c16452683151"
+        "commit_sha": "d61acf0bcbc1a66caa90506c5023981f75c02e6b",
+        "blob_sha": "c8104700c240529eba6cf97c9c802f0f57fdcb50"
       },
-      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "accessed_at": "2026-12-14T10:20:55.351Z",
       "notion_url": "https://app.notion.com/p/436e5855be398126b7e0d08c6661263d"
     },
     {
       "source_id": "SRC-000394",
       "source_revision": {
-        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
-        "blob_sha": "69a569e0e2bfb834a93c56655c100a9d4e5c39a6"
+        "commit_sha": "d61acf0bcbc1a66caa90506c5023981f75c02e6b",
+        "blob_sha": "74f00dff5f17c289bb08401b7f23d343795e4b6e"
       },
-      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "accessed_at": "2026-12-14T10:20:55.351Z",
       "notion_url": "https://app.notion.com/p/436e5855be3981828f5df0a1a57b39d8"
     },
     {
@@ -238,6 +238,15 @@
       },
       "accessed_at": "2026-12-14T02:44:26.904Z",
       "notion_url": "https://app.notion.com/p/436e5855be3981828389ff484148ba5f"
+    },
+    {
+      "source_id": "SRC-000408",
+      "source_revision": {
+        "commit_sha": "d61acf0bcbc1a66caa90506c5023981f75c02e6b",
+        "blob_sha": "0af6d88ee53c749e4100a4dcc1b179de8e6184b0"
+      },
+      "accessed_at": "2026-12-14T10:20:55.351Z",
+      "notion_url": "https://app.notion.com/p/436e5855be39812c8adcc78feddafd05"
     }
   ],
   "evidence_items": [
@@ -407,19 +416,6 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be3981c195cfde82480d7b16",
           "title": "EV-000956"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0027",
-      "content": "SOECの電圧劣化軌跡の予測にCNN・LSTM・Attentionと転移学習を適用する。",
-      "source_locator": "Abstract",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39814baab2f1a6912a6ee8",
-          "title": "EV-000959"
         }
       }
     },
@@ -1373,84 +1369,6 @@
       }
     },
     {
-      "evidence_id": "E0110",
-      "content": "source側8セル、独立した異なる条件のtarget側12セルを用いる。",
-      "source_locator": "Abstract, dataset",
-      "note_type": "Data",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39814fa47ddeb0580e56dc",
-          "title": "EV-001042"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0111",
-      "content": "source側leave-one-cell-out評価で中央値RMSE 0.0105、R²約0.97を報告する。",
-      "source_locator": "Abstract, source validation",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be3981fcad44df135c75cd8f",
-          "title": "EV-001043"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0112",
-      "content": "targetセルの初期10%の観測データを用いてattention層と出力層をfine-tuneする。",
-      "source_locator": "Abstract, transfer learning",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39813e8534c66bf3744ce8",
-          "title": "EV-001044"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0113",
-      "content": "target側の転移学習でRMSE 0.0588から0.0130へ減少したと報告する。",
-      "source_locator": "Abstract, target validation",
-      "note_type": "Result",
-      "provenance": {
-        "source_id": "SRC-000393",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39816485a2f46f179e6d54",
-          "title": "EV-001045"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0114",
-      "content": "利用可能なデータの違いに対応する2種類のモデル構成を扱い、物理整合性を残差ネットワークに組み込む。",
-      "source_locator": "Abstract, information-gap design",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000394",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be398184a179e40e713e3b8b",
-          "title": "EV-001046"
-        }
-      }
-    },
-    {
-      "evidence_id": "E0115",
-      "content": "情報不足条件では潜在的物理パラメータを推定し、電圧損失の内訳と将来分極曲線を推定する。",
-      "source_locator": "Abstract, latent parameters",
-      "note_type": "Method",
-      "provenance": {
-        "source_id": "SRC-000394",
-        "evidence_note": {
-          "notion_url": "https://app.notion.com/p/436e5855be39819eb31fc3d9246a1db7",
-          "title": "EV-001047"
-        }
-      }
-    },
-    {
       "evidence_id": "E0116",
       "content": "交互配置したセル電圧測定を用いてセンサ異常とセル異常を区別する。",
       "source_locator": "Methods, voltage acquisition",
@@ -1876,6 +1794,461 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/436e5855be39818685aaf414ab8b7cae",
           "title": "EV-001080"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0149",
+      "content": "INLのSOECボタンセル試験に由来するsource 8セルと、初期モデル学習に含めない独立target 12セルを使用する。",
+      "source_locator": "Version of record §2.1, Table 1; author-hosted text",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398136a22be0e52ab276f3",
+          "title": "EV-001081"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0150",
+      "content": "target試験は定電圧1.3 V・1.7 VおよびPWMを含む。蒸気濃度50–80% pH2O、初期電流密度0.74–1.63 A/cm²。",
+      "source_locator": "Version of record §4.4, Table 1",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819886aecbf6b683077d",
+          "title": "EV-001082"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0151",
+      "content": "CSVから経過時間tと電流密度J(t)を抽出する。連続した温度・湿度・印加電圧ログをモデル入力として用いる研究ではない。",
+      "source_locator": "Version of record §2.1–2.2, Eqs. 5–6 (Review 000002による本文照合も参照)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e68599ca8d5d17e8a2",
+          "title": "EV-001083"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0152",
+      "content": "予測対象は電流密度から構成する無次元相対劣化量d(t)=1−J(t)/J0で、電圧軌跡ではない。電流密度系列はフィルタ処理・1時間間隔への集約を経る。",
+      "source_locator": "Version of record §2.2, Eqs. 5–6 (Review 000002による本文照合も参照)",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b0a66cca2eb5a6d82f",
+          "title": "EV-001084"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0153",
+      "content": "1次元random-walk Kalman filterを適用する。観測系列の経験分散でQ・Rをスケーリングし、既定係数はそれぞれ10⁻⁴、10⁻²。",
+      "source_locator": "Version of record §2.2, Eqs. 1–4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818eb3fad364b01ee396",
+          "title": "EV-001085"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0154",
+      "content": "Savitzky–Golay（15 h窓・3次）とEWMA（span 10 h）も比較。SNR・smoothnessおよび基準foldでのRMSE・R²によって評価し、Kalman filterの下流RMSEが最小と報告する。",
+      "source_locator": "Version of record §2.2, Table 2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814d8ab4fb3d033e8d34",
+          "title": "EV-001086"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0155",
+      "content": "入力は正規化時間と劣化量の2変数、10時点窓。source評価は最初の10時間を入力し11時間目から1ステップ先を予測する。",
+      "source_locator": "Version of record Table 3, §4.3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981968bb7e15209e6586b",
+          "title": "EV-001087"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0156",
+      "content": "CNN 1層32 filters、LSTM 1層128 units、attention、FC128→FC1。dropout 0.1、Adam 10⁻⁵、MSE、batch 64、50 epochs、early stopping patience 10。",
+      "source_locator": "Version of record Table 3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981c3bfd5dd8d6d165196",
+          "title": "EV-001088"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0157",
+      "content": "sourceのLOCOは1foldあたり7セル学習・1セルvalidation、全8foldでセル間評価する。",
+      "source_locator": "Version of record §4.3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b4933fc8e529d5dde0",
+          "title": "EV-001089"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0158",
+      "content": "source LOCO報告中央値：RMSE 0.0105、MAE 0.00935（いずれも無次元）、MAPE 4.54%、R²約0.97。4-BC-9はRMSE 0.025、R² 0.7516。",
+      "source_locator": "Version of record §4.3, Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39816fad15e95e82c39ac4",
+          "title": "EV-001090"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0159",
+      "content": "target初期10%をzero-shotでは予測の文脈にのみ、transferではAttentionとDense層のfine-tuningに用い、CNN/LSTMを凍結する。初期モデル学習にtargetは含めない。",
+      "source_locator": "Version of record §4.4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e1909de9b5c93d1481",
+          "title": "EV-001091"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0160",
+      "content": "zero-shot→transferのセル別RMSE：4-BC-10 0.0588→0.0130、4-BC-13 0.0210→0.0135、9-BC-16 0.0072→0.0062、9-BC-19 0.0332→0.0112、9-BC-27 0.0133→0.0129、5-BC-16 0.1768→0.0358。",
+      "source_locator": "Version of record Table 5, RMSE \\[-\\], target cells",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b28283e67dac099958",
+          "title": "EV-001092"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0161",
+      "content": "zero-shot→transferのセル別RMSE：5-BC-7 0.1842→0.0494、5-BC-20 0.1072→0.0822、2-SQ-10 0.1008→0.0114、2-SQ-8 0.0911→0.0193、2-BC-20 0.0399→0.0692、2-BC-36 0.0599→0.0392。",
+      "source_locator": "Version of record Table 5, RMSE \\[-\\], target cells (continued)",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398135b495d90fec4690d8",
+          "title": "EV-001093"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0162",
+      "content": "5-BC-20の強い劣化や2-BC-20の非典型的初期系列では転移後も誤差が大きい。source分布で十分表現されない劣化挙動に対する汎化が課題とされる。2-BC-20では転移によりRMSEが増加した。",
+      "source_locator": "Version of record §4.4, Table 5",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398122a48ec724f8ec9e33",
+          "title": "EV-001094"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0163",
+      "content": "9-BC-19の別のfine-tuning比率比較では10%、20%、50%に対するRMSEは0.0142、0.00343、0.00292。Table 5の同セル値とは異なる評価記述である。",
+      "source_locator": "Version of record §4.5, Table 6, 9-BC-19",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981fe822bd859bcf30648",
+          "title": "EV-001095"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0164",
+      "content": "転移方式比較でheadのみ、head+attention、fullのRMSEはそれぞれ0.0134、0.0097、0.01148。head+attentionのR²は0.9351。",
+      "source_locator": "Version of record Table 7, beyond training cutoff",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39816798f9f9c86570d4d8",
+          "title": "EV-001096"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0165",
+      "content": "PEMWE単セルのASTデータを使用し、反復負荷における離散電流密度0.9、1.8、2.7、3.6 A/cm²の運転点を学習に使う。公開元データのDOIは10.25835/yun7znp0。",
+      "source_locator": "Version of record §2, §4.4.1; Data availability",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ee976ec3c55b140c01",
+          "title": "EV-001098"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0166",
+      "content": "0D定常分極式は可逆電圧、Tafel活性化損失、オーム損失、残差損失から構成。BoT特性測定からパラメータ化する。膜イオン抵抗と接触抵抗は区別しない。",
+      "source_locator": "Version of record §3.2.1, Eqs. 1–3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39817e9c38ffc1ea21d84c",
+          "title": "EV-001099"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0167",
+      "content": "BoT可逆電圧1.201 V、Tafel勾配50.833 mV/dec、アノード交換電流密度2.512×10⁻⁷ A/cm²。オーム抵抗および残差損失の電流密度依存は経験式で表現する。",
+      "source_locator": "Version of record §3.2.1, Eqs. 2–3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981cb8e05ea63fadf662e",
+          "title": "EV-001100"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0168",
+      "content": "同じ最適ハイパーパラメータで乱数seedを変え50モデルを学習し、ensemble中央値とpercentileによる90% prediction intervalを得る。test dataは最終学習から除外する。",
+      "source_locator": "Version of record §3.2.2, Fig. 2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ec8d2ccee4a260558e",
+          "title": "EV-001101"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0169",
+      "content": "Model Aは離散運転点のセル電圧を学習し、時間と電流密度、BoT分極電圧を用いて電圧増分をANNで推定。BoT電圧に加え、全分極曲線をSoHとして出力する。",
+      "source_locator": "Version of record §4.1–4.2, Eqs. 4–6, Fig. 3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398134a09de1d40e785e31",
+          "title": "EV-001102"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0170",
+      "content": "離散運転点の運転データで学習し、別のcharacterization phaseの分極曲線をtestとして比較する。1000 h経過直後からの予測期を評価する。運転データと特性測定には同一電流密度でも小さな系統差がある。",
+      "source_locator": "Version of record §4.3, Fig. 4; Appendix A.1; §5.3.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d98f10c4d8916b72a1",
+          "title": "EV-001103"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0171",
+      "content": "Model Aの中央値のtest誤差範囲は時間とともに−0.95〜1%から−0.825〜2.75%へ変化する。物理拡張なしの比較では−12.5%に達する偏差を報告。大きな偏差は0.9 A/cm²未満の外挿域に残る。",
+      "source_locator": "Version of record §4.3, Fig. 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981828901c45796a0dd8a",
+          "title": "EV-001104"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0172",
+      "content": "運転域被覆を検証するため0.9/1.8/2.7/3.6 A/cm²の基準4点から連続する2点・3点の部分集合等に制限し、基準モデルとの差を評価する。",
+      "source_locator": "Version of record §4.4.1, Table 3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b78aa5fa36cf3b3b4a",
+          "title": "EV-001105"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0173",
+      "content": "学習運転点が1点だけでは適切なモデルを構成できず、基準に対する中央値の追加偏差が+46/−13 percentage pointsに達した。",
+      "source_locator": "Version of record §4.4.1, Table 3, Fig. 6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39813cb28addd1e5bc228b",
+          "title": "EV-001106"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0174",
+      "content": "2点・3点の被覆制限における外挿域の追加誤差は中央値で−3または+3.5 percentage pointsに達した。3点が常に優れるわけではなく、MIAPE最小は本データでは2.7/3.6 A/cm²の2点。著者は一般的推奨ではないと限定する。",
+      "source_locator": "Version of record §4.4.1, Fig. 6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ff815bd2d650bad9da",
+          "title": "EV-001107"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0175",
+      "content": "各運転点の出現頻度を保ちながら時間データをランダムに20%、15%、10%へ間引くscenario 2と、運転域制限と間引きを組み合わせるscenario 3を評価。",
+      "source_locator": "Version of record §4.4.2–4.4.3, Figs. 7–8",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815e99fdf1b2b0a078b4",
+          "title": "EV-001108"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0176",
+      "content": "scenario 2では中央値・90% PIの変化は小さい。scenario 3を含む検討では学習データの運転域被覆が特に大きく影響すると結論づける。",
+      "source_locator": "Version of record §4.4.2–4.4.3",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398151bc1fd52d78a2b4f2",
+          "title": "EV-001109"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0177",
+      "content": "Model Bは離散運転点の総セル電圧を学習し、BoT基準のTafel勾配、交換電流密度、オーム抵抗、残差損失の変化を内部ANNで逆推定する。物理層を固定し、最終出力は全分極曲線。",
+      "source_locator": "Version of record §5.1–5.2, Fig. 9",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398127aaabce03fa22bee3",
+          "title": "EV-001110"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0178",
+      "content": "Model BのEoTパラメータ変化範囲に制約を設けない版と制約版を比較する。制約版はEoT方向の変化範囲に関する追加知識を利用する方法論的検証である。",
+      "source_locator": "Version of record §5.3.1–5.3.2, Figs. 10–13",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d69069c41044ae4477",
+          "title": "EV-001111"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0179",
+      "content": "潜在パラメータ変化の比較値は各AST stress phase後のcharacterization開始時に連続3回測定した分極曲線の損失分解を平均しBoTとの差を求めて構成する。直接測定した劣化原因ではない。",
+      "source_locator": "Version of record §5.3.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981f28131f2d2cd799e8d",
+          "title": "EV-001112"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0180",
+      "content": "Model Bの両版は1000 h直後の誤差がModel Aよりわずかに大きい一方、経過時間に伴う誤差増大が小さいと報告される。制約なし版は残差損失を過大、制約版は高電流密度で過小推定する。",
+      "source_locator": "Version of record §5.3.1, Figs. 10–11",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398194a3e2fee04a12d083",
+          "title": "EV-001113"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0181",
+      "content": "制約なし版では特に活性化損失のパラメータ変化の逆推定が困難。0.9 A/cm²未満の活性化支配域が学習に含まれず、他損失との分離が難しい。制約版は傾向を改善するが比較値を完全再現せず、両版とも残差損失の電流密度依存性を正確に学習できない。",
+      "source_locator": "Version of record §5.3.2–5.3.3, Figs. 12–13",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981f0ac7cfe8f2896415a",
+          "title": "EV-001114"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0182",
+      "content": "潜在パラメータの逆問題の不定性を指摘し、知識基盤の拡大またはパラメータ削減・追加制約による解空間の縮小を提案している。",
+      "source_locator": "Version of record §5.3.3",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398121b18ce49c7b905915",
+          "title": "EV-001115"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0183",
+      "content": "1402 hのPEMWE単セルASTにおける電気化学・運転データ。2024-06-12公開、version 1.0、CSV 677 MB。",
+      "source_locator": "Repository metadata; DOI 10.25835/yun7znp0",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000408",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812f98e2ea258a1b8c0e",
+          "title": "EV-001116"
         }
       }
     }
