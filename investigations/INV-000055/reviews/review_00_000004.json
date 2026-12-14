@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 4,
+  "report_type": "semantic_review_layer",
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "5f38b2bbbfde16186aaa3a923273d0f9df5ab6f6",
+  "assessment": "Frozen ContextはReview 000003と同一blob。RQ-000053、Exploratory、対象設備・FM01–05・DT01–08、採択済みD01–D10、直接/隣接事例、cutoff、横断比較および独立Review前提は整合。through-30 PASSはHuman報告とtarget commit messageで確認した。該当SHAのActions runは取得できず、CLI独立再実行は未実施。既知のFAILなし。Contextの意味変更なし。",
+  "findings": [],
+  "verdict": "PASS"
+}

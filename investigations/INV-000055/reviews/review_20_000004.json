@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 4,
+  "report_type": "semantic_review_layer",
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "b48bac6b0d3ad8463f6cc85c35d961260e247c6e",
+  "assessment": "88 KU・8 relations・7 uncertainties。163 Evidence全件がKUから参照される。変更6 KU(K0012/K0013/K0056/K0057/K0087/K0088)、3 relations(R0001/R0002/R0008)、3 uncertainties(U0002/U0005/U0007)を差分点検。固定時間分母とデータ依存前処理を区別し、EoT情報の有無と共通の単調性/境界制約を分離。固定電流密度での時間単調性の推論、非単調潜在変化と総電圧の区別は原著の構造に整合。既存不確実性を保持し、独立Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

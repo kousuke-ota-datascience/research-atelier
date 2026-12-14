@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 4,
+  "report_type": "semantic_review_layer",
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "62418a2409ec2f693ffe648fde6ae7378c81f7f5",
+  "assessment": "21事例・D01–D10計210項目の存在を確認し、前cycleからの差分を評価。直接7・隣接14、155事例関連Evidence・8背景Evidence。C11 D04/D06/D10の試験条件、期間、固定分母とリーケージ留保はKUに整合。初期10%約43–100.7 h、残り約387–906.3 hはTable 1期間からの概算であり、厳密なサンプル境界や予測ホライズンと混同しない。C12 D02/D05/D10の共通単調性・境界、EoT値域知識の区別、非単調潜在変化の表現限界はKUに整合。FM/DT/手法横断比較とISRU設計仮説・limitationsに反映。従来の実故障時刻/代理量、診断/予測、独立検証・保全効果・外的妥当性の留保を維持。C17等の既知の情報不足は明示され、今回追加修正を要求する具体的欠落は確認しない。Exploratory RQに対し現行Evidenceの範囲で妥当。網羅性や実機予測性能を保証する判定ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

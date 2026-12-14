@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "investigation_id": "INV-000055",
+  "review_seq": 4,
+  "report_type": "semantic_review_layer",
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "b9cba967748ee9cfd66a574e65d3e672be8262a0",
+  "assessment": "Review 000003 F001/F002を独立原典照合し解消と判定。27 Source・163 Evidence、旧154件は全件同一、E0184–E0192の9件を追加。Source revisionは27件すべて前cycle同一、SRC-000393/394のaccessed_atのみ更新、両pinned Source blobを再照合し一致。追加9 Notion Evidence Noteの名称、本文、locator、type、URL、Source relationはE0186/E0190/E0191のMarkdown escapeを正規化して全件一致。Sahin et al. DOI 10.1016/j.egyai.2026.100821 Table 1・§2.2 Eq.(6)とE0184–E0186の温度750℃、20セルの試験期間・蒸気濃度・PWM・固定3000 h時間分母を照合し一致。Woelke et al. DOI 10.1016/j.egyai.2026.100814 §5.2–5.3、Table A.2とE0187–E0192の非負重み、単調活性化、符号反転、sigmoid境界、EoT情報有無の共通制約、BoT側10%余地、パラメータ境界、成分別勾配スケーリングとclipnormを照合し一致。原著は著者掲載版のHTML抽出本文を使用。旧154件・27 Sourceの全原典再通読や全図表再検証はしていない。差分と前cycleのレビュー結果を踏まえ、明確な追加semantic defectは確認しなかった。",
+  "findings": [],
+  "verdict": "PASS"
+}
