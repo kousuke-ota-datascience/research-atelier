@@ -1,0 +1,42 @@
+name: INV-000055 finalization
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ba9ebf01e670922ead484829384d9c27bee6d56d
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'jsonschema>=4.18'
+      - run: PYTHONPATH=src python -m research_atelier.validation.validate_investigation INV-000055 --through 30
+      - name: Verify latest review and render
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.review_state import load_review_history
+          from research_atelier.projection.working_answer import render_working_answer_section
+          p=Path('investigations/INV-000055')
+          hist=load_review_history('INV-000055',review_dir=p/'reviews',schema_path=Path('schemas/v2'))
+          assert not hist.issues and hist.latest['verdict']=='PASS' and hist.latest['review_seq']==4
+          target=hist.latest['target']
+          assert all(subprocess.check_output(['git','rev-parse',f'HEAD:{p}/{k}.json'],text=True).strip()==v for k,v in target['artifact_blob_shas'].items())
+          assert all(subprocess.check_output(['git','rev-parse',f"{target['commit_sha']}:{p}/{k}.json"],text=True).strip()==v for k,v in target['artifact_blob_shas'].items())
+          subprocess.run(['git','merge-base','--is-ancestor',target['commit_sha'],'HEAD'],check=True)
+          print('Exact latest review PASS')
+          section=render_working_answer_section(json.loads((p/'30_analysis.json').read_text()))
+          for i,line in enumerate(section.splitlines()):
+              print('RENDER_LINE '+json.dumps([i,line],ensure_ascii=False))
+          print('RENDER_COUNT',len(section.splitlines()))
+          PY
