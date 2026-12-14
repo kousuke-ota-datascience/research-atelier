@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000400",
+  "notion_url": "https://app.notion.com/p/436e5855be3981ffaf43fc1195db3165",
+  "title": "Reliability prediction for proton exchange membrane water electrolyzer using heterogeneous data sources",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Process Safety and Environmental Protection",
+  "authors": "Farhana Yasmine Tuhi, Marta Bucelli, Yiliu Liu",
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0957582026006725",
+  "doi": "10.1016/j.psep.2026.109055",
+  "reliability_note": "出版社Abstract。PEMFCからのデータ転用・設計段階の信頼性推定。"
+}

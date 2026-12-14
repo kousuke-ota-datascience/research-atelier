@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000404",
+  "notion_url": "https://app.notion.com/p/436e5855be398172a9d6d0533c2d7596",
+  "title": "ISRU-Advanced Alkaline Electrolyzer (AAE-BAA)",
+  "source_type": "Web Page",
+  "journal_or_publisher": "NASA TechPort",
+  "authors": null,
+  "year": 2026,
+  "url": "https://techport.nasa.gov/projects/116371",
+  "doi": null,
+  "reliability_note": "公式プロジェクト完了概要（2026-02-13更新）。ISRU水相当の汚染条件の実験。寿命・保全実証は未完。"
+}

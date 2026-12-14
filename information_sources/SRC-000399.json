@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000399",
+  "notion_url": "https://app.notion.com/p/436e5855be398101b4dcedd4d21ebb24",
+  "title": "An Efficient Machine Learning Approach for Degradation Forecasting in AEM Water Electrolysis",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Marco Veneriano, Ani Gjergji, Sebastiano Bellani, Andrea Riva, Vito Paolo Pastore, Matteo Santacesaria",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2609.37941",
+  "doi": null,
+  "reliability_note": "未査読プレプリント。本文で12試験、観測窓・予測時点・分割を確認。"
+}

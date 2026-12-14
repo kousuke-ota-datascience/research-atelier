@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000405",
+  "notion_url": "https://app.notion.com/p/436e5855be3981faa902c8acd296b30d",
+  "title": "The Impact of Operational Strategies and Load Fluctuations on Anion Exchange Membrane Water Electrolyzer Degradation",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of The Electrochemical Society",
+  "authors": "Noor Ul Hassan, Arielle L. Clauser, Josh D. Sugar, Shaun M. Alia",
+  "year": 2026,
+  "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae85f5",
+  "doi": "10.1149/1945-7111/ae85f5",
+  "reliability_note": "原著の公開Abstract/本文抜粋。劣化診断の背景・反例。"
+}

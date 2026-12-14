@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000403",
+  "notion_url": "https://app.notion.com/p/436e5855be39811c9061eab895eb04f3",
+  "title": "Experimental and numerical analysis of spatial thermal non-uniformity and hotspot formation in an industrial-scale alkaline water electrolyzer stack",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Applied Energy",
+  "authors": "Zhongkai Zhao, Zixuan Shangguan, Zhenming Zhang, Linjie Meng, Wenjun Zhou, Xi Jiang, Ge Yin, Liming Jin, Cunman Zhang",
+  "year": 2026,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306261926006240",
+  "doi": "10.1016/j.apenergy.2026.127972",
+  "reliability_note": "出版社Abstract。空間温度測定、数値計算、事後検査による状態解析。"
+}
