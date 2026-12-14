@@ -1,0 +1,847 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000055",
+  "rq_id": "RQ-000053",
+  "snapshot_at": "2026-12-14T02:12:38.856Z",
+  "sources": [
+    {
+      "source_id": "SRC-000382",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "0d85ea3f200b9bb5ca0d4fff0b6abf4432bb8632"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981d1b3b2d0581034507b"
+    },
+    {
+      "source_id": "SRC-000383",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "a9ca7be1af9c19dda46864b6a467ca4e40cc1ef3"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981b3bfdae73d8f859bce"
+    },
+    {
+      "source_id": "SRC-000384",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "6d05be7171ff2542da6681a54a585cb47439600a"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be39812d93e0f6bfc987808e"
+    },
+    {
+      "source_id": "SRC-000385",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "022adfdc3e9dbe70cdc8caec6910f292737796c0"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981d6a708cb840ed457ee"
+    },
+    {
+      "source_id": "SRC-000386",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "f458bdfe81f08362b92b8175e21a9c54965779fb"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981309464f362cac45dce"
+    },
+    {
+      "source_id": "SRC-000387",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "0b369f109c889be23f398997d4286e9fdeaa5588"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981e6aef6db532ae84cb4"
+    },
+    {
+      "source_id": "SRC-000388",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "87016340086a575a58314c3880cfed9415e81db2"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981d1ae02f7373fda491b"
+    },
+    {
+      "source_id": "SRC-000389",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "85aa9c7a3fd8659ebb4567b0b5d3824b00189263"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981689b7de31c3e31ae1b"
+    },
+    {
+      "source_id": "SRC-000390",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "c743992e63156801440995a9f76e30e4d24056e4"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be398126ac17d0b56d85c839"
+    },
+    {
+      "source_id": "SRC-000391",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "e4fbb2181cd11792da0e4650c4af1898f6b3cfe4"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981cbbc45e0104a2454ec"
+    },
+    {
+      "source_id": "SRC-000392",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "60bba3a4acce2bbeace271d1423cb07f53c48d9a"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981369589edccf9c84eab"
+    },
+    {
+      "source_id": "SRC-000393",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "a21c3663955a14a546b606e8daf0c16452683151"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be398126b7e0d08c6661263d"
+    },
+    {
+      "source_id": "SRC-000394",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "69a569e0e2bfb834a93c56655c100a9d4e5c39a6"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981828f5df0a1a57b39d8"
+    },
+    {
+      "source_id": "SRC-000395",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "3ce68faba051988b452175430b72abe671298e21"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981f59505d3a7aa97dce2"
+    },
+    {
+      "source_id": "SRC-000396",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "0ed8af83a7370eaaae9bf07f9b5a1e446041cf90"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be398135940fccd747f8d888"
+    },
+    {
+      "source_id": "SRC-000397",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "9caf50bec600c4b6d2e531c85f480c280ef7d4c8"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981da81e2e5c30728e4c7"
+    },
+    {
+      "source_id": "SRC-000398",
+      "source_revision": {
+        "commit_sha": "846f8d5e5d254c44b87da84c39300613f7e0cc40",
+        "blob_sha": "ffc234692867497bc669aa402a1129892739e51c"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981899167c861c91b86b2"
+    },
+    {
+      "source_id": "SRC-000399",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "f8728ebad5d79c8717b15a6082fd839d042054a1"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be398101b4dcedd4d21ebb24"
+    },
+    {
+      "source_id": "SRC-000400",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "dcf4620fc5abdd1c84d51dbe2acae711491c22a8"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981ffaf43fc1195db3165"
+    },
+    {
+      "source_id": "SRC-000401",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "0beb522a06e9173236f28c82a815fef0dc6a533d"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981d9aba1cd148dc14066"
+    },
+    {
+      "source_id": "SRC-000402",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "10bef0f14a7a76894bd43f845bf88c6edac1b1ed"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981e8a215f638bdc6461b"
+    },
+    {
+      "source_id": "SRC-000403",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "a5116317e0994915c2bb69fdc51ca37c0cc92e0a"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be39811c9061eab895eb04f3"
+    },
+    {
+      "source_id": "SRC-000404",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "43dcdfda5200b27889f28bfc8070a7771c3de9ca"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be398172a9d6d0533c2d7596"
+    },
+    {
+      "source_id": "SRC-000405",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "ac8ac5281b04b27333f1dedffedbe27899b3bffd"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be3981faa902c8acd296b30d"
+    },
+    {
+      "source_id": "SRC-000406",
+      "source_revision": {
+        "commit_sha": "d570426c810dc5db6d4f17f8223d8df68ac18aa9",
+        "blob_sha": "b3a82ac80e087c5549332bd4d85c648cec038145"
+      },
+      "accessed_at": "2026-12-14T02:12:38.856Z",
+      "notion_url": "https://app.notion.com/p/436e5855be39810dac0bd74f5526c1bc"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "月面の水から推進剤を製造する技術評価であり、採掘・水回収・精製・電気分解等のプロセスを検討する。故障予測の実証資料ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000382",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815db064cc822527ded9",
+          "title": "EV-000933"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "ISSの水電解酸素生成装置は個別セル電圧、電流、温度、圧力等を監視し、運転・待機を区別して運用している。",
+      "source_locator": "pp. 3–5, OGA operation",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981e08b43f3a96de07f4c",
+          "title": "EV-000934"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "2024年3月の起動・停止時の電圧変化に続き、8月には待機時のセル1電圧低下が観測された。9月16日停止、9月18日交換となった。",
+      "source_locator": "pp. 3–5, OGA cell voltage history",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398112b0fefa7df084f662",
+          "title": "EV-000935"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "過去のSN2、SN3にも類似するセル電圧異常があり、SN2の分解調査では膜薄化が確認された。SN3の分解調査は保留と報告された。",
+      "source_locator": "pp. 3–5, previous stack experience",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981b3a4d8dc401c7c4ab1",
+          "title": "EV-000936"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "2024年の事例は監視に基づく予防的交換であり、将来故障確率・RUL・予測モデルの外部検証を報告していない。",
+      "source_locator": "pp. 3–5, OGA anomaly",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814cb308d9a74625b420",
+          "title": "EV-000937"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "交換前の水素センサ信号の緩やかな上昇と交換後の低下が報告されている。クロスオーバーとの関連は可能性であり、確定診断ではない。",
+      "source_locator": "OGA hydrogen sensor discussion",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000383",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814c8c83d70bc56fc663",
+          "title": "EV-000938"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "PEM水電解の定電流1140時間と起動停止660時間の劣化実験データを用いた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000384",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981308d44d821e7f2ea7d",
+          "title": "EV-000939"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "CNNとLSTMを組み合わせて電圧劣化軌跡を予測する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000384",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812ca633f08dcc93d042",
+          "title": "EV-000940"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "著者は試験でR²が0.98を超えると報告し、1000時間先の劣化推定も提示した。長期外挿と試験データでの適合評価は区別が必要。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000384",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398100a1f7f7500c82f01e",
+          "title": "EV-000941"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "準定常の電流・電圧データから分極モデルの抵抗・交換電流密度等の劣化パラメータを推定し、モンテカルロ回帰で不確実性を扱う。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981358ee4cc18f286d10f",
+          "title": "EV-000942"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "26200時間の合成データと6セルスタックの2200時間の実験データで評価している。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981abbad8e7b06fbffa35",
+          "title": "EV-000943"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "電圧劣化予測のmVオーダーの誤差を報告するが、実故障時刻を観測した現場RUL検証とは異なる。",
+      "source_locator": "Abstract",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000385",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814e99a6e270f0ee8f2e",
+          "title": "EV-000944"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "PEM電解スタックのデータを平滑化し、LightGBMによる特徴量重要度とLSTM-iTransformerで水素生成速度を予測する。",
+      "source_locator": "Methods / model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398162af9ccfda718f7e81",
+          "title": "EV-000945"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "生成速度の定義上の閾値に基づくRUL推定176.36時間と実験データに基づく推定178.11時間の差を1.75時間と報告する。",
+      "source_locator": "Results / RUL",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981f793ced975458e974f",
+          "title": "EV-000946"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "完全な寿命サイクルは観測しておらず、実故障時刻ではなく生成速度から導いた寿命推定の比較である。",
+      "source_locator": "Discussion / lifetime",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000386",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a589fbdeaebfba8b8d",
+          "title": "EV-000947"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "PEM電解スタックおよび補機のモデルを構築し、スタック電圧・温度のモデル出力と実測の比較で異常検知する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981aebf85de8ea7f15164",
+          "title": "EV-000948"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "モデル検証の誤差は10%以内と報告され、故障検知は発生後約10分である。故障前予測のリードタイムではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000387",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39819bbd39d2295c00d019",
+          "title": "EV-000949"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "PEM電解実験装置でアノード水流量を変化させ、電流信号を経験的モード分解してオンライン診断に利用する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981289278f7198d751d40",
+          "title": "EV-000950"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "流量変化の診断は流路閉塞そのものの実証や将来の閉塞時刻予測ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000388",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818fa1e1ed36124ab3c9",
+          "title": "EV-000951"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "アルカリ電解のマルチフィジックスCFDを実験装置で検証し、故障条件の合成データと物理に基づく健康指標を構築する。",
+      "source_locator": "Abstract / methods",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398172bf93c2254d6525de",
+          "title": "EV-000952"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "合成データ由来の8健康指標を用いたMLP分類の正解率90.43%を報告する。実プラント故障データに対する精度ではない。",
+      "source_locator": "Abstract / results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000389",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a3b91ce503251949a0",
+          "title": "EV-000953"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "PFSA膜の単セルについて非対称のガス・水条件でアイドル劣化試験を行い、60℃と80℃の条件を比較した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000390",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398129aa03df33c1d5a2de",
+          "title": "EV-000954"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "高周波抵抗の増加は80℃で60℃の場合より約1.6倍大きかった。これは劣化の実験評価であり将来予測ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000390",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398177be3acdd4cbb44fa1",
+          "title": "EV-000955"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "産業アルカリ電解プロセスの異常監視に、時間依存性を扱う低ランクVARと変分ベイズ辞書学習を組み合わせる。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000391",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981c195cfde82480d7b16",
+          "title": "EV-000956"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "セル電圧・電流等を用いた物理情報付き統計モデルでオーム抵抗を推定し、流量変動時の電圧変動も診断に利用する。",
+      "source_locator": "Abstract / methods",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39818883f1e3d63109cef2",
+          "title": "EV-000957"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "10セル8 kWのアルカリ電解装置で制御された組立異常を検証し、検出率99.7%を報告する。組立不良の識別であり経年故障の予測ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000392",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981ac8fe0fe31dcf7e79e",
+          "title": "EV-000958"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "SOECの電圧劣化軌跡の予測にCNN・LSTM・Attentionと転移学習を適用する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39814baab2f1a6912a6ee8",
+          "title": "EV-000959"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "未知セルに対して初期10%のデータを利用した転移によりRMSEが0.0588から0.0130へ減少したと報告する。ここで参照した記述では単位未確認。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000393",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981d4bed4fbc429ff9d86",
+          "title": "EV-000960"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "PEM電解の運転データを用い、物理モデルを組み込んだ残差ネットワークで潜在パラメータと将来の分極曲線を推定する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000394",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398115b4bcea012c16f653",
+          "title": "EV-000961"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "変動電力下のPEM電解スタックでセル電圧のVMD分解・波形特徴とセル間差を利用し、電解セル異常とセンサ異常を識別する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000395",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a58b62ee1e6333335f",
+          "title": "EV-000962"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "SOFC/SOECの漏れ検査として室温での検査と、既知のガス条件で測定した開回路電圧を用いる方法を検討する。",
+      "source_locator": "Methods / OCV method",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398105b0edd5bb98e40535",
+          "title": "EV-000963"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "スタック電圧のみでは個別セルの漏れが隠れ得る。大規模スタックでのOCV法の適用と不確実性の検証は未確立とされる。",
+      "source_locator": "Discussion / OCV method",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000396",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981efb939dc37ec86a0e8",
+          "title": "EV-000964"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "電解設備で同じガスを測定する2種類のクロスオーバー監視センサは103日間の比較で1.3〜1.5 vol%の差を示した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000397",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398198ab0efa6d1c48a2c4",
+          "title": "EV-000965"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "PEM燃料電池の故障診断方法のPEM電解への移植可能性を論じるレビューであり、個別予測モデルの実証とは区別する。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000398",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981438831f47dd3ef0f7e",
+          "title": "EV-000966"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "AEM単セルの12独立試験、40〜100時間の定電流運転を用い、24時間の観測窓から3〜24時間先の電圧を予測する。",
+      "source_locator": "Experimental data / methods",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812eb627fd3efc029e9f",
+          "title": "EV-000967"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "5分刻みに補間・平滑化した電圧系列を入力し、試験単位のleave-one-group-outでridge、RF、浅いNN、LSTM、CNNを比較する。",
+      "source_locator": "Methods / evaluation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981c4bbf1f82114e74c1a",
+          "title": "EV-000968"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "3時間先のridgeはMAE 0.575 cV、24時間先の浅いNNはMAE 1.000 cVと報告する。",
+      "source_locator": "Table I",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39811cac16ddd8996baf4c",
+          "title": "EV-000969"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "短期の定電流試験であり実故障時刻は対象外。平滑化の実時間適用で将来データを使わないか、独立の検証分割とともに確認が必要。",
+      "source_locator": "Methods / evaluation",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000399",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398115ad75d004b6e53bf4",
+          "title": "EV-000970"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "PEM燃料電池の劣化情報を補正してPEM電解の部品信頼性に転用し、故障確率をベイジアンネットワークで統合する設計段階の方法を提示する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000400",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981649687fe600aba5c69",
+          "title": "EV-000971"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "SOECの集中定数モデルと平方根UKFにスタック電圧、出口空気温度、水素流量等を入力し、推定残差と動的閾値で供給不足を診断する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398144923dd7b4516607ec",
+          "title": "EV-000972"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "実験による供給不足のリアルタイム検知を報告する。蒸気不足と水素不足の応答は異なる。物理的な閉塞や未来の発生時刻の予測とは異なる。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000401",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be398150bcabf8998f0d27b3",
+          "title": "EV-000973"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "SOFC/SOECの高温金属シールについて時間依存の有限要素力学場と漏洩率の関係をモデル化し、履歴・形状等の条件で校正・検証する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000402",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981cd8833d6c781a67ef7",
+          "title": "EV-000974"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "10 Nm³/h級のアルカリ電解スタックで赤外線熱画像、数値解析、分解後観察を組み合わせた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000403",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39812289fdc8e17914d8b9",
+          "title": "EV-000975"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "流量分布の不均一と局所ホットスポットを報告し、変形したシールリングによる流路障害を分解後に確認した。出口温度は局所高温を過小評価し得る。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000403",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981458c45e7da784e162f",
+          "title": "EV-000976"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "ISRU向け先進アルカリ電解の開発では模擬月面氷の不純物を含む水を事前精製せずに用いる条件を検討する。長期寿命・無保守運用の実証には追加開発が必要とされる。",
+      "source_locator": "NASA TechPort project description",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000404",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be3981a58190d02a23cb0eb5",
+          "title": "EV-000977"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "AEMの運転条件研究では初期電圧損失の多くがサイクル・診断後に回復し、試験した変動運転条件で劣化が見られない場合もあった。電圧上昇の全てを不可逆劣化と解釈できない。",
+      "source_locator": "Abstract",
+      "note_type": "Counterargument",
+      "provenance": {
+        "source_id": "SRC-000405",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39815abde9de073a4b5194",
+          "title": "EV-000978"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "人工ピンホールを含むPEM電解試験で差圧に対するクロスオーバーと劣化を評価し、小さなピンホールでは追加クロスオーバーを検出できない条件が報告された。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000406",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/436e5855be39817495b8c5f31bc82dc4",
+          "title": "EV-000979"
+        }
+      }
+    }
+  ]
+}
