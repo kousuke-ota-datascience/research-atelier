@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 4,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "977b91e2d51dca2201aecf04ceb2ea31a82bdaee",
+  "assessment": "Review 000003でPASSと判定した10_evidence blobは完全一致。21 Source・182 Evidence、Source snapshot blobと対象treeの一致、全182 EvidenceのKU参照を確認。前回までに解消した情報充足性のFindingについて退行なし。今回の再レビューは変更差分に基づき、全21原典全文・全図表および182件Notion Evidence Noteのライブ照合を再実施していない。原典取得制約等は既存limitationsとして保持。新規Findingなし。追加調査不要。",
+  "findings": [],
+  "verdict": "PASS"
+}

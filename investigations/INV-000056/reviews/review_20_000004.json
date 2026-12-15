@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 4,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "ed7f6e5f74acba48197b180cf5aa0ddb1b9d0175",
+  "assessment": "Review 000003 F001解消。K0058にE0160/E0161、K0062にE0138/E0167、K0083にE0177/E0179/E0181を追加したことをtargetと直前Review commitのJSON比較で確認。3 KUのevidence_refs以外のstatement/qualifiersは同一、残り80 KU及びrelations/uncertainties等は不変（synthesized_atのみ更新）。参照削除なし。固定注入条件と相の交絡、virtual pipe分割独立性、分布外挿の制約という推論に対する前提Evidenceのlineageが成立した。83 KU、182 Evidence全件参照を維持。新規Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 4,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "f8f7e76e65b277ebbc945f5e069cb9844babfc04",
+  "assessment": "Review 000003 F002解消。C13 D06の『破損記録は早くても1970年代、事業者4は1994年開始。』のみ削除され、残りのWorking Answer本文は完全一致。参照KU、judgments、profile、limitations、unresolved_questions等は不変（analyzed_atのみ更新）。19事例・190カテゴリ、直接10/隣接9、予測タスク・故障モード適合性・実証形態の独立区分を維持。前回PASSとした研究内容の実質的妥当性に退行なし。全過去Finding解消、新規Findingなし。追加調査・repair不要。",
+  "findings": [],
+  "verdict": "PASS"
+}
