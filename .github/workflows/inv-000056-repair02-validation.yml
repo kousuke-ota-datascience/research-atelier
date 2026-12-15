@@ -1,0 +1,44 @@
+name: INV-000056 Review 000001 repair validation
+on:
+  push:
+    branches: [validation-inv-000056-repair02]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Canonical Investigation validator
+        env:
+          PYTHONPATH: src
+        run: python -m research_atelier.validation.validate_investigation INV-000056 --through 30
+      - name: Frozen context and stale review reconciliation
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=Path("investigations/INV-000056")
+          ctx=json.loads((p/"00_context.json").read_text())
+          review=json.loads((p/"reviews/review-000001.json").read_text())
+          sh=lambda name: subprocess.check_output(["git","hash-object",str(p/(name+".json"))],text=True).strip()
+          assert sh("00_context")==review["target"]["artifact_blob_shas"]["00_context"]
+          assert all(sh(n)!=review["target"]["artifact_blob_shas"][n] for n in ["10_evidence","20_synthesis","30_analysis"])
+          result=reconcile_payload({"current":{"review_status":"再作業中","latest_review_seq":1},"review":{"latest":review,"target_relation":"stale","issues":[]},"events":{"review_requested":True},"context":ctx})
+          print("RE_REVIEW",json.dumps(result,ensure_ascii=False))
+          assert result["outcome"]=="UPDATE" and result["changes"]["Review Status"]=="再レビュー待"
+          d=json.loads((p/"10_evidence.json").read_text())
+          s=json.loads((p/"20_synthesis.json").read_text())
+          assert len(d["sources"])==21 and len(d["evidence_items"])==159
+          assert {e["evidence_id"] for e in d["evidence_items"]}=={e for k in s["knowledge_units"] for e in k["evidence_refs"]}
+          print("EVIDENCE_COVERAGE",len(d["evidence_items"]),"KNOWLEDGE_UNITS",len(s["knowledge_units"]))
+          PY
