@@ -1,7 +1,7 @@
 name: INV-000056 research validation
 on:
   push:
-    branches: [validation/inv-000056-research]
+    branches: [validation-inv-000056-research]
 permissions:
   contents: read
 jobs:
