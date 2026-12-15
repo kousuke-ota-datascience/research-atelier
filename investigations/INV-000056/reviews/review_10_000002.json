@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "59e1127a9a462a46a3a51dd81d58567dcaff9e3b",
+  "assessment": "Review 000001 F001/F002/F003の主要指摘は解消、F004/F005の指摘された変数・指標・タスク分離は対応済みだが追加の実質的欠落あり。98→159件、旧96件同一、E0025/E0077更新、新規61件、削除0件、21 Sourceのsnapshot blobと対象treeのSource blob一致。全19事例のEvidence・カテゴリを横断点検し、C02のNASA原因調査、C05原著公開抄録、C12/C13/C15/C19公開原典等を重点照合。件数による一律下限は設定しない。C12/C13/C15/C19に4件の情報充足性Findingを記録。未取得詳細自体をFindingとせず、原典で確認可能なRQに重要な情報に限定した。全21原典全文・159 Notion Noteライブ照合は未実施。原著の取得不能箇所やPDF図表は独立確認していない。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "C12 / SRC-000421 / E0057–E0062,E0134–E0135 / K0056–K0058 / D03,D04,D05,D06,D09",
+      "evidence": [
+        "Senese et al., DOI 10.1016/j.dib.2026.112520, https://www.sciencedirect.com/science/article/pii/S2352340926000739 , Table 2（公開本文 https://pmc.ncbi.nlm.nih.gov/articles/PMC12907863/ ）には異常の種類・強弱・注入開始時刻・運転相の対応が明示される。G3/G4漏洩は定常相4000/2500秒、G5+G6複合漏洩は過渡後半400秒、圧縮機故障/起動遅延は起動相25/1000秒。",
+        "現行E0058,E0059,E0134及びC12 D03–D06は運転相と異常ラベルの存在を記録するのみで、注入条件の対応がない。§3.5にはノイズ強度の記述もある。"
+      ],
+      "impact": "異常発生時点を既知とするデータの利用可能性、運転相と異常ラベルの交絡、複合漏洩の識別、事前/事後の観測窓設計を評価できない。合成データの妥当性に直結する情報であり、単なる条件の追加ではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "Table 2のシナリオ別異常強度・時点・運転相をEvidenceに抽出し、ノイズの定義と設定を原文に即して記録する。時点が固定されたシナリオで経過時間や運転相に依存する識別が生じ得ることを推論として区別し、C12のデータ構成と検証限界へ反映する。実機予測・実測リードタイムとは扱わない。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "C13 / SRC-000422 / E0063–E0069,E0136–E0142 / K0059–K0062 / D03,D05,D06,D09",
+      "evidence": [
+        "Daulat et al., DOI 10.1016/j.ress.2023.109611, §§3.2.1–3.2.3, Fig.2, §3.3, §4.3 Fig.9。公開著者本文 https://www.researchgate.net/publication/373640590_Evaluating_the_generalizability_and_transferability_of_water_distribution_deterioration_models 。",
+        "原著では交換管を交換時非故障として扱う。破損記録の左切断対策として1945年（事業者4は1960年）以前敷設管を除外し、約27000管、全体19%、鋳鉄管約42%を除いた。記録開始前の破損は未知で、最初の記録を初回破損と仮定する。n回破損管をn+1 virtual pipesに展開し、既往破損数と応答を変更する。",
+        "原著§4.3 Fig.9では既往破損数を除去してC-index及びIPCW C-indexが平均約0.15及び0.06低下した。現行Evidenceは左切断を検討したことと既往破損の重要性を記すが、上記の処理・結果がない。"
+      ],
+      "impact": "母集団選択、正解定義、反復イベントのサンプル単位及び実管単位の独立性が把握できない。virtual pipe展開後のランダム分割では同一実管由来のレコードが別集合へ入る可能性があり、実管単位のgroup splitは確認が必要。指定DT06が利用できない場合の性能変化も重要な適用判断に欠落する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著の交換・左切断・virtual pipe展開・母集団除外・破損履歴除去比較をEvidenceに抽出し、D03/D05/D06/D09と横断比較へ反映する。実管とvirtual sample、管齢と残余時間、順位性能と時間予測性能を区別し、group splitの実施が確認不能なら可能性としてのみ留保する。"
+      }
+    },
+    {
+      "finding_id": "F003",
+      "severity": "Moderate",
+      "target": "C15 / SRC-000424 / E0074,E0077,E0145–E0152 / K0067–K0069 / D03,D05,D06,D09",
+      "evidence": [
+        "Wu et al., https://www.mdpi.com/2313-7673/10/11/743 , §4.1: 正常状態を12か月連続収集後、弁開度0.5 mmに変更して2日記録し、1.0 mm条件も反復。§4.2は120000 samples、時系列70/10/10%分割・10%除外を記載。",
+        "§4.4本文は正常・小漏洩・中漏洩の3分類を記述するがTable 5はLeak/Non-leakの2行で報告。Table 10の感度分析は既定条件のAcc 99.93を実際に記載している。E0077/E0149及びC15 D09はTable 5の値の由来を適切に区別する一方でTable 10の報告を欠く。"
+      ],
+      "impact": "正常期間と漏洩期間の著しい非対称性、人工操作の反復、分割内クラスの代表性を把握できず、ほぼ99.9%の分類性能の妥当性を十分評価できない。Table 5とTable 10を区別しないとAbstractのaccuracyを単なる誤表記とみなす余地がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "正常・漏洩条件ごとの取得期間、操作順序、120000 samplesとの対応、各分割のクラス数・サンプリング/加工単位を確認して記録する。確認不能な箇所は明示し、実際のリークや不均衡を断定しない。3分類の記述とTable 5の二群集計及びTable 10のAccを区別する。濃度回帰・現状態分類・自然漏洩初発予測の区分を維持する。"
+      }
+    },
+    {
+      "finding_id": "F004",
+      "severity": "Moderate",
+      "target": "C19 / SRC-000428 / E0093–E0098 / K0081–K0083 / D01,D03,D05,D06,D09,D10",
+      "evidence": [
+        "Cui & Wang, https://link.springer.com/article/10.1186/s43065-023-00081-w , Data collection, Statistical analysis of corrosion depths and locations, Stochastic growth models: 1974年敷設の12-mile鋼管、2005/2012/2016年のMFL ILI。peak depthは最大腐食深さを局所肉厚で除した比、girth weldの区間長は30–40 feet。",
+        "Table 5–6及びEqs.7–10には、Gumbel位置/尺度パラメータの増加傾向とWeibull形状減少/尺度増加、各検査年のフィット及び回帰係数がある。現行E0093,E0097及びC19 D01,D03,D05,D10は計測原理・出力正規化・モデルパラメータを明示しない。"
+      ],
+      "impact": "腐食深さの絶対長さと肉厚比、個別欠陥と区間最大値、予測分布の時間依存性の区別が曖昧で、異なる管材・肉厚・観測方式への転用とモデルの外挿可能性を評価できない。公開本文があり取得不能とはいえない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "データの母集団・MFL観測方式・peak depth及び密度の定義・分析区間をEvidenceに抽出する。Table 5–6、Eqs.7–10の分布パラメータと時間依存回帰を保持し、外挿・物理的範囲の限界を区別する。分類側の性能は成長予測の性能と混同しない。現在の単調増加選別、交換除外、独立将来検証未確認の留保は保持する。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

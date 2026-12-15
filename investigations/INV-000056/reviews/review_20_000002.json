@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "041e68b1298498acab75e15715309c951220c227",
+  "assessment": "Review 000001 F006解消。19→83 Knowledge Unit、159 Evidence全件にKnowledge Unit参照あり。各事例の概要に加えて観測・モデル・結果・限定の意味内容が明示され、19事例の各D01–D10記述に対応する事例固有unitが付与されている。今回確認した上流欠落の反映後に再構築を要するが、現行EvidenceからSynthesisへの独立した重大な意味継承欠陥は確認しない。",
+  "findings": [],
+  "verdict": "PASS"
+}

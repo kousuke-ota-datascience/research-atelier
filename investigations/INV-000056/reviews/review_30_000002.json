@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "b7b42d972f86f9b378fff1489b71663689145e2e",
+  "assessment": "Review 000001 F007解消。19事例×10カテゴリ全190記述、独立したFM適合性表、実証形態、採択区分（直接10・隣接9）を確認。C02の実漏洩経路と原因推定、C17/C19の代理量と機構差、C15の回帰と分類、C13の順位識別を区別している。新規Findingは全てEvidence起点であり20/30の再構築が必要だが、現行Synthesisに対するAnalysis固有の追加Findingは確認しない。未確認の予測性能を実証済みと扱わない。",
+  "findings": [],
+  "verdict": "PASS"
+}
