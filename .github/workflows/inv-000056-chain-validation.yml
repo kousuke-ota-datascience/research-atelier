@@ -23,7 +23,7 @@ jobs:
           from jsonschema import Draft202012Validator, FormatChecker
           schema=json.loads(Path("schemas/v2/information_source.schema.json").read_text())
           validator=Draft202012Validator(schema,format_checker=FormatChecker())
-          for i in range(409,425):
+          for i in range(409,429):
               p=Path(f"information_sources/SRC-{i:06}.json")
               doc=json.loads(p.read_text())
               validator.validate(doc)

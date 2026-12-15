@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000427",
+  "notion_url": "https://app.notion.com/p/437e5855be39816ea0d9ce2b534b922a",
+  "title": "Lifetime prediction and degradation assessment of FKM and FFKM O-rings under high temperature thermo-oxidative ageing",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Polymer Testing",
+  "authors": "Estefanía Vega Puga; Volker Wachtendorf; Anja Kömmling; Stefan Brendelberger; Matthias Jaunich; Christian Sattler",
+  "year": 2025,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0142941825001345",
+  "doi": "10.1016/j.polymertesting.2025.108820",
+  "reliability_note": "出版社原著抄録。太陽熱水素製造反応器の高温シール、配管との類似性を限定。"
+}

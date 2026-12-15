@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000428",
+  "notion_url": "https://app.notion.com/p/437e5855be398145aefec067ec1612c3",
+  "title": "Analysis and prediction of pipeline corrosion defects based on data analytics of in-line inspection",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Infrastructure Preservation and Resilience",
+  "authors": "Bingyan Cui; Hao Wang",
+  "year": 2023,
+  "url": "https://link.springer.com/article/10.1186/s43065-023-00081-w",
+  "doi": "10.1186/s43065-023-00081-w",
+  "reliability_note": "出版社原著本文。腐食減肉・欠陥密度の予測、微小亀裂の直接実証ではない。"
+}
