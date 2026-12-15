@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000056",
   "rq_id": "RQ-000054",
-  "snapshot_at": "2026-12-15T15:40:57.074Z",
+  "snapshot_at": "2026-12-15T15:50:08.420Z",
   "sources": [
     {
       "source_id": "SRC-000409",
@@ -148,6 +148,42 @@
       },
       "accessed_at": "2026-12-15T15:34:00Z",
       "notion_url": "https://app.notion.com/p/437e5855be39817a88c8d298659cee30"
+    },
+    {
+      "source_id": "SRC-000425",
+      "source_revision": {
+        "commit_sha": "d5312682cb12ac25a389e39465de759b3b8530b3",
+        "blob_sha": "57eb1dbe9614fd7ccfd0864b6be06fffe88e647b"
+      },
+      "accessed_at": "2026-12-15T15:46:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398157b7afd57440ef166e"
+    },
+    {
+      "source_id": "SRC-000426",
+      "source_revision": {
+        "commit_sha": "d5312682cb12ac25a389e39465de759b3b8530b3",
+        "blob_sha": "21b29a1287744f4edb94f6a26a01310d8ca924de"
+      },
+      "accessed_at": "2026-12-15T15:46:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398184ac0cc616b57563d8"
+    },
+    {
+      "source_id": "SRC-000427",
+      "source_revision": {
+        "commit_sha": "d5312682cb12ac25a389e39465de759b3b8530b3",
+        "blob_sha": "108619574e8897e3b6749febb194bb55b271d568"
+      },
+      "accessed_at": "2026-12-15T15:46:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be39816ea0d9ce2b534b922a"
+    },
+    {
+      "source_id": "SRC-000428",
+      "source_revision": {
+        "commit_sha": "d5312682cb12ac25a389e39465de759b3b8530b3",
+        "blob_sha": "4a49d7f6479c96fb3615b948bc00c96b410b32b8"
+      },
+      "accessed_at": "2026-12-15T15:46:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398145aefec067ec1612c3"
     }
   ],
   "evidence_items": [
@@ -1162,6 +1198,266 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/437e5855be398100bf1aea9b91f40323",
           "title": "EV-001203"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "ボルト締結フランジでは材料劣化と接触応力緩和がシール性能低下に関与し、特に高温条件で問題となる。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000425",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fcb936f38a4366a1de",
+          "title": "EV-001204"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "ガスケット半径方向の接触応力・温度の不均一性を等価応力・等価温度で表し、時間依存漏洩率の予測モデルを構築した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000425",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39817e85a0e7558d7be9ae",
+          "title": "EV-001205"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "フレキシブルグラファイト複合ガスケットの温度・応力分布を有限要素解析で求めた。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000425",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981eea9aed8af3946ef39",
+          "title": "EV-001206"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "同ガスケットの密封性能と強熱減量の実験から等価接触応力を決定した。公開抄録には定量的予測誤差・実機寿命の記載がない。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000425",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39818ba4a6fd8c89063b1b",
+          "title": "EV-001207"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "工業配管用ボルト締結フランジのエラストマー繊維ガスケットに繰返し曲げを与え、漏洩量とボルト締付け・曲げ力を評価した。",
+      "source_locator": "Abstract; experimental methodology",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398171ae08cd6804e535bb",
+          "title": "EV-001208"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "三点曲げの変位振幅0.2–0.6 mm、周波数10 Hz、10万サイクルの試験条件が記載されている。",
+      "source_locator": "Experimental methodology",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39814a8f24e01f35c35980",
+          "title": "EV-001209"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "繰返し曲げに伴う漏洩量の増大と高い曲げ振幅における安定化を調べ、散逸エネルギーとの関連を扱った。",
+      "source_locator": "Abstract; results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ff9223f6714ca320f1",
+          "title": "EV-001210"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "FEMによる最大曲げ時のガスケット応力・ひずみ評価と半経験的な耐久性予測を組み合わせた。予測対象は漏洩量が安定化するサイクル数で、自然漏洩の初発時刻とは異なる。",
+      "source_locator": "Abstract; numerical calculations and durability model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981cda355d6129f2b14d9",
+          "title": "EV-001211"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "太陽熱水素製造反応器のシール用途を想定し、FKM・FFKM Oリングと平板試料を200–300℃で最長21日間加速劣化させた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398136a16acc1021aea488",
+          "title": "EV-001212"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "光学・IR顕微鏡観察により、FKMの脱フッ化水素と酸化に伴う鎖切断、FFKMの鎖切断と追加架橋の可能性を報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39813ab6ced94411ef43b2",
+          "title": "EV-001213"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "硬さ、平衡圧縮永久ひずみ（CS）、連続圧縮応力緩和（CSR）、漏洩率を測定した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981599aa5fdecc9ad4565",
+          "title": "EV-001214"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "平衡CSの時間温度換算による外挿を用いて寿命予測した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981bfb468fd72222cc127",
+          "title": "EV-001215"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "所定漏洩率閾値超過と相関する平衡CS 75%を寿命終点とした。",
+      "source_locator": "Abstract",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981909a08c43d31199f22",
+          "title": "EV-001216"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "200℃の運用なら両材料について半年超の交換間隔を確保できるとの寿命予測・設計提案。実設備の交換実績ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398103bf6bc5e3285d30fd",
+          "title": "EV-001217"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "実鋼管の2005、2012、2016年のILIで腐食数・深さ・周方向及び軸方向位置を比較した。",
+      "source_locator": "Statistical analysis of corrosion depths and locations",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39818983fdee4889baa7a4",
+          "title": "EV-001218"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "交換記録のあるセグメントを除き、深さモデルは各セグメントで最大深さが連続増加した系列を抽出し、腐食数密度モデルは平均から3標準偏差を超える外れ値を除いた。",
+      "source_locator": "Data preprocessing",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816b92f0f24a10888457",
+          "title": "EV-001219"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "腐食欠陥数は増加したが平均腐食深さは減少した。新規小欠陥、ILI計測性能、保全介入が候補要因で、介入詳細は取得できていない。",
+      "source_locator": "Statistical analysis of corrosion depths and locations",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816384afd2af4d10cd8f",
+          "title": "EV-001220"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "2016年ILIのピーク深さとestimated repair factorによる階層クラスタリングで相対的重症度を分類し、欠陥位置パラメータからの分類にKNN、SVM、RF、LightGBMを比較した。",
+      "source_locator": "Classification of corrosion severity level; Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f48064e6304e486357",
+          "title": "EV-001221"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "最大腐食深さにはGumbel分布、腐食数密度にはWeibull分布を当てはめ、各分布パラメータを検査年に対する線形回帰で予測する。",
+      "source_locator": "Stochastic growth models, Eqs.7–10",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811596d1fe3292cac72f",
+          "title": "EV-001222"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0098",
+      "content": "分布当てはめをヒストグラムとQ-Qプロットで比較した。実データは第三者運営者の承認が必要。将来時点の独立評価・微小亀裂の予測は確認できない。",
+      "source_locator": "Figs.11–15; Availability of data and materials",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39815fa0cac377baf3ee51",
+          "title": "EV-001223"
         }
       }
     }
