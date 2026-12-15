@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "c73fb79a0e1e437fdc325ba393e08e7282f93565",
+  "assessment": "20 Source JSON、98 Evidenceを対象に19事例×10カテゴリの充足性を横断点検した。件数の固定下限は設定しない。公開原典から確認可能な中核情報の欠落5件を確認した。全20原典の全文照合および98 Notion Evidence Noteのライブ照合は未実施。C13の公開PDFはテキストで確認し、スクリーンショット取得は失敗した。未確認事項を不一致と判定していない。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Moderate",
+      "target": "C01 / SRC-000409 / E0001–E0005 / D04,D05,D09",
+      "evidence": [
+        "NASA原典 https://ntrs.nasa.gov/citations/20230004260 §§3,6.1,7,8,10: 1/4,1/2,1 inch、316L SSと銀めっきNi、20–30 K、400–420 psig、He漏洩率判定基準1e-6 sccs、継手圧力P1と温度T1–T4、質量分析計・真空槽圧力の区別。",
+        "C01 D04の圧力不明、D05の計測構成不足、D09の定量情報不足と対照。"
+      ],
+      "impact": "最優先の宇宙用極低温継手事例の適用条件・計測設計・検証を比較できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "公開報告の試験条件・シール材・計測構成・判定基準・実測結果を追加抽出し、基準値と実測値を区別する。寿命予測実証ではないという制約を維持し20/30を再構築する。"
+      }
+    },
+    {
+      "finding_id": "F002",
+      "severity": "Moderate",
+      "target": "C02 / SRC-000410,000411 / E0006–E0010 / FM01,FM05",
+      "evidence": [
+        "NASA 2022年同一事故の原因調査 https://ntrs.nasa.gov/citations/20220010221 : QDシール部の漏洩、圧力・冷媒量テレメトリ、シール不具合・めっき剥離・軌道熱サイクルの複合原因推定。",
+        "採択済み2019年報告 https://ntrs.nasa.gov/citations/20190030293 : 2011年漏洩、2013年加速、2017年隔離・排出により停止、地上TT&E。現行C02の原因未確認と対照。"
+      ],
+      "impact": "宇宙機の実際の継手故障機構、観測、保全行動が欠落し、FM01/FM05への適合性が過小評価される。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "同一事例の追加Sourceとして2022年報告を採択し、2019年報告の欠落も補う。実測された漏洩経路、最有力原因推定、時系列、隔離措置を区別する。別事例に重複計上せず、発生後診断という隣接区分を維持する。"
+      }
+    },
+    {
+      "finding_id": "F003",
+      "severity": "Moderate",
+      "target": "C05 / SRC-000414 / E0022–E0025 / D07,D09,D10",
+      "evidence": [
+        "原著 https://doi.org/10.1016/j.psep.2023.08.042 公開Abstractには3つの確率モデルの比較、許容故障閾値、deviation 0.5の記載がある。",
+        "E0025の公開範囲に定量情報なしという記述は不十分。指標の単位・定義は未確定。"
+      ],
+      "impact": "RUL予測のモデル間差・評価方法の比較が不完全となる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "指標定義・単位・閾値・比較対象・データ・評価分割を原典から確認し抽出する。0.5を精度や百分率と解釈しない。取得不能部分は明示する。"
+      }
+    },
+    {
+      "finding_id": "F004",
+      "severity": "Moderate",
+      "target": "C13 / SRC-000422 / E0063–E0069 / D05,D09,D10",
+      "evidence": [
+        "公開原著 https://research.tudelft.nl/files/159570461/1_s2.0_S0951832023005252_main.pdf Table 1, §§3.3,4.1, Fig.4: 管材・管径・管長・既往破損、イベント/打切りに関する入力と評価、ローカル80/20ランダム分割15反復、グローバル8事業者学習・残る1事業者の80%管路評価15反復。",
+        "1945年以降敷設コホートのC-index例 local 0.82/global 0.80、IPCW 0.74/0.72。数値の条件と指標の意味を明示する必要。"
+      ],
+      "impact": "実設備予測の入力・外部汎化検証が比較不能。ランダム分割の順位識別と時間的独立予測性能を混同するおそれ。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "公開全文から変数、母集団、分割、反復、比較モデル、指標と結果を抽出する。識別性能を時間誤差・校正・前向き検証と区別する。"
+      }
+    },
+    {
+      "finding_id": "F005",
+      "severity": "Moderate",
+      "target": "C15 / SRC-000424 / E0074–E0078 / D07,D09,D10",
+      "evidence": [
+        "公開原著 https://www.mdpi.com/2313-7673/10/11/743 §§4,4.4: 濃度時系列予測と漏洩状態/規模3分類、時間順70/10/10%と10%隔離区間、回帰MSE 0.0024/MAE 0.0493/MAPE 0.1201と分類指標。",
+        "99.93%の名称がAbstractと本文で異なる可能性があるためTable 5等で確認を要する。CEEMDAN等の処理時間境界に関するリークの有無は未確定。"
+      ],
+      "impact": "予測出力と分類出力の比較、故障発生前予測の有無、評価妥当性が不鮮明となる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "出力別モデル・指標・分割・評価条件を追加抽出し、指標名の差を確認する。濃度予測と漏洩初発予測を区別し、隣接区分を維持する。時間的前処理の独立性は確認できた範囲のみ記す。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "391a12800109e9068584bb132e343495ea702527",
+  "assessment": "RQとISRU適用対象、優先順位、固定10カテゴリ、故障モード、直接/隣接の設計は整合。変更を要求する欠陥は確認しない。指定ターゲット4 artifactとvalidation runの対応blob及びSource・schema・validatorの一致を確認し、through-30 PASSを確認した。",
+  "findings": [],
+  "verdict": "PASS"
+}

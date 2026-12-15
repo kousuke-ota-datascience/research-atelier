@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "b706cb615136617ac6d05cc738c30c3d897534a2",
+  "assessment": "19事例のKnowledge UnitとEvidenceの対応、タスクと実証形態の区分を確認。主たる分類は概ね妥当。ただし意味内容の粒度に不足がある。F001–F005の上流修正後の再構築も必要。",
+  "findings": [
+    {
+      "finding_id": "F006",
+      "severity": "Moderate",
+      "target": "全19事例 / 特にK0001,K0011,K0012,K0015,K0018 / D01–D10",
+      "evidence": [
+        "K0001の要約に材料別結果・試験順序、K0011に42 m/9 mm・計測構成・30–60秒の漏洩前定常・特徴量、K0012に20,000 s/1 s、K0015に運転条件・モデル構成、K0018に材料反応等の詳細が十分に保持されていない。一方、対応EvidenceおよびAnalysisにこれらの記述がある。",
+        "canonical_artifact_chain及びWorkflow 20の意味内容の継承とno-bypass条件。"
+      ],
+      "impact": "参照IDによる追跡は可能だが、Analysisの各技術的主張を直接支えるSynthesisの意味内容が不足する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "全19事例×10カテゴリの主張を確認し、必要な条件・数値・機構・検証条件をKnowledge Unit本文または限定条件に保持する。必要に応じて同一事例の複数Knowledge Unitを用い、EvidenceとAnalysisの間の意味的接続を確立する。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

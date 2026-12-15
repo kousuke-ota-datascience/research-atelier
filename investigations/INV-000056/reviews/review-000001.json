@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_manifest",
+  "investigation_id": "INV-000056",
+  "review_seq": 1,
+  "target": {
+    "commit_sha": "5642ddbecba1d02a16c00f3eb72050b82bce16cf",
+    "artifact_blob_shas": {
+      "00_context": "391a12800109e9068584bb132e343495ea702527",
+      "10_evidence": "c73fb79a0e1e437fdc325ba393e08e7282f93565",
+      "20_synthesis": "b706cb615136617ac6d05cc738c30c3d897534a2",
+      "30_analysis": "12e9090793a5cc304b9c57c887144e0d8cff4e59"
+    }
+  },
+  "reviewed_at": "2026-12-15T15:55:04Z",
+  "layer_files": {
+    "00_context": "review_00_000001.json",
+    "10_evidence": "review_10_000001.json",
+    "20_synthesis": "review_20_000001.json",
+    "30_analysis": "review_30_000001.json"
+  },
+  "verdict": "FINDINGS"
+}

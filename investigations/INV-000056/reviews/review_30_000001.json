@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "12e9090793a5cc304b9c57c887144e0d8cff4e59",
+  "assessment": "19事例の固定10カテゴリと横断比較を確認。異常検知、状態推定、代理劣化量予測、故障時点予測の区別は概ね適切。直接予測10件/隣接9件は対象FMの直接適合や前向き実証の件数を意味しない。故障モード適合性の独立評価を明示する必要がある。Majorに相当する確定欠陥は認めない。",
+  "findings": [
+    {
+      "finding_id": "F007",
+      "severity": "Moderate",
+      "target": "全19事例 / 故障モード横断比較 / C17,C19,C13,C06,C07,C14",
+      "evidence": [
+        "C17は曲げ耐久性、C19は腐食減肉の分布予測、C13は一般破損、C06/C07はワックス堆積、C14はハイドレート検知。Contextの指定機構と同一でない例が存在する。",
+        "現行Analysisは個別留保を記すが、直接予測事例10件というタスク区分と故障モードに対する直接適合性が独立の判定として明確でない。"
+      ],
+      "impact": "直接事例数が対象故障機構への直接適合または実証済み故障予測の件数と誤読される。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "各事例の予測タスク区分とFM01–FM05への適合性（直接・隣接・非特異・非該当等）を独立に記述する。実証形態・出力時点・機構差・代理量を保持する。F002反映後のC02も再判定する。件数の変更は根拠に従う。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}
