@@ -276,7 +276,7 @@ class WorkingAnswerPatchTests(unittest.TestCase):
         self.assertIn("\n\n| C | D |", render_working_answer_section({"working_answer": {"text": independent}}))
 
     def test_cjk_literal_footnote_marker_readback(self):
-        a = {"working_answer": {"text": "直接*は注記、隣接*は推定。\n\n| Role | Note |\n| --- | --- |\n| 直接* | 隣接* |"}}
+        a = {"working_answer": {"text": "直接*は注記、隣接*は推定。直接*、隣接*。\n\n| Role | Note |\n| --- | --- |\n| 直接* | 隣接* |"}}
         rendered = render_working_answer_section(a)
         readback = rendered.replace("*", r"\*")
         self.assertEqual(working_answer_projection_state(readback, a), "CURRENT")

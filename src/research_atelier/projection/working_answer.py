@@ -266,7 +266,7 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
             if observed != wanted:
                 # NFM escapes literal suffix markers in CJK prose. Only accept
                 # exact equality after removing that one representation escape.
-                observed = re.sub(r"(?<=[\u3040-\u30ff\u3400-\u9fff])\\\*(?=[\u3040-\u30ff\u3400-\u9fff]|\s|$)", "*", observed)
+                observed = re.sub(r"(?<=[\u3040-\u30ff\u3400-\u9fff])\\\*(?=[\u3000-\u30ff\u3400-\u9fff]|\s|$)", "*", observed)
             if observed != wanted:
                 return False
         if fence:
