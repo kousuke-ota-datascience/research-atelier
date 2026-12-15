@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000056",
   "rq_id": "RQ-000054",
-  "snapshot_at": "2026-12-15T16:10:49.390Z",
+  "snapshot_at": "2026-12-15T16:45:56.911Z",
   "sources": [
     {
       "source_id": "SRC-000409",
@@ -1186,8 +1186,8 @@
     },
     {
       "evidence_id": "E0077",
-      "content": "Abstractはaccuracy 99.93%、recall 99.86%、F1 99.89%と表記するが、Table 5の99.93%は漏洩クラスprecisionで、残り2値は非漏洩クラスの指標である。",
-      "source_locator": "Abstract; §4.4 Table 5",
+      "content": "Abstractはaccuracy 99.93%、recall 99.86%、F1 99.89%を報告。Table 10には既定条件のAcc 99.93%があり、Table 5の漏洩precision 99.93%と別指標。recall/F1の同値はTable 5の非漏洩クラスにあるが、Abstractの集約方法は未確定。",
+      "source_locator": "Abstract; §4.4 Table 5; Table 10",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000424",
@@ -2122,8 +2122,8 @@
     },
     {
       "evidence_id": "E0149",
-      "content": "Table 5はバッチサイズ64/128/256別のprecision・recall・F1。99.93%は漏洩クラスBS=256のprecision、99.86% recallと99.89% F1は非漏洩クラスBS=256の値。Abstractのaccuracy 99.93%という表現とは指標名称が異なる。",
-      "source_locator": "§4.4 Table 5",
+      "content": "Table 5はBS=64/128/256別のLeak/Non-leak二群precision・recall・F1。BS=256の漏洩precision 99.93%、非漏洩recall 99.86%・F1 99.89%。Table 10の既定Acc 99.93%とは区別し、三分類との集約方法は未確認。",
+      "source_locator": "Abstract; §4.4 Table 5; Table 10",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000424",
@@ -2260,6 +2260,305 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/437e5855be398165a102e2b64b04ecc1",
           "title": "EV-001284"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0160",
+      "content": "G3強漏洩は定常相4000秒、G4弱/強漏洩は定常相2500秒で注入開始。",
+      "source_locator": "Table 2",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981e6aaeafe854accb850",
+          "title": "EV-001285"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0161",
+      "content": "G5+G6重複漏洩（強/弱）は過渡後半400秒、C1弱/強故障は起動相25秒、C1強起動遅延は起動相1000秒で開始（原著の相区分）。強弱の定量値はTable 2にない。",
+      "source_locator": "Table 2",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981458017f1ab48b3fbbb",
+          "title": "EV-001286"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0162",
+      "content": "全信号に signal + σ·randn(N) の白色ガウスノイズを加え、著者はσをmoderate SNR（約1–2%）に対応すると記載。SNRの通常の比・dB定義やσの信号別スケーリングは本文から確定できず、実装ファイルは公開されるが未照合。",
+      "source_locator": "§3.5; Table 3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811db1ecc5d775c89173",
+          "title": "EV-001287"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0163",
+      "content": "圧力センサーは管・圧縮機・絞り前後、流量センサーは弁・潜在漏洩箇所近傍に配置。3トポロジー間のセンサー番号・配置を固定した。",
+      "source_locator": "§3.3 Fields included in each record",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981629ab5c85f9cd04651",
+          "title": "EV-001288"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0164",
+      "content": "交換理由は不明。交換時非故障、故障、除外の3処理を比較し大きな性能差を認めず、交換時非故障を採用した。",
+      "source_locator": "§3.2.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d4b4c5c92b6eda0ed0",
+          "title": "EV-001289"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0165",
+      "content": "破損記録開始前の回数・時点は未知。1945年（事業者4は1960年）以前敷設管を除き、残存管の最初の記録を初回破損と仮定。1970年代以降敷設管の初回破損まで平均30–40年という記述統計を根拠とする簡便処理。",
+      "source_locator": "§3.2.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39812b9c60d340bda2c2fe",
+          "title": "EV-001290"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0166",
+      "content": "除外は約27000管（全体19%）、うち約25000管が主に灰鋳鉄で、灰鋳鉄管全体の約42%を除外。全管と敷設年制限群を比較し後者の性能が改善したと報告。",
+      "source_locator": "§3.2.2; Fig.4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811b9093de93de425fb8",
+          "title": "EV-001291"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0167",
+      "content": "既往破損n回の実管にn+1のvirtual pipe IDを付与し、既往破損数0〜nと次回イベントへの応答を変える。新たな独立実管を取得したわけではない。",
+      "source_locator": "§3.2.3; Fig.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981cd9902f8ef176a1cb3",
+          "title": "EV-001292"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0168",
+      "content": "破損記録は外的事象に起因する破損と経年劣化による破損を識別していない。",
+      "source_locator": "§3.2.3",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ba8d5ecc01f2863870",
+          "title": "EV-001293"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0169",
+      "content": "既往破損数を除いたlocal/globalモデルの平均C-indexとIPCW C-indexは、Fig.4との比較でそれぞれ約0.15、0.06低下。相対百分率や時間誤差ではなく指標差。",
+      "source_locator": "§4.3 Fig.9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b59e5ad3335850a00e",
+          "title": "EV-001294"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0170",
+      "content": "弁閉状態で正常データを12か月連続取得後、開度0.5 mmで2日間記録し、1.0 mm条件について同じ手順を反復。切替は連続。",
+      "source_locator": "§4.1 Fig.4",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981da90aec8de047b5c33",
+          "title": "EV-001295"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0171",
+      "content": "正常取得期間と人工漏洩取得期間は大きく異なる。総120000 samplesとの対応、各クラス・各分割の件数、反復時の正常データ再取得有無、窓加工単位は取得本文では確認できない。",
+      "source_locator": "§4.1–4.2",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a79aebc0ff4264ff44",
+          "title": "EV-001296"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0172",
+      "content": "本文は正常・小漏洩・中漏洩の3分類を記述する一方、Table 5はLeak/Non-leakの二群別指標を掲載。3分類から二群への集約方法・分割別クラス構成は未確認。",
+      "source_locator": "§4.4; Table 5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d4af45c15ff6bf1360",
+          "title": "EV-001297"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0173",
+      "content": "感度分析の既定値はAcc 99.93%、MSE 0.0024。LSTM/Encoder各2層、4 heads、FC64、学習率0.001、100 epochs。Table 5のprecisionと別にaccuracyの報告が存在する。",
+      "source_locator": "§4.6 Table 10",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39813eb31de9f6381c50bb",
+          "title": "EV-001298"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0174",
+      "content": "学習率0.0005/0.005でAcc 98.86/98.63%、MSE 0.0035/0.0034。他の設定変更ではFC128でMSE 0.0022等。本文の概括的範囲ではなく表の個別値を保持。",
+      "source_locator": "§4.6 Table 10",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981cf94cdc71b5e3d998d",
+          "title": "EV-001299"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0175",
+      "content": "1974年敷設の約12 mile鋼管、交換・移設履歴によりa–g区分。1955 girth weldのうち約400に外面腐食、2005/2012/2016年の欠陥数792/1345/2508。",
+      "source_locator": "Data collection; Tables 1–2",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b7a472ff91e63229bd",
+          "title": "EV-001300"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0176",
+      "content": "2005/2012/2016年のMFL（漏洩磁束）ILI。溶接部番号、絶対距離、ピーク深さ、欠陥長、周方向を記録。個別機器精度・変更履歴は未確認。",
+      "source_locator": "Data collection; Statistical analysis",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398132b242e3c175084931",
+          "title": "EV-001301"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0177",
+      "content": "peak depth=欠陥最大深さ/当該位置の肉厚。区間最大値を深さモデルに用いる。腐食数密度は単位距離当たり欠陥数。girth weld間隔は30–40 ft。絶対mmの亀裂深さとは異なる。",
+      "source_locator": "Statistical analysis; Stochastic growth models",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398110b702fc768007c4e3",
+          "title": "EV-001302"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0178",
+      "content": "Gumbel位置μ/尺度σは2005年16.53/7.68、2012年18.83/7.96、2016年22.47/8.97（原表の尺度）。",
+      "source_locator": "Table 5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810a9f80ee8e5962a6ae",
+          "title": "EV-001303"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0179",
+      "content": "暦年tに対するGumbel回帰：μ(t)=0.5161t−1018.7、σ(t)=0.1085t−210.1。位置・尺度は増加。",
+      "source_locator": "Eqs.7–8",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ecac8fd794c3f43e86",
+          "title": "EV-001304"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0180",
+      "content": "Weibull形状ξ/尺度σは2005年1.52/2.40、2012年1.37/2.94、2016年1.29/3.92。",
+      "source_locator": "Table 6",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d18c8bccc12156dfe9",
+          "title": "EV-001305"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0181",
+      "content": "暦年tに対するWeibull回帰：ξ(t)=−0.021t+43.56、σ(t)=0.1313t−260.94。形状減少・尺度増加。",
+      "source_locator": "Eqs.9–10",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c58926f2152be60ab5",
+          "title": "EV-001306"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0182",
+      "content": "分布フィットは3検査年の選別済みデータに対する比較であり、将来年の独立検証、物理範囲への切断・制約は確認できない。重症度分類性能は成長予測性能ではない。",
+      "source_locator": "Stochastic growth models; Figs.11–15",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000428",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b39fa2c88dae0e646d",
+          "title": "EV-001307"
         }
       }
     }
