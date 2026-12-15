@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000429",
+  "notion_url": "https://app.notion.com/p/437e5855be398121912ddda728320284",
+  "title": "Coolant Leak from ISS External Active Thermal Control System (EATCS) – An Examination of Most Probable Cause",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NASA NTRS / International Conference on Environmental Systems",
+  "authors": null,
+  "year": 2022,
+  "url": "https://ntrs.nasa.gov/citations/20220010221",
+  "doi": null,
+  "reliability_note": "NASAによるP1同一漏洩事象の地上原因調査。漏洩経路の試験確認と最有力原因推定を分離する。公開要旨および同題NASA公開記録を確認。"
+}

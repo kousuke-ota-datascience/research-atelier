@@ -1,0 +1,39 @@
+name: INV-000056 repair validation
+on:
+  push:
+    branches: [validation-inv-000056-repair01]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate new Source and repair-start transition
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          p=Path("investigations/INV-000056")
+          schema=json.loads(Path("schemas/v2/information_source.schema.json").read_text())
+          Draft202012Validator(schema,format_checker=FormatChecker()).validate(json.loads(Path("information_sources/SRC-000429.json").read_text()))
+          review=json.loads((p/"reviews/review-000001.json").read_text())
+          context=json.loads((p/"00_context.json").read_text())
+          result=reconcile_payload({"current":{"review_status":"レビュー待","latest_review_seq":None},"review":{"latest":review,"target_relation":"exact","issues":[]},"events":{"repair_started":True},"context":context})
+          print("REPAIR_START",json.dumps(result,ensure_ascii=False))
+          assert result["outcome"]=="UPDATE" and result["changes"]["Review Status"]=="再作業中"
+          PY
+      - name: Canonical Investigation validator
+        env:
+          PYTHONPATH: src
+        run: python -m research_atelier.validation.validate_investigation INV-000056 --through 30
