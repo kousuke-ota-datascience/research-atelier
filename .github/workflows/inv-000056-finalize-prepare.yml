@@ -1,0 +1,48 @@
+name: INV-000056 finalization prepare
+on:
+  push:
+    branches: [inv-000056-finalize-prepare]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Validate chain
+        env:
+          PYTHONPATH: src
+        run: python -m research_atelier.validation.validate_investigation INV-000056 --through 30
+      - name: Render and reconcile
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from dataclasses import asdict
+          from pathlib import Path
+          from research_atelier.reviewing.review_state import load_review_history
+          from research_atelier.reviewing.reconcile import reconcile_payload
+          from research_atelier.projection.review import build_review_projection
+          from research_atelier.projection.working_answer import render_working_answer_section
+          p=Path("investigations/INV-000056")
+          h=load_review_history("INV-000056",review_dir=p/"reviews",schema_path=Path("schemas/v2"))
+          assert not h.issues and h.latest["review_seq"]==4 and h.latest["verdict"]=="PASS"
+          assert all(subprocess.check_output(["git","hash-object",str(p/(n+".json"))],text=True).strip()==v for n,v in h.latest["target"]["artifact_blob_shas"].items())
+          ctx=json.loads((p/"00_context.json").read_text())
+          rec=reconcile_payload({"current":{"review_status":"再レビュー待","latest_review_seq":3},"review":{"latest":h.latest,"target_relation":"exact","issues":[]},"events":{},"context":ctx})
+          assert rec["outcome"]=="UPDATE" and rec["changes"]["Review Status"]=="完了"
+          print("RECONCILE_DATA "+json.dumps(rec,ensure_ascii=False))
+          proj=asdict(build_review_projection(h.latest))
+          print("REVIEW_PROJECTION_DATA "+json.dumps(proj,ensure_ascii=False))
+          answer=render_working_answer_section(json.loads((p/"30_analysis.json").read_text()))
+          for i in range(0,len(answer),1800):
+              print("ANSWER_CHUNK "+json.dumps(answer[i:i+1800],ensure_ascii=False))
+          print("ANSWER_CHARS "+str(len(answer)))
+          PY
