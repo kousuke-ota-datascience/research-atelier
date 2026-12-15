@@ -265,6 +265,24 @@ class WorkingAnswerPatchTests(unittest.TestCase):
         a = {"working_answer": {"text": "**emphasis**"}}
         self.assertEqual(working_answer_projection_state(render_working_answer_section(a).replace("*", r"\*"), a), "STALE")
 
+    def test_headerless_continuation_rows_are_rendered_without_content_change(self):
+        raw = "| Method | Result |\n| --- | --- |\n| a | b |\n\n| c | d |\n| e | f |"
+        a = {"working_answer": {"text": raw}}
+        rendered = render_working_answer_section(a)
+        self.assertEqual(rendered, "# Working Answer\n## Answer\n" + raw.replace("\n\n", "\n"))
+        self.assertEqual(a["working_answer"]["text"], raw)
+        self.assertEqual(working_answer_projection_state(rendered.replace("| c | d |", "| c | z |"), a), "STALE")
+        independent = raw.replace("| c | d |", "| C | D |\n| --- | --- |")
+        self.assertIn("\n\n| C | D |", render_working_answer_section({"working_answer": {"text": independent}}))
+
+    def test_cjk_literal_footnote_marker_readback(self):
+        a = {"working_answer": {"text": "直接*は注記、隣接*は推定。\n\n| Role | Note |\n| --- | --- |\n| 直接* | 隣接* |"}}
+        rendered = render_working_answer_section(a)
+        readback = rendered.replace("*", r"\*")
+        self.assertEqual(working_answer_projection_state(readback, a), "CURRENT")
+        self.assertEqual(working_answer_projection_state(readback.replace("推定", "確定"), a), "STALE")
+        self.assertEqual(working_answer_projection_state(readback.replace("隣接", "直接"), a), "STALE")
+
     def test_duplicate_target_heading_blocks_projection(self):
         body = "# Working Answer\nold one\n\n# Notes\nkeep\n\n# Working Answer\nold two"
         with self.assertRaises(DuplicateWorkingAnswerSectionError):

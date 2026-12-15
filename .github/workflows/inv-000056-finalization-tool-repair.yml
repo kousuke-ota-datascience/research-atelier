@@ -1,0 +1,45 @@
+name: INV-000056 projection and case adapter regression
+on:
+  push:
+    branches: [inv-000056-finalization-tool-repair]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - run: python -m unittest discover -s tests -p test_working_answer_projection.py
+      - run: python -m unittest discover -s tools/case_collection/case_assessments -p 'test_*.py'
+      - name: Render updated projection and preflight accepted case parser
+        env:
+          PYTHONPATH: src:tools/case_collection/case_assessments
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from research_atelier.projection.working_answer import render_working_answer_section
+          from exploratory_category_adapter import definitions,parse_cases
+          from build import require,lineage
+          p=Path("investigations/INV-000056")
+          read=lambda n:json.loads((p/n).read_text())
+          a=read("30_analysis.json")
+          c=read("00_context.json")
+          e=read("10_evidence.json")
+          s=read("20_synthesis.json")
+          cases=parse_cases(a["working_answer"]["text"],definitions(c,require),a["working_answer"]["knowledge_unit_refs"],{x["knowledge_unit_id"]:x for x in s["knowledge_units"]},{x["evidence_id"]:x for x in e["evidence_items"]},{x["source_id"]:x for x in e["sources"]},require=require,lineage=lineage)
+          assert len(cases)==19 and sum(len(x["factor_assessments"]) for x in cases)==190
+          print("CASE_PREFLIGHT PASS")
+          answer=render_working_answer_section(a)
+          # Explicit transport escaping of the two reviewed footnote markers
+          answer=answer.replace("直接*",r"直接\*").replace("隣接*",r"隣接\*")
+          for i in range(0,len(answer),1800):
+              print("ANSWER_CHUNK "+json.dumps(answer[i:i+1800],ensure_ascii=False))
+          print("ANSWER_CHARS "+str(len(answer)))
+          PY
