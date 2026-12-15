@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000056",
   "rq_id": "RQ-000054",
-  "snapshot_at": "2026-12-15T15:50:08.420Z",
+  "snapshot_at": "2026-12-15T16:10:49.390Z",
   "sources": [
     {
       "source_id": "SRC-000409",
@@ -184,6 +184,15 @@
       },
       "accessed_at": "2026-12-15T15:46:00Z",
       "notion_url": "https://app.notion.com/p/437e5855be398145aefec067ec1612c3"
+    },
+    {
+      "source_id": "SRC-000429",
+      "source_revision": {
+        "commit_sha": "83fbaa969d1bb871a520d620eca9452ee1cd0a3a",
+        "blob_sha": "51cc650fbb2edabd0ac7c99565a39a577945a1a7"
+      },
+      "accessed_at": "2026-12-15T16:02:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398121912ddda728320284"
     }
   ],
   "evidence_items": [
@@ -501,8 +510,8 @@
     },
     {
       "evidence_id": "E0025",
-      "content": "ケーススタディのRUL比較で改良モデルの最適化を示したと著者は報告した。公開抜粋には定量的比較値がない。",
-      "source_locator": "Introduction; Section 4 description",
+      "content": "ケーススタディで許容故障閾値を設定して3モデルのRULを比較し、Copula型のdeviation 0.5を報告。指標定義・単位・閾値の数値は取得範囲で未確認。",
+      "source_locator": "Abstract; §4 Case study",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000414",
@@ -1177,8 +1186,8 @@
     },
     {
       "evidence_id": "E0077",
-      "content": "著者はaccuracy 99.93%、recall 99.86%、F1 99.89%を報告した。これらは分類指標である。",
-      "source_locator": "Abstract",
+      "content": "Abstractはaccuracy 99.93%、recall 99.86%、F1 99.89%と表記するが、Table 5の99.93%は漏洩クラスprecisionで、残り2値は非漏洩クラスの指標である。",
+      "source_locator": "Abstract; §4.4 Table 5",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000424",
@@ -1458,6 +1467,799 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/437e5855be39815fa0cac377baf3ee51",
           "title": "EV-001223"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0099",
+      "content": "VCRの公称サイズは1/4、1/2、1 inch。シールは316Lステンレス鋼と銀めっきNi、各サイズ・材種の5組で計30組。",
+      "source_locator": "§3 Requirements; §7 Table 1",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fb8ec4cd2dd1151a91",
+          "title": "EV-001224"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0100",
+      "content": "試験要求は常温295 Kから極低温20–30 K、ヘリウム400–420 psig（27.5–29 bar）。振動試験は常温・無加圧。",
+      "source_locator": "§3 Requirements",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398126bddaca4f710a28dd",
+          "title": "EV-001225"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0101",
+      "content": "本試験の許容ヘリウム漏洩率は10⁻⁶ sccs。試験判定基準であって実測値、飛行機器一般の規格値、故障予測閾値ではない。",
+      "source_locator": "§3 Requirements; notes 1–2",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f98031d2059fb1c7f6",
+          "title": "EV-001226"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0102",
+      "content": "真空槽に置いた継手内部をHeで加圧し、INFICON UL 200質量分析計型漏洩検出器で槽側に出るHeを測定するinside-out方式。",
+      "source_locator": "§6; §6.1; Fig.7",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39818c9e4fc5eae485604f",
+          "title": "EV-001227"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0103",
+      "content": "温度T1冷凍機コールドチップ、T2アルミカップ、T3継手ナット、T4レデューサをシリコンダイオードで監視し、P1継手内圧、P2/P3真空槽圧を区別した。",
+      "source_locator": "§6.1; Fig.7",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981cbb4a5dc7fdf4db9e0",
+          "title": "EV-001228"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0104",
+      "content": "LabVIEWで弁操作、加圧・排気、データ収集、漏洩率上限による試験中止を自動化した。",
+      "source_locator": "§4; §6.3; §8",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981188560f2d31233ad9e",
+          "title": "EV-001229"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0105",
+      "content": "30継手・シール組は許容値以下と報告され、振動前後の極低温試験で典型的な実測漏洩率は10⁻⁹～10⁻¹⁰ sccs。要旨の倍率表現を全測定値と同一視しない。",
+      "source_locator": "§13 Summary",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398135aae2e1993efe682e",
+          "title": "EV-001230"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0106",
+      "content": "銀めっきNiは低漏洩率を示し、ステンレス鋼はより頑健と報告。Niリングの組立時損傷による漏洩逸脱が2件あった。",
+      "source_locator": "Executive Summary; §10.7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398121b9fbd6e31a883fb8",
+          "title": "EV-001231"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0107",
+      "content": "ASTM F1387-19の部分試験で完全な認定は範囲外。温度センサの脱落による誤読や真空系の圧力干渉があり、組立前の表面検査等を推奨した。",
+      "source_locator": "§1; §12; §13",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981efa7ebf7e9a397296a",
+          "title": "EV-001232"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0108",
+      "content": "P1 EATCSで2011年に微小漏洩が観察され、2013年以降漏洩速度が加速した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000410",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fea03fe0c9ad1ccd8f",
+          "title": "EV-001233"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0109",
+      "content": "2017年に対象ラジエータと2本のジャンパーホースを遠隔隔離してアンモニアを排出すると漏洩が停止した。回収品を地上で試験・分解・評価（TT&E）した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000410",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d3af05d3394b73c009",
+          "title": "EV-001234"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0110",
+      "content": "独立した単相機械ポンプ式アンモニアループのP1側で、稼働約5年後に圧力・冷媒量テレメトリから緩慢漏洩を検出した。",
+      "source_locator": "Abstract; ICES-2022-145",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811c826ee9da5be33670",
+          "title": "EV-001235"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0111",
+      "content": "RELLの分圧走査でラジエータへの供給・戻りジャンパーに範囲を絞り、船外活動中のHD映像でそこからのアンモニア粒子を観察した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981eb8d8cedacbd44d283",
+          "title": "EV-001236"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0112",
+      "content": "地上回収品の校正済み漏洩試験により、戻りジャンパー片端のQuick Disconnectの2枚のシールが漏洩の大部分の経路と確認された。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b68578ffb8e566bfd3",
+          "title": "EV-001237"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0113",
+      "content": "戻り側QDを分解して目視・化学分析を行い、漏洩原因を評価した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981e2a7a5c3a7a3ca7cad",
+          "title": "EV-001238"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0114",
+      "content": "加速漏洩の最有力原因としてシール不具合、シール下のめっき剥離、軌道上熱サイクルによる剥離悪化の複合を推定した。各原因の単独因果寄与は確定していない。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39814890b2c14ca28c9b79",
+          "title": "EV-001239"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0115",
+      "content": "地上チームによる隔離・排出で漏洩停止、両ジャンパー回収・改修・再打上げまで実施。2022年の再設置は報告時点で予定であり完了実績ではない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000429",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a38576c3a1d5317750",
+          "title": "EV-001240"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0116",
+      "content": "静的漏洩測定に加えDMA、酸素透過、押込み弾性率測定を用いて酸素拡散律速酸化（DLO）と材料変化を評価した。部分除荷試験はEPDMを150℃で30–100日劣化させた範囲。",
+      "source_locator": "Table 2; §§3.4–3.5",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f2846de1b2843eaa00",
+          "title": "EV-001241"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0117",
+      "content": "150℃で劣化した非潤滑EPDMは184日で3試料とも全測定温度で気密喪失、125℃では545日後も20℃・60℃で気密を維持したが−40℃で2試料が非気密となった。",
+      "source_locator": "Fig.8; §3.3",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981528a41d370584ca0dc",
+          "title": "EV-001242"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0118",
+      "content": "潤滑EPDMは付着効果を除くと低温で早期に気密を失い得た。部分除荷法で対象EPDMの寿命判定を150℃・70日と定め、材料・形状への依存を明記した。",
+      "source_locator": "Figs.15–16; Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811a996ae57cf4726ec5",
+          "title": "EV-001243"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0119",
+      "content": "中国の海底配管の実データと記述統計を説明例に使用した。X80鋼、28 km、肉厚11.1 mm、外面防食塗装と犠牲陽極を併用。",
+      "source_locator": "§4 Case study (publisher preview)",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b983e5cccc2ef073b3",
+          "title": "EV-001244"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0120",
+      "content": "許容故障閾値を設定して3種の確率過程モデルを比較した。取得範囲では閾値の数値・比較3モデルの厳密な定義・時系列分割は未確認。",
+      "source_locator": "Abstract; §3 Methodology",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981008213cc053b0d89d2",
+          "title": "EV-001245"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0121",
+      "content": "Copulaモデルの予測について著者はdeviation 0.5を報告したが、取得範囲で指標定義・単位・分母が確定できないため精度百分率や時間誤差と解釈できない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f6b17ffc8b208397ee",
+          "title": "EV-001246"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0122",
+      "content": "非加熱実原油管は154 km、外径610 mm・肉厚7.1 mm。冬季地中温度は4区間で7.1、4.0、2.3、6.6℃、Table 5の運転流量は480 m³/h。",
+      "source_locator": "§2.2 Field description; Table 5",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398165b2f0f79a4f1353fe",
+          "title": "EV-001247"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0123",
+      "content": "流動ループで試験区間と参照区間の差圧から平均堆積厚さを逆算し、経時変化を追跡した。実配管の直接厚さ計測とは異なる。",
+      "source_locator": "§2 experimental methods",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fba9a2d3499360f022",
+          "title": "EV-001248"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0124",
+      "content": "夏季のモデル総堆積体積195.6 m³、実ピギング除去量約176.4 m³を報告し、著者の相対誤差表記は−10.9%。符号定義を独自に置き換えない。",
+      "source_locator": "Table 6; §4; Summary",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816fbd86d2f387321258",
+          "title": "EV-001249"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0125",
+      "content": "ピグの除去効率は不確かであるが、1回のピギング後に運転圧力が目標値へ回復したことを除去の補助根拠とした。",
+      "source_locator": "§4 Field validation",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39819999c1df5fef485cc2",
+          "title": "EV-001250"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0126",
+      "content": "モデルをループ実験データおよびOLGA計算と比較し、実験値との差が20%以内と著者は報告。誤差指標の厳密な分母・サンプル数・実機未来窓の検証は取得範囲で未確認。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fda56bea95b22f09ba",
+          "title": "EV-001251"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0127",
+      "content": "公表された凍結防止基準の限界流速と数値結果を比較し、入口圧一定での完全閉塞時間を別の危険側基準として計算した。",
+      "source_locator": "§1; §5.3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810bb2e3ebd45b0c06a2",
+          "title": "EV-001252"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0128",
+      "content": "層流仮定でRe上限3000とし、閉塞時間はRe増加とともに大きくなることを報告。緩やかな氷成長ではP\\*=Re/Z\\_Lで簡略整理した。",
+      "source_locator": "§5.3; Figs.9–11",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816f8774c0cc3bd7ee2d",
+          "title": "EV-001253"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0129",
+      "content": "段付き304SS管の内壁に放電加工で初期欠陥を導入して亀裂進展を試験した。自然微小亀裂の初発検知ではない。",
+      "source_locator": "Materials and manufacture of specimen",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ada1cce9dad0bc112c",
+          "title": "EV-001254"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0130",
+      "content": "冷却速度の低下で亀裂進展速度が低下し指数関係を報告。母材・溶接部とも粒内亀裂とすべり酸化機構、粗粒・残留ひずみの大きな溶接部では進展速度が高かった。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398168b93ddeae733e567e",
+          "title": "EV-001255"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0131",
+      "content": "熱機械連成有限要素解析にABAQUS、3次元亀裂進展にFRANC3Dを使用し、実験結果でモデルを修正した。",
+      "source_locator": "Numerical simulation method; Fig.7",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398125b1e0eb957cd98d9c",
+          "title": "EV-001256"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0132",
+      "content": "4実験キャンペーン、初期圧力2/4/6/8/10 bar、漏洩径0.25/0.5/1/2/4/5 mm、初期温度18–25℃、水素初期質量流量0.42/1.0 g/s、窒素0.42 g/sを扱った。",
+      "source_locator": "§4 Results and discussion",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398196aae2cac2f3684618",
+          "title": "EV-001257"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0133",
+      "content": "小漏洩径0.25・0.5 mmで圧力降下後の振動が顕著、高初期圧力で増大。4・5 mmでは急速な圧力低下。漏洩後の観測であり発生前予測ではない。",
+      "source_locator": "§4.1.1",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398121bd63c61ee62c1f4e",
+          "title": "EV-001258"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0134",
+      "content": "仮想圧力12点はMPa、流量4点はkg/s。異常は全体フラグと漏洩・圧縮機故障・起動遅延、漏洩弁別フラグで表現した。",
+      "source_locator": "§3; Tables 1–2",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f29d12c99ec15c12dc",
+          "title": "EV-001259"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0135",
+      "content": "合成測定ノイズを持つ異常シナリオとノイズなし版、正常シナリオ、Simscapeモデルを公開。ラベルは異常注入の真値であり実設備自然故障の真値ではない。",
+      "source_locator": "§3.5; Table 3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810985cee9652b862ee2",
+          "title": "EV-001260"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0136",
+      "content": "RSF説明変数は管材、管長1–3627 m、管径20–2000 mm、既往破損数0–20、両端マンホール接続管数（各0–10）等。",
+      "source_locator": "Table 1",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810288dbf376571d3b5e",
+          "title": "EV-001261"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0137",
+      "content": "応答は破損時管齢とイベント1、または打切り時管齢とイベント0。観測時に未破損の右打切りを扱う。",
+      "source_locator": "§3.2; Table 1",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981eb97cdfce285a57703",
+          "title": "EV-001262"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0138",
+      "content": "Scikit-survival RSFの標準ハイパーパラメータを使用しチューニングせず。局所モデルは管データ80/20ランダム分割で15反復、globalは8事業者学習・除外した1事業者の無作為80%管を15反復評価。",
+      "source_locator": "§3.3; §4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981eb9635fd570e999097",
+          "title": "EV-001263"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0139",
+      "content": "3最大事業者を参照localモデルとし他8事業者を評価。C-indexと右打切り補正のIPCW C-indexを使用し、後者を重視した。",
+      "source_locator": "§3.3; §4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398109ba71fd8283abed83",
+          "title": "EV-001264"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0140",
+      "content": "1945年以降敷設の管路に限定した平均C-indexはlocal 0.82/global 0.80、IPCW C-indexはlocal 0.74/global 0.72。",
+      "source_locator": "§4.1 Fig.4 c,d",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a7ae7af67fb5c74bc6",
+          "title": "EV-001265"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0141",
+      "content": "参照事業者1/6/9の他事業者予測の平均IPCW C-indexは0.69/0.72/0.69、自己ネットワークは0.83/0.72/0.78。",
+      "source_locator": "§4.1 Fig.5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a58acfde491661ae88",
+          "title": "EV-001266"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0142",
+      "content": "ランダム分割は独立同分布を仮定する。C-indexは順位識別であり、時間誤差・確率校正・時系列前向き検証を示す指標ではない。",
+      "source_locator": "§4",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398110816fd26083ea51d2",
+          "title": "EV-001267"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0143",
+      "content": "外径1 inch単流式ループを使用し、LabVIEWで装置制御と自動データ記録を行った。",
+      "source_locator": "Abstract; Experimental setup",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981e79e92c2305971c458",
+          "title": "EV-001268"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0144",
+      "content": "低い水注入率で絞り近傍のハイドレート閉塞が早まった。著者は水滴界面積、混合物の熱容量、堆積物移送・剥離等を候補機構とした。",
+      "source_locator": "Abstract; discussion",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981798d4fc90d20680ae2",
+          "title": "EV-001269"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0145",
+      "content": "総120,000サンプル。漏洩なし、人工漏洩径0.5 mm、1.0 mmの識別を扱う。",
+      "source_locator": "§4.1–4.2; Fig.4",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981569edaec634aabb40a",
+          "title": "EV-001270"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0146",
+      "content": "時間順で訓練70%、検証10%、試験10%、残り10%を隣接データの混入防止のため除外。CEEMDANを各分割で独立適用したか、窓境界が厳密に因果的かは未確認。",
+      "source_locator": "§4.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ed9beefd1d27b20b89",
+          "title": "EV-001271"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0147",
+      "content": "分類はAdam、categorical cross-entropy、dropout 0.2、100 epochs、検証accuracy最大時のパラメータを試験評価に採用した。",
+      "source_locator": "§4.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981bd8c44e597237769bd",
+          "title": "EV-001272"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0148",
+      "content": "LSTM、BPNN、CNN、Transformer、GRU、Transformer-LSTMを比較。漏洩有無・規模分類と濃度時系列の回帰評価を別に実施した。",
+      "source_locator": "§4.4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39815caf5bf63e634103f0",
+          "title": "EV-001273"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0149",
+      "content": "Table 5はバッチサイズ64/128/256別のprecision・recall・F1。99.93%は漏洩クラスBS=256のprecision、99.86% recallと99.89% F1は非漏洩クラスBS=256の値。Abstractのaccuracy 99.93%という表現とは指標名称が異なる。",
+      "source_locator": "§4.4 Table 5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b2b351fc1a3c694611",
+          "title": "EV-001274"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0150",
+      "content": "GL-TransLSTMの試験濃度回帰MSE 0.0024、MAE 0.0493、MAPE 0.1201。Transformer-LSTMは0.0035、0.0756、0.1601。GRUの試験MAPE 0.1084はGL-TransLSTMより小さく、全指標で最良とはいえない。単位・正規化・予測窓は取得範囲で確定できない。",
+      "source_locator": "§4.4 Tables 6–8",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398177b850c493fb40374b",
+          "title": "EV-001275"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0151",
+      "content": "アブレーションでbaseline試験MAE 0.0756、PAGA追加0.0648、全構成0.0493。CEEMDAN単独追加は性能がわずかに悪化したと著者は報告した。",
+      "source_locator": "§4.5 Table 9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39811b8261fb3819572166",
+          "title": "EV-001276"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0152",
+      "content": "PAGAは環境温度と圧力勾配をattentionの条件信号とし、PG-ASWは運転条件で窓長・特徴重みを変更。LSTM局所特徴とTransformer長期依存を残差接続・特徴結合で統合する。",
+      "source_locator": "§4.4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39814c8a1de5594b3ab9c0",
+          "title": "EV-001277"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0153",
+      "content": "呼び径100 mmの工業配管部分を試験対象とした。",
+      "source_locator": "Aim and scope of work",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398125b9a5ea6cb6a3daab",
+          "title": "EV-001278"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0154",
+      "content": "10万曲げサイクルで初期漏洩量から増加し、変位振幅0.4–0.6 mmでは約1桁の増加と気密クラス超過を報告。高振幅で安定化が早まる。",
+      "source_locator": "Conclusions; Summary",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fba645e59dedba2ab3",
+          "title": "EV-001279"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0155",
+      "content": "漏洩挙動の定量評価を中心とし、ガスケット内部構造損傷と漏洩安定化の関係の定性的検証を今後の課題とした。",
+      "source_locator": "Further research perspective",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000426",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39817e9b0dc7fab500545b",
+          "title": "EV-001280"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0156",
+      "content": "CSRは200℃・25%圧縮、材料別3試料を最長5か月測定。漏洩率は常温の圧力上昇法q=ΔpV/Δtで別試料3回の平均・標準偏差を算出した。",
+      "source_locator": "§2.3.5–2.3.6 Eq.3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398198b3f7cd0fea1972f1",
+          "title": "EV-001281"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0157",
+      "content": "未劣化シール漏洩率の10倍を許容上限に設定。FKM/FFKMの直前気密時CS75%/78%を基に、両材の保守的EOLを75%平衡CSとした。",
+      "source_locator": "§3.6–3.7 Fig.16",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39814299dcf272a6293657",
+          "title": "EV-001282"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0158",
+      "content": "FKMは225℃・21日で2.2×10⁻³ Pa m³/s、FFKMは300℃・4日で8.9×10⁻⁴ Pa m³/sに達して故障判定。漏洩は漸進的でなく急激に増えた。",
+      "source_locator": "§3.6 Fig.16",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981138393e1d03e16ec32",
+          "title": "EV-001283"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0159",
+      "content": "寿命外挿は試験済温度範囲に限定し、FFKMのArrhenius近似の適合が弱く追加温度試験を提案した。",
+      "source_locator": "§3.7",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000427",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398165a102e2b64b04ecc1",
+          "title": "EV-001284"
         }
       }
     }
