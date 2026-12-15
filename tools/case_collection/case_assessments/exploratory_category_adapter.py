@@ -60,6 +60,10 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
         refs = parse_refs(raw_refs, require)
         links = lineage(refs, kus, evidence, sources)
         require(set(refs) <= set(answer_refs), f"{cid}: case outside Working Answer references")
+        # Keep the declared role scope verbatim. A detailed unit may be
+        # explicitly cited by a category if it is case-labelled and its entire
+        # evidence lineage is already inside that declared case scope.
+        expanded_refs = list(refs)
         factors = []
         for line_no, raw in body[1:]:
             match = AXIS.fullmatch(raw)
@@ -72,7 +76,15 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
             groups = [m.group(1) for m in REFERENCE_GROUP.finditer(assessment)] + [raw_refs]
             row_refs = list(dict.fromkeys(k for group in groups for k in parse_refs(group, require)))
             row_links = lineage(row_refs, kus, evidence, sources)
-            require(set(row_links["knowledge_unit_refs"]) <= set(refs), f"{cid}/{ident}: outside case scope")
+            for ref in row_refs:
+                if ref in refs:
+                    continue
+                detail = kus[ref]
+                require(ref in answer_refs and detail.get("statement", "").startswith(cid + " ")
+                        and set(detail["evidence_refs"]) <= set(links["evidence_refs"]),
+                        f"{cid}/{ident}: outside case scope")
+                if ref not in expanded_refs:
+                    expanded_refs.append(ref)
             factors.append({"factor_id": ident, "factor_label": flabel, "canonical_status": None,
                             "applicability": None, "epistemic_status": None, "value": None,
                             "assessment_text": assessment, "limitations": None,
@@ -80,10 +92,11 @@ def parse_cases(text, framework, answer_refs, kus, evidence, sources, *, require
                             "analysis_line": line_no, **row_links})
         require([(r["factor_id"], r["factor_label"]) for r in factors] == expected,
                 f"{cid}: missing, duplicate, renamed or reordered category")
+        links = lineage(expanded_refs, kus, evidence, sources)
         cases.append({"case_id": cid, "name": name, "case_role": ROLE[label],
                       "canonical_case_role": label, "canonical_header": lines[pos],
                       "canonical_scope_line": body[0][1], "scope_analysis_line": body[0][0],
-                      "analysis_line": pos+1, "knowledge_unit_scope": refs,
+                      "analysis_line": pos+1, "knowledge_unit_scope": expanded_refs,
                       "evidence_refs": links["evidence_refs"], "source_refs": links["source_refs"],
                       "factor_assessments": factors})
     require(len({c["case_id"] for c in cases}) == len(cases), "duplicate case ID")

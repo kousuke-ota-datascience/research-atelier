@@ -97,6 +97,20 @@ def _render_plain_table_delimiters(text: str) -> str:
                 and all(len(row) == width for row in cells[2:])
             ):
                 lines[index + 1] = "| " + " | ".join(["---"] * width) + " |"
+                # A blank separator before headerless, equally wide continuation
+                # rows is a presentation break, not a new table. Keep every cell
+                # and row verbatim and join only a provably well-shaped run.
+                if end + 1 < len(lines) and not lines[end].strip() and lines[end + 1].startswith("|"):
+                    tail = end + 1
+                    while tail < len(lines) and lines[tail].startswith("|"):
+                        tail += 1
+                    continuation = lines[end + 1:tail]
+                    if all(row.endswith("|") and "\\" not in row and "`" not in row
+                           and len(row.split("|")[1:-1]) == width
+                           and not any(re.fullmatch(r":?-{3,}:?", c.strip()) for c in row.split("|")[1:-1])
+                           for row in continuation):
+                        del lines[end]
+                        end = tail - 1
                 if end < len(lines) and lines[end].strip() and not lines[end].startswith("#"):
                     lines.insert(end, "")
                     end += 1
@@ -222,7 +236,11 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
             if wanted.lstrip().startswith("|"):
                 # Accept only the observed numeric-comparison escape in a
                 # well-formed table data row; all cell text must still match.
-                if index not in table_rows or re.sub(r"\\<(?=\d|\.\d)", "<", observed) != wanted:
+                # Literal suffix footnote markers at the end of a table cell
+                # can be escaped by Notion. Do not normalize emphasis or cell content.
+                table_observed = re.sub(r"\\<(?=\d|\.\d)", "<", observed)
+                table_observed = re.sub(r"(?<=[\w])\\\*(?=\s*\|)", "*", table_observed)
+                if index not in table_rows or table_observed != wanted:
                     return False
                 continue
             # Only a literal label linked to itself is an auto-link candidate.
@@ -245,6 +263,10 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
                 # Notion escapes literal asterisks in prose formulas such
                 # as r*=... or [r*, ...]. Do not unescape emphasis markers.
                 observed = re.sub(r"(?<=[\w])\\\*(?=[=,\]）)])", "*", observed)
+            if observed != wanted:
+                # NFM escapes literal suffix markers in CJK prose. Only accept
+                # exact equality after removing that one representation escape.
+                observed = re.sub(r"(?<=[\u3040-\u30ff\u3400-\u9fff])\\\*(?=[\u3040-\u30ff\u3400-\u9fff]|\s|$)", "*", observed)
             if observed != wanted:
                 return False
         if fence:

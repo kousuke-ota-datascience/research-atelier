@@ -75,6 +75,25 @@ class ExploratoryCategoryTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.parse(text)
 
+    def test_explicit_case_labelled_detail_unit_within_declared_evidence_scope(self):
+        self.kus["K0003"] = {"statement": "C01 対象詳細", "evidence_refs": ["E0001"]}
+        self.refs.append("K0003")
+        changed = self.text.replace("対象の記述。（K0001）", "対象の記述。（K0001、K0003）")
+        case = self.parse(changed)[0]
+        self.assertEqual(case["canonical_scope_line"], "- 事例区分：直接事例（K0001）")
+        self.assertEqual(case["knowledge_unit_scope"], ["K0001", "K0003"])
+        self.assertEqual(case["evidence_refs"], ["E0001"])
+        self.assertEqual(case["factor_assessments"][0]["knowledge_unit_refs"], ["K0001", "K0003"])
+        for invalid in ({"statement": "C02 対象詳細", "evidence_refs": ["E0001"]},
+                        {"statement": "C01 対象詳細", "evidence_refs": ["E0002"]}):
+            self.kus["K0003"] = invalid
+            with self.assertRaises(ValueError):
+                self.parse(changed)
+        self.kus["K0003"] = {"statement": "C01 対象詳細", "evidence_refs": ["E0001"]}
+        self.refs.remove("K0003")
+        with self.assertRaises(ValueError):
+            self.parse(changed)
+
     def test_case_role_qualifier_preserves_original_and_scope(self):
         text = self.text.replace("隣接事例（K0002）", "隣接事例（難易度適合の比較方式。K0002）")
         case = self.parse(text)[1]

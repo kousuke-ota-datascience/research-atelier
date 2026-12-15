@@ -155,3 +155,6 @@ python tools/case_collection/case_assessments/build.py INV-000052 --check
 ```
 
 事例区分行では、直接／隣接ラベルとK参照の間の句点で終わる補足説明も許容する。補足を含む `canonical_scope_line` を原文のまま保持し、区分や根拠を補足から推測しない。
+
+
+INV-000056型の事例概要KU＋事例固有詳細KUの構成では、区分行のKUが詳細KUの全Evidenceを包含する場合に限り、カテゴリ行に明示された詳細KUを `knowledge_unit_scope` に加える。詳細KUのstatementは当該case IDと空白で始まり、Working Answerから参照され、全Evidenceが区分行のlineage内であることを必須とする。`canonical_scope_line` は区分行原文のまま保存し、範囲外Evidence・別事例ラベル・未参照KUは拒否する。既存の区分行内参照のみの出力は変更しない。意味論的な再分類やEvidence追加は行わない。
