@@ -1,0 +1,1169 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000056",
+  "rq_id": "RQ-000054",
+  "snapshot_at": "2026-12-15T15:40:57.074Z",
+  "sources": [
+    {
+      "source_id": "SRC-000409",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "1347ef19d2fdfb0c90cac84c2ec6e286013fc6fc"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be39817993f3df38b9b84d97"
+    },
+    {
+      "source_id": "SRC-000410",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "e0b08cc84301e7fe79a74cacc89dd225431b9d5c"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981af8228fe8572daa6e2"
+    },
+    {
+      "source_id": "SRC-000411",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "4bb1ae5cd285fac7d393cc24cf2b10159344956d"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398111a524e149ed0fc988"
+    },
+    {
+      "source_id": "SRC-000412",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "3876f03cd2ae2a79a47094f92ce48e08ea8b070d"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398117b174d66ca368e19c"
+    },
+    {
+      "source_id": "SRC-000413",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "14c26ab10a2fae454b96c564fcb9c9d8cedf3433"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981c5a8ddffee46491de3"
+    },
+    {
+      "source_id": "SRC-000414",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "840b63de6706f13df4b1c83ef81197fe2ebc8a64"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981b39ba4e6e73bdc3865"
+    },
+    {
+      "source_id": "SRC-000415",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "510da5df75bdcec5c249764c29c7514f639b127b"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398184863dcb4a07592ea0"
+    },
+    {
+      "source_id": "SRC-000416",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "78a645f390916ab096750e6cd061fa3852fd03a8"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981a984cdfe5581cf9622"
+    },
+    {
+      "source_id": "SRC-000417",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "d2ed6707846c801f375b55cfd3ca13f5251e022c"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981f6b045c32496f0942f"
+    },
+    {
+      "source_id": "SRC-000418",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "9b1774f71282b1eb0e15cf80622a30fed503dbaa"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981d4bba9e113175e30c0"
+    },
+    {
+      "source_id": "SRC-000419",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "e7adc6315d161af3561365a7943cbd4cdf65c878"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981edac5acfd77c192c2d"
+    },
+    {
+      "source_id": "SRC-000420",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "7cf7d248389b2e5234776f7a7263a9194bd3c26c"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398184b252f92dae32f83b"
+    },
+    {
+      "source_id": "SRC-000421",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "e4ce0d9375b2addd78f9755b9edda2f031ac2ec4"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398116a8aff726e5bd41f6"
+    },
+    {
+      "source_id": "SRC-000422",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "f6ccfd46b25b3f87c41a70aa606f19974201eb63"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be398153a8e5e2f4cb769491"
+    },
+    {
+      "source_id": "SRC-000423",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "cdaed3264f46bf8e3600c9d160993ef0115e057e"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be3981a3899fe56f43d3c5e7"
+    },
+    {
+      "source_id": "SRC-000424",
+      "source_revision": {
+        "commit_sha": "8d1bd4728a26e3261bd0fc4381f0d419430ef2e3",
+        "blob_sha": "0320c8b43410b53191aa125b9e369ae52e5a1d90"
+      },
+      "accessed_at": "2026-12-15T15:34:00Z",
+      "notion_url": "https://app.notion.com/p/437e5855be39817a88c8d298659cee30"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "NASAの極低温流体管理用継手試験は、VCR継手3サイズに各5試料、ステンレス鋼とNiのシールリングを組み合わせた計30試験体を対象とした。",
+      "source_locator": "Executive summary",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810980a6f3890b8c45e8",
+          "title": "EV-001126"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "熱真空試験で継手を極低温まで冷却し、ヘリウム加圧状態の漏洩率を校正済みヘリウム漏洩検出器で測定した。",
+      "source_locator": "Executive summary",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981968533daaa862d2dbf",
+          "title": "EV-001127"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "各構成に極低温熱サイクル2回、常温で打上げ振動プロファイル、追加の熱真空サイクル2回を順に適用した。",
+      "source_locator": "Executive summary",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398114b8e5d45ec4f2ccd2",
+          "title": "EV-001128"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "Niシールは漏洩率が低く、ステンレス鋼シールはより頑健であったと報告された。",
+      "source_locator": "Executive summary",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981608e34e235e080e72f",
+          "title": "EV-001129"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "NASAは宇宙飛行利用の可能性を示す一方、ASTM F1387-19等に基づく完全なqualificationには追加試験を推奨した。",
+      "source_locator": "Executive summary",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000409",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981faa841c16927325508",
+          "title": "EV-001130"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "ISSのP1外部能動熱制御系はアンモニアを冷媒とする。漏洩に伴い冷媒在庫は最終的に指数関数的に減少した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000410",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398118ae96d58baf27b5e8",
+          "title": "EV-001131"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "冷媒在庫低下により系統が運用不可能となる水準に達する懸念が報告された。",
+      "source_locator": "Abstract",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000410",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d4a6b9c5d4088d72ac",
+          "title": "EV-001132"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "RELLをISSロボットアームと地上遠隔操作で使用し、アンモニア漏洩を検知・局在化する方式を採用した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000410",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981859b28eb5f5e2b114d",
+          "title": "EV-001133"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "RELLの軌道上運用は2016年11月下旬に開始され、ISS外部環境の特性把握後に外部能動熱制御系を調査した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000411",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b590fed5d785b66178",
+          "title": "EV-001134"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "既知の小規模アンモニア漏洩に関連するアンモニアを検出し、P1側のRBVM 1付近で圧力信号が最も高かった。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000411",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a0b684f50cde4a3f60",
+          "title": "EV-001135"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "HNBRおよびEPDMのOリングを圧縮状態で125℃・150℃、最長1.5年間促進劣化させ、潤滑有無を含む静的漏洩試験を行った。",
+      "source_locator": "Abstract; Introduction",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810e8077ceac92c6e6a9",
+          "title": "EV-001136"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "圧縮応力緩和はシール力の低下、圧縮永久ひずみは残存復元性の指標として扱われた。",
+      "source_locator": "Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981298716cde3ec0ca87f",
+          "title": "EV-001137"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "静的条件ではシール力がほぼゼロでも気密を維持し得るため、材料物性の劣化のみでは漏洩による機能喪失時点を特定できない。",
+      "source_locator": "Introduction",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981bba2f5d69c6ec278c4",
+          "title": "EV-001138"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "微小かつ急速な部分除荷として圧縮率を約25%から23%に1秒未満で変化させ、シールが追従できるかを調べる漏洩試験を導入した。",
+      "source_locator": "Introduction; modified leakage test",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816c9ee1e6f58c370a25",
+          "title": "EV-001139"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "EPDMの寿命判定状態において、圧縮永久ひずみ・圧縮応力緩和・破断伸びに約85–90%の顕著な変化が対応したと報告された。",
+      "source_locator": "Conclusions",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981e99e19fbcfd56da666",
+          "title": "EV-001140"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "著者は材料、形状、用途条件に合わせて部分除荷試験を調整し、用途固有の寿命判定基準を定める方法を提示した。",
+      "source_locator": "Conclusions",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000412",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398150af43e7ea6e7a91b4",
+          "title": "EV-001141"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "配管の疲労亀裂進展予測に粒子フィルタ、Paris則、API 579の応力拡大係数モデルを統合したPythonツールを開発した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000413",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ad9516d82cbee5c188",
+          "title": "EV-001142"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "計測ノイズを含む亀裂寸法から現時点の亀裂寸法と疲労モデルパラメータを同時推定する。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000413",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c18d21f337c16aac74",
+          "title": "EV-001143"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "ILI計測を模擬するため、2水準の加法性ガウス白色ノイズを付与した擬似亀裂寸法データを生成した。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000413",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981aaa3d4c115ce628ed4",
+          "title": "EV-001144"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "ノイズを含む計測や初期モデルの予測に比べ、亀裂状態・モデルパラメータを精度よく推定できたと著者は報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000413",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398156b6d0e1b195fd96c4",
+          "title": "EV-001145"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "推定済み状態・パラメータをParis則に入力して将来亀裂軌跡を予測し、計測が増えると予測の信頼性が向上したと報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000413",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398105a912d268a2923ad7",
+          "title": "EV-001146"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "海底配管の腐食劣化をガンマ過程、疲労亀裂進展をWiener過程で表現する確率モデルを構築した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816c8768c34ab4580930",
+          "title": "EV-001147"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "腐食と疲労の依存構造をcopulaで結合し、周辺分布から多変量劣化分布を構成した。",
+      "source_locator": "Abstract; Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39819e9f5fdf84dac71642",
+          "title": "EV-001148"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "粒子フィルタとKalmanフィルタを反復利用して潜在層パラメータと劣化状態を更新し、RULを予測する。",
+      "source_locator": "Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981de8756f18a67e60e14",
+          "title": "EV-001149"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "ケーススタディのRUL比較で改良モデルの最適化を示したと著者は報告した。公開抜粋には定量的比較値がない。",
+      "source_locator": "Introduction; Section 4 description",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000414",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981d189bcdf6f6cad4811",
+          "title": "EV-001150"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "中国の非加熱原油輸送管由来の試料はWAT 35℃、ゲル化点−8℃、ワックス含量約5.6 wt%であった。",
+      "source_locator": "Fluid properties",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981368c3ce115095d6734",
+          "title": "EV-001151"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "実管路の季節条件を模擬する流動ループ実験で堆積と剥離を調べた。",
+      "source_locator": "Abstract; Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981abb6a4e810b2b69cea",
+          "title": "EV-001152"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "有効ワックス析出・堆積比の概念を用いた相関モデルで管軸方向の堆積プロファイルを推定する。",
+      "source_locator": "Modeling wax deposition growth; Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c68a6eeab20296283d",
+          "title": "EV-001153"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "実設備のピグ前方に生じる堆積物混合油の粘度を測り、除去された堆積物量を評価する検証方法を設計した。",
+      "source_locator": "Abstract; Field test validation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398173b0a8d0d71513ab22",
+          "title": "EV-001154"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "モデルによる堆積物量予測の実測比較相対誤差は−10.9%と報告された。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39815f8021f3c75b74ec3e",
+          "title": "EV-001155"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "堆積分布予測と実管路ピギングを組み合わせ、ピギング頻度最適化の根拠に用いた。",
+      "source_locator": "Introduction; Summary and conclusion",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f8ad64f19f0aceff6f",
+          "title": "EV-001156"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "著者は実生産配管では非定常条件や計装不足により検証データの取得が難しいと指摘した。",
+      "source_locator": "Introduction",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000415",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a98dfad171c1f2e838",
+          "title": "EV-001157"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "定常二流体モデルで流動様式・液ホールドアップ・圧力勾配を求める流体力学モジュールを設けた。",
+      "source_locator": "Model construction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398171a577ff32c7a40fc1",
+          "title": "EV-001158"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "熱収支と摩擦発熱を考慮した熱移動モジュールをワックス堆積モデルと結合した。",
+      "source_locator": "Model construction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398103b999ed6ca79a69f3",
+          "title": "EV-001159"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "油水混合槽、圧縮機、ポンプ、恒温系、二重管ループ、計測・データ監視機器からなる多相流実験装置を用いた。",
+      "source_locator": "Experimental facility",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39812f818bcd39d7662df9",
+          "title": "EV-001160"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "流動様式別の実験比較では層状・環状流で気相流速増加に伴い堆積速度が低下し、スラグ流では逆の傾向を示した。",
+      "source_locator": "Validation of modeling with loop experiment",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398181926cef7b96acd195",
+          "title": "EV-001161"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "圧力・温度場、流動様式、堆積厚さを予測し、ピギング間隔の最適化に接続する方法を提案した。",
+      "source_locator": "Abstract; Conclusion",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000416",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981ad9a25e2f43dc1f3cc",
+          "title": "EV-001162"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "外部から冷却される水配管内の層流を対象に、運動方程式とエネルギー輸送方程式を有限要素法で解いた。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39819a9121c5ad7d22adc2",
+          "title": "EV-001163"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "固定計算格子上の固液界面を追跡し、凍結に起因する圧力損失を考慮して非定常凍結過程を数値解析した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816a9cbccea7d696b742",
+          "title": "EV-001164"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "冷却条件、入口流速・温度、凍結開始位置の関係から凍結回避の限界流速を示した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398167b039f9a22fdf6732",
+          "title": "EV-001165"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "入口圧一定条件で完全氷閉塞までの時間を計算し、無次元パラメータで所定時間内の閉塞条件を表現した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000417",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810b833aea097fa109d2",
+          "title": "EV-001166"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "小流量の水配管2サイズを対象とし、流量範囲4.0×10⁻⁷–7.1×10⁻⁶ m³/sで凍結現象を調べた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000418",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39814cbad9ff6810a300e1",
+          "title": "EV-001167"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "内壁温度−2〜−3℃の条件で凍結が発生したと報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000418",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981219784c2ec008ebb03",
+          "title": "EV-001168"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "冷壁と水との接触時間が長いほど凍結しやすいと報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000418",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981eab6c5dbd8ffaf624a",
+          "title": "EV-001169"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "内壁温度が−3℃未満の試験条件では少量連続通水では凍結を回避できず、排水・加温等の対策が必要とした。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000418",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981b787e9ddcf2b9d0f8a",
+          "title": "EV-001170"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "原子力プラント一次系を模擬する高温加圧水中で304SS段付き管の母材・溶接部を対象とした。",
+      "source_locator": "Abstract; Highlights",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981adbcfed7637bc3f741",
+          "title": "EV-001171"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "改造した二重ループ循環水装置で過渡温度変化を加え、管構造の熱腐食疲労亀裂進展速度を実験で求めた。",
+      "source_locator": "Abstract; Highlights",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a3a3fbcb068f06645c",
+          "title": "EV-001172"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "熱・機械連成有限要素解析と3次元亀裂進展解析を組み合わせ、段付き管の熱疲労亀裂進展・寿命を計算し、実験結果でモデルを修正した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981deba33e6d798238863",
+          "title": "EV-001173"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "冷却速度と亀裂進展速度の関係をモデル化したと報告した。",
+      "source_locator": "Highlights",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000419",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398134bef6eb78ee82107b",
+          "title": "EV-001174"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "長さ約42 m、内径9 mmのステンレス鋼試験配管を使用し、2か所の人工漏洩位置を設定した。",
+      "source_locator": "§2.1 Experimental setup",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c1976bf231268532d0",
+          "title": "EV-001175"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "漏洩位置前後に圧力変換器、入口出口にCoriolis質量流量計を配置した。",
+      "source_locator": "§2.1 Experimental setup",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a69c5ec42410ad155b",
+          "title": "EV-001176"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "複数の圧力・漏洩径・流量条件で水素・窒素の漏洩実験を行った。漏洩前30–60秒はほぼ定常状態を確保した。",
+      "source_locator": "§2.1 Experimental setup",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c9b5defdc7a07929f1",
+          "title": "EV-001177"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "フィルタ処理した圧力の時間微分から負圧波の最初の圧力降下、振幅、振動継続時間を抽出して漏洩位置を推定した。",
+      "source_locator": "§3.1–3.4; Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398177b6dbfb0ee1fc3876",
+          "title": "EV-001178"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "移動平均、Gaussian、Savitzky–Golayを比較し、著者はSavitzky–Golayが入力の高周波的特徴をより保持したと説明した。",
+      "source_locator": "§3.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39819b933de92b5dcace3d",
+          "title": "EV-001179"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "漏洩局在化精度は15 mm（2.5%）と報告された。",
+      "source_locator": "Abstract; Highlights",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398163a1b2e7434cb8e8f5",
+          "title": "EV-001180"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "初期流量・漏洩断面積の条件で負圧波特徴が変化し、サンプリング率を上げると位置推定精度が改善すると報告された。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000420",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981fe85c6f6d1f1b6d569",
+          "title": "EV-001181"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "MATLAB/Simscapeの水素輸送ネットワークから12点の仮想圧力・4点の仮想質量流量を生成した。",
+      "source_locator": "§3.1; Table 1",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810fa12df06ccbff9ee1",
+          "title": "EV-001182"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "3種類の取出位置トポロジー、起動・過渡・定常・停止の4運転相を含む。1シナリオは約20000秒、サンプリング間隔は約1秒である。",
+      "source_locator": "§3.1; §3.3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810eb2c4c1cd43aea4bd",
+          "title": "EV-001183"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "漏洩、圧縮機故障、起動遅延の注入異常に二値ラベルを付け、漏洩位置別ラベルも保持した。",
+      "source_locator": "Tables 1–2",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398113b93ff89391a298d3",
+          "title": "EV-001184"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "測定不確実性を模擬するガウス白色ノイズを付加し、ノイズなし版も提供した。",
+      "source_locator": "§3.5; Table 3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398173910fe1604aaeb8f9",
+          "title": "EV-001185"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "複数取出枝の同時活性化は数値安定性のため対象外で、パラメータが実設備を完全再現するとは主張していない。",
+      "source_locator": "Value of the Data; §3.1",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39813792aef9ccca5d2bd7",
+          "title": "EV-001186"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "合成データとシミュレーションファイルはZenodo 10.5281/zenodo.17871393で提供され、CSV・Parquet形式を含む。",
+      "source_locator": "Specifications Table; Data Availability",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000421",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398159a8fce840d21be52b",
+          "title": "EV-001187"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "ノルウェーの9水道事業者の配管データを用いた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981f9a0b4c69b9573e751",
+          "title": "EV-001188"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "Random Survival Forestを用いて複数事業者データを併合したglobalモデル9個と個別事業者のlocalモデル9個を学習した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39813bb708eae1a2eac3a8",
+          "title": "EV-001189"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "左切断された破損履歴と破損データ不足に対する前処理を検討した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981dbb3f7c4cedde930ca",
+          "title": "EV-001190"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "学習に含まれない事業者を対象にglobalモデルと3個のlocalモデルを評価した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981358134da0743d7a22c",
+          "title": "EV-001191"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "globalモデルは他事業者で十分な予測精度を示し、代表性と情報量が十分な単独事業者のlocalモデルも同程度の精度を示したと著者は報告した。",
+      "source_locator": "Abstract; Highlights",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39810db381cd6f2e58f307",
+          "title": "EV-001192"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "過去の管破損は次回破損までの時間に最も強い指標で、破損歴の有無で生存曲線が大きく異なると報告した。",
+      "source_locator": "Abstract; Highlights",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a3a133dc62b33cb00d",
+          "title": "EV-001193"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "著者にはデータ共有の許可がない。",
+      "source_locator": "Data availability",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000422",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398154999ae96057eb7cc4",
+          "title": "EV-001194"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "メタン・エタン混合物のJoule–Thomson膨張を単流式実験ループで調べた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39812e85abce80231f30b4",
+          "title": "EV-001195"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "絞り部の上流・下流に圧力および温度センサーを設け、圧力勾配と温度変化を記録した。",
+      "source_locator": "Pressure and temperature trend; Fig. 12",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39815493efdd9db4612f7e",
+          "title": "EV-001196"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "圧力信号でハイドレート閉塞箇所を推定し、差圧計を用いることで位置推定が細かくなったと報告した。",
+      "source_locator": "Experiments 18–20; downstream test section figure",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981868708cede729e0206",
+          "title": "EV-001197"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "著者は弁差圧の監視と発生する温度差の予測が固体閉塞の防止に重要と指摘した。",
+      "source_locator": "Discussion",
+      "note_type": "Claim",
+      "provenance": {
+        "source_id": "SRC-000423",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398116ba98dde21acd2cbc",
+          "title": "EV-001198"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "天然ガス配管の正常・漏洩条件のデータを取得し、正常条件では温度24.5℃、圧力0.3 MPa、流量60 m³/h、測定間隔5分とした。",
+      "source_locator": "Experimental data collection",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a5b2aaca63779ad5bb",
+          "title": "EV-001199"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "メタン濃度、温度、圧力の多変量データを評価に用いた。",
+      "source_locator": "Abstract",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981a18f74f509e61100b2",
+          "title": "EV-001200"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "CEEMDANによる多尺度分解、LSTM・Transformer、拡散物理を組み込むゲート付き注意、適応スライディング窓を組み合わせたGL-TransLSTMを提案した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be3981c4801fd385296a5920",
+          "title": "EV-001201"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "著者はaccuracy 99.93%、recall 99.86%、F1 99.89%を報告した。これらは分類指標である。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be39816e95e7d96190c475c4",
+          "title": "EV-001202"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "濃度信号系列の微小変動を分析して漏洩状態を識別する検知システムを構成した。",
+      "source_locator": "Model description",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000424",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/437e5855be398100bf1aea9b91f40323",
+          "title": "EV-001203"
+        }
+      }
+    }
+  ]
+}
