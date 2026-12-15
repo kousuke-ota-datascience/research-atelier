@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000420",
+  "notion_url": "https://app.notion.com/p/437e5855be398184b252f92dae32f83b",
+  "title": "Experimental study on hydrogen pipeline leakage: Negative pressure wave characteristics and inline detection method",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Loss Prevention in the Process Industries",
+  "authors": null,
+  "year": 2024,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0950423024002109",
+  "doi": "10.1016/j.jlp.2024.105452",
+  "reliability_note": "出版社公開本文抜粋。人工漏洩後の検知・位置推定。"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000412",
+  "notion_url": "https://app.notion.com/p/437e5855be398117b174d66ca368e19c",
+  "title": "Analysis of O-Ring Seal Failure under Static Conditions and Determination of End-of-Lifetime Criterion",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Polymers",
+  "authors": "Anja Kömm­ling; Matthias Jaunich; Payam Pourmand; Dietmar Wolff; Mikael Hedenqvist",
+  "year": 2019,
+  "url": "https://www.mdpi.com/2073-4360/11/8/1251",
+  "doi": "10.3390/polym11081251",
+  "reliability_note": "公開本文抜粋・抄録。加速劣化試験、実設備故障予測ではない。"
+}

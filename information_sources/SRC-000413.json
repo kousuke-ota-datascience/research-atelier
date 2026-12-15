@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000413",
+  "notion_url": "https://app.notion.com/p/437e5855be3981c5a8ddffee46491de3",
+  "title": "Stochastic filter-based fatigue crack growth prediction for pipelines considering unknown model parameters and measurement uncertainty",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Pipeline Science and Engineering",
+  "authors": null,
+  "year": 2022,
+  "url": "https://www.sciencedirect.com/science/article/pii/S2667143321000755",
+  "doi": null,
+  "reliability_note": "公開抄録。擬似計測データによる実証。"
+}

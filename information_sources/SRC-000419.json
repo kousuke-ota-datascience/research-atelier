@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000419",
+  "notion_url": "https://app.notion.com/p/437e5855be3981edac5acfd77c192c2d",
+  "title": "Thermal corrosion fatigue crack growth behavior and life prediction of 304SS pipeline structures in high temperature pressurized water",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Engineering Failure Analysis",
+  "authors": null,
+  "year": 2024,
+  "url": "https://www.sciencedirect.com/science/article/pii/S135063072400270X",
+  "doi": null,
+  "reliability_note": "出版社公開抄録・highlights。"
+}

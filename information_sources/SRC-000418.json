@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000418",
+  "notion_url": "https://app.notion.com/p/437e5855be3981d4bba9e113175e30c0",
+  "title": "A Study of Freezing Phenomena in a Pipe with Small Amount of Water Flow Rate",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Kagaku Kogaku Ronbunshu",
+  "authors": "Mitsuhiro Ohta; Kensuke Maruya; Yutaka Yoshida",
+  "year": 2009,
+  "url": "https://www.jstage.jst.go.jp/article/kakoronbunshu/35/1/35_1_191/_article/-char/en",
+  "doi": "10.1252/kakoronbunshu.35.191",
+  "reliability_note": "J-STAGE公開抄録。"
+}

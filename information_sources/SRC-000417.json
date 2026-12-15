@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000417",
+  "notion_url": "https://app.notion.com/p/437e5855be3981f6b045c32496f0942f",
+  "title": "A Numerical Analysis on Freezing Behavior of Flowing Water inside a Pipe Cooled from Surroundings",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Transactions of the Japan Society of Refrigerating and Air Conditioning Engineers",
+  "authors": "Ryoichi Chiba; Masaaki Izumi",
+  "year": 2006,
+  "url": "https://www.jstage.jst.go.jp/article/tjsrae/23/1/23_1_25/_article/-char/en",
+  "doi": "10.11322/tjsrae.23.25",
+  "reliability_note": "J-STAGE公開抄録。数値解析。"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000414",
+  "notion_url": "https://app.notion.com/p/437e5855be3981b39ba4e6e73bdc3865",
+  "title": "A stochastic model for RUL prediction of subsea pipeline subject to corrosion-fatigue degradation",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Process Safety and Environmental Protection",
+  "authors": "Ziyue Han; Xinhong Li; Guoming Chen",
+  "year": 2023,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0957582023007450",
+  "doi": "10.1016/j.psep.2023.08.042",
+  "reliability_note": "公開抄録・Introduction抜粋。ケースの実測性は未確認。"
+}

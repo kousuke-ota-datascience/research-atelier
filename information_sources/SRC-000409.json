@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000409",
+  "notion_url": "https://app.notion.com/p/437e5855be39817993f3df38b9b84d97",
+  "title": "Fitting Leak Test Report: Ground-Based Cryogenic Leak Test of Fittings for Cryogenic Fluid Management",
+  "source_type": "Report",
+  "journal_or_publisher": "NASA NTRS",
+  "authors": null,
+  "year": 2023,
+  "url": "https://ntrs.nasa.gov/citations/20230004260",
+  "doi": null,
+  "reliability_note": "NASA試験報告の公開要旨・executive summary抜粋。"
+}

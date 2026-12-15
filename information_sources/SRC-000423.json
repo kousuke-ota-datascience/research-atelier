@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000423",
+  "notion_url": "https://app.notion.com/p/437e5855be3981a3899fe56f43d3c5e7",
+  "title": "Hydrate Formation from Joule Thomson Expansion Using a Single Pass Flowloop",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Energies",
+  "authors": null,
+  "year": 2023,
+  "url": "https://www.mdpi.com/1996-1073/16/22/7594",
+  "doi": "10.3390/en16227594",
+  "reliability_note": "公開本文抜粋。水の凍結とガスハイドレート形成は別機構。"
+}

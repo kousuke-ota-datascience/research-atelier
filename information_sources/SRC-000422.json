@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000422",
+  "notion_url": "https://app.notion.com/p/437e5855be398153a8e5e2f4cb769491",
+  "title": "Evaluating the generalizability and transferability of water distribution deterioration models",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Reliability Engineering & System Safety",
+  "authors": "Shamsuddin Daulat; Marius Møller Rokstad; Stian Bruaset; Jeroen Langeveld; Franz Tscheikner-Gratl",
+  "year": 2024,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0951832023005252",
+  "doi": "10.1016/j.ress.2023.109611",
+  "reliability_note": "出版社公開抄録。実水道事業者データ、機構別のラベルは未確認。"
+}
