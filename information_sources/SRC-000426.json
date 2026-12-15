@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000426",
+  "notion_url": "https://app.notion.com/p/437e5855be398184ac0cc616b57563d8",
+  "title": "Prediction of the durability of a gasket operating in a bolted-flange-joint subjected to cyclic bending",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Engineering Failure Analysis",
+  "authors": "Przemysław Jaszak",
+  "year": 2021,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S135063072031551X",
+  "doi": "10.1016/j.engfailanal.2020.105027",
+  "reliability_note": "出版社公開抄録・本文抜粋。繰返し曲げの加速試験とFEM。"
+}

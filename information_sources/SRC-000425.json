@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000425",
+  "notion_url": "https://app.notion.com/p/437e5855be398157b7afd57440ef166e",
+  "title": "Time-dependent leakage rate prediction method for bolted flange connection based on equivalent stress-temperature",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering",
+  "authors": "Di Bian; Yingtao Sun; Zhenhua Wei; Chunhui Chen; Jianfeng Zhou; Chunlei Shao",
+  "year": 2026,
+  "url": "https://journals.sagepub.com/doi/10.1177/09544089241282819",
+  "doi": "10.1177/09544089241282819",
+  "reliability_note": "出版社抄録。online first 2024-10-04、巻号2026。本文制限、定量検証未確認。"
+}
