@@ -1,0 +1,37 @@
+name: Validate INV-000056 candidate
+on:
+  push:
+    branches: [validation/inv-000056-context]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema>=4.18'
+      - name: Allocation guard
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          import json
+          from research_atelier.orchestration.investigation_allocation import decide_investigation_allocation_payload
+          result=decide_investigation_allocation_payload({"intent":"explicit_new_execution","existing":{},"requested_context":{"rq_id":"RQ-000054","question_type":"Exploratory"}})
+          print(json.dumps(result,ensure_ascii=False))
+          assert result["decision"]=="allocate_new"
+          PY
+      - name: Canonical new-freeze validation if candidate exists
+        env:
+          PYTHONPATH: src
+        run: |
+          if test -f investigations/INV-000056/00_context.json; then
+            python -m research_atelier.validation.validate_investigation INV-000056 --through 00 --new-freeze
+          fi
