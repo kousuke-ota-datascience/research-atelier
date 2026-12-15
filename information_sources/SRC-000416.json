@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000416",
+  "notion_url": "https://app.notion.com/p/437e5855be3981a984cdfe5581cf9622",
+  "title": "Prediction of wax deposition and optimization of pigging intervals in shale oil multiphase pipelines",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Chemical Engineering Research and Design",
+  "authors": null,
+  "year": 2025,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0263876225002102",
+  "doi": "10.1016/j.cherd.2025.04.037",
+  "reliability_note": "出版社公開抄録・本文抜粋。"
+}

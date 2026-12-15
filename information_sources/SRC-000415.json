@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000415",
+  "notion_url": "https://app.notion.com/p/437e5855be398184863dcb4a07592ea0",
+  "title": "Prediction for wax deposition in oil pipelines validated by field pigging",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of the Energy Institute",
+  "authors": "Wenda Wang; Qiyu Huang",
+  "year": 2014,
+  "url": "https://www.sciencedirect.com/science/article/pii/S1743967114000233",
+  "doi": "10.1016/j.joei.2014.03.013",
+  "reliability_note": "出版社公開Abstract・Introduction・Section snippets。"
+}

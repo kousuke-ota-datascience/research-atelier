@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000411",
+  "notion_url": "https://app.notion.com/p/437e5855be398111a524e149ed0fc988",
+  "title": "Robotic External Leak Locator (RELL) Leak Plume Field Detection on the International Space Station (ISS)",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NASA NTRS",
+  "authors": null,
+  "year": 2019,
+  "url": "https://ntrs.nasa.gov/citations/20190001392",
+  "doi": null,
+  "reliability_note": "ISS同一漏洩事例の補足原典要旨。"
+}

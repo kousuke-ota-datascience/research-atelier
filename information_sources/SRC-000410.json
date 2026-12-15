@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000410",
+  "notion_url": "https://app.notion.com/p/437e5855be3981af8228fe8572daa6e2",
+  "title": "The International Space Station (ISS) Port 1 (P1) External Active Thermal Control System (EATCS) Ammonia Leak",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NASA NTRS",
+  "authors": null,
+  "year": 2019,
+  "url": "https://ntrs.nasa.gov/citations/20190030293",
+  "doi": null,
+  "reliability_note": "NASA実運用事例の公開要旨。"
+}

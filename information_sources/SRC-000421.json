@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000421",
+  "notion_url": "https://app.notion.com/p/437e5855be398116a8aff726e5bd41f6",
+  "title": "A simulation-based dataset for anomaly detection in hydrogen blend transport networks",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Data in Brief",
+  "authors": null,
+  "year": 2026,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12907863/",
+  "doi": null,
+  "reliability_note": "公開本文。シミュレーションデータ論文で現場データではない。"
+}

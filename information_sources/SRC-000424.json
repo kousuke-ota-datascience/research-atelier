@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000424",
+  "notion_url": "https://app.notion.com/p/437e5855be39817a88c8d298659cee30",
+  "title": "Research on Gas Pipeline Leakage Prediction Model Based on Physics-Aware GL-TransLSTM",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Biomimetics",
+  "authors": null,
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12650276/",
+  "doi": "10.3390/biomimetics10110743",
+  "reliability_note": "公開抄録・本文抜粋。分類指標と将来漏洩予測は区別して評価。"
+}
