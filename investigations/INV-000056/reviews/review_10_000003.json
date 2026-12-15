@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 3,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "977b91e2d51dca2201aecf04ceb2ea31a82bdaee",
+  "assessment": "Review 000002 F001–F004の情報充足性指摘は解消。159→182 Evidence、23件追加、E0077/E0149更新、削除なし。21 Source snapshot blobは対象treeと一致。C12 E0160–E0163の注入時刻・強度・相・ノイズ、C13 E0164–E0169の交換・左切断・virtual pipe・既往破損除去、C15 E0170–E0174の取得期間・分類集計・Table 10、C19 E0175–E0182のMFL・肉厚比・分布回帰を確認。重点原典照合: Senese et al. Table 2, Daulat et al. §§3.2/4.3, Wu et al. §§4.1/4.6, Cui & Wang Eqs.7–10。取得不能な原典詳細や未確認の実装を不存在または検証済みとして扱っていない。既存Evidenceの情報充足性に新規実質的欠陥は認めない。21原典の全全文・全図表及び182件Notion Noteのライブ照合を今回再実施したわけではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

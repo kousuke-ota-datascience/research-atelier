@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 3,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "f132a884338c4456861d27ff62440bd35d2420cb",
+  "assessment": "全182 EvidenceにKU参照あり。83 KU維持、修正16 KUは主としてC12/C13/C15/C19。前回修正要求の内容と限定条件は継承され、情報粒度・支持境界の実質的欠陥は解消。ただしK0058/K0062/K0083の追加qualifiersは同一事例の既存Evidenceを参照すれば支持可能である一方、個別KUのevidence_refsに前提となるEvidenceが不足する。F001 Minorとして局所修正を要求する。新規Source/Evidence調査は要求しない。",
+  "findings": [
+    {
+      "finding_id": "F001",
+      "severity": "Minor",
+      "target": "20_synthesis / K0058, K0062, K0083 / qualifiers と evidence_refs",
+      "evidence": [
+        "K0058は固定注入時刻と運転相の交絡に関する推論をqualifiersへ追加したが、evidence_refsはE0061（複数取出枝同時活性化の制約・再現性）だけ。推論の前提となる注入条件はE0160,E0161にある。",
+        "K0062はvirtual pipe由来サンプルのgroup splitについての推論をqualifiersへ追加したが、evidence_refsはE0069,E0142,E0168であり、virtual pipe構築を記録したE0167と評価分割を記録したE0138がない。",
+        "K0083はGumbel支持域と線形Weibull形状の外挿限界についての推論をqualifiersへ追加したが、evidence_refsはE0095,E0098,E0178,E0180,E0182。肉厚比の定義E0177、Gumbel回帰E0179、Weibull回帰E0181は同一事例の他KUで参照されるがK0083にはない。"
+      ],
+      "impact": "推論自体は既存Evidenceで支持可能であり、Analysisも関連KUを併記しているためWorking Answerや主要結論は変更不要。ただし個別KUのqualifierに対応するEvidence lineageが欠け、Workflow 20 §5.3の参照Evidenceによるsupportを局所的に満たさない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "K0058にE0160,E0161、K0062にE0167,E0138、K0083にE0177,E0179,E0181を参照として追加するか、推論を既に該当Evidenceを参照するKUへ移す。推論と原典報告の区別を維持する。新規調査・Evidence増量は不要。20の変更を30へ反映しthrough-30 validationを行う。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

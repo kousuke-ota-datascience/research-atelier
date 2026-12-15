@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 3,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "6035875fd2dff2ff2c459d1ba0136b495e241548",
+  "assessment": "19事例×D01–D10全190記述、直接10/隣接9、FM適合性と実証形態の独立評価を維持。修正対象外15事例の個別記述は前回版と一致。C12の潜在交絡、C13のgroup split未確認とDT06依存性、C15の期間非対称と評価集計不明、C19の外挿限界がAnalysisへ反映されている。RQの主要な結論及び前回Findingへの対応は妥当。C13 D06の記録開始年のみは原典に存在するがEvidence/KUに含まれず、F002 Minorとしてno-bypass違反を記録。30の当該一文削除が最小修正。主要結論・19事例構成・故障モード判定の変更不要。",
+  "findings": [
+    {
+      "finding_id": "F002",
+      "severity": "Minor",
+      "target": "30_analysis / Working Answer / C13 D06 / 破損記録開始時期",
+      "evidence": [
+        "C13 D06に『破損記録は早くても1970年代、事業者4は1994年開始』が追加されている。参照KUはK0013,K0059,K0060,K0061,K0062。いずれのstatement/qualifiersにも記録開始年は記載されない。",
+        "E0165は1970年代以降敷設管の初回破損までの平均30–40年、1945/1960年の敷設年除外境界、初回記録仮定を記載するが、破損記録開始年を記載していない。1994年は182 Evidence中に存在しない。",
+        "原著Daulat et al. §3.2.2 https://www.researchgate.net/publication/373640590_Evaluating_the_generalizability_and_transferability_of_water_distribution_deterioration_models には1970年代からの破損記録とutility 4の1994年開始が報告されており、事実そのものは原典と整合する。"
+      ],
+      "impact": "具体的な記録開始時期がEvidence/Synthesisを経由せずAnalysisに記載されておりWorkflow 20 §5.4・§6のno-bypass ruleに反する。左切断の処理・主要な評価結論は既存KUで支持されているので、追加日付を削除してもRQに対するWorking Answerは実質的に変わらない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "C13 D06の記録開始年に関する一文を削除し、既存KUで支持される敷設年除外と初回記録仮定を保持する。開始年を保持する必要がある場合のみ、10_evidenceに原著§3.2.2の事実を抽出し20_synthesis経由で再構築する。推奨する最小修正は30の当該一文削除であり、新規調査は要求しない。"
+      }
+    }
+  ],
+  "verdict": "FINDINGS"
+}

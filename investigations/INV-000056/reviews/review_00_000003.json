@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000056",
+  "review_seq": 3,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "391a12800109e9068584bb132e343495ea702527",
+  "assessment": "Frozen Context blobはReview 000001/000002と一致。Exploratory RQ、固定10カテゴリ、5故障モード、採択境界は維持。Validation run 49593541976のcanonical through-30 PASSログを確認し、validation実行commit fdc9b0d9020282eb692f76489dd7e64758d690a7 とtargetの全4 artifact、21 Source JSON、関連schema、validator等62 tree entriesのSHA一致を確認。既存Review 000001/000002ファイル不変。Contextに追加Findingなし。",
+  "findings": [],
+  "verdict": "PASS"
+}
