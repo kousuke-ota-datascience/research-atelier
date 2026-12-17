@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "6a75df40377c4fc1fb0e2bdcc28d8479a6914ffb",
+  "assessment": "凍結ContextはReview Seq 1とblob単位で同一。RQ-000055とMethodological設計、対象・比較軸、対象言語・後続RQへの分担、意味表現と曖昧さ尺度の区別が整合する。Context-defining defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

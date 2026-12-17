@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "29babf27212c6040e4108afe6def023683dd9af2",
+  "assessment": "SRC-000430〜SRC-000443の固定revisionとE0001〜E0033を対象とし、前回指摘の修正および追加原著を照合した。Evidence Note参照はいずれもnull。Seq 1 F001のWSD候補内softmax・教師信号・辞書外語義・校正、F002の語句/文距離学習、F003のMSSG距離由来重み・反例、F004のBayesian WSI評価設計・特徴数感度、F005のraw/補正後MEVと静的評価、F006の日本語WordNet初期候補適切率、F007〜F009のSGNS条件・WordNet関係型・特徴割当と混合比は実質的に修復された。修復時に追加した原著について、以下の2点はなお方法の定義・評価条件として不足している。その他の主要な原著数値・方法は整合する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0030 → K0013 / 30_analysis Working Answer 方式9：Phrase-BERTの表現写像・文脈正例の構成",
+      "evidence": [
+        "SRC-000442 Wang, Thompson & Iyyer (2021), Phrase-BERT, §3, Figure 1, §3.1 Eq.(1), https://aclanthology.org/2021.emnlp-main.846.pdf ：正例文脈はpが生起した120トークンの周辺文脈からpの出現箇所をMASKへ置換して得る。語句と文脈を個別に符号化し、語句表現はBERTのトークン表現のmean poolingで得る。",
+        "E0030は元語句を含む周辺文脈を正例と記述するが、モデルへの入力では語句をマスクする操作を記録していない。また語句の独立符号化とmean poolingがない。K0013および方式9もこの差を保持できていない。",
+        "00_context scope/assumptions：表現単位、数理構造、文脈依存性を区別し、後続の追加文脈による曖昧さ変化を調べるための比較基盤を構築する。"
+      ],
+      "impact": "文脈は語句ベクトル学習の外部教師情報として用いられるが、推論時に同じ語句が生起する外部文脈に応じて異なるベクトルを返す方式ではない。対象語句を残したまま文脈正例を符号化する方式とも異なる。maskと独立符号化が落ちると語彙的手掛かりの抑制原理、文脈条件付きトークン表現とのモデル選択上の違いが不明確になる。語句対照学習そのものの有用性を否定する指摘ではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "E0030に語句pを独立に符号化してtoken表現をmean poolingする写像と、正例周辺文脈で対象語句をMASKに置換する処理を記録する。文脈を学習時の正負例として用いることと、推論時に外部文脈cへ条件付けることを区別し、K0013/R0011および方式9・方法選択へ反映する。20/30をinvalidateして再構築する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Minor",
+      "target": "10_evidence E0028 → K0012 / 30_analysis 方式6：SACEのALL F1の評価条件",
+      "evidence": [
+        "SRC-000441 Wang & Wang (2021), §5.1–5.2, Tables 1–2, Appendix A–B, https://aclanthology.org/2021.acl-long.406.pdf ：SemEval-2007（SE07）のF1によりハイパーパラメータを選択し、Table 2ではSE07をdevelopment setと明示。ALLはSE07を含む5 benchmarkの統合評価である。",
+        "E0028のALL F1 80.9・全追加機構なし78.4等は原著Table 1と一致するが、SE07が開発用評価にも使われている条件がない。K0012/方式6も同様。"
+      ],
+      "impact": "数値自体は正しく、WSDの方法や主結論を反転させない。ただしALL F1を完全に開発データから独立したheld-out性能と読んではならない。Methodological比較における評価範囲・開発/テスト分離の資格付けが不足する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "E0028にSE07がハイパーパラメータ選択のdev setで、ALLにも含まれることを明示する。Table 1の値を保持し、K0012と方式6にも評価条件を伝える。必要に応じて原著Table 2の個別test結果と区別し、20/30を再構築する。"
+      },
+      "finding_id": "F002"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

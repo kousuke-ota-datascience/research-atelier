@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "374b530399de06eb1992587854d6d78eb9e2d27e",
+  "assessment": "K0001〜K0014、R0001〜R0012、U0001〜U0005の命題・参照・qualificationを現行Evidenceと照合した。Seq 1 F007の負例分布qと経験的unigram・十分次元の条件、F008のsynsetと語彙項目の関係、F009の潜在割当と事後混合比の区別は保持された。追加WSD／語句／文モデルの比較および校正・粒度・評価範囲の不確実性は概ね適切。E0030/E0028の不足は上流Findingsとして記録し、Synthesisで原典から直接補完していない。現在のEvidenceに対して独立の新たなunsupported propositionは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

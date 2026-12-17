@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "b1907f93fd83910eb60ba1bea80a064d6ce59518",
+  "assessment": "Methodological profile、9方式と文単位の補助比較、J0001〜J0008、limitations、代替解釈、未解決問題をContextとSynthesisに照らして評価した。既定語義集合の分類分布・クラスタ重み・特徴混合・MLMの語彙分布・連続ベクトルを区別し、確率校正、粒度、異方性補正、比較指標の非同等性を維持。前回9件の主要な修復をWorking Answerへ反映しており、独立のAnalysis-only defectや明白なno-bypass違反は認めない。方式6・9に残る評価条件と文脈の扱いは10_evidenceのFindingsで修復開始し下流再構築する。PASSはこのlayerに独立のFindingがないことを意味し、上流欠落を免責しない。",
+  "findings": [],
+  "verdict": "PASS"
+}
