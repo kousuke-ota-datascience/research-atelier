@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "a49c83ca6cc63b7ea5c47612b84ea9cf11c57c75",
+  "assessment": "26 knowledge unit・relations・uncertaintiesについて参照Evidenceに対するsupportを確認した。多くは条件・非同値性・外部課題依存性を保持し、source-specific claimとcross-source inferenceを区別している。上流F001–F004の修復は必須であり、以下は現行Evidenceからも独立に確認できるsynthesis内の定義・support不足。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "20_synthesis K0012/R0009 → 30_analysis profile.comparators/Working Answer §2",
+      "evidence": [
+        "10_evidence E0021–E0023",
+        "E0002",
+        "K0012",
+        "30_analysis profile.assumptions（p_i≥0、未観測候補を区別）とcomparatorsのD_0=n"
+      ],
+      "impact": "Hill次数0の有効カテゴリ数は正確にはp_i>0のsupport cardinality。辞書や探索で規定した全候補数n（ゼロ確率候補を含み得る）と混同している。例：候補3、p=(.5,.5,0)ならD_0=2、辞書候補数は3。H/log₂ nの参照分母も定義次第で異なるため比較可能性の中心を損なう。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "理論上の候補inventory n、母分布の正質量support数、観測された非ゼロ頻度の数を区別し、D_0の定義・H上限・均等度分母を明記。K0012と関連relationsからAnalysis・例を再構築する。"
+      },
+      "finding_id": "F005"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

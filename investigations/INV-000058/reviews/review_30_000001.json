@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "086109a7b979f00c0a02c415b1aec8496f64f28d",
+  "assessment": "Methodological RQへの回答として観測条件、分布とproxy、人間校正、反例、有限標本・外部課題依存性を分離し、普遍的最適性を否定する基本方針は妥当。現時点のWorking Answerには上流F001–F005の影響が残るほか、次の独立した方法論的不足がある。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "30_analysis profile.method_or_procedure/Working Answer §2『優勢解釈の失敗リスク』『優勢候補の誤選択リスク』",
+      "evidence": [
+        "00_context assumptions（意味候補確率・モデル推定不確実性・意思決定損失を区別）",
+        "K0003/K0011/K0012",
+        "30_analysis profile.method_or_procedure, working_answer §2"
+      ],
+      "impact": "1−pmaxは同一排他的分布から抽出した参照ラベルに対しmodeを選択し0–1 lossで判定する場合の不一致確率。複数の解釈が同時に妥当、あるいは非対称損失・真の意図と集団応答が異なる場合に一般的な誤選択リスクとは言えない。固定Contextで要求した区別に反する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "1−pmaxを優勢ラベル外の確率質量として記述し、参照分布・mode選択・0–1 lossの条件下のみ誤り確率に等しいと明示。複数妥当解釈や目的別損失は別constructとする。"
+      },
+      "finding_id": "F006"
+    },
+    {
+      "severity": "Moderate",
+      "target": "30_analysis profile.comparators、Working Answer §4『多重・集合解釈』",
+      "evidence": [
+        "00_context include 連続・集合・構造化意味表現に適用可能な尺度",
+        "K0008/K0009/K0013/K0024、R0007/R0013",
+        "profile及びWorking Answer §4"
+      ],
+      "impact": "同時成立を独立な尺度軸とする結論だが、集合値応答を1カテゴリとして扱う説明だけでは集合内部の多重性を計算できない。全員が{a,b}を同時に選ぶ場合は集合分布entropy=0でも内部の候補数は2で、全員が{a}を選ぶ場合と区別できない。直接の問いである定量尺度として未操作化。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "仮定を明記したmethodological proposalとして集合内部の候補数・同時適合ラベル数の分布または期待値と、集合間の変動（集合分布entropy、妥当な非類似度を定めた期待距離等）を別々に定義し、最小反例で意味を示す。構造化意味に適用できる範囲・未検証性を明記し、必要な追加EvidenceがあればupstreamでcaptureしてSynthesisを経由する。"
+      },
+      "finding_id": "F007"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

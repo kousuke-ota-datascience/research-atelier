@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "2117079ecc0c278a4a8feac41f260e9a006815dc",
+  "assessment": "34 Source revisionのGit blob SHAをすべて照合し、86 Evidence Noteの本文・locator・Source relation・Nameをfrozen snapshotと照合（Markdown escapeを正規化）。明白な意味変質は認めない。原著／著者稿・抄録の取得可能範囲を独立に再確認した結果、主要推定方法の実装条件、直接比較のnegative result、WSD baselineの誤同定、および直接比較研究の重要な取りこぼしを確認した。独立確認は原著の該当箇所を優先したauditであり、全86項目の逐語的原典再現・全資料の全文アクセスを保証するものではない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0007 (SRC-000451, EV-001314) → K0004/K0005 → 30_analysis連続表現",
+      "evidence": [
+        "10_evidence E0007",
+        "20_synthesis K0004/K0005",
+        "SRC-000451 Pimentel et al. 2020 §5.1 Eq.13, Appendix A Eqs.18–20 https://aclanthology.org/2020.emnlp-main.328.pdf"
+      ],
+      "impact": "原著の一般上界はfull covarianceだが、実際のBERT lexical ambiguity推定値は標本不足のため768次元の対角分散のみを使うさらに緩い上界。E0007は一般式を実際に用いた推定値として記録しており、実証相関の再現・尺度の理解を誤らせる。相関構造を含むfull logdetと対角近似は異なり、推定共分散の上界は母分布への厳密保証でもない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "一般上界、full covariance推定、実際のdiag(Σ)近似および有限標本上の限界を分離してSRC-000451に忠実なEvidenceをcapture/select。K0004/K0005・連続尺度の比較・Working Answerを再構築。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0053/E0050 (SRC-000469) → K0019/R0014 → 30_analysis",
+      "evidence": [
+        "10_evidence E0049–E0054",
+        "SRC-000469 Iglesias et al. author manuscript p.41–42 Table 3後の追加モデル比較 https://www.blairarmstrong.net/papers/IglesiasEtAl.26.BRM.SWOWAmbiguity.Author.pdf",
+        "00_context include 実証的妥当性・比較可能性"
+      ],
+      "impact": "辞書分類・SemDを追加した場合の増分寄与だけを採用したが、同一原著はeDomのentropy/dominance追加後に新指標が独自分散を説明しないことも報告している。これは手動頻度推定と自動proxyの代替性・増分妥当性を評価する重要な直接比較であり、肯定的部分だけのEvidence selectionは偏る。RPの全候補追加モデルのΔBICが正である点もbaseline比較と候補間順位を分離する必要がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "追加モデル比較のeDom null result、対象・基準・比較の条件を独立Evidenceとして記録し、K0019・relations/uncertainties・30_analysisに反映する。RPについて候補間最小AIC/BICとbaselineへの改善有無を区別し、外部課題の予測妥当性と構成概念妥当性を分離する。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0073 (SRC-000476) → K0023 → Working Answer §3 日本語",
+      "evidence": [
+        "10_evidence E0071–E0073",
+        "SRC-000476 Okumura et al. 2010 §6 baseline説明およびTable 5 https://aclanthology.org/S10-1012.pdf",
+        "20_synthesis K0023",
+        "30_analysis working_answer §3"
+      ],
+      "impact": "Table 5の0.9418/0.7411/0.66は正しいが、WSD baselineは形態・近傍語・統語等の特徴を用いるSVMであり、最多語義のみを選ぶbaselineではない。表の指標名もPrecision。誤った比較対象で日本語のentropyとベースライン性能を解釈させる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著のSVM featuresとTable 5指標・各群値・選定された対象範囲を明示し、最多語義baselineの記述を修正。K0023、profile/Working Answerの日本語実証に伝播させる。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence semantic coverage：語義相対頻度の推定法の直接比較（E0003–E0005/E0031–E0040/E0053）",
+      "evidence": [
+        "00_context include 尺度の必要データ・推定法・実証的妥当性・比較可能性",
+        "10_evidence 34 Source listにRice et al. 2019未収録; SRC-000469 referencesに当該原著あり",
+        "Rice, Beekhuizen, Dubrovsky, Stevenson & Armstrong (2019), DOI 10.3758/s13428-018-1107-7, 原著abstract https://pubmed.ncbi.nlm.nih.gov/30203161/; author accepted manuscript https://link.springer.com/content/pdf/10.3758/s13428-018-1107-7.pdf"
+      ],
+      "impact": "既存規範を別々に列挙しただけでは測定法間の比較を十分に支えない。Riceらは字幕用例の人手code・自由連想・明示頻度評定を直接比較し、内的一貫性と一致に加えて各測定固有の分散も報告する。中心推定対象pの観測プロトコル依存性と用途別妥当性に直接関係し、既採用研究にも引用されているため選択的統合でも重要な取りこぼし。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "同じfrozen source boundaryでRiceらの原著を確認し、異なる推定対象・必要データ、対応語での一致と差、内的一貫性、語彙／意味判断との比較、制約をEvidence化する（必要に応じて既存Source identityを確認）。未確認値は推測せず、同条件の直接比較としてK0015等およびAnalysisに反映する。"
+      },
+      "finding_id": "F004"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

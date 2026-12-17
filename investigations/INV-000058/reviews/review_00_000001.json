@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "df2c14729fafc70a03f5ded927adf626a4f4c224",
+  "assessment": "RQ-000056のNotion Question・Significance・Investigation relationとfrozen wordingを照合。Methodologicalは尺度の定義、推定、妥当性・比較可能性の問いと整合。限定文脈、単語・語句、言語的意味と検索意図の分離、比較条件、Evidence cutoffなしは互いに矛盾せず、参照集団・具体的な観測プロトコルを方法の変数として扱う選択的文献統合として成立する。Context-defining changeは不要。",
+  "findings": [],
+  "verdict": "PASS"
+}
