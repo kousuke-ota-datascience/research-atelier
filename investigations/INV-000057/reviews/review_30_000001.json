@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "b8c7523f5f0a1868acd19723fc34c340c3120309",
+  "assessment": "Methodologicalとして目的・表現軸・条件・比較・限界を含む。主結論である数学的対象の多様性、候補集合・確率・距離の非同等性、単一ランキング拒否、後続RQに曖昧さ尺度を委ねる判断は支持される。具体的な確率モデルの数学的解釈に問題があり、既存22 Evidenceの外部資料でAnalysisを直接補完してPASSとしない。上流のFindingsに従い再構築を要する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "30_analysis working_answer 方式5 / J0002：潜在語義の文脈内混合と単一語義事後確率の同一視のおそれ",
+      "evidence": [
+        "E0014は『ある文脈特徴の語義割当』のGibbs条件付き確率を記録し、得られた割当から文脈ごとの語義分布を推定すると区別。",
+        "K0007は文脈の生成に関与する潜在語義と条件付き分布を記述するが、各特徴の潜在割当とcontext-level混合分布の違いを明示しない。",
+        "30_analysis方式5はP(z|w,c)∝P(c|w,z)P(z|w)に相当する推定として説明（一般化と断りあり）。この式自体は単一潜在変数モデルのBayes則として成立するが、当該原著の多層LDA型推定と同じだとする根拠はない。",
+        "SRC-000436 Brody & Lapata (2009) §§3–4, eqs.2–9, https://aclanthology.org/E09-1013.pdf：特徴ごとに潜在語義を割当て、文脈ごとの混合比θを集計推定し、予測時には最大成分の語義をラベルとする。"
+      ],
+      "impact": "語義混合比、特徴単位の事後割当、語トークン全体が単一語義であるという仮定の下での条件付き確率は別の数学的対象であり、後続のentropyや候補確率の操作化に直結する。一般化した式という但し書きだけではモデル間の相違を解決しない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "E0013/E0014から、特徴単位の潜在割当、context-levelの混合比θ、最大成分によるラベル付与を区別したknowledge unitに再構築する。追加の原著定義が必要な場合はEvidence repairに戻る。30ではBayes則を単一潜在語義を仮定した別の一般モデルとして明示するか削除し、混合比と校正された語トークンの語義事後確率を分離する。"
+      },
+      "finding_id": "F009"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "e49b2f68218eb4571f32960b456df388be976537",
+  "assessment": "K0001〜K0011、R0001〜R0008、U0001〜U0004を参照Evidenceと比較した。方式間の非同等性、標本空間、評価の非比較可能性と未網羅性の扱いは概ね妥当。上流Evidenceの欠落をSynthesisで独自補完しない。以下の具体的なsupport境界・条件保持の問題を認める。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "20_synthesis K0003 → 30_analysis working_answer 方式3：shifted PMIの成立条件の脱落",
+      "evidence": [
+        "E0005：経験的頻度に基づく負例分布と全内積を独立に最適化できる十分な次元を仮定。",
+        "K0003：理想化された条件下とのみ記述し、負例分布を保持しない。30_analysis方式3も非制約条件下とのみ記述。",
+        "SRC-000432 Levy & Goldberg (2014) §2 footnote 1, §3.1–3.3, https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf：通常のPMI−log kの導出は経験的unigram負例分布を使う。word2vecの3/4乗分布ではPMIのP(c)項を修正する。"
+      ],
+      "impact": "数学的定義の比較を目的とするRQで、十分次元であることだけが等式の条件であるかのように読める。負例分布が異なる任意SGNSへ通常PMIの等式を適用できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "まずE0005の『経験的頻度に基づく』を経験的unigramと明確化し、3/4乗など一般の負例分布の場合の対応と十分次元条件を区別して記録する。その上でK0003のqualificationと方式3を再構築する。"
+      },
+      "finding_id": "F007"
+    },
+    {
+      "severity": "Minor",
+      "target": "20_synthesis K0001：WordNetの表現を一般の語彙意味ネットワークと一律に扱う",
+      "evidence": [
+        "E0001/E0002：WordNetの語形と語義の区別と、語形またはsynset間のポインタを記録。",
+        "K0001：『語彙意味ネットワークでは、単語の形ではなく語義に対応する同義語集合（synset）をノード』と一般化。",
+        "SRC-000430 Miller (1995), pp.39–40, https://www1.cs.columbia.edu/~vh/courses/LexicalSemantics/Ontologies/miller-wordnet95.pdf：語形間関係（反義等）とsynset間関係（上位・下位等）を区別する。"
+      ],
+      "impact": "WordNetの概念グラフとしての説明は妥当だが、語彙意味ネットワーク一般がsynsetのみで構成されるとの誤読や語形／語義レベルの関係混同を招く。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "K0001をWordNet型の具体例として限定し、語形（または語義付き語彙項目）からsynsetへの対応と異なる型の関係を区別する。30のグラフ記述も照合し、必要に応じ再構築する。"
+      },
+      "finding_id": "F008"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

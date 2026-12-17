@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "801a0a7cf2e0cf502a28c0502b584c5539e79f51",
+  "assessment": "SRC-000430〜SRC-000440のfrozen revisionと22 evidence itemsを照合し、原著11件の該当箇所を確認した。全Evidenceは直接Source参照でありEvidence Note snapshotとの比較は適用外（evidence_note=null）。大部分の方法・構造は原著に整合するが、比較基盤に必要な方式の取りこぼしと、原著に存在する重要な評価・限定条件の選択漏れがある。以下は再調査自体ではなく同一frozen Context内のEvidence repair requestである。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence.sources / evidence_items：既定語義集合に対する教師あり・知識併用の文脈的意味候補スコアリングの欠落",
+      "evidence": [
+        "00_context.scope / investigation_boundary.include / assumptions：複数意味候補の保持・確率、文脈依存性、獲得推定方法の比較を要求。",
+        "10_evidence E0001–E0002（WordNet）、E0007–E0008（誘導クラスタ）、E0013–E0014（潜在語義）、E0019–E0020（語彙予測）は既定語義に対する文脈条件付き識別分布を扱う原著を含まない。",
+        "欠落の反例：GlossBERT（Huang et al., 2019, https://aclanthology.org/D19-1355/）は文脈・語義定義ペアによる教師ありWSD。Word Sense Disambiguation: Towards Interactive Context Exploitation from Both Word and Sense Perspectives (2021) §3 eqs.3–4, https://aclanthology.org/2021.acl-long.406.pdf は文脈と語義定義の埋め込み内積を候補集合上でsoftmaxし、正解語義への交差エントロピーで学習する。これは既存chainにないreview evidenceであり、Analysisの直接補完には使わない。"
+      ],
+      "impact": "後続RQが必要とする語義の参照空間と候補分布のモデル選択に、教師なし誘導と既定語義識別という本質的に異なる選択肢を比較できない。MLMの語彙分布との区別は正しいが、候補語義への写像を備える代表的な実装方式が欠落する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "既定語義集合・文脈・語義定義／語義埋め込みを組み合わせる代表的な識別モデルの原著を選定し、標本空間、スコア・正規化・教師信号・評価、語義粒度と未収録語義、確率校正の未検証性をEvidence化する。20/30を再構築し潜在語義モデル・MLMと比較する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence.sources / evidence_items：学習された語句・文意味埋め込み（対照的／意味類似度目的）の不足",
+      "evidence": [
+        "00_context.scope / include：語句の意味表現・合成モデル、数理的構造、学習原理と評価を対象とする。Evidence cutoff=null。",
+        "E0011–E0012・E0017–E0018は古典的構成語合成と圏論、E0019–E0020はBERTのトークン予測・下流タスク。語句単位で目的関数を設計した埋め込みは未収録。20_synthesis U0004、30_analysis limitations[0]が不足を明記。",
+        "Wang et al. (2021), Phrase-BERT, https://aclanthology.org/2021.emnlp-main.846/ （abstract / §1）はBERT由来の語句表現の表層語彙類似性への依存を指摘し、語句パラフレーズと文脈の対照学習で語句単位の意味埋め込みを獲得・評価。Reimers & Gurevych (2019) Sentence-BERT https://aclanthology.org/D19-1410/ は文単位の距離学習例。これらは欠落の実例であり現chainの結論根拠には未採用。"
+      ],
+      "impact": "単語・文脈トークンのベクトルと、語句全体の意味を学習目的により直接操作化したベクトルを区別するための根拠が不足する。現行の語句比較は構成語からの合成に偏り、慣用性・語彙重複の偽陽性に関する重要な評価を欠く。単なる全件網羅要請ではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "語句レベルの対照学習／パラフレーズ学習を少なくとも代表原著で補い、単語・トークン・語句・文の単位差、目的関数、正負例、類似度評価と合成性の失敗を記録する。20/30を再構築する。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0007/E0008：MSSGの候補重みと比較結果の限定条件の欠落",
+      "evidence": [
+        "SRC-000433 Neelakantan et al. (2014), §6.2, Tables 4–6, https://aclanthology.org/D14-1113.pdf：avgSimCは候補ペアの類似性を文脈に基づくクラスタ重みで平均し、その重みはクラスタ中心からのcosine distanceの逆数で算出される。hard localSim、globalSim、avgSimとは異なる。",
+        "同原著Table 5：WordSim-353ではMSSG 300dのavgSim 70.9、NP-MSSG 300dのavgSim 68.6、Skip-gram 300d 70.4（Spearman×100）；高次元疎表現にも上回るものがある。類推では複数語義64%対Skip-gram 67%（§6.2末尾）。",
+        "E0007はhard選択のみ、E0008はSCWS及びWordSim353の改善とGoogle Analogyの不適性のみを記録。"
+      ],
+      "impact": "複数語義モデルが一律に改善するかのような印象を与え、同論文に実装されたsoft候補重みと校正された語義確率との区別を後続比較で検討できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "候補重みの算出・avgSimC/localSimの違いを収録し、評価指標・比較対象・モデルごとの非改善や反例を限定的に記録する。距離由来のスコアを校正済み事後確率とは扱わず20/30へ伝える。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0013/E0014：Bayesian WSIの評価設計と失敗事例の欠落",
+      "evidence": [
+        "SRC-000436 Brody & Lapata (2009), §§5–6, https://aclanthology.org/E09-1013.pdf：35名詞のSemEvalデータには支配語義への強い偏りがあり、クラスタ評価では一語一クラスタbaselineが多数のシステムを上回るためgold mapping後のF-scoreを採用。候補語義数Sを変えて評価し、domain・特徴層に依存する結果、依存構造層追加の非改善／悪化を報告。",
+        "E0013/E0014は推定手順と名詞対象のみで、これらの評価方法・反証・候補数や事前仮定への感度を収録しない。"
+      ],
+      "impact": "潜在語義の分布を推定できることと、語義分離が評価設計上妥当であることを区別するのに必要な原著結果が不十分。後続の曖昧さ測定では粗い語義体系・偏ったラベル分布の影響が特に重要。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "§5の評価設計、baseline、gold粒度・偏り、§6のS/特徴/domain感度と比較・否定的結果を選定し、推定される分布の意味・評価可能性を保持する。20/30を再構築する。"
+      },
+      "finding_id": "F004"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0016：MEVの幾何学的結果の限定と反対方向の評価結果の欠落",
+      "evidence": [
+        "SRC-000437 Ethayarajh (2019), §§3.3–3.4, 4.3, Fig.4, Table 1, https://aclanthology.org/D19-1006.pdf：MEVは第1特異値二乗／全特異値二乗和。異方性補正はランダム語のMEVを引く操作で、原著の5%未満は補正後平均。GPT-2の一部層のraw MEVは平均約30%と報告。ELMo/BERT低層の第1主成分から構成した静的表現が複数の静的語評価でGloVe/FastTextを上回る結果もある。",
+        "E0016は補正後の数値と静的ベクトルがばらつきを説明しにくいという解釈だけを残し、rawと補正後の差や静的評価での反対方向の結果を記録していない。"
+      ],
+      "impact": "補正後の差を生の説明分散そのものと読み違えたり、文脈化の度合いから静的表現の意味タスク妥当性が低いと誤って一般化する危険。幾何学的変動と意味の曖昧さを分離するRQの目的に直接関係する。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "MEVの定義・補正法・モデル別raw MEV、静的ベンチマーク結果とそれぞれの解釈範囲をEvidenceに追加し、幾何学的再構成と意味タスク評価を別軸で20/30へ反映。"
+      },
+      "finding_id": "F005"
+    },
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0022：日本語WordNet初期構築の精度・言語特有概念の限界",
+      "evidence": [
+        "SRC-000440 Bond et al. (2008), §4 Tables 3–5, §7, https://aclanthology.org/L08-1077.pdf：63,687/117,007は何らかの翻訳候補が得られたsynset数。Table 5はbase noun候補を評価し、複数言語一致55.30%、単言語一致21.25%、全候補26.56%の適切率。§7では英語synsetへの写像が難しい日本語語彙の新規synsetを当時は未作成と明記。",
+        "E0022は翻訳候補数と相対的な精度差を保持するが、評価対象（base noun）、絶対精度、日本語特有概念の非収録という制約を落としている。"
+      ],
+      "impact": "候補取得率を検証済み概念カバレッジと混同しない記述はあるものの、言語間概念対応の弱さの程度と英語体系に依存した方向性が伝わらない。候補集合・概念粒度の妥当性を比較する際に重要な制約。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "候補被覆、base noun候補の絶対適切率、言語特有概念の未作成を区別し、当時の版・評価対象限定を明示。K0011/U0003及びWorking Answerへ反映する。"
+      },
+      "finding_id": "F006"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
