@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "report_type": "projection_log",
+  "target_rq_url": "https://app.notion.com/p/439e5855be398183820ddc3a979d67c9",
+  "rq_id": "RQ-000057",
+  "source_investigation_id": "INV-000059",
+  "source_30_analysis_commit_sha": "522ad95bba647190d0f724587cef7af651fad3bd",
+  "projection_timestamp": "2026-12-17T21:32:00.841054+00:00",
+  "projection_target": {
+    "surface": "page_body",
+    "section_heading": "# Working Answer"
+  },
+  "result": "SUCCESS",
+  "note": "Through-30 PASS; 30 selected Sources (18 new, 12 reused), 83 Evidence (60 new, 23 reused), 27 knowledge units. RQ body readback CURRENT / NOOP; Status Dormant and legacy Working Answer property unchanged. Optional Workflow 20 not requested. Two further Notion candidate Source drafts were excluded from selected evidence because their exact formula IDs could not be verified under the Notion Query Data Source limit. New Evidence Notes use descriptive Name with stable page URLs, without assuming the formula Evidence ID."
+}
