@@ -260,6 +260,12 @@ def _notion_sections_equal(readback: str, rendered: str) -> bool:
                 # A literal numeric exponent can also be escaped by Notion.
                 observed = re.sub(r"\\\^(?=[+-]?\d)", "^", observed)
             if observed != wanted:
+                # NFM also escapes an exponent consisting of a single Latin
+                # variable after a numeric base, e.g. 2^H. Keep the same exact
+                # full-line equality requirement and do not normalize code
+                # or table cells.
+                observed = re.sub(r"(?<=\d)\\\^(?=[A-Za-z](?![A-Za-z0-9_]))", "^", observed)
+            if observed != wanted:
                 # Notion escapes literal asterisks in prose formulas such
                 # as r*=... or [r*, ...]. Do not unescape emphasis markers.
                 observed = re.sub(r"(?<=[\w])\\\*(?=[=,\]）)])", "*", observed)

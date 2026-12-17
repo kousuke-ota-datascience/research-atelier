@@ -240,6 +240,19 @@ class WorkingAnswerPatchTests(unittest.TestCase):
                 render_working_answer_section(a).replace("^2", r"\^2"), a), "STALE")
 
 
+    def test_notion_symbolic_exponent_is_current_only_for_exact_prose(self):
+        analysis = {"working_answer": {"text": "Effective number 2^H."}}
+        rendered = render_working_answer_section(analysis)
+        readback = rendered.replace("2^H", r"2\^H")
+        self.assertEqual(working_answer_projection_state(readback, analysis), "CURRENT")
+        self.assertEqual(patch_working_answer_section(readback, analysis).action, "NOOP")
+        self.assertEqual(working_answer_projection_state(readback.replace("H", "Q"), analysis), "STALE")
+        self.assertEqual(working_answer_projection_state(readback.replace("2", "3"), analysis), "STALE")
+        for literal in ("| A | B |\n| --- | --- |\n| 2^H | x |", "```\n2^H\n```", "`2^H`"):
+            a = {"working_answer": {"text": literal}}
+            self.assertEqual(working_answer_projection_state(
+                render_working_answer_section(a).replace("2^H", r"2\^H"), a), "STALE")
+
     def test_aligned_plain_table_and_following_prose(self):
         raw = "| A | B |\n|---|---:|\n| x | 2 |\nSummary."
         a = {"working_answer": {"text": raw}}
