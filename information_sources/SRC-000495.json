@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000495",
+  "notion_url": "https://app.notion.com/p/439e5855be39817f81dbc5838cf1e9c2",
+  "title": "Learning to Identify the Best Contexts for Knowledge-based WSD",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of EMNLP",
+  "authors": "Evgenia Wasserman-Pritsker; William W. Cohen; Einat Minkov",
+  "year": 2015,
+  "url": "https://aclanthology.org/D15-1192/",
+  "doi": "10.18653/v1/D15-1192",
+  "version_or_edition": null,
+  "reliability_note": "原著全文。語義識別用文脈選択と固定窓の比較。"
+}

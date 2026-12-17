@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000499",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f08fd1e657e2ff4739",
+  "title": "プライムとターゲットの文脈依存的関連性と文脈独立的関連性が語彙的多義性の解消過程に及ぼす効果",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "心理学研究",
+  "authors": "都築 誉史",
+  "year": 1993,
+  "url": "https://www.jstage.jst.go.jp/article/jjpsy1926/64/3/64_3_191/_pdf",
+  "doi": "10.4992/jjpsy.64.191",
+  "version_or_edition": null,
+  "reliability_note": "原著全文。日本語のかな・漢字刺激、語彙決定課題、SOA操作。"
+}

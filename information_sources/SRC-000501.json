@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000501",
+  "notion_url": "https://app.notion.com/p/439e5855be3981268ec9c633590457ec",
+  "title": "Elements of Information Theory",
+  "source_type": "Book",
+  "journal_or_publisher": "Wiley",
+  "authors": "Thomas M. Cover; Joy A. Thomas",
+  "year": 2006,
+  "url": "https://pages.hmc.edu/ruye/book2/ElementsofInformationTheory.pdf",
+  "doi": null,
+  "version_or_edition": "2nd edition",
+  "reliability_note": "第2版 §2.6.5。情報論の定理、経験的言語モデルの精度保証ではない。"
+}

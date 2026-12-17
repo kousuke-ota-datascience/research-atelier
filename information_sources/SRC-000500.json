@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000500",
+  "notion_url": "https://app.notion.com/p/439e5855be39811da550e676b8a05fea",
+  "title": "Analyzing Human and Machine Performance In Resolving Ambiguous Spoken Sentences",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of the First Workshop on Speech-Centric Natural Language Processing",
+  "authors": "Hussein Ghaly; Michael I. Mandel",
+  "year": 2017,
+  "url": "https://aclanthology.org/W17-4603/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著全文。文構造曖昧性について文脈とモダリティ比較、短い強制選択実験。"
+}

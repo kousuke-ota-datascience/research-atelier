@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000494",
+  "notion_url": "https://app.notion.com/p/439e5855be39815f89e3e49d294cc0f9",
+  "title": "Is Three the Optimal Context Window for Memory-Based Word Sense Disambiguation?",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of the Second Student Research Workshop associated with RANLP 2011",
+  "authors": "Rodrigo de Oliveira; Lucas Hausmann; Desislava Zhekova",
+  "year": 2011,
+  "url": "https://aclanthology.org/R11-2014/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著全文。固定モデルで文脈窓を操作、対象と特徴設計に限定。"
+}

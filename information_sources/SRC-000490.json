@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000490",
+  "notion_url": "https://app.notion.com/p/439e5855be3981a7866cedcfdaa8af28",
+  "title": "Lexical ambiguity and fixation times in reading",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Memory and Language",
+  "authors": "Susan A. Duffy; Robin K. Morris; Keith Rayner",
+  "year": 1988,
+  "url": "https://www.sciencedirect.com/science/article/pii/0749596X88900666",
+  "doi": "10.1016/0749-596X(88)90066-6",
+  "version_or_edition": null,
+  "reliability_note": "原著abstract。眼球運動による処理時間代理測定。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000489",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f99abef247eca61ebf",
+  "title": "Lexical access during sentence comprehension: (Re)consideration of context effects",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Verbal Learning and Verbal Behavior",
+  "authors": "David A. Swinney",
+  "year": 1979,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0022537179903554",
+  "doi": "10.1016/S0022-5371(79)90355-4",
+  "version_or_edition": null,
+  "reliability_note": "原著abstract。時点の違いを操作したcross-modal priming。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000493",
+  "notion_url": "https://app.notion.com/p/439e5855be39812792c1f2ad28096420",
+  "title": "More than One Sense Per Discourse",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of SENSEVAL",
+  "authors": "Robert Krovetz",
+  "year": 1998,
+  "url": "https://aclanthology.org/S98-2.pdf",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著全文。細粒度WordNet語義のコーパス分析。"
+}

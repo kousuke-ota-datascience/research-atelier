@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000484",
+  "notion_url": "https://app.notion.com/p/439e5855be39819288f7d4ccf3f4a394",
+  "title": "Sources of sentence constraint on lexical ambiguity resolution",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Memory & Cognition",
+  "authors": "Hoang Vu; George Kellas; Susan T. Paul",
+  "year": 1998,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9796231/",
+  "doi": "10.3758/BF03201178",
+  "version_or_edition": null,
+  "reliability_note": "著者abstract。命名課題の語義活性化代理測定。"
+}

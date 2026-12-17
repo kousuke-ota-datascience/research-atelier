@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000487",
+  "notion_url": "https://app.notion.com/p/439e5855be3981eb864af021ced1ad0f",
+  "title": "Contextual Strength and the Subordinate Bias Effect: Comment on Martin, Vu, Kellas, and Metcalf",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Quarterly Journal of Experimental Psychology Section A",
+  "authors": "Keith Rayner; Katherine S. Binder; Susan A. Duffy",
+  "year": 1999,
+  "url": "https://doi.org/10.1080/713755868",
+  "doi": "10.1080/713755868",
+  "version_or_edition": null,
+  "reliability_note": "著者abstract。方法論および理論判別への批判であり独立効果量ではない。"
+}

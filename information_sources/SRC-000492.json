@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000492",
+  "notion_url": "https://app.notion.com/p/439e5855be39818895c6f9a1dfc4e105",
+  "title": "Unsupervised Word Sense Disambiguation Rivaling Supervised Methods",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of ACL",
+  "authors": "David Yarowsky",
+  "year": 1995,
+  "url": "https://aclanthology.org/P95-1026/",
+  "doi": "10.3115/981658.981684",
+  "version_or_edition": null,
+  "reliability_note": "原著全文。粗粒度2語義に限定したコーパス・WSD評価。"
+}

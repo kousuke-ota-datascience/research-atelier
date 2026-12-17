@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000498",
+  "notion_url": "https://app.notion.com/p/439e5855be39815a93ebc484d2b0e757",
+  "title": "Sense Creation in and out of Discourse Contexts",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Memory and Language",
+  "authors": "Richard J. Gerrig; Heather Bortfeld",
+  "year": 1999,
+  "url": "https://heatherbortfeld.com/wp-content/uploads/2016/09/gerrigbortfeld_1999.pdf",
+  "doi": "10.1006/jmla.1999.2656",
+  "version_or_edition": null,
+  "reliability_note": "原著全文。談話による新規関係解釈、文脈なしの解釈容易性との比較。"
+}

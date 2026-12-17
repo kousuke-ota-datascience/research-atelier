@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000486",
+  "notion_url": "https://app.notion.com/p/439e5855be3981e0a56ed457a9b7421b",
+  "title": "Strength of Discourse Context as a Determinant of the Subordinate Bias Effect",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Quarterly Journal of Experimental Psychology Section A",
+  "authors": "Charles Martin; Hoang Vu; George Kellas; Kimberly Metcalf",
+  "year": 1999,
+  "url": "https://doi.org/10.1080/713755861",
+  "doi": "10.1080/713755861",
+  "version_or_edition": null,
+  "reliability_note": "著者abstract。文脈強度の直接比較、従属語義バイアス。"
+}

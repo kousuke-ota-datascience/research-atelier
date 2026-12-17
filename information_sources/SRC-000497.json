@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000497",
+  "notion_url": "https://app.notion.com/p/439e5855be3981af8ae0f0c0d4869b1d",
+  "title": "Effect of discourse context and modifier relation frequency on conceptual combination",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Memory and Language",
+  "authors": "Christina L. Gagné; Thomas L. Spalding",
+  "year": 2004,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0749596X04000105",
+  "doi": "10.1016/j.jml.2004.01.003",
+  "version_or_edition": null,
+  "reliability_note": "原著abstractおよびsection snippets。解釈生成と検証課題の差。"
+}

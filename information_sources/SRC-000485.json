@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000485",
+  "notion_url": "https://app.notion.com/p/439e5855be3981449709c41c1f5b9f08",
+  "title": "The influence of global discourse on lexical ambiguity resolution",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Memory & Cognition",
+  "authors": "Hoang Vu; George Kellas; Kimberly A. Metcalf; Richard Herman",
+  "year": 2000,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10790979/",
+  "doi": "10.3758/BF03213803",
+  "version_or_edition": null,
+  "reliability_note": "著者abstract。談話統合操作と語義活性化の命名課題。"
+}

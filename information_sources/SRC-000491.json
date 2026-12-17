@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000491",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f48899e8f2be4280b6",
+  "title": "Learning about the meanings of ambiguous words: evidence from a word-meaning priming paradigm with short narratives",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "PeerJ",
+  "authors": "Lena M. Blott; Oliver Hartopp; Kate Nation; Jennifer M. Rodd",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587715/",
+  "doi": "10.7717/peerj.14070",
+  "version_or_edition": null,
+  "reliability_note": "原著全文。遠隔文脈、後続の連想反応、事前登録分析。"
+}

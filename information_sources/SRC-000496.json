@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000496",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f392b0dd41b4e47a00",
+  "title": "Sentential context and the interpretation of familiar open-compounds and novel modifier-noun phrases",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Language and Speech",
+  "authors": "Christina L. Gagné",
+  "year": 2005,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16411505/",
+  "doi": "10.1177/00238309050480020401",
+  "version_or_edition": null,
+  "reliability_note": "著者abstract。複合語解釈のplausibility、強制された候補の判断。"
+}

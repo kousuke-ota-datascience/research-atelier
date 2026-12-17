@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000488",
+  "notion_url": "https://app.notion.com/p/439e5855be3981e691e9d286b1291719",
+  "title": "Contextual strength does not modulate the subordinate bias effect: Evidence from eye fixations and self-paced reading",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Psychonomic Bulletin & Review",
+  "authors": "Katherine S. Binder; Keith Rayner",
+  "year": 1998,
+  "url": "https://link.springer.com/content/pdf/10.3758/BF03212950.pdf",
+  "doi": "10.3758/BF03212950",
+  "version_or_edition": null,
+  "reliability_note": "原著PDF。強度操作による反対結果、読時間指標。"
+}
