@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 3,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "cc53f48d740224da2c0fa138d40bae3d3dbed395",
+  "assessment": "Methodological profile、代表13方式とSBERT・WiCの補助比較、J0001〜J0012、limitations・alternatives・unresolved questionsをSynthesisとContextへ照合した。前回2件の修復は方式6/9及びJ0011/J0012に反映。新しい密度/混合モデル、グラフ推論、フレーム、WiCは用途別比較を補強し、正規化・幾何学的変動と語義確率校正を同一視していない。比較条件の非同等性と非網羅性を保持し、後続RQの曖昧さ尺度を先取りしない主結論は妥当。今回の2件は上流Evidence起点で修復を求める。Analysis-onlyの独立Findingや明白なno-bypass違反は認めない。Layer PASSは上流Findingの免責ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}

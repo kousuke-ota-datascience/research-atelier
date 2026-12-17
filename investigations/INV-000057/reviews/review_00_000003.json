@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 3,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "6a75df40377c4fc1fb0e2bdcc28d8479a6914ffb",
+  "assessment": "Review Seq 1/2と同一のfrozen Context、RQ-000055、Methodological question type。意味・概念の数理表現と後続曖昧さRQの分担、比較軸、言語・資料範囲に変更はない。今回追加した単峰・混合Gaussian密度、知識グラフ推論、フレーム、WiCは既存scope（意味表現・推論・評価）内。Context-defining substantive defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

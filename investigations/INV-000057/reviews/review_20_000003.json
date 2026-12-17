@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 3,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "613e6347fba16a31bca1190fe357b592187ccfd9",
+  "assessment": "K0001〜K0029、R0001〜R0020、U0001〜U0007の命題、参照、qualificationを現行Evidenceと照合した。Seq 2 F001はK0013/K0023/R0011で訓練文脈と推論時入力の違いが明示され、F002はK0012/K0027/R0018/U0006で開発集合を含む条件が明示されている。連続密度・潜在成分重み・グラフ定常質量・辞書語義分類・特徴混合比・層重み等の標本空間の差、フレーム在庫と選択器の差、WiCの選別語義に関する制約はEvidenceに整合。今回のSACEの選択条件及びrock分散の原典内矛盾は10_evidence起点のFindingとした。独立のSynthesis-only Findingは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

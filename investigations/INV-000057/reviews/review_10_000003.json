@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 3,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "75be1ae67b3d3e681856851a965d9318a17f143f",
+  "assessment": "SRC-000430〜SRC-000448の19件、E0001〜E0105を対象とした。Review Seq 2から5原著（Gaussian、Gaussian mixture、Personalized PageRank、FrameNet、WiC）と72 Evidenceを追加し、既存Evidenceも細分化。全Evidence Note参照はnull。原典の方法・数式・主要評価値を比較した範囲で、Seq 2 F001はE0030/E0069/E0070の独立符号化、mean pooling、MASK済み正文脈、学習/推論区別により、F002はE0028/E0066/E0067のSE07/SE15開発条件・seed限定により修復された。前回以前の主たる資格付けも保持されている。追加されたEvidenceに以下の2件の具体的な記述不足・原典内数値矛盾の未資格付けを認める。SRC-000444の指定arXiv v4 PDFは取得できなかったため、著者所属機関公開のICLR 2015原著PDFで該当定義・Figure 3等を照合した（https://maroo.cs.umass.edu/getpdf.php?id=1199）。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "10_evidence E0103/E0027/E0066 → K0012 / K0023 → 30_analysis 方式6：SACEの選択的attention条件と評価時の候補スコア",
+      "evidence": [
+        "SRC-000441 Wang & Wang (2021), https://aclanthology.org/2021.acl-long.406.pdf §4.1, Figure 1, Eq.(5)–(7), p.5221：各文脈語の候補全体ではなく、前の反復で予測した語義（初回は第1語義）のgloss表現を選択して他の語義表現に加重和として加える。",
+        "E0103は『他語の候補gloss表現の加重和』と記述するが、選択的attentionの入力を決める前回予測・初期化が記録されず、K0012と方式6にも選択条件がない。",
+        "同原著§4.3 Eq.(10), p.5222 およびTable 1 p.5223：評価時のTaMはCSIの関連語義集合に対する最大類似度を元の候補類似度と(1−β), βで加重してスコアを再構成する。学習時保存された利用可能な関連語義表現を用いる。Table 1は全機構あり80.9、TaMなし80.3、全機構なし78.4。E0066にβ=.1があるが、TaMの推論演算はEvidence化されていない。E0027の最大内積選択はBEM型の出発点に対応し、全機構ありの報告値を出す評価時のSACEスコアの完全な定義ではない。"
+      ],
+      "impact": "他語の候補集合に対する分布的な周辺化と、前段の特定ラベル予測を使う条件付けを区別できない。また学習時候補softmaxと評価時の再スコアリングが同一であるかのように読める。後続RQが語義候補・外部文脈・確率の対応を扱うため、推定の条件依存性と報告成績の実際の推論機構を区別する必要がある。前回の独立holdout条件の修復は維持し、数値の正しさそのものやWSD方式の比較意義を否定しない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "E0103に前回反復の予測語義と初回第1語義によるselective attentionの条件を追記し、全候補の周辺化ではないことを明示する。§4.3 Eq.(10)のTaMの評価時スコア（CSI関連語義最大類似度との重み付き和、β、保存表現の利用可能性）をEvidence化し、BEM型softmax/学習損失、SACEの表現更新、TaMによる評価時再スコアリングを分離する。Table 1のTaMなし結果で全条件を補足し、K0012/K0021/K0023・方式6を再構築する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Minor",
+      "target": "10_evidence E0084 → K0015/K0016/K0022/K0025 → 30_analysis 方式11：rockの分散例の原典内数値矛盾",
+      "evidence": [
+        "SRC-000445 Athiwaratkun & Wilson (2017), https://aclanthology.org/P17-1151.pdf §4.6 p.1652：単峰のrockの次元当たり分散を e^(−1.8) ≈ 1.65、混合成分内を e^(−2.5) ≈ 0.82 と印刷している。PDF該当箇所で確認。",
+        "数学的には exp(−1.8)=0.1652988882、exp(−2.5)=0.0820849986 で、印刷された近似値と約10倍ずれる。両者の相対比は概ね同じ。数値が誤植なのか指数表記が誤りなのか、原著記述だけでは確定できない。",
+        "E0084は1.65と0.82だけを確定的な分散値として記録し、K0015/K0016と方式11もその値を採用。原著内で数値と式が一致しないというqualificationがない。"
+      ],
+      "impact": "単峰と混合成分内分散を分離する例自体や質的な減少傾向は維持されるが、後続の曖昧さ定量化で絶対分散の大きさが確証された値として引用されると、誤った尺度の根拠になる。原典の印刷値を引用したこと自体を誤読とはしない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "E0084に原著が記載する指数表記と近似値および実際の指数計算結果の不一致を明示する。元の実験出力を確認できない限り、どちらの絶対値が正しいか断定せず、報告された相対的減少の例としてのみ扱うか、絶対値を比較から除く。K0015/K0016/K0022/K0025および方式11にqualificationを伝播する。"
+      },
+      "finding_id": "F002"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
