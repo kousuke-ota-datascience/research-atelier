@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000057",
+  "rq_id": "RQ-000055",
+  "snapshot_at": "2026-12-17T09:23:49.183Z",
+  "sources": [
+    {
+      "source_id": "SRC-000430",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "55fb270b517990e39d28bde8f520488865d7f78c"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39811e896bd10be3139d73"
+    },
+    {
+      "source_id": "SRC-000431",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "2e7d09b4fb1e1cb82c5e308e1949418c2c814ad2"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f89305ef9a1356d691"
+    },
+    {
+      "source_id": "SRC-000432",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "d130b235ad9f19f14592fcb8ee03657bee67acb0"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981329ee3cce0746b0e80"
+    },
+    {
+      "source_id": "SRC-000433",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "e5a331be78e8322ed8337b8825617e8048b82a9d"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981d9ac06e9ff02bf8daf"
+    },
+    {
+      "source_id": "SRC-000434",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "c4814c68c4079a67960210ab2ef528133889ef89"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39817bac64c8143d0a284e"
+    },
+    {
+      "source_id": "SRC-000435",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "f8bf5daec3b2f29f6ccd9465c21b281a83b099e5"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39819883d6ddad43799d09"
+    },
+    {
+      "source_id": "SRC-000436",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "cf891d6a186465b92bb19b1ef54630223ba03570"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981be82a7e42c9b4b9331"
+    },
+    {
+      "source_id": "SRC-000437",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "b415d7b7ba5dca0d877391359c8b7de5299b4d46"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398152a1e3d66bc49596e6"
+    },
+    {
+      "source_id": "SRC-000438",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "3b03197ccaed9984c3c6ee66a04eefb91d3a6ae1"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f0a11af92e2cfc103a"
+    },
+    {
+      "source_id": "SRC-000439",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "71e4a358f950d86182b3ab2ad7ea02e5f4b37d92"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981b18457eb9fc704dfd4"
+    },
+    {
+      "source_id": "SRC-000440",
+      "source_revision": {
+        "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
+        "blob_sha": "0db672e7bfba91534e036bc844266aef6309503f"
+      },
+      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398159a6c2e998f8ed7237"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "Millerは語彙を表記 f と語義 s の組 (f,s) の集合として定義する。同一表記が複数の語義を持つことを多義性、語が共通の語義を持つことを同義性として区別する。WordNetは語義をその語義で同義となる語の集合（synset）、個々の語の表記を文字列で表す。",
+      "source_locator": "https://www1.cs.columbia.edu/~vh/courses/LexicalSemantics/Ontologies/miller-wordnet95.pdf — pp.39–40, Language Definitions, More Than 166,000 Word Form and Sense Pairs",
+      "selection_reason": "表記と語義・語彙化された概念の区別",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000430",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "WordNetでは語形またはsynset間のポインタで同義・反義・上位下位・部分全体・動詞の含意等を符号化する。原著の当時版は開いた品詞集合を対象にし、閉じた品詞集合を意味的に詳述せず、符号化した関係だけでは定義を十分構成できないため多くのsynsetにglossを収録している。",
+      "source_locator": "https://www1.cs.columbia.edu/~vh/courses/LexicalSemantics/Ontologies/miller-wordnet95.pdf — pp.40–41, Table 1 and surrounding text",
+      "selection_reason": "明示的関係表現の演算と収録範囲の限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000430",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "BlackburnとBosは一階述語論理を計算意味論の出発点とし、構文解析に沿った単一化またはラムダ計算による意味表示構築を説明する。論理的表現から定理証明・モデル生成により整合性と情報性を検査できる。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — Sections 1–4, especially §§2, 3.1–3.2, 4",
+      "selection_reason": "形式的な意味合成・推論構造",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "量化子の作用域や照応には別解釈が存在する。作用域演算子が増えると読みの数は指数的に増大し得るため、複数の論理式を逐一列挙する代わりに未確定の構造制約（underspecification）を保持する手法が紹介される。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — §3.3 Dealing with Ambiguities, pp.10–11 of author PDF",
+      "selection_reason": "明示的な解釈候補・未確定構造の保持と組合せ問題",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "SGNSでは単語 w と文脈 c の内積を最適化する。経験的頻度に基づく負例分布を仮定し、全内積を独立に最適化できる十分な次元で、内積は PMI(w,c) − log k（kは負例数）となる。PMIは同時確率と周辺確率の積の比の対数である。低次元ではこの行列の重み付き近似因子分解になる。",
+      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — §§3.1–3.3, eqs. (6)–(10)",
+      "selection_reason": "共起統計と学習済み静的ベクトルの数学的対応",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000432",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "著者らは疎なshifted positive PMIによる表現およびSVDによる低次元表現をSGNSと比較した。対象の単語類似性課題ではSVDはSGNSと同等以上の結果を得た一方、類推課題ではSGNSが優位であった。",
+      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — Abstract, §§4–5",
+      "selection_reason": "目的関数・表現・評価課題を区別するための比較結果",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000432",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "Multiple-sense Skip-gram（MSSG）は語タイプごとに複数の語義ベクトル、文脈クラスタおよび大域ベクトルを保持し、出現トークンの文脈ベクトルに最も近いクラスタを選択して語義ベクトルとクラスタ中心を更新する。NP-MSSGは語タイプごとのクラスタ数を訓練中に決める。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §§4–5, pp.1062–1064",
+      "selection_reason": "語義候補ごとの静的ベクトル、文脈に基づく帰属",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "原著のSCWSおよびWordSim353の比較では複数語義モデルによる改善が報告される。一方、Google Analogyのような文脈のない類推課題は語義を選びにくく、語義評価には必ずしも適していないと著者らは述べる。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §1, §6, pp.1060, 1064–1067",
+      "selection_reason": "複数語義モデルの評価条件と文脈不足時の制約",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "ELMoは双方向言語モデルの内部LSTM状態と文脈非依存の入力表現を用い、トークン k のベクトルをタスク固有の係数による各層の重み付き和として構成する。言語モデルの事前学習は未ラベルのテキストを使用する。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — §3, eq. (1), pp.2228–2229",
+      "selection_reason": "文脈依存表現の生成・層選択",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "ELMoを既存モデルに追加すると原著の6種類のNLP課題で改善が報告され、内部状態を評価すると上層は文脈依存的な意味情報、下層は統語情報を比較的よく捉える傾向が報告された。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — Abstract, §1, §§4–5",
+      "selection_reason": "下流性能・層による情報の差の実証",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "MitchellとLapataは単語ベクトルの組合せの意味をベクトルとして構成する一般枠組みを提示し、加法・重み付き和、成分ごとの積、テンソル積等を比較する。加法や単純な成分積は交換可能であるが、一般化した合成関数は非対称にできる。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §3–4, especially eqs. (12)–(15), pp.1399–1404",
+      "selection_reason": "語句意味の構成演算と語順依存性",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "単純な加法や平均は、同じ構成語集合を持つ異なる語順・統語構造の表現を区別しない。著者らは形容詞–名詞、名詞–名詞、動詞–目的語の語句類似性課題で合成法を評価しており、対象は特定の関係と類似性評価である。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §§1, 4–5, pp.1391, 1399, 1403–1404, 1413–1414",
+      "selection_reason": "交換可能な合成の反例と実験範囲",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "BrodyとLapataのベイズ語義誘導は曖昧な語ごとに局所的な語義分布を仮定し、語義に応じた文脈特徴の分布から観測が生じる生成モデルを構成する。語彙、品詞、依存関係などの特徴を複数の層として組み込める。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §§1, 3–4, pp.103–106",
+      "selection_reason": "離散潜在変数と確率分布を使う意味候補表現",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000436",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "語義割当のGibbs samplingでは、ある文脈特徴の語義割当の条件付き確率は特徴の尤度と割当の事前確率の積に比例する。得られた割当から文脈ごとの語義分布を推定し、システムは最も確からしい語義をラベルとして出力する。原著の評価は名詞を対象とする。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §4, eqs. (2)–(9); §5, pp.106–107",
+      "selection_reason": "意味候補の条件付き確率を推定する方法と対象制約",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000436",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "EthayarajhはELMo・BERT・GPT-2の文脈化表現を調べ、全層で異方性が見られること、同一語の異なる文脈間での自己類似性が上層ほど低下する傾向を報告する。文内の相互類似性の変化はモデルにより異なる。",
+      "source_locator": "https://aclanthology.org/D19-1006.pdf — §§3.3, 4.1–4.2, pp.57–61",
+      "selection_reason": "文脈化された幾何構造が層・モデルに依存する実証",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000437",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "異方性を補正した最大説明可能分散（第1主成分による割合をランダム語ベースラインで補正）の平均は、調べた3モデルの各層で5%未満と報告された。これは対象コーパス・モデルで1個の静的ベクトルが文脈化表現のばらつきを説明しにくいという結果である。",
+      "source_locator": "https://aclanthology.org/D19-1006.pdf — §4.3, Figure 4, p.61",
+      "selection_reason": "静的表現と文脈依存表現の非同等性を評価する根拠",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000437",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "Coeckeらは分布的な語ベクトルとpregroupによる文法型を統合し、文法の型簡約を圏の射に持ち上げて構成語の意味から適格な文の意味を計算する。文法構造が異なる文も共通の文空間に表現でき、内積による文意味の比較が可能となる。",
+      "source_locator": "https://arxiv.org/pdf/1003.4394 — Abstract, §§2–5, arXiv:1003.4394v1",
+      "selection_reason": "構造依存の意味合成とベクトル表現の統合",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000438",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "著者らは論文の目的を数学的基礎の提示とし、実用的実装を将来課題とする。否定の一般次元化、他の論理結合子、Montague意味論との一般的な接続にも未解決課題を挙げており、ベクトルの加法・積がそのまま論理の選言・連言に対応するわけではない。",
+      "source_locator": "https://arxiv.org/pdf/1003.4394 — §1, §7 Future Work, pp.29–30 of arXiv PDF",
+      "selection_reason": "理論的表現可能性と実用性・論理的推論の差",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000438",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "BERTは入力トークンの表現をトークン・セグメント・位置の各埋め込みの和として与え、双方向Transformerの最終隠れベクトルを得る。MLMでは選択されたマスク対象トークンを左右の文脈から予測するため、出力softmaxは語義ではなく語彙に対する分布である。",
+      "source_locator": "https://aclanthology.org/N19-1423.pdf — §3, §3.1, Figure 2, pp.4173–4174",
+      "selection_reason": "文脈依存ベクトルと語彙予測分布の定義の違い",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000439",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "原著のBERTはMLMと次文予測による事前学習の後、下流タスクに合わせたfine-tuningを行い、GLUE、SQuAD等で性能改善を報告した。評価されるのはタスクごとの出力である。",
+      "source_locator": "https://aclanthology.org/N19-1423.pdf — Abstract, §§3.1–4, pp.4171, 4174–4178",
+      "selection_reason": "学習目的と下流評価の区別",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000439",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "Bondらは日本語WordNet構築にあたり、複数の既存WordNetと二言語辞書を使い、訳語の曖昧性に対処するため複数言語・辞書で確認された翻訳候補に着目した。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — Abstract, §§2–4, LREC 2008, pp.1619–1621",
+      "selection_reason": "語彙概念グラフの多言語構築と検証",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000440",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "構築時点のWordNet 3.0の117,007 synsetのうち63,687（54.4%）で何らかの日本語訳候補を得た。基礎synset候補の評価では複数言語で一致した候補の適切率が単一言語一致より高く、著者らは精度向上と再現率低下のトレードオフを報告する。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — §4, Tables 3–5, pp.1620–1621",
+      "selection_reason": "言語横断表現の被覆と精度の限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000440",
+        "evidence_note": null
+      }
+    }
+  ]
+}
