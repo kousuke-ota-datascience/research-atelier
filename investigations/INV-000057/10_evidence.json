@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000057",
   "rq_id": "RQ-000055",
-  "snapshot_at": "2026-12-17T10:02:49.042Z",
+  "snapshot_at": "2026-12-17T10:49:41.175Z",
   "sources": [
     {
       "source_id": "SRC-000430",
@@ -11,7 +11,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "55fb270b517990e39d28bde8f520488865d7f78c"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be39811e896bd10be3139d73"
     },
     {
@@ -20,7 +20,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "2e7d09b4fb1e1cb82c5e308e1949418c2c814ad2"
       },
-      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981f89305ef9a1356d691"
     },
     {
@@ -29,7 +29,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "d130b235ad9f19f14592fcb8ee03657bee67acb0"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981329ee3cce0746b0e80"
     },
     {
@@ -38,7 +38,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "e5a331be78e8322ed8337b8825617e8048b82a9d"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981d9ac06e9ff02bf8daf"
     },
     {
@@ -47,7 +47,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "c4814c68c4079a67960210ab2ef528133889ef89"
       },
-      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be39817bac64c8143d0a284e"
     },
     {
@@ -56,7 +56,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "f8bf5daec3b2f29f6ccd9465c21b281a83b099e5"
       },
-      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be39819883d6ddad43799d09"
     },
     {
@@ -65,7 +65,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "cf891d6a186465b92bb19b1ef54630223ba03570"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981be82a7e42c9b4b9331"
     },
     {
@@ -74,7 +74,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "b415d7b7ba5dca0d877391359c8b7de5299b4d46"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be398152a1e3d66bc49596e6"
     },
     {
@@ -83,7 +83,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "3b03197ccaed9984c3c6ee66a04eefb91d3a6ae1"
       },
-      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981f0a11af92e2cfc103a"
     },
     {
@@ -92,7 +92,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "71e4a358f950d86182b3ab2ad7ea02e5f4b37d92"
       },
-      "accessed_at": "2026-12-17T09:23:49.183Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981b18457eb9fc704dfd4"
     },
     {
@@ -101,7 +101,7 @@
         "commit_sha": "62d0dcee446ac21c3d0db2d29a31d47f4a476df3",
         "blob_sha": "0db672e7bfba91534e036bc844266aef6309503f"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be398159a6c2e998f8ed7237"
     },
     {
@@ -110,7 +110,7 @@
         "commit_sha": "fb1483f705fd2a1d759436bd02f6062765a55e95",
         "blob_sha": "919490369127b3d0681682b0b119f7003a4b4104"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be39814e8fced5f832ac832c"
     },
     {
@@ -119,7 +119,7 @@
         "commit_sha": "fb1483f705fd2a1d759436bd02f6062765a55e95",
         "blob_sha": "af681bf3cc483424c9fc3b184071a2b07ecb64ac"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981eea23af717a42c2902"
     },
     {
@@ -128,8 +128,53 @@
         "commit_sha": "fb1483f705fd2a1d759436bd02f6062765a55e95",
         "blob_sha": "5e34887f809249ac30e3f548bf55b02fae91081a"
       },
-      "accessed_at": "2026-12-17T10:02:49.042Z",
+      "accessed_at": "2026-12-17T10:49:41.175Z",
       "notion_url": "https://app.notion.com/p/439e5855be39819db563f4958044b845"
+    },
+    {
+      "source_id": "SRC-000444",
+      "source_revision": {
+        "commit_sha": "63c321fb83ba3d6ded92aed94ba996cd538a864a",
+        "blob_sha": "12e1f72549fb901c19a5ebf6863a26de34ca93b2"
+      },
+      "accessed_at": "2026-12-17T10:49:41.175Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398174a287ed46aa80b99c"
+    },
+    {
+      "source_id": "SRC-000445",
+      "source_revision": {
+        "commit_sha": "63c321fb83ba3d6ded92aed94ba996cd538a864a",
+        "blob_sha": "b0086f8d82931181b441380d3d2ddb09edaadbfc"
+      },
+      "accessed_at": "2026-12-17T10:49:41.175Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981a9bbe2c83495c901db"
+    },
+    {
+      "source_id": "SRC-000446",
+      "source_revision": {
+        "commit_sha": "63c321fb83ba3d6ded92aed94ba996cd538a864a",
+        "blob_sha": "2104608bb311cd1657bf8206ac919faf32073dc4"
+      },
+      "accessed_at": "2026-12-17T10:49:41.175Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981db9dccc61cac390b9c"
+    },
+    {
+      "source_id": "SRC-000447",
+      "source_revision": {
+        "commit_sha": "63c321fb83ba3d6ded92aed94ba996cd538a864a",
+        "blob_sha": "43353c62f32361d344d2e360a68888eb829156d5"
+      },
+      "accessed_at": "2026-12-17T10:49:41.175Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981a29005ffb7e3e9cdcb"
+    },
+    {
+      "source_id": "SRC-000448",
+      "source_revision": {
+        "commit_sha": "63c321fb83ba3d6ded92aed94ba996cd538a864a",
+        "blob_sha": "82d6714fae297de9f0afc20531e1373447a05b9e"
+      },
+      "accessed_at": "2026-12-17T10:49:41.175Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39810d96a5c7d1b4c9d404"
     }
   ],
   "evidence_items": [
@@ -190,9 +235,9 @@
     },
     {
       "evidence_id": "E0006",
-      "content": "著者らは疎なshifted positive PMIによる表現およびSVDによる低次元表現をSGNSと比較した。対象の単語類似性課題ではSVDはSGNSと同等以上の結果を得た一方、類推課題ではSGNSが優位であった。",
-      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — Abstract, §§4–5",
-      "selection_reason": "目的関数・表現・評価課題を区別するための比較結果",
+      "content": "d=1000の比較でWordSim-353の最高相関はSVD k=5の0.691（SGNS最高0.666）、MENはSVD k=1の0.735（SGNS最高0.716）。類推ではSGNSがSVDを上回るが、Mixed類推の最高正解率はSPPMI k=1の0.655（SGNS最高0.619）、Syntactic類推はSGNS k=15の0.627。評価課題・アルゴリズムで優劣が異なる。",
+      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — §5.2, Table 2, p.8",
+      "selection_reason": "静的表現の比較結果を具体化し、SGNSが全類推課題で最高という過度の一般化を回避。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000432",
@@ -212,9 +257,9 @@
     },
     {
       "evidence_id": "E0008",
-      "content": "SCWSの文脈付き語類似性では人間判断とのSpearman相関×100を使用し、MSSGのavgSimC最高69.3、比較対象Huang et al.の65.7。WordSim-353（Table 5）では300次元MSSG avgSim 70.9、NP-MSSG avgSim 68.6、Skip-gram 70.4、疎表現Tiered TF-IDF 76.9。Google AnalogyではMSSG/NP-MSSGの正解率64%に対しSkip-gram 67%で、文脈なしの類推は語義選択評価と異なる。モデルと指標による改善・非改善が併存する。",
-      "source_locator": "https://aclanthology.org/D14-1113.pdf — §6.2, Tables 4–6, pp.1065–1067",
-      "selection_reason": "F003：比較条件と非改善例を保持する。",
+      "content": "SCWS（文脈付き単語類似性）の人間判断とのSpearman相関×100では、MSSGのavgSimCが最高69.3、Huang et al.の比較値は65.7。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §6.2, Table 4, pp.1065–1066",
+      "selection_reason": "文脈付き語類似性という固有の評価条件を保持。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000433",
@@ -366,9 +411,9 @@
     },
     {
       "evidence_id": "E0022",
-      "content": "初期構築のWordNet 3.0の117,007 synsetのうち63,687（54.4%）に何らかの日本語翻訳候補を得た。これは検証済み概念カバレッジではない。Table 5のbase noun候補の適切率は複数言語一致55.30%、単言語一致21.25%、全候補26.56%。複数辞書・言語で一致する条件は精度を高め再現率を下げる傾向。§7では当時英語synsetにきれいに写像されない日本語語彙用の新規synsetをまだ作っていないと明記。",
-      "source_locator": "https://aclanthology.org/L08-1077.pdf — §4, Tables 3–5; §7, LREC 2008",
-      "selection_reason": "F006：候補取得率、base noun候補精度、言語独自概念の未収録を区別。",
+      "content": "WordNet 3.0の117,007 synsetのうち63,687（54.4%）に何らかの日本語訳候補を得た。基本5,000 synsetに対しては4,925（98.5%）。これらは候補のカバレッジであり、検証済みの対応概念数ではない。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — §4, Tables 3–4",
+      "selection_reason": "言語横断的な候補カバレッジと検証済み精度を区別。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000440",
@@ -399,9 +444,9 @@
     },
     {
       "evidence_id": "E0025",
-      "content": "対象語に共通の潜在語義数 S=3〜9を試したとき、最適な層構成でWSJ学習（in-domain）はS=4、BNC学習（out-of-domain）はS=8でピーク。Table 2 WSJではMFS 80.9、10w+5w 87.3、全層83.3、依存層除去84.7、10w+pg 83.3に依存層追加で82.2。Table 3 BNCでも10w+5w 85.5、全層84.1、依存層除去84.7、10w+pg+dep 81.7（F-score百分率）。依存情報の疎性やdomainにより有効性が変わる。",
-      "source_locator": "https://aclanthology.org/E09-1013.pdf — §6 Figure 3, Tables 2–3, pp.108–110",
-      "selection_reason": "F004：候補数・特徴・domain感度と非改善結果。",
+      "content": "共通の潜在語義数S=3〜9を試したとき、最適な層構成でWSJ学習（in-domain）はS=4、BNC学習（out-of-domain）はS=8でピーク。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §6, Figure 3, pp.108–110",
+      "selection_reason": "ドメインによる潜在類数選択の変化。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000436",
@@ -432,9 +477,9 @@
     },
     {
       "evidence_id": "E0028",
-      "content": "SemCorで学習し、英語の5つのall-words WSD benchmarkを統合したALLなどでF1（%）を報告。SACEbaseのALL F1は80.9、全追加機構なし78.4、word-level contextなし79.4、sense-level contextなし79.7。訓練に未出の語義・lemma等の分割も評価し、多言語データもWordNet版のスペイン語、イタリア語、フランス語、ドイツ語を使用。",
-      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §5.1–5.2, §6.1, Table 1, pp.5222–5224",
-      "selection_reason": "F001：評価対象・比較と少数/未学習語義評価。",
+      "content": "SemCor学習のSACEbaseのALL F1は80.9、全追加機構なし78.4、word-level contextなし79.4、sense-level contextなし79.7。ALLは英語のSE2・SE3・SE07・SE13・SE15を連結した評価集合。§5.2のハイパーパラメータ選択にSE07を使用し、§6.2のSemCorのみの比較ではSE07を開発集合として使うため、ALLは開発集合を含み完全独立なholdoutではない。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §§5.1–5.2, 6.1–6.2, Tables 1–2, pp.5222–5224",
+      "selection_reason": "要素除去の効果と開発集合混入を同時に明示（Review 000002 F002）。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000441",
@@ -454,9 +499,9 @@
     },
     {
       "evidence_id": "E0030",
-      "content": "Phrase-BERTは語句を単位にBERTをfine-tuneする。語句 p の語彙重複を抑えた生成パラフレーズを正例に、元の語句の非stopwordをランダム語で置換してからパラフレーズ生成したものを負例にする。また元語句を含む周辺文脈を正例、ランダム文脈を負例とする。語句・語句および語句・文脈の埋め込みのtriplet loss max(0, ε+||p−p⁺||₂−||p−p⁻||₂)（ε=1）を用いる。",
-      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §3, Figure 1, eq.(1), pp.10839–10840",
-      "selection_reason": "F002：語句単位の目的関数と正負例の学習設計。",
+      "content": "Phrase-BERTは語句単位でBERTをfine-tuneする。語句をそれぞれ別個にBERTに入力し、最終層のトークン表現をmean poolingして固定次元の語句ベクトルとする。学習時の正例文脈は語句pが生起した120トークンからpの出現箇所をMASKに置換して作る。学習時の語句・正負パラフレーズ、語句・正負文脈もそれぞれ別に符号化し、L2距離によるtriplet loss max(0, ε+||p−p⁺||₂−||p−p⁻||₂)（ε=1）または文脈ベクトル版を最小化。推論時の語句符号化は出現文脈を同時入力することを必須としない。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §3, Figure 1, §3.1, eq.(1), pp.10839–10840",
+      "selection_reason": "表現単位・独立符号化・poolingと訓練目的を明確化（Review 000002 F001）。",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000442",
@@ -465,9 +510,9 @@
     },
     {
       "evidence_id": "E0031",
-      "content": "語句タスクのTable 3で、Phrase-BERTはTurney 57.2（Sentence-BERT 51.8、BERT 42.6）、BiRD 0.688（Sentence-BERT 0.687）、語彙重複を制御したPPDB-filtered 68.0（Sentence-BERT 64.2、BERT 60.1）、PAWS-short 58.9（BERT/Sentence-BERT 50.0）を報告。PPDB全体ではBERT 86.2、Sentence-BERT 95.8、Phrase-BERT 97.6。PPDB/PAWS分類は埋め込み対に追加分類器を学習する。語彙重複を抑えたデータでbaselineの弱さが露呈するが、改善後もPAWS-shortの完全識別には遠い。",
-      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §4, Table 2; §5.1, Table 3, pp.10840–10842",
-      "selection_reason": "F002：語彙重複による偽陽性、構成性の失敗、評価範囲とタスク特有の分類器。",
+      "content": "Table 3で単語・語句の意味関係・類似性評価はTurney 57.2（Sentence-BERT 51.8、BERT 42.6）、BiRD 0.688（Sentence-BERT 0.687）であった。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §5.1, Table 3, pp.10841–10842",
+      "selection_reason": "語句意味関係・類似性の結果を分類器付き課題から区別。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000442",
@@ -487,12 +532,804 @@
     },
     {
       "evidence_id": "E0033",
-      "content": "STS benchmark testのSpearman×100はSBERT-NLI-base 77.03、平均BERT埋め込み46.35（STS未学習）。NLI＋STS学習では独立符号化SBERT-base 85.35±0.17に対し文対を同時入力するBERT-base 88.33±0.19。STSでの回帰学習ではMEAN poolingとMAX poolingの開発データ性能にも差がある。計算上の独立符号化と文類似性性能は別の評価軸。文評価だけでは語句・語義の妥当性を保証しない。",
-      "source_locator": "https://aclanthology.org/D19-1410.pdf — §4.2 Table 2; §6 Table 6, pp.3986–3989",
-      "selection_reason": "F002：文単位評価、目的・集約依存性とcross-encoder比較のトレードオフ。",
+      "content": "STS benchmark testのSpearman×100はSBERT-NLI-base 77.03、平均BERT埋め込み46.35（STS未学習）。NLI＋STS学習では独立符号化SBERT-base 85.35±0.17に対し文対を同時入力するBERT-base 88.33±0.19。文評価だけでは語句・語義の妥当性を保証しない。",
+      "source_locator": "https://aclanthology.org/D19-1410.pdf — §4, Tables 1–2, pp.3985–3987",
+      "selection_reason": "独立符号化と文対同時入力による評価性能の比較。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000443",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "表記leavesの入力で名詞leaf・動詞leaveが提示され、leafの同義語検索では上位概念を伴う3 synsetを表示する。語形処理と候補列挙の例であり、文脈から正解語義を自動選択した実験ではない。",
+      "source_locator": "https://www1.cs.columbia.edu/~vh/courses/LexicalSemantics/Ontologies/miller-wordnet95.pdf — pp.40–41, XWindows interface example",
+      "selection_reason": "候補保持と文脈的語義判定を区別。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000430",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "名詞の上位下位・部分全体関係、動詞の様態階層・含意、形容詞などの反義関係は品詞別に符号化される。関係名と接続先が定義された離散構造であり、距離や確率を原著の基本データに付与する定義ではない。",
+      "source_locator": "https://www1.cs.columbia.edu/~vh/courses/LexicalSemantics/Ontologies/miller-wordnet95.pdf — p.40, Table 1",
+      "selection_reason": "記号ネットワークで可能な操作を関係型別に示す。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000430",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "ラムダ式を辞書項目に与え、構文規則に沿う関数適用をβ簡約する。例えば限定詞aのλp.λq.∃x(p(x)∧q(x))をwomanとwalkの述語に適用すると∃x(woman(x)∧walk(x))を得る。α変換は変数捕獲を避けるために使われる。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — §3.2, pp.9–10 (author PDF)",
+      "selection_reason": "語から文・句への規則に基づく意味合成を具体化。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "Hole Semanticsは穴・ラベル、ラベル付き部分意味表示、作用域制約を保持し、制約を満たす穴へのラベル代入により複数の論理形式を復元する。制約記述自体は各読みへの確率を与えない。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — §3.3, pp.10–12 (author PDF)",
+      "selection_reason": "曖昧性の構造的保持と候補確率を分離。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "談話表現理論の拡張例では代名詞や前提に関わる未解決情報を中間DRSのα演算子で明示し、談話文脈・状況に依存する指示対象を解消する。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — §3.3, pp.11–12 (author PDF)",
+      "selection_reason": "形式意味論における文脈依存性の具体例。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "一階論理の意味表示では定理証明とモデル生成を相補的に利用する。整合性検査では矛盾の導出や充足モデル、情報性検査では背景知識から既に帰結するか等を扱う。有限時間に常に決定できるという主張ではない。",
+      "source_locator": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf — §4.1–4.2, pp.13–14 (author PDF)",
+      "selection_reason": "真理条件・論理推論の評価を類似度評価から区別。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000431",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "SGNSでは語wと文脈cに異なるベクトルを与え、観測対にlog σ(w·c)、k個の負例にlog σ(−w·c′)の寄与を与える。W Cᵀは語×文脈のスコア行列であり、sigmoidの分類事象は観測対と負例の識別である。",
+      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — §§2–3, eqs.(1)–(2)",
+      "selection_reason": "静的分布表現の目的関数と正規化対象。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000432",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "目的関数に対する最適値からの偏差（小さいほどよい）を評価するとSPPMIは近似的に良好だが、有限次元でのSVD/SGNSの相対成績は次元と負例数によって変わる。著者は目的関数最適化と下流言語課題の成績が一致しない例を報告する。",
+      "source_locator": "https://proceedings.neurips.cc/paper_files/paper/2014/file/b78666971ceae55a8e87efb7cbfd9ad4-Paper.pdf — §5.1, Table 1",
+      "selection_reason": "数学的目的と実証上の意味妥当性の非同一性。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000432",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "MSSGの文脈窓は左右R_t語（R_tは最大幅以下からランダム選択）。その大域ベクトルの平均を用いてクラスタを選び、選択された語義ベクトルと正負の文脈語の大域ベクトルをskip-gram型目的で更新する。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §4, eqs.(2)–(3), pp.1062–1063",
+      "selection_reason": "獲得方法と文脈依存の語義選択を具体化。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "NP-MSSGの明示的な決定式は既存クラスタ中心との最大cosine類似度が閾値λ未満ならクラスタ・語義ベクトルを新設し、それ以外は最大類似度のクラスタを選ぶ。目的関数はMSSGと同じ。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §5, eq.(4), p.1063",
+      "selection_reason": "潜在候補数の増加機構と選択条件。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "WordSim-353のSpearman相関×100は300次元MSSG avgSim 70.9、NP-MSSG avgSim 68.6、Skip-gram 70.4、疎表現Tiered TF-IDF 76.9。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §6.2, Table 5, pp.1066–1067",
+      "selection_reason": "文脈なしの語類似性では複数ベクトルが一律に優位でない。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "Google Analogy正解率はMSSG/NP-MSSG 64%、Skip-gram 67%。著者は文脈のない類推で語義選択が難しいことを指摘。",
+      "source_locator": "https://aclanthology.org/D14-1113.pdf — §6.2, Table 6, p.1067",
+      "selection_reason": "類推成績と語義選択の妥当性の区別。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000433",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "ELMo_k^task=γ^task Σ_{j=0}^L s_j^task h_{k,j}^{LM}。s_jはsoftmaxで正規化した層別係数であり、γはタスク固有スケール。これはLSTM層の重みで、語義候補への確率分布ではない。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — §3, eq.(1), pp.2228–2229",
+      "selection_reason": "正規化の対象・表現レベルを明示。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "SQuAD開発F1はbaseline 80.8、最上層のみ84.7、全層をほぼ平均85.0、重み学習85.2。SNLIでは88.1、89.1、89.3、89.5（accuracy）。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — §5.1, Table 2, p.2231",
+      "selection_reason": "層合成の効果はタスク条件付き。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "WSD評価では学習例から最も近い語義を選び、学習未出lemmaはWordNet第1語義にfallbackする。biLM第1層F1 67.4、第2層69.0、WordNet第1語義65.9、WSD専用比較モデル70.1。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — §5.3, Table 5, pp.2232–2233",
+      "selection_reason": "文脈ベクトル自体と辞書語義への外部写像を区別。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "SQuAD開発F1はGloVeのみ80.8、文字由来のtype表現のみ81.4、全ELMo 85.3、全ELMo＋GloVe 85.6。",
+      "source_locator": "https://aclanthology.org/N18-1202.pdf — §5.6, Table 7, p.2234",
+      "selection_reason": "文字情報と文脈情報の寄与を区別。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000434",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "二語ベクトルu,vの成分積p_i=u_i v_iは同じ次元を保つが、テンソル積p_ij=u_i v_jは積空間を作る。重み付き加法p_i=αv_i+βu_iは構成要素の寄与を別に設定できる。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §4–5, Table 5, p.1414",
+      "selection_reason": "実行可能な合成演算と出力次元の明記。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "単純共起空間での形容詞–名詞・名詞–名詞・動詞–目的語のSpearman相関は成分積(.46,.49,.37)、加法(.36,.39,.30)、テンソル積(.41,.36,.33)。単純成分積がこの条件で優位。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §5, Table 6, p.1415",
+      "selection_reason": "構造の複雑性と類似性成績を区別した反例。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "LDAトピック空間では同3構文で加法(.37,.45,.40)、成分積(.25,.45,.34)、テンソル積(.39,.43,.33)。疎なトピック成分の積では情報を失うことがあり、基底表現により成績が変わる。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §5, Table 7, p.1416",
+      "selection_reason": "異なる基底上で合成演算の成績が逆転する条件。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "二語のhead–dependent類似性を中心とし強く語彙化した材料を避けた評価である。著者は語の結合演算だけでは統語感度・内部の述語引数構造を十分に表せないと論じ、大きな句や文の構成を別問題として残す。",
+      "source_locator": "https://dscomp2019.github.io/papers/Mitchell_et_al-2010-Composition.pdf — §6, pp.1416–1418",
+      "selection_reason": "慣用句・構造推論への外挿を制限。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000435",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "誘導語義をgold語義と比較する第二の評価方式ではgold集合を訓練・テストに分割し、訓練側から誘導クラスタ→goldラベル写像を構築してテストF-scoreを計算する。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §5, pp.107–108",
+      "selection_reason": "潜在クラスタの意味解釈にはラベル対応づけが必要。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000436",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "WSJのF-score（%）はMFS 80.9、10w+5w 87.3、全層83.3、依存層除去84.7、10w+pg 83.3、依存追加82.2。BNCでも10w+5w 85.5、全層84.1、依存層除去84.7、10w+pg+dep 81.7。特徴の疎性とdomainで結果が変わる。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §6, Tables 2–3, pp.108–110",
+      "selection_reason": "情報を追加するほど語義誘導が改善するとは限らない。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000436",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "self-similarityは同一語の異なる出現文脈での層別ベクトル対の平均cosine。異方性補正は異なる文脈からランダム抽出した出現表現対の平均cosineを層ごとに差し引く。",
+      "source_locator": "https://aclanthology.org/D19-1006.pdf — §3.3 Definition 1; §3.4 eq.(4), pp.58–60",
+      "selection_reason": "距離指標の操作的定義と補正対象。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000437",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "ELMoでand、of、’s、the、to等の機能語は平均self-similarityが最も低い語に含まれる。多義的とは限らない語でも文脈依存表現の変化は大きい。",
+      "source_locator": "https://aclanthology.org/D19-1006.pdf — §4.2, Figure 2, pp.60–61",
+      "selection_reason": "表現の変化量を語義曖昧性と等置する反例。",
+      "note_type": "Counterargument",
+      "provenance": {
+        "source_id": "SRC-000437",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "主語V、目的語W、文S、他動詞V⊗S⊗Wを対応させ、文法型n(n^r s n^l)nの簡約に対応するf=ε_V⊗1_S⊗ε_Wで主語・動詞・目的語テンソルを縮約しSに写す。",
+      "source_locator": "https://arxiv.org/pdf/1003.4394 — §4.1, pp.17–18 of arXiv v1 PDF",
+      "selection_reason": "語句・文の構造依存の合成写像の具体形。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000438",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "文空間を真偽に対応する1次元または2次元に選び、特定の主語・目的語の内積縮約によって動詞テンソルの対応成分を取り出す例が示される。これは構成法の例示であり訓練済みモデルの言語理解性能測定ではない。",
+      "source_locator": "https://arxiv.org/pdf/1003.4394 — §4.1, Example 1a–b, pp.19–20 of arXiv v1 PDF",
+      "selection_reason": "実行できる演算と実証されていない性能を区別。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000438",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "MLMはWordPiece位置の15%を選び、そのうち80%はMASK、10%はランダムtoken、10%は元のままとして元tokenを交差エントロピーで予測する。左・右文脈からの語彙予測を学習する。",
+      "source_locator": "https://aclanthology.org/N19-1423.pdf — §3.1, pp.4173–4174",
+      "selection_reason": "学習時マスクと語義集合上の確率の区別。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000439",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "次文予測では文対の50%が実際の次文、50%がランダムな文であり、その識別を文対レベルで学習する。MLMとは異なる教師事象である。",
+      "source_locator": "https://aclanthology.org/N19-1423.pdf — §3.1, pp.4174–4175",
+      "selection_reason": "事前学習目標と語・句意味の直接評価を区別。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000439",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "WordPiece語彙のトークンを用い、文・文対分類はCLSの最終表現、系列タグ付け・抽出型質問応答は各トークン表現を利用する。下流タスクに応じて予測層を追加しfine-tuneする。",
+      "source_locator": "https://aclanthology.org/N19-1423.pdf — §3, §3.2, Figure 1–2, pp.4173–4175",
+      "selection_reason": "トークン表現、句の固定ベクトル、タスクの出力を混同しない。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000439",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "複数WordNetの対応synsetから各二言語辞書で日本語訳を引き、候補順位スコアをリンク数＋複数言語リンクがあれば10点とする。batの動物・道具の語義と日本語訳の識別が例示される。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — §3, Figure 1, pp.1620–1621",
+      "selection_reason": "語義グラフを利用した言語横断スコアの定義。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000440",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "base nounの訳候補適切率は複数言語一致55.30%、単言語一致21.25%、全候補26.56%。複数辞書・言語の一致を要求する条件は精度を高める一方、広い候補カバレッジとのtradeoffを持つ。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — §4, Table 5, pp.1621–1622",
+      "selection_reason": "言語横断対応の誤りと候補カバレッジを区別。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000440",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "原著時点で英語synsetにきれいに写像されない日本語語彙に対応する新規synsetはまだ作成していない。",
+      "source_locator": "https://aclanthology.org/L08-1077.pdf — §7, p.1623",
+      "selection_reason": "概念在庫を言語間で同一視できない具体的な制約。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000440",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "SE07で周辺文数（各側2）、関連上位文数（2）、TaMのβ=.1等を選択。Table 2の追加学習データ付き比較カテゴリーでは既存比較への整合のため開発集合がSE15と説明される。前者も後者もALL構成集合を含む。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §5.2, §6.2, Tables 1–2, pp.5223–5224",
+      "selection_reason": "Review 000002 F002の開発集合の条件を細分し比較条件を保全。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000441",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "SACEbaseと全追加機構なしの差は原著の指定seedで2.5 F1、異なるseedで1.7〜2.7 F1の範囲。baselineはRoBERTaを用いpaddingを最適化したものでBEMそのものとは異なる。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §6.1, Table 1, p.5223",
+      "selection_reason": "比較における乱数とbaseline構成の条件。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000441",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "学習時未出の既定語義・lemmaを切り出すzero-shot評価と、スペイン語・イタリア語・フランス語・ドイツ語のWordNetベースの多言語WSD評価を実施。既定辞書外候補を新設する評価とは異なる。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §§6.3–6.4, Tables 4–5, pp.5224–5225",
+      "selection_reason": "評価対象の外挿範囲・言語範囲を明確化。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000441",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "訓練データの正パラフレーズは語彙重複を抑えるよう生成し、負パラフレーズは元語句の非stopwordをランダム語で置換してからパラフレーズ生成する。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §3, Figure 1, pp.10839–10840",
+      "selection_reason": "語句類似性を表層語彙重複から分離する学習例。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000442",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "Books3 Corpusのランダム部分集合を構文解析し、10トークン以下の頻度上位100,000語句を抽出。各抽出語句について単一の正例周辺文脈を保存し、負例としてランダム文脈をsamplingする。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §3, §3.1, pp.10839–10840",
+      "selection_reason": "正負文脈データセットの抽出母集団・選択基準・負例獲得を明示。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000442",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "教師付き分類器を追加したPPDB全体ではBERT 86.2、Sentence-BERT 95.8、Phrase-BERT 97.6。PPDB-filteredでは60.1、64.2、68.0。PAWS-shortではBERT・Sentence-BERT各50.0、Phrase-BERT 58.9。語彙重複を制御すると性能が大きく低下し、改善後も完全識別から遠い。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §4, §5.1, Table 3, pp.10840–10842",
+      "selection_reason": "表層相似の交絡と語句意味の評価限界。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000442",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "SBERTはCLS・mean・maxというpoolingを比較し、デフォルトはmean pooling。文対は共有重みのネットワークで独立に符号化され、その後にcosine等で比較できる。",
+      "source_locator": "https://aclanthology.org/D19-1410.pdf — §3, pp.3984–3985",
+      "selection_reason": "推論時の単位と語句・文対の符号化方法。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000443",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "STS benchmark開発集合でNLI学習のMEAN/MAX/CLSは80.78/79.07/79.80、STS回帰学習では87.44/69.92/86.62（cosineとSpearman×100）。pooling選択の影響は学習目標で変わる。",
+      "source_locator": "https://aclanthology.org/D19-1410.pdf — §6, Table 6, p.3989",
+      "selection_reason": "poolingと目的関数の効果を明示。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000443",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "語タイプwを点ではなくR^d上のGaussian密度N(x; μ_w,Σ_w)に写像する。平均は位置、共分散は密度の形状・広がりである。評価では基本50次元の対角共分散を使用。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §§1–3, pp.1–3, arXiv:1412.6623v4",
+      "selection_reason": "連続確率密度という別の数理的対象。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "正例のコーパス内の語と文脈語の対(w,c_p)とランダム負例(w,c_n)のエネルギー差をmargin mで学習し、max(0,m−E(w,c_p)+E(w,c_n))を最小化する。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §3, p.3",
+      "selection_reason": "密度パラメータの推定目的と負例の事象。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "対称的な密度類似度として∫N(x;μ_i,Σ_i)N(x;μ_j,Σ_j)dx=N(0;μ_i−μ_j,Σ_i+Σ_j)を使い、その対数をエネルギーにする。平均差のMahalanobis項と共分散のlog determinant項を含む。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §5.1, pp.4–5",
+      "selection_reason": "分布に対する演算と点ベクトルとの違い。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "非対称エネルギーとして負のKL divergenceを使う方法も定義。Gaussian同士のKLは閉形式を持ち、平均・共分散の両方で異なる方向のスコアを与える。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §5.2, p.5",
+      "selection_reason": "対称類似度と語彙含意の非対称性を分離。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "Baroni et al.の語彙含意評価において学習対角GaussianのKL best F1=79.01、AP=.80、平均のcosineは76.99、.73。経験的共分散版ではKL F1=70.05、cosine=76.24。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §6.2, Figure 3, p.7",
+      "selection_reason": "共分散の学習方法と含意評価の条件付き改善。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "密度は語タイプの文脈から推定し、共分散のdeterminantと語の一般性・多義性との定性的関係を例示する。頻度との関係も扱うが、トークンごとの辞書語義事象への事後確率を出力・校正する設計ではない。",
+      "source_locator": "https://arxiv.org/pdf/1412.6623v4 — §§3, 6.1, Figure 2, pp.3,6–7",
+      "selection_reason": "連続密度の広がりを正解語義の不確実性と同一視しない。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000444",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "語タイプwをK個のGaussianの混合f_w(x)=Σ_i p_{w,i} N(x;μ_{w,i},Σ_{w,i})、Σ_i p_{w,i}=1で表現する。成分平均の差は複数の意味候補の位置、共分散は成分内の広がり、pは語タイプの混合重み。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §3.1, eq.(1), pp.1646–1647",
+      "selection_reason": "離散候補重みと連続成分内不確実性を区別。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "観測文脈語cと負例文脈語c′を比較し、max(0,m−log E_θ(w,c)+log E_θ(w,c′))を平均、共分散、混合重みについて最小化する。負例はunigramの3/4乗分布からsampling。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §3.3, p.1647",
+      "selection_reason": "混合密度の教師なし学習目標。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "混合間expected likelihood kernelはΣ_{i,j} p_i q_j N(0;μ_i−ν_j,Σ_i+Λ_j)という成分対の重み付き和で閉形式を持つ。一方、混合間KL divergenceには一般に同様の閉形式がない。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §3.4; Appendix A.1, pp.1647–1648,1655–1656",
+      "selection_reason": "分布間演算と計算上の制約。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "WordSim-353のSpearman×100はW2GM 73.5、W2G 70.9、300次元MSSG 71.2（他は50次元）。SCWSでは200次元W2GM maxSim 65.5、W2G 66.2、Chen-M avgSim 66.2。評価によって混合方式が一律に優位ではない。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §4.5, Tables 3–4, p.1652",
+      "selection_reason": "MSSG・単峰密度に対する独立比較と反例。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "rockの単峰Gaussianの次元当たり分散を約1.65、混合モデルの成分内分散を約0.82と例示。意味候補間の隔たりを単峰が分散に吸収する問題を示す。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §4.6, p.1652",
+      "selection_reason": "単峰分散と多峰性を区別する直接例。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "語彙含意の成分対最小KLによる評価で窓幅5のW2GMはbest AP 75.7、best F1 77.9、W2Gは73.7、76.0。窓幅10では74.7、76.3対74.2、76.1で差が縮小。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §4.7, Table 5, p.1653",
+      "selection_reason": "非対称演算の実証条件と訓練窓依存性。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "成分は語タイプの学習密度の潜在成分で、WordNet語義ラベルによる教師付き同定ではない。類似性・語彙含意の評価は、特定の文脈で正解語義が選ばれる事象の混合重みの確率校正を示さない。",
+      "source_locator": "https://aclanthology.org/P17-1151.pdf — §§3.1, 4.2, 4.6–4.7",
+      "selection_reason": "混合重みを文脈別語義posteriorと誤読しない。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000445",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "PageRankはグラフ遷移行列Mと再開始分布vを用いる定常ベクトルr=cMr+(1−c)vで表す。vを一様から偏らせるとPersonalized PageRankになり関連ノードへ重要度が伝搬する。原著実験はc=.85、30反復。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §2, eq.(1), pp.33–34",
+      "selection_reason": "離散グラフにおける数理的スコアと計算手順。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "文脈の内容語を辞書概念に紐付けるノードとしてグラフに加え、初期の確率質量を文脈語ノードに一様分配して知識ベース全体へ伝搬。対象語の候補概念のうちrank最大のものを選択する。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §§3.1, 3.3, pp.34–36",
+      "selection_reason": "文脈に条件づけた構造的関連度と候補選択。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "Ppr w2wでは対象語自身の語義に初期質量を置かず周辺語から伝搬させる。対象語の関連する別語義同士が互いを強化するバイアスを抑える代わりに、対象語ごとに計算して費用が増す。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §3.3, pp.35–36",
+      "selection_reason": "候補間相互作用による反例と推論計算のtradeoff。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "Senseval-2 all-wordsでWNet1.7+XwnのPpr w2w recall 58.6、Ppr 56.8、subgraph PageRank 56.7、MFS 60.1、教師付きSMUaw 68.6。Ppr w2wはグラフ方式内で優位だがMFS未満。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §4, Table 1, pp.36–37",
+      "selection_reason": "グラフ単独の評価と辞書・baselineへの依存。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "スペイン語SemEval07 accuracyはSpanish Wnet+XnetによるPpr 78.4、Ppr w2w 79.3、MFS84.6、教師付き85.10。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §6, Table 3, p.39",
+      "selection_reason": "英語以外での独立した評価と適用限界。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "rankの正規化はグラフ上の確率質量に関するもので、候補集合の正解ラベルの事後確率校正ではない。辞書に未収録の概念を新設せず、利用する語彙知識ベースとマッピングに依存する。",
+      "source_locator": "https://aclanthology.org/E09-1005.pdf — §§2–4",
+      "selection_reason": "PageRankスコアと語義確率の意味を識別。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000446",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "FrameNetは辞書項目とフレームデータベースと意味注釈付き用例を相互参照する。フレームは概念構造と参加要素（frame elements）を持つ。意味役割名は当該フレームに局所的に定義される。",
+      "source_locator": "https://aclanthology.org/P98-1013.pdf — §1.1, pp.86–87",
+      "selection_reason": "概念と述語引数構造の離散的・関係的表現。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000447",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "TRANSPORTATIONのMOVER・MEANS・PATHを下位DRIVINGフレームが継承し、DRIVER・VEHICLE等へ具体化する。下位フレームが役割や意味を追加できる。",
+      "source_locator": "https://aclanthology.org/P98-1013.pdf — §1.2, Figure 1, p.87",
+      "selection_reason": "継承・役割の構造と同義語集合との差。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000447",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "DRIVINGではDRIVER/VEHICLEが主語、VEHICLE/RIDER/CARGOが目的語などの実現を持ち、RIDINGでは異なる統語実現となる。役割と統語機能・句型の対応をコーパス用例で記述する。",
+      "source_locator": "https://aclanthology.org/P98-1013.pdf — §1.2, Figures 1–2, pp.87–88",
+      "selection_reason": "文中での項構造の実現と語義の文脈的根拠。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000447",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "言語学者・辞書編纂者のコーパスに基づく人手注釈・分析を主とし、BNCとの照合による語義・補文パターンの相対頻度推定は構築計画として記述される。フレームの完全性や自動選択性能・事後確率校正を実証した結果ではない。",
+      "source_locator": "https://aclanthology.org/P98-1013.pdf — §1.1, pp.86–87; project description",
+      "selection_reason": "構築時点と評価能力を限定。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000447",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "WiCは同じ表記の名詞または動詞wの二つの文脈c_1,c_2で、同一語義か否かを二値判定する。WordNet、VerbNet、Wiktionaryの用例とBabelNet対応を使い、同一語義用例対を正例、異語義対を負例とする。",
+      "source_locator": "https://aclanthology.org/N19-1128.pdf — §2, pp.1268–1269",
+      "selection_reason": "幾何距離やWSDラベル分類とは異なる比較可能な評価事象。",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000448",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0098",
+      "content": "WordNetの微細語義の区別を避けるため、グラフで直接関係する語義・姉妹語義・同一supersenseに属する語義の対を除外する。",
+      "source_locator": "https://aclanthology.org/N19-1128.pdf — §2.1.2, pp.1268–1269",
+      "selection_reason": "語義在庫の粒度と評価データの操作化。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000448",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0099",
+      "content": "辞書の語義区別を見せず非辞書編纂者による人手判定を行った抽出サンプルで平均accuracy 80.0%、重複部分の一致率80%。除外した100例では平均57%。最終test 1,400例、dev 638、train 5,428。",
+      "source_locator": "https://aclanthology.org/N19-1128.pdf — §2.2, §2.3, Table 2, p.1269",
+      "selection_reason": "語義粒度と人間の識別可能性の限界を実証。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000448",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0100",
+      "content": "開発集合で調整したcosine距離閾値によるtest accuracyはBERTlarge 63.8、BERTbase 63.6、ELMo第1層57.1、DeConf62.1、BoW61.0、random50.0。人間評価推定80.0。",
+      "source_locator": "https://aclanthology.org/N19-1128.pdf — §3.1, Table 3, p.1270",
+      "selection_reason": "複数の表現系を同じ語義同異課題で比較し、幾何的文脈化と意味識別を区別。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000448",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0101",
+      "content": "WiCの二値判定は英語名詞・動詞の選別された語義対に限定され、距離に調整した閾値またはMLPを用いる。距離そのものの尺度・絶対的曖昧性や語義確率の校正を検証する課題ではない。",
+      "source_locator": "https://aclanthology.org/N19-1128.pdf — §§2–3, Table 3",
+      "selection_reason": "後続RQの曖昧性指標をここで確定しない。",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000448",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0102",
+      "content": "多層モデルでは各層の特徴数n_lに応じα_l=(n_l/n_m)αを配分し、層別重みλ_l（総和1）を用い、総特徴数n_mの文脈で語義sの混合比推定に(n_m Σ_l λ_l n_l(s)/n_l+α)/(n_m+Sα)を利用する。Gibbs更新では更新対象割当を除外し、語義ラベル予測時は全割当を利用する。",
+      "source_locator": "https://aclanthology.org/E09-1013.pdf — §4, eqs.(6)–(9), pp.106–107",
+      "selection_reason": "多層の文脈特徴を単純合算した分布と区別し、正規化対象を明示。",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000436",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0103",
+      "content": "sense-level contextは候補glossのCLS表現に他語の候補gloss表現の加重和を加える。重みは学習行列による内積およびglossトークン間の平均的関連度の組合せで、離散語義分類の正規化softmaxそのものではない。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §4.1, eqs.(5)–(7), pp.5221–5222",
+      "selection_reason": "語義候補間の相互関係を数理的に説明。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000441",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0104",
+      "content": "word-level contextは文書内の各文をTF-IDFベクトル化し、対象文との内積で大域関連文を選択、近傍文とともに連結して文脈encoderに入力する。512トークン超なら遠い文を除く。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §4.2, eq.(8), pp.5221–5222",
+      "selection_reason": "文脈の選択・拡張が語義推定に及ぼす具体的機構。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000441",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0105",
+      "content": "正負パラフレーズのみの学習と文脈のみの学習ではPAWS-shortが50.0、49.2で、両方学習58.9。PPDB-filteredは68.0、65.0、68.0でパラフレーズのみと同点。複数目標の効果は課題に依存する。",
+      "source_locator": "https://aclanthology.org/2021.emnlp-main.846.pdf — §5.1–5.2, Table 3, pp.10841–10842",
+      "selection_reason": "対照学習の各構成要素と改善・同点の条件。",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000442",
         "evidence_note": null
       }
     }
