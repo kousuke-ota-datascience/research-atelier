@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000454",
+  "notion_url": "https://app.notion.com/p/439e5855be39810b9b75c28820e591b9",
+  "title": "Measuring Word Meaning in Context",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Computational Linguistics",
+  "authors": "Katrin Erk; Diana McCarthy; Nicholas Gaylord",
+  "year": 2013,
+  "url": "https://aclanthology.org/J13-3003/",
+  "doi": "10.1162/COLI_a_00142",
+  "version_or_edition": null,
+  "reliability_note": "原著、文脈内の英語語義・用例を段階評価。無文脈の語義分布を直接測定した研究ではない。"
+}

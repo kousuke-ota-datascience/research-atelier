@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000453",
+  "notion_url": "https://app.notion.com/p/439e5855be3981769bfcfff1a8f3e9bf",
+  "title": "Probing Lexical Ambiguity: Word Vectors Encode Number and Relatedness of Senses",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Cognitive Science",
+  "authors": "Barend Beekhuizen; Blair C. Armstrong; Suzanne Stevenson",
+  "year": 2021,
+  "url": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.12943",
+  "doi": "10.1111/cogs.12943",
+  "version_or_edition": null,
+  "reliability_note": "原著、英語語彙・プローブ／ベクトル空間による識別差。訂正（DOI 10.1111/cogs.13125）は欠落していたFigure 2の掲載であり、本文の結果の記載は維持されている。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000449",
+  "notion_url": "https://app.notion.com/p/439e5855be3981989798e4237f92b08c",
+  "title": "A Mathematical Theory of Communication",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Bell System Technical Journal",
+  "authors": "Claude E. Shannon",
+  "year": 1948,
+  "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+  "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+  "version_or_edition": null,
+  "reliability_note": "原著の情報理論。意味の経験的測定ではなく、離散分布の数学的性質の根拠。"
+}

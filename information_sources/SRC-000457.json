@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000457",
+  "notion_url": "https://app.notion.com/p/439e5855be3981afb20cf6bd2bb83e04",
+  "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ICLR 2023",
+  "authors": "Lorenz Kuhn; Yarin Gal; Sebastian Farquhar",
+  "year": 2023,
+  "url": "https://openreview.net/pdf?id=VD-AYtP0dve",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著。生成モデルの意味同値クラスの不確実性で、入力語句の意味曖昧さへの転用は別検証が必要。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000450",
+  "notion_url": "https://app.notion.com/p/439e5855be3981e592b8d912430c1441",
+  "title": "Dominance Norms and Data for Spoken Ambiguous Words in British English",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Cognition",
+  "authors": "Rebecca A. Gilbert; Jennifer M. Rodd",
+  "year": 2022,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9400703/",
+  "doi": "10.5334/joc.194",
+  "version_or_edition": null,
+  "reliability_note": "原著データ報告。英国英語の音声提示・連想課題という限定条件を持つ。"
+}

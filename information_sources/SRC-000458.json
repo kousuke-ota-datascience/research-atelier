@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000458",
+  "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a",
+  "title": "Interpreting Predictive Probabilities: Model Confidence or Human Label Variation?",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EACL 2024, Association for Computational Linguistics",
+  "authors": "Joris Baan; Raquel Fernández; Barbara Plank; Wilker Aziz",
+  "year": 2024,
+  "url": "https://aclanthology.org/2024.eacl-short.24/",
+  "doi": "10.18653/v1/2024.eacl-short.24",
+  "version_or_edition": null,
+  "reliability_note": "方法論的論考。予測確率の二つの解釈と校正評価の限界。語彙曖昧さそのものの実証研究ではない。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000451",
+  "notion_url": "https://app.notion.com/p/439e5855be3981a197bbf82a120b6722",
+  "title": "Speakers Fill Lexical Semantic Gaps with Context",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP 2020, Association for Computational Linguistics",
+  "authors": "Tiago Pimentel; Rowan Hall Maudslay; Damian Blasi; Ryan Cotterell",
+  "year": 2020,
+  "url": "https://aclanthology.org/2020.emnlp-main.328/",
+  "doi": "10.18653/v1/2020.emnlp-main.328",
+  "version_or_edition": null,
+  "reliability_note": "原著、語タイプのエントロピー操作化とWordNet/多言語BERT推定。真の意味分布の直接観測ではない。"
+}

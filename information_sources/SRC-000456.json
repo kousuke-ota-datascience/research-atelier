@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000456",
+  "notion_url": "https://app.notion.com/p/439e5855be3981acbd38d1d0fd1a6f60",
+  "title": "Standardised Evaluation of English Noun Compound Interpretation",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "LREC 2008 Workshop proceedings",
+  "authors": "Su Nam Kim; Timothy Baldwin",
+  "year": 2008,
+  "url": "https://www.lrec-conf.org/proceedings/lrec2008/workshops/W20_Proceedings.pdf",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "原著。複合名詞の意味関係の複数ラベル付与と初期一致率。ラベル一致を意味の曖昧さそのものとは同一視しない。"
+}

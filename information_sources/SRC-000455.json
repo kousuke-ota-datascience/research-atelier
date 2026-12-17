@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000455",
+  "notion_url": "https://app.notion.com/p/439e5855be3981489489d75ac45984d1",
+  "title": "Constituent polysemy and interpretational diversity in attested English novel compounds",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "The Mental Lexicon",
+  "authors": "Martin Schäfer; Melanie J. Bell",
+  "year": 2020,
+  "url": "https://www.benjamins.com/catalog/ml.00013.sch",
+  "doi": "10.1075/ml.00013.sch",
+  "version_or_edition": null,
+  "reliability_note": "原著。出版社のabstractと研究者による公開データ案内を確認、全文は取得できず、効果量や尺度定義は未確認。"
+}

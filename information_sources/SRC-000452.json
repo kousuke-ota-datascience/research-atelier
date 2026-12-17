@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000452",
+  "notion_url": "https://app.notion.com/p/439e5855be39813e8981edb162de9d32",
+  "title": "Semantic diversity: A measure of semantic ambiguity based on variability in the contextual usage of words",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Behavior Research Methods",
+  "authors": "Paul Hoffman; Matthew A. Lambon Ralph; Timothy T. Rogers",
+  "year": 2013,
+  "url": "https://doi.org/10.3758/s13428-012-0278-x",
+  "doi": "10.3758/s13428-012-0278-x",
+  "version_or_edition": null,
+  "reliability_note": "原著。SemDを提案・評価。コーパスにおける文脈の意味的多様性であり、候補確率そのものではない。"
+}
