@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000058",
   "rq_id": "RQ-000056",
-  "snapshot_at": "2026-12-17T12:51:08.015Z",
+  "snapshot_at": "2026-12-17T13:20:27.668Z",
   "sources": [
     {
       "source_id": "SRC-000449",
@@ -94,6 +94,222 @@
       },
       "accessed_at": "2026-12-17T12:39:35Z",
       "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a"
+    },
+    {
+      "source_id": "SRC-000459",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "8582ad86f131cfd452aa043caaa7f47d3b7ab103"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39811497f7ce76a5744c5f"
+    },
+    {
+      "source_id": "SRC-000460",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "f70511956591a397d65153a78c83c38e6b49787f"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981198e09cdbc2e9c82ab"
+    },
+    {
+      "source_id": "SRC-000461",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "6ed844ac10dbea986c6f4d81ce4ccd6565872188"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981739d43dd5096c2aace"
+    },
+    {
+      "source_id": "SRC-000462",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "d244761971e48603837b7beb27ca873b3539c345"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981d7b506fd38139c90f9"
+    },
+    {
+      "source_id": "SRC-000463",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "81923a6c31aa7d6e03fc65f917e3ba7794ca85b2"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398143a914fae2b015ec09"
+    },
+    {
+      "source_id": "SRC-000464",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "39b2f970c82730193f57728968e63b7490e03d74"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981d39fbecee9bfca8ec7"
+    },
+    {
+      "source_id": "SRC-000465",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "bc0183e304c13b9a85de6e288bdfd337e43f9d65"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39811fb0e7ea97d03eb54f"
+    },
+    {
+      "source_id": "SRC-000466",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "ec827b412708879cb835050606973a2fcbb15e93"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398175a2eee861b6ba0af9"
+    },
+    {
+      "source_id": "SRC-000467",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "f169428595ef9b63714b5850d20c53bc519241a4"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981b28ec4f22545e32777"
+    },
+    {
+      "source_id": "SRC-000468",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "f15d64a2e03a37d5d9f73e05c2d70f85e401bbb7"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981b3a0c5ec49b37c0899"
+    },
+    {
+      "source_id": "SRC-000469",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "e93f2c3991ffa30c3f3e744b2d0031161fc2b82e"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398115b286ef6e4486cd5c"
+    },
+    {
+      "source_id": "SRC-000470",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "a08c056348872808f2e88ab225ec9b4273ccb172"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39816d9e99e790b2f0e835"
+    },
+    {
+      "source_id": "SRC-000471",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "5051563216be896865d1da8b986717b8e5b766fd"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f49404c92072ca76aa"
+    },
+    {
+      "source_id": "SRC-000472",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "732f98dafac9e4efbd4ac901ac3b9dadf969a311"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39812c812edc86a02d8767"
+    },
+    {
+      "source_id": "SRC-000473",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "fc9c452e0f7353b17e78c77537dc4b87a4bef1ad"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f68771ffb7d1e91931"
+    },
+    {
+      "source_id": "SRC-000474",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "7a5b23d1ac424a3a5d5d19a57b787df9f590ce28"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398183a75cf24be0e98ca0"
+    },
+    {
+      "source_id": "SRC-000475",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "c27160087710b0970124e0780acac7ac4ef29731"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981368bd3e80fdda57789"
+    },
+    {
+      "source_id": "SRC-000476",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "8246b88f3e0740f08a809324b6345b2b97b6567c"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398145b3a1d20dd6aceba2"
+    },
+    {
+      "source_id": "SRC-000477",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "ca2c8742e18a6424024e4a680f599320ac7d3e0c"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f5aa76d6430be1feea"
+    },
+    {
+      "source_id": "SRC-000478",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "27bd17849565d228c7d00fc50c3ec7dc2d43f8aa"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981dc8a6bc3c4b5d994c1"
+    },
+    {
+      "source_id": "SRC-000479",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "a2c2985c0289d2dd0f5bdce08ca4677b72303fe5"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39816fba5adeb4e5ead532"
+    },
+    {
+      "source_id": "SRC-000480",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "93c26b288ca749e71e6be5984f11614664bfc739"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398146828ac8746b26c6d2"
+    },
+    {
+      "source_id": "SRC-000481",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "e4255868247bc488268687c9952c8e446991cdbf"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981748456f6d420e9dfec"
+    },
+    {
+      "source_id": "SRC-000482",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "31cc948f08b48c2bef9b93ad7b7561c6d9a4a1de"
+      },
+      "accessed_at": "2026-12-17T13:20:27.668Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981b5be5ae319381312ed"
     }
   ],
   "evidence_items": [
@@ -374,6 +590,930 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/439e5855be39810ba21de0e1162352ba",
           "title": "EV-001327"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "分布 p に対して次数 a≠1 の有効カテゴリ数 N_a=(Σp_i^a)^(1/(1−a)) を定義し、a=0 はカテゴリ数、a=1 の極限は exp(H)、a=2 は逆Simpson集中度となる。",
+      "source_locator": "pp. 427–428, Notation",
+      "selection_reason": "候補数・entropy・不一致の共通数学的族",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000459",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39814ea5bccd2a39de3ef9",
+          "title": "EV-001328"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "次数が高い尺度ほど優勢なカテゴリを重視し、極限 a→∞ は最多カテゴリ割合の逆数となる。次数の選択に唯一の特権的解はない。",
+      "source_locator": "pp. 428–429, properties of diversity numbers",
+      "selection_reason": "稀な候補と優勢候補の重みの違い",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000459",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398110ae8af3a387ecc1ce",
+          "title": "EV-001329"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "カテゴリ数と均等度は区別される。観測標本でのカテゴリ数は母集団の全カテゴリ数と同一とは限らない。",
+      "source_locator": "pp. 429–430, diversity and evenness",
+      "selection_reason": "有限候補・正規化の解釈",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000459",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810cb613fb444d831df3",
+          "title": "EV-001330"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "確率分布 P と非負の対称的非類似度 d について、独立に抽出した二要素間の期待非類似度 ∫∫d(x,y)dP(x)dP(y) を多様度として定義する。有限候補ならΣ_iΣ_j p_i p_j d_ijとなる。",
+      "source_locator": "§2.1, Eq. 2.1.1",
+      "selection_reason": "距離加重多様度の既存形式",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000460",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a9bdf6e8904084c60e",
+          "title": "EV-001331"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "非類似度の選択は研究対象に依存する。有限カテゴリで自己距離0・異カテゴリ間距離1なら期待非類似度は1−Σp_i²になる（定義からの特殊化）。",
+      "source_locator": "§2.1, examples of dissimilarity coefficients",
+      "selection_reason": "距離とカテゴリ不一致の関係",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000460",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e7a5f1cfea49f18471",
+          "title": "EV-001332"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "類似度行列 Z（値0〜1、自己類似度1）を導入し、各カテゴリの平均類似度 (Zp)_i を使う次数付き多様度を定義する。Z が単位行列なら通常のHill型多様度に還元する。",
+      "source_locator": "The definition of diversity, pp. 478–480",
+      "selection_reason": "候補間類似性を含めた多様度",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000461",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398176850efd2009dea747",
+          "title": "EV-001333"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "類似度の全要素が1なら異なる名称のカテゴリが存在しても実効多様度は1となる。次数ごとの多様度プロファイルが交差する場合、どちらがより多様かは単一順位に決まらない。",
+      "source_locator": "Properties and diversity profiles, pp. 481–484",
+      "selection_reason": "尺度選択に依存する順位",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000461",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398197bf2acc181013efbf",
+          "title": "EV-001334"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "カテゴリを互いに独立と扱う場合と類似性を導入した場合で多様度プロファイルが変わる。粗い分類に基づく類似度係数には恣意性が残る。",
+      "source_locator": "Examples, Fig. 3 and Discussion",
+      "selection_reason": "言語距離行列の校正が必要",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000461",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981cba881e73ad551e8ab",
+          "title": "EV-001335"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "有限離散分布からの標本に対する経験頻度のplug-in entropyは一般に偏りを持ち、とりわけ候補数に比べ標本が少ない場合、未観測候補などのため推定が難しくなる。",
+      "source_locator": "Abstract; §§2–3, bias of entropy estimators",
+      "selection_reason": "標本誤差と下方バイアス",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000462",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e4ab1fd810b251e86f",
+          "title": "EV-001336"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "通常のバイアス補正や信頼区間の手続でも、データが乏しい領域では誤差を過小評価し得る。収集標本数だけで推定の適切性は保証されない。",
+      "source_locator": "Abstract; discussion of bias correction and confidence intervals",
+      "selection_reason": "推定器感度・不確実性の必要性",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000462",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398166bf86f3bbc4937b15",
+          "title": "EV-001337"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "566英語同綴語について語連想を収集し、1語当たり平均192名の応答を語義別にコードした。",
+      "source_locator": "Method; pp. 111–113",
+      "selection_reason": "人間語義頻度推定の標本設計",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000463",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39818dbfaac485e1ce7bf9",
+          "title": "EV-001338"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "語義相対頻度を用いるentropy型の不確実性 U を算出し、優勢語義の相対頻度と区別して規範を提供した。",
+      "source_locator": "p. 113, uncertainty measure U",
+      "selection_reason": "人間頻度entropyの先行実例",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000463",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817fa507ea094b65d6d4",
+          "title": "EV-001339"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "他の連想規範との相対語義頻度の比較の説明率は研究対で0.52〜0.88。語義分類が互換でない7語は比較から除外された。",
+      "source_locator": "Comparison with other norms, pp. 114–116",
+      "selection_reason": "人口・方法・分類間の一致限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000463",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981cc8883f7a509a47186",
+          "title": "EV-001340"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "58同綴語の4評定者の比較では、粗い統合後に偶然補正一致が0.64から0.76へ上がった（生一致70%から83%）。",
+      "source_locator": "Meaning assignment reliability, pp. 112–113",
+      "selection_reason": "コード粒度と評価者一致",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000463",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f68382f87aad8baa40",
+          "title": "EV-001341"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "語と辞書に基づく複数の意味定義を提示し、参加者に相対的な意味使用頻度を百分率で評定させ、追加語義・未知語も回答できるようにした。",
+      "source_locator": "Method, pp. 1018–1019",
+      "selection_reason": "提示候補式の頻度推定",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000464",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398183a181f1b29c9914ca",
+          "title": "EV-001342"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "未知語の試行処理後、544の同形異義語を含む553語を分析し、未知とされた試行は平均3%。",
+      "source_locator": "Results, p. 1019",
+      "selection_reason": "欠測、提示候補の範囲",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000464",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981239e10f2474b9e59a3",
+          "title": "EV-001343"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "追加定義は試行の2.6%で、11語では複数参加者に共通する新しい意味が識別された。新定義の平均相対意味頻度評定は42%であった。",
+      "source_locator": "Participant supplementation of dictionary definitions, pp. 1019–1020",
+      "selection_reason": "辞書候補の欠落を測定できる設計",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000464",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981afa95cd09903eda97a",
+          "title": "EV-001344"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "スペイン語母語話者の大学生1213名により530語（曖昧386、非曖昧144）の主観的・客観的多義性指標と意味関連性規範を収集した。",
+      "source_locator": "Study 1, Method",
+      "selection_reason": "異言語における複数方式の比較",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000465",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810a8565e7a13ef1d119",
+          "title": "EV-001345"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "主観的語義数と辞書語義数の相関は0.50、辞書見出し項目数とは0.24であった。人間連想に基づく曖昧性判断とは0.75。",
+      "source_locator": "Table 2, correlations between measures",
+      "selection_reason": "辞書カウントと人間規範の非互換性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000465",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817dae57e4c4bf3142b6",
+          "title": "EV-001346"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "2種類の意味関連性評定の相関は0.60、辞書の語義数と見出し項目数の相関は0.14であった。複数の操作化が同じ順位を与えるわけではない。",
+      "source_locator": "Table 2, relatedness of meanings",
+      "selection_reason": "尺度の収束妥当性の限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000465",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810f8cc1c85e9a029f27",
+          "title": "EV-001347"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "112の曖昧な英単語について672文ペアの段階的意味関連性判断と語義優勢度推定を収集し、leave-one-annotator-outの平均一致相関は0.79であった。",
+      "source_locator": "Abstract; §3",
+      "selection_reason": "意味距離の人間評価ベンチマーク",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000466",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981769846ccfa60f737d9",
+          "title": "EV-001348"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "BERTとELMoのcosine距離は人間判断と関係するが、同語義用例の類似性を過小評価し、異語義のhomonym用例の類似性を過大評価する傾向を示した。",
+      "source_locator": "§4, Fig. 4; §5",
+      "selection_reason": "埋め込み距離の系統的誤差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000466",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e5908de554d5f9f165",
+          "title": "EV-001349"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "段階的語義類似度とcopredicationの許容度は、意味同一から非関連異義への連続性を示し、多義の交替タイプで評定傾向が異なる。",
+      "source_locator": "Abstract; §2, human similarity and copredication",
+      "selection_reason": "多義と異義の距離を分ける証拠",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000467",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981ff8a18f103046cd245",
+          "title": "EV-001350"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "BERT Largeの類似度マップと人間語義類似度マップの平均相関は0.49、共述語許容度マップとは0.52であった。個別組の有意な一致は限定的。",
+      "source_locator": "§3.4, Table 3; Figs. 4–5",
+      "selection_reason": "表現距離の収束妥当性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000467",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398157b519c6980ee0c216",
+          "title": "EV-001351"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "埋め込みクラスタは非関連異義および一部の多義交替を識別できたが、他の交替タイプには一貫して失敗した。",
+      "source_locator": "§3.5, sense clustering; Discussion",
+      "selection_reason": "幾何クラスタの粒度依存",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000467",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811da2b1c066bab30130",
+          "title": "EV-001352"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "文脈埋め込み空間に対する多解像度の格子表現から、多義性の順位を教師なしで推定する方法を提案した。",
+      "source_locator": "§3, approach and reference rankings",
+      "selection_reason": "候補定義を要しない幾何的proxy",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000468",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819e851aef02c737e3d1",
+          "title": "EV-001353"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "1822の英単語を対象に、WordNet、Oxford、Wikipedia、OntoNotes等6種の参照順位と6種の評価指標で比較した。参照順位の共通語数は資源ごとに異なる。",
+      "source_locator": "§3.5; Table 1; §4",
+      "selection_reason": "同一語集合での比較設計",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000468",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819a8d43cc459f5da67d",
+          "title": "EV-001354"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "幾何的多義性順位は複数人手資源由来の語義数順位と有意に相関した。直接の語義確率や限定文脈での人間判断分布を予測した結果ではない。",
+      "source_locator": "Abstract; §5, results",
+      "selection_reason": "幾何proxyの検証範囲",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000468",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398121980cc37a1a59de09",
+          "title": "EV-001355"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "大規模語連想ネットワークの二次連想構造をInfomapコミュニティに分け、意味候補の代理とする。コミュニティに割り当てられた連想数から相対頻度を推定する。",
+      "source_locator": "Methods, community detection and ambiguity metrics",
+      "selection_reason": "自動的意味候補推定",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981698617c8568f5b263f",
+          "title": "EV-001356"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "候補コミュニティ数、最多コミュニティ割合、H/log N（N=1の場合は0）、コミュニティ間非類似度を別々に算出し、正規化entropyと非類似度の積SemUも比較する。",
+      "source_locator": "Methods, ambiguity metrics",
+      "selection_reason": "確率と距離の多次元化",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819989abd2eb2fc401d0",
+          "title": "EV-001357"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "英語ではentropy追加モデルのΔAIC=−12、ΔBIC=−5、SemUでは−9、−2であった。最多割合の追加はΔAIC=−5、ΔBIC=+2。",
+      "source_locator": "Table 3, regression analysis of lexical decision",
+      "selection_reason": "同データにおける分布尺度比較",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817dad8fc0022b7e29e0",
+          "title": "EV-001358"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "リオプラテンセスペイン語ではentropyのΔAIC=−3、ΔBIC=+4、非類似度は−4、+3、二値曖昧性は−6、+1、SemUは−2、+6。SemUの尤度比検定はp=.06。",
+      "source_locator": "Table 3, regression analysis, RP",
+      "selection_reason": "尺度の順位が言語・判定基準で変わる",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398127916aef06bf00a20d",
+          "title": "EV-001359"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "研究の新指標は辞書によるカテゴリ曖昧性ラベルと既存のSemDを入れた上でも語彙判断時間の追加的分散を説明した。",
+      "source_locator": "Results, additional models after Table 3",
+      "selection_reason": "従来尺度との差と増分妥当性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e4b968eeabfe3ad223",
+          "title": "EV-001360"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "コミュニティを抽出する手法と語連想の特性には依存性があり、人間の意味関連性規範との相関は両言語で約0.15と小さい。",
+      "source_locator": "External validity comparisons; Discussion",
+      "selection_reason": "連想グラフproxyの距離妥当性",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398183b371fcec079cd070",
+          "title": "EV-001361"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "複合語を構成する語間の概念的関係ごとに人間回答を分類し、その関係の相対頻度にShannon entropyを適用して関係選択の不確実性を操作化した。",
+      "source_locator": "Introduction, entropy of semantic relations",
+      "selection_reason": "語間関係のentropy",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000470",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39818ca133e1809dd8e6f5",
+          "title": "EV-001362"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "既存の無空白英語複合語232語を対象とし、270参加者から得た関係判断分布を分析した（1語当たり中央値53判断）。",
+      "source_locator": "Method, relational distributions",
+      "selection_reason": "短い構造化入力の標本",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000470",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981999d88c75226af5b12",
+          "title": "EV-001363"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "English Lexicon ProjectおよびBritish Lexicon Projectの双方で、関係entropyが高いほど語彙判断時間が長い傾向が報告された。",
+      "source_locator": "Results, lexical decision megastudies",
+      "selection_reason": "語句尺度の基準関連妥当性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000470",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981ddb536f26522a0128a",
+          "title": "EV-001364"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "関係分布に1回しか現れない回答を除外した場合に効果が検出され、全回答を含む分布では有意な予測関係が得られなかった。",
+      "source_locator": "Results, relation distributions excluding one-off responses",
+      "selection_reason": "希少解釈・コード処理への感度",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000470",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981509850c36bdf601b7a",
+          "title": "EV-001365"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "人間に各名詞複合語について複数の自由パラフレーズを提案させ、表層が異なる表現の収集と人気度の順位づけを行った。",
+      "source_locator": "§3, task dataset and annotations",
+      "selection_reason": "開集合での候補探索",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000471",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398190b0f8e55c3dc95718",
+          "title": "EV-001366"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "174の訓練複合語で6069回答、4255ユニーク表現、181のテスト複合語で9706回答、8216ユニーク表現を収集した。",
+      "source_locator": "Table 1, trial/test datasets",
+      "selection_reason": "表層候補の多様性とデータ規模",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000471",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39815b82f1df0dfa39096f",
+          "title": "EV-001367"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "回答頻度による順位と人間gold standardのパラフレーズに照らした自動評価が用いられた。同義パラフレーズの数は意味解釈数そのものではない。",
+      "source_locator": "§4, evaluation",
+      "selection_reason": "同値類集約と複数回答の区別",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000471",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816788c6dbb10d9bc5d3",
+          "title": "EV-001368"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "分類語彙表の100,827語彙項目を対象に、日本語母語話者のクラウド調査で具象性・抽象性・古さ・新しさ・多義性の5側面を収集した。",
+      "source_locator": "§3, 調査設計・対象",
+      "selection_reason": "日本語主観多義性規範",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000472",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981429065ca07c2349a50",
+          "title": "EV-001369"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "多義性を0〜5段階の意味の多様さの主観評定で測り、分類語彙表語義ラベルを保持した上で項目・参加者ランダム効果を含むベイズ線形混合モデルにより推定した。",
+      "source_locator": "§3, 評定尺度; §4, ベイズ線形混合モデル",
+      "selection_reason": "日本語主観評定と個人差",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000472",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981b0ad14e289dc54db11",
+          "title": "EV-001370"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "多義性と抽象性の関連、具象性と抽象性の対立等が報告された。取得された多義性スコアは主観的量であり語義候補の確率分布ではない。",
+      "source_locator": "§5, 評定間構造・妥当化",
+      "selection_reason": "収束妥当性・交絡の考慮",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000472",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981bc9eb3ef6c639b4279",
+          "title": "EV-001371"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "日本語カタカナ語の語彙判断で、第1実験では語義数の促進効果のみ、第2実験では漢字・意味関連性の手掛かりを含めると意味関連性の促進効果が報告された。",
+      "source_locator": "Experiments 1–2; General Discussion",
+      "selection_reason": "日本語の語義数／意味関連性の課題依存",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000473",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981858cf1c6f88b8c16d4",
+          "title": "EV-001372"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "第3実験では意味関連性を持つ文字の非語を用いる条件で意味関連性効果は得られなかった。",
+      "source_locator": "Experiment 3; General Discussion",
+      "selection_reason": "単一のRT基準で曖昧性の大小を一般化できない",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000473",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810fb1a0d9387caab2b4",
+          "title": "EV-001373"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "日本語のカタカナ語・漢字語を用い、語彙判断、音読、意味カテゴリ判断における曖昧性と類義語の効果を比較した。",
+      "source_locator": "Experiments; Abstract",
+      "selection_reason": "文字・課題別の外的基準",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000474",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c288c1fadae9c2f004",
+          "title": "EV-001374"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "曖昧性は語彙判断や音読では促進的に現れ得る一方、意味カテゴリ判断では遅延を生じた。",
+      "source_locator": "Abstract; General Discussion",
+      "selection_reason": "外部課題による効果の方向の違い",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000474",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398144942fef9f55c76033",
+          "title": "EV-001375"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "日本語動詞「しめる」の用例ペアの意味関連性を母語話者に7段階で評定させ、非計量多次元尺度構成とクラスタ分析を適用した。",
+      "source_locator": "Abstract",
+      "selection_reason": "日本語の人間距離による構造推定",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000475",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981769833e172b02d7b1c",
+          "title": "EV-001376"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "3次元の配置から8つの基本的な意味と5つの主要グループを同定した。語義構造は用例間の関連性を反映し、単純な語義数とは異なる。",
+      "source_locator": "Abstract",
+      "selection_reason": "距離・階層の日本語事例",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000475",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981839415cf16a705fd80",
+          "title": "EV-001377"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "岩波国語辞典に基づく階層語義を用いた手動注釈コーパスは3437語種・31611例。WSD課題は50語（名詞22、動詞23、形容詞5）の2500例で構成された。",
+      "source_locator": "§2, corpus and dictionary; §3, target words",
+      "selection_reason": "日本語の語義確率推定可能性",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39815fbabbc7346f4bf8f7",
+          "title": "EV-001378"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "訓練例の語義分布からentropyを求め、対象語を難易度群に分けた。辞書にない語義には新語義タグを設けた。",
+      "source_locator": "§3, target words and difficulty",
+      "selection_reason": "日本語語義entropyの直接実例",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d4898ff5ac502c8bcb",
+          "title": "EV-001379"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "注釈一致のκは0.678。最多語義ベースラインの正答率は易しい群0.9418、難しい群0.66であった。",
+      "source_locator": "§2, annotation; §4, results/Table 5",
+      "selection_reason": "候補分布と課題難易度・注釈誤差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39813090d0fc9cac2302f2",
+          "title": "EV-001380"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "複数語義を付与された用例では文脈による決定不足が主な原因であったが、複数の語義が同時に成立するsyllepsisも3分の1超を占めた。",
+      "source_locator": "Abstract; analysis of causes of multiple senses",
+      "selection_reason": "排他的分布で捉えられない多義",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000477",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398100855bf9ec82ee9af9",
+          "title": "EV-001381"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "細粒度WordNet語義をまとめる操作によって複数ラベルの必要性を一部しか解消できなかった。",
+      "source_locator": "Sense coarsening analysis; Conclusion",
+      "selection_reason": "粒度統合で同時適合を消去できない",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000477",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39812c818fe98bec2b59e1",
+          "title": "EV-001382"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "高SemD語は語彙判断では反応が速い一方、語ペアの意味関連性判断では関連・非関連にかかわらず遅かった。イメージ喚起性の高低を考慮しても同様の傾向が得られた。",
+      "source_locator": "Experiments 1–2; Fig. 2",
+      "selection_reason": "連続用法多様性の課題別効果",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000478",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810abfdadb7df2eb7683",
+          "title": "EV-001383"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "25名は240語ペアに関連性判断を行った。別途の分散意味表現モデルでは高SemD語を原型からの変動が大きいパターンとして実装した。",
+      "source_locator": "Experiment 2, Method; connectionist simulation",
+      "selection_reason": "人間課題と連続表現モデルの区別",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000478",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d78215c8236f4ef393",
+          "title": "EV-001384"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "BCCWJのテキスト内で多義語が2回以上使われた場合、同じ語義で使われることが多いと報告した。",
+      "source_locator": "抄録; 本文 結果",
+      "selection_reason": "コーパス語義標本の独立性への注意",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000479",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981138560c06d87369bf7",
+          "title": "EV-001385"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "同一語のテキスト内反復と語義選択は完全には独立とみなせないため、集計した語義頻度を文脈を固定した独立人間判断と同一視できない（研究結果の方法論的含意）。",
+      "source_locator": "本文 語義分布・出現間隔の分析",
+      "selection_reason": "コーパス集計を解釈分布から区別",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000479",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398191b7a0f8b0eca61c92",
+          "title": "EV-001386"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "既存英語名詞複合語および既存複合語の構成要素を上位語で置換した新規複合語について、関係のパラフレーズ予測をsurprisalとpromptの方法で比較した。",
+      "source_locator": "Abstract; Methods",
+      "selection_reason": "生成モデルの構造解釈検証設計",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000480",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981199770fc0319911109",
+          "title": "EV-001387"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "新規複合語の類推による関係予測は困難であり、より一般的なパラフレーズを持つPURPOSE関係などへの偏りが観察された。選択パラフレーズの人間許容度評価は今後の課題とされた。",
+      "source_locator": "Conclusion, p. 8; Limitations",
+      "selection_reason": "モデル生成候補の偏り・妥当性限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000480",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39814ea633c5bacebfcdbf",
+          "title": "EV-001388"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "3件の英語語彙判断実験で関連する複数語義は認識を促進する一方、非関連の複数意味は認識を遅延させたと報告した。",
+      "source_locator": "Abstract",
+      "selection_reason": "意味候補間の関連性と処理効果の方向",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000481",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816f8433e4726523c379",
+          "title": "EV-001389"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "語義数Nと相対頻度のentropy Hについて、冗長度 T=1−H/log N を定義し、H=log N(1−T)と分解した。",
+      "source_locator": "Eqs. (4)–(5)",
+      "selection_reason": "候補広さと均等度の独立報告",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000482",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811bae72dfaf5f3ed34e",
+          "title": "EV-001390"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "事前規範のセルビア語150多義名詞に基づき、語義数と冗長度、またはentropyを主要予測変数にして語彙判断を分析した。",
+      "source_locator": "Stimuli; Table of descriptive statistics",
+      "selection_reason": "単一語の直接的な尺度比較",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000482",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816d9e82e16ed72d0798",
+          "title": "EV-001391"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "語義数の増加は反応時間を短縮し、冗長度の増加は反応を遅延させた。冗長度は語義数や語彙共変量を調整しても有意で、特に長く低頻度・低親密度の語で効果が大きかった。",
+      "source_locator": "Table 8; Fig. 6; General discussion",
+      "selection_reason": "候補数と均等度の増分妥当性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000482",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a5ab30c06fbb2fd73e",
+          "title": "EV-001392"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "正答率の分析では語義数の効果は確認されたが、冗長度の効果は有意ではなかった。反応時間と正答率は同じ結論にならない。",
+      "source_locator": "Table 10, accuracy",
+      "selection_reason": "課題指標ごとの限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000482",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981ed9c5cc73c7ce000b8",
+          "title": "EV-001393"
         }
       }
     }
