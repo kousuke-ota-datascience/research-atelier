@@ -4,12 +4,12 @@
   "target_rq_url": "https://app.notion.com/p/439e5855be3981f398fad7f3006602a5",
   "rq_id": "RQ-000055",
   "source_investigation_id": "INV-000057",
-  "source_30_analysis_commit_sha": "0389dc250c927174616204f0fa907b4f334d4e66",
-  "projection_timestamp": "2026-12-17T09:30:03.703Z",
+  "source_30_analysis_commit_sha": "a3868d0189c76f1584a6672a03e4e47a459a2dd5",
+  "projection_timestamp": "2026-12-17T11:12:40.315900Z",
   "projection_target": {
     "surface": "page_body",
     "section_heading": "# Working Answer"
   },
   "result": "SUCCESS",
-  "note": "Canonical Working Answer section created via the existing Notion connector. Refetched page body matched the accepted 30_analysis rendering (CURRENT). Legacy property and RQ status unchanged."
+  "note": "Rebuilt synthesis and analysis after expanded Evidence and Review 000002 repair. Notion body section updated through existing connector and refetched; deterministic projection state CURRENT. RQ Status and legacy Working Answer property unchanged. Review target stale; Review Status reconciled to 再レビュー待."
 }
