@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000441",
+  "notion_url": "https://app.notion.com/p/439e5855be39814e8fced5f832ac832c",
+  "title": "Word Sense Disambiguation: Towards Interactive Context Exploitation from Both Word and Sense Perspectives",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ACL-IJCNLP 2021, Association for Computational Linguistics",
+  "authors": "Ming Wang; Yinglin Wang",
+  "year": 2021,
+  "url": "https://aclanthology.org/2021.acl-long.406/",
+  "doi": "10.18653/v1/2021.acl-long.406",
+  "version_or_edition": null,
+  "reliability_note": "既定語義集合上で文脈・語義定義を利用した識別モデルの原著。F1評価は確率校正を直接検証しない。"
+}

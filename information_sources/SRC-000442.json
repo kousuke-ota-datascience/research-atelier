@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000442",
+  "notion_url": "https://app.notion.com/p/439e5855be3981eea23af717a42c2902",
+  "title": "Phrase-BERT: Improved Phrase Embeddings from BERT with an Application to Corpus Exploration",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP 2021, Association for Computational Linguistics",
+  "authors": "Shufan Wang; Laure Thompson; Mohit Iyyer",
+  "year": 2021,
+  "url": "https://aclanthology.org/2021.emnlp-main.846/",
+  "doi": "10.18653/v1/2021.emnlp-main.846",
+  "version_or_edition": null,
+  "reliability_note": "語句レベルの対照学習の原著。生成パラフレーズと各評価データの条件に依存。"
+}
