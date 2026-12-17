@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000058",
   "rq_id": "RQ-000056",
-  "snapshot_at": "2026-12-17T13:20:27.668Z",
+  "snapshot_at": "2026-12-17T15:04:49.041Z",
   "sources": [
     {
       "source_id": "SRC-000449",
@@ -310,6 +310,15 @@
       },
       "accessed_at": "2026-12-17T13:20:27.668Z",
       "notion_url": "https://app.notion.com/p/439e5855be3981b5be5ae319381312ed"
+    },
+    {
+      "source_id": "SRC-000483",
+      "source_revision": {
+        "commit_sha": "ad1d9c13c5fecea2b6a4839880b8e4ecf272788e",
+        "blob_sha": "107935271500471652854fd5a2fd682700756a9e"
+      },
+      "accessed_at": "2026-12-17T15:04:49.041Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39811a84c0d80049164727"
     }
   ],
   "evidence_items": [
@@ -399,9 +408,9 @@
     },
     {
       "evidence_id": "E0007",
-      "content": "文脈付きBERT表現を意味の近似とし、語と文脈の組によって意味が決定されると仮定。Wikipedia上の用例から共分散Σ_wを推定し、同一の共分散を持つガウス分布の微分entropy ½ log₂ det(2πeΣ_w) を上界として用いる。微分entropyは負にもなり得る。",
-      "source_locator": "§5.1 Eqs. 11–13; footnotes 8–9",
-      "selection_reason": "BERT共分散に基づく連続entropy上界",
+      "content": "語と文脈の組から決定的な意味表現をBERT hidden stateで近似する。真の表現分布が有限かつ既知の非特異共分散Σを持つ場合、同じ平均・共分散のガウス分布の微分entropy ½ log₂ det(2πeΣ) はentropyの一般上界となる（Eq.13）。これは原著の実際の対角近似推定値とは区別する。",
+      "source_locator": "§5.1 Eqs. 11–13; Appendix A Eq.20",
+      "selection_reason": "ガウス最大entropyの一般上界と実装の区別",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000451",
@@ -595,9 +604,9 @@
     },
     {
       "evidence_id": "E0021",
-      "content": "分布 p に対して次数 a≠1 の有効カテゴリ数 N_a=(Σp_i^a)^(1/(1−a)) を定義し、a=0 はカテゴリ数、a=1 の極限は exp(H)、a=2 は逆Simpson集中度となる。",
-      "source_locator": "pp. 427–428, Notation",
-      "selection_reason": "候補数・entropy・不一致の共通数学的族",
+      "content": "Hillの多様度は正の相対存在量p_iを持つカテゴリについて、次数a≠1に N_a=(Σp_i^a)^(1/(1−a)) と定義する。a=0は存在するカテゴリ数（標本分布では観測非ゼロの個数）、a=1の極限はexp(H)、a=2は逆Simpson集中度となる。",
+      "source_locator": "pp. 427–429, Notation and diversity numbers",
+      "selection_reason": "正質量support上の有効カテゴリ数・entropy・不一致の数学的族",
       "note_type": "Definition",
       "provenance": {
         "source_id": "SRC-000459",
@@ -1029,9 +1038,9 @@
     },
     {
       "evidence_id": "E0052",
-      "content": "リオプラテンセスペイン語ではentropyのΔAIC=−3、ΔBIC=+4、非類似度は−4、+3、二値曖昧性は−6、+1、SemUは−2、+6。SemUの尤度比検定はp=.06。",
-      "source_locator": "Table 3, regression analysis, RP",
-      "selection_reason": "尺度の順位が言語・判定基準で変わる",
+      "content": "リオプラテンセスペイン語の各指標追加モデル（ΔAIC, ΔBIC）はコミュニティ数(0,+7)、正規化entropy(−3,+4)、dominance(0,+7)、非類似度(−4,+3)、二値曖昧性(−6,+1)、SemU(−2,+6)。SemUの尤度比検定p=.06。追加候補の中では二値曖昧性が両情報量規準で最小だが、全候補のΔBICは正でbase単独より改善しない。",
+      "source_locator": "p. 41, Table 3 (RP)",
+      "selection_reason": "候補間の相対順位とベースモデルに対する改善の区別",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000469",
@@ -1043,9 +1052,9 @@
     },
     {
       "evidence_id": "E0053",
-      "content": "研究の新指標は辞書によるカテゴリ曖昧性ラベルと既存のSemDを入れた上でも語彙判断時間の追加的分散を説明した。",
-      "source_locator": "Results, additional models after Table 3",
-      "selection_reason": "従来尺度との差と増分妥当性",
+      "content": "辞書の曖昧性分類またはSemDをベースモデルに追加した後も、連想ネットワーク由来の新指標は語彙判断RTの独自分散を説明したと報告された。eDomを先に入れた比較は別結果（追加Evidence参照）。",
+      "source_locator": "pp. 41–42, Table 3直後; Discussion pp.47–48",
+      "selection_reason": "増分予測妥当性の肯定的結果と比較条件",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000469",
@@ -1309,9 +1318,9 @@
     },
     {
       "evidence_id": "E0072",
-      "content": "訓練例の語義分布からentropyを求め、対象語を難易度群に分けた。辞書にない語義には新語義タグを設けた。",
-      "source_locator": "§3, target words and difficulty",
-      "selection_reason": "日本語語義entropyの直接実例",
+      "content": "対象は名詞・動詞・形容詞で訓練データ中50回超出現する語を、語義曖昧性の難易度・新語義例数も考慮して選定した。語義分布entropy E(w)の難易度定義にはテストデータを用いた（§3.1）。辞書の全語義が不適用の場合には新語義タグを用いた。",
+      "source_locator": "§3.1–3.2; §6",
+      "selection_reason": "日本語WSDの評価対象の選定およびテスト語義entropy",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000476",
@@ -1323,9 +1332,9 @@
     },
     {
       "evidence_id": "E0073",
-      "content": "注釈一致のκは0.678。最多語義ベースラインの正答率は易しい群0.9418、難しい群0.66であった。",
-      "source_locator": "§2, annotation; §4, results/Table 5",
-      "selection_reason": "候補分布と課題難易度・注釈誤差",
+      "content": "予備注釈の二人の評定者間κは0.678（§3.2）。50対象語におけるSVMベースラインのWSD Precisionは、テスト語義entropyが0.5未満の易群11語で0.9418、0.5以上1未満の中群19語で0.7411、1以上の難群20語で0.66（Table 5）。これは最多語義選択baselineの成績ではない。",
+      "source_locator": "§3.2; §4; §6, Table 5",
+      "selection_reason": "候補分布と特定WSDシステムの評価Precision・注釈誤差",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000476",
@@ -1514,6 +1523,188 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/439e5855be3981ed9c5cc73c7ce000b8",
           "title": "EV-001393"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "語タイプのN_w個のBERT用例ベクトルから標本平均をEq.19、分母N_w−1の標本共分散をEq.18で推定する。768次元のため共分散を十分推定できない懸念から、実際の推定値には対角分散diag(Σ̂)のみを使うガウス微分entropyを採用した。",
+      "source_locator": "Appendix A, Eqs.18–20",
+      "selection_reason": "F001: full covariance推定式と実際の対角推定の区別",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810daed9d122674e1106",
+          "title": "EV-001394"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "母分布の既知共分散については full covarianceのガウスentropy ≤ 同一の対角分散だけのガウスentropy。対角化は相関構造を落とすためさらに緩い上界になる。有限標本の推定共分散を代入した値に真の母分布entropyの厳密上界が保証されるとは限らない（原著の近似条件からの含意）。",
+      "source_locator": "§5.1 Eq.13 and Appendix A Eq.20",
+      "selection_reason": "F001: 上界の成立条件と有限標本の保証の区別",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a7aefcc0482afc29d1",
+          "title": "EV-001395"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "辞書分類・SemDの場合と異なり、eDomのentropyおよびdominanceを先に入れた回帰では新指標が独自分散を説明しないと報告された（Discussionでは概して成立せず、検出力低下の可能性も述べる）。これはRTの増分寄与についてのnull resultであり、両測定法の同値性の証明ではない。",
+      "source_locator": "pp. 41–42, Table 3 直後; pp.47–48 Discussion",
+      "selection_reason": "F002: eDom追加後の直接比較の否定的結果",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39815c97c2cedef16d067e",
+          "title": "EV-001396"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "ELP（北米英語6815語）とSPALEX（リオプラテンセスペイン語7196語）の正反応について200〜3000ms、25以上の有効応答がある語の平均RTを分析した。対数頻度・OLD20・文字長および頻度との交互作用を含む基準回帰に各曖昧性変数を追加。両課題の制限時間、参加者年齢、非語構造等が異なるため著者は詳細な言語間比較を行っていない。",
+      "source_locator": "pp. 23–25, Modeling Performance in Lexical Decision Task Mega-studies",
+      "selection_reason": "F002: 予測基準と比較条件",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819b8253ed98d7c31829",
+          "title": "EV-001397"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "eDomと重複する英語495・RP418同形異義語の語義数およびdominanceをコミュニティ処理のパラメータ調整に用いた。原著は推定した語義コミュニティの内容とeDomの個別語義の対応を体系的に検証していない。",
+      "source_locator": "p. 22, Validation datasets (eDom); pp. 53–54, Discussion",
+      "selection_reason": "F002: 校正基準と独立した構成概念検証の限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000469",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810c8774d74e2389021e",
+          "title": "EV-001398"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0092",
+      "content": "WSDのベースラインはSVMで、対象語と左右2語の単語・POS・詳細POS、名詞と動詞の係り受け関係、左右内容語の分類語彙表の4・5桁分類コードを特徴に用い、ジャンルは使わなかった。中粒度語義IDのPrecisionで評価し、新語義検出の別指標と区別した。",
+      "source_locator": "§4, Evaluation Methodology; §6, Baseline; Tables 1 & 5",
+      "selection_reason": "F003: 実際のSVMの特徴・評価条件",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f1a677d6109820420f",
+          "title": "EV-001399"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0093",
+      "content": "英語の非関連同形異義語を対象に、533語につき5万超の映画・TV字幕行の人手分類、357語につき5000超の語・連想語ペアの人手分類を収集した。既報eDomの明示頻度評定、Twilleyの自由連想不確実性Uとも対応語で比較した。",
+      "source_locator": "Abstract; Methods: Homonym meaning classifications",
+      "selection_reason": "F004: 直接比較研究の対象・必要データ",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a9af78c7130ff39d37",
+          "title": "EV-001400"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0094",
+      "content": "FANは一致分類された辞書語義ごとに連想語の産出頻度を合計し、SUBTLは一致分類された字幕行の語義別比率を使用（多くの語で100行抽出）。両者とも最大相対頻度biggestを算出し、eDomの明示頻度評定由来の最大比率と比較した。測定対象は連想応答・字幕内使用・人間の直接頻度評定で異なる。",
+      "source_locator": "pp. 1408–1409, Calculating estimates of meaning frequency from meaning classifications; Fig. 4",
+      "selection_reason": "F004: 推定対象と集計方法の直接比較",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398177af12c1868428d1e9",
+          "title": "EV-001401"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0095",
+      "content": "FAN・SUBTLの語義分類で評定者間一致は90%超と報告された。非関連同形異義語の辞書語義を対象にした結果で、細粒度多義語への一般化は別途検討が必要。",
+      "source_locator": "pp. 1407–1408, Meaning classifications; p. 1414, Discussion",
+      "selection_reason": "F004: 内的一貫性・信頼性とその範囲",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810cb882d8fb231be452",
+          "title": "EV-001402"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0096",
+      "content": "対応語ごとのbiggestの相関はeDom–FAN .55(n=357)、eDom–SUBTL .55(n=533)、FAN–SUBTL .57(n=357)。Twilley Uは符号を反転して比較され、eDom/U .26(n=205)、SUBTL/U .26(n=205)、FAN/U .45(n=202)。最強の相関でも説明率は約33%以下。",
+      "source_locator": "pp. 1409–1410, Figs. 4–5; footnote 2",
+      "selection_reason": "F004: 対応語上の収束と限界（Uとbiggestの相違を含む）",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f68725c73816aab692",
+          "title": "EV-001403"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0097",
+      "content": "FANとSUBTLは最頻語義比率がほぼ100%の語をeDomより多く示した。三方法の共通357語の分布形状が似ていても個別語で十分一致するとは限らない。語義の分布と項目レベルでの一致を分離する必要を示す。",
+      "source_locator": "pp. 1409, 1415, Fig. 4 and Discussion",
+      "selection_reason": "F004: 分布形状・個別語一致と誘出方法の差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398110812fd1dbec8cf8e0",
+          "title": "EV-001404"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0098",
+      "content": "各測定法で利用可能な語を用い、頻度・文字長・音韻・語義数等の共変量を含む回帰残差に各頻度推定を個別に追加した。FANとSUBTLはBLP・ELP語彙判断RTをともに有意予測したが、eDomとUの有意寄与は報告されず、Calgary意味判断ではどの指標も有意でなかった。片側検定、p<.05基準。",
+      "source_locator": "pp. 1412–1413, Table 2 and discussion",
+      "selection_reason": "F004: 語彙／意味判断の異なる外部課題と結果",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981afb2abd6b165ab08d8",
+          "title": "EV-001405"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0099",
+      "content": "全測定法が重複する語に限定したTable 3では共変量調整後の効果は全般に減弱し、有意な効果はSUBTLのELP正答率予測1件のみだった。サンプル制約、語集合、検出力の影響があり、各方法の普遍的な優劣・潜在意味分布との同一性を示さない。",
+      "source_locator": "Appendix, p. 1423, Table 3; pp.1414–1415 Discussion",
+      "selection_reason": "F004: 同一項目比較と検出力・外的妥当性の制約",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000483",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811f9e1dd05c50769ccd",
+          "title": "EV-001406"
         }
       }
     }
