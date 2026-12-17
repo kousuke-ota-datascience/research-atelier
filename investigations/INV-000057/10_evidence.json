@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000057",
   "rq_id": "RQ-000055",
-  "snapshot_at": "2026-12-17T10:49:41.175Z",
+  "snapshot_at": "2026-12-17T11:56:50.200049Z",
   "sources": [
     {
       "source_id": "SRC-000430",
@@ -466,9 +466,9 @@
     },
     {
       "evidence_id": "E0027",
-      "content": "Wang & WangのSACEが出発点とするBEM型識別では、文脈の対象トークンのベクトル h と既定語義集合 S(w) の各gloss由来のベクトル g_s の内積を候補内でsoftmaxし、正解語義のone-hot教師信号に対する交差エントロピーを最小化する。予測は最大内積の語義。SACEは同一文書から選んだ文によるword-level contextと語義側の相互依存を取り込む。候補集合の要素は辞書語義で、語彙トークン予測ではない。",
+      "content": "SACEの出発点であるBEM型の識別では、文脈トークンhと既定語義集合S(w)の各gloss由来ベクトルg_sの内積を候補内でsoftmaxし、one-hot正解語義に対する交差エントロピーを最小化する（§3 Eq.(3)–(4)）。BEM型の予測は最大内積の候補。SACEはこの学習損失のh、g_sをword-level・sense-levelで強化した表現に置換して学習する（§4.2）。全機構ありの評価時にはさらにTaMによる再スコアリング（E0106）があり、元の最大内積選択のみとは異なる。候補集合は辞書語義で、語彙トークン予測ではない。",
       "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §3, eqs.(1)–(4); §4, Figure 1, pp.5220–5222",
-      "selection_reason": "F001：標本空間、スコア、正規化、教師信号および推定手順。",
+      "selection_reason": "BEM型の候補内正規化と教師信号、SACEでの学習表現更新を限定して記録し、評価時TaMと区別する（Review 000003 F001）。",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000441",
@@ -477,9 +477,9 @@
     },
     {
       "evidence_id": "E0028",
-      "content": "SemCor学習のSACEbaseのALL F1は80.9、全追加機構なし78.4、word-level contextなし79.4、sense-level contextなし79.7。ALLは英語のSE2・SE3・SE07・SE13・SE15を連結した評価集合。§5.2のハイパーパラメータ選択にSE07を使用し、§6.2のSemCorのみの比較ではSE07を開発集合として使うため、ALLは開発集合を含み完全独立なholdoutではない。",
+      "content": "SemCor学習のSACEbaseのALL F1は80.9、WlCなし79.4、SlC全体（CLS＋word）なし79.7、TaMなし80.3、SlCのword attentionのみなし80.4、全追加機構なし78.4（Table 1）。ALLは英語のSE2・SE3・SE07・SE13・SE15を連結した評価集合。§5.2のハイパーパラメータ選択にSE07を使用し、§6.2のSemCorのみの比較ではSE07を開発集合として使うため、ALLは開発集合を含み完全独立なholdoutではない。",
       "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §§5.1–5.2, 6.1–6.2, Tables 1–2, pp.5222–5224",
-      "selection_reason": "要素除去の効果と開発集合混入を同時に明示（Review 000002 F002）。",
+      "selection_reason": "全ablation条件（TaMおよびSlC wordを含む）と開発集合の重複を明示（Review 000002 F002、000003 F001）。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000441",
@@ -1093,9 +1093,9 @@
     },
     {
       "evidence_id": "E0084",
-      "content": "rockの単峰Gaussianの次元当たり分散を約1.65、混合モデルの成分内分散を約0.82と例示。意味候補間の隔たりを単峰が分散に吸収する問題を示す。",
+      "content": "原著§4.6はrockの次元当たり分散について単峰W2Gを e^(−1.8) ≈ 1.65、W2GMの成分内を e^(−2.5) ≈ 0.82 と併記する。しかし数学的には exp(−1.8)=0.1652988882、exp(−2.5)=0.0820849986 であり、印刷近似値と約10倍ずれる。近似値の誤植か指数の誤りかは原著から確定できず、元の実験出力は未確認。両表記とも混合成分内の方が小さい方向で、比も概ね約0.5だが、確証された絶対分散値として採用しない。単峰が候補間の隔たりを分散に吸収し得るという説明に対し、報告された相対的な減少の例としてのみ扱う。",
       "source_locator": "https://aclanthology.org/P17-1151.pdf — §4.6, p.1652",
-      "selection_reason": "単峰分散と多峰性を区別する直接例。",
+      "selection_reason": "原著内の指数と近似値の不一致を明記し、絶対値を採用せず候補間と成分内の広がりの区別に限定（Review 000003 F002）。",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000445",
@@ -1302,9 +1302,9 @@
     },
     {
       "evidence_id": "E0103",
-      "content": "sense-level contextは候補glossのCLS表現に他語の候補gloss表現の加重和を加える。重みは学習行列による内積およびglossトークン間の平均的関連度の組合せで、離散語義分類の正規化softmaxそのものではない。",
+      "content": "学習時のSlCは、対象候補glossのCLS表現に同じ文脈中の他語ごとに選択された一つの語義のgloss CLS表現の加重和を加える（Eq.(5)）。選択は前の反復でのシステム予測、初回は各語の第1語義（単義語は常に唯一候補）。他語の全候補や確率分布上の周辺化ではない。重みは学習行列Wで変換したCLS同士の内積（Eq.(6)）、完全版では定長g・不足分zero paddingとしたglossトークン全対内積の和をg²で割った項も加える（Eq.(7)）。候補内softmaxとは別の表現更新である。",
       "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §4.1, eqs.(5)–(7), pp.5221–5222",
-      "selection_reason": "語義候補間の相互関係を数理的に説明。",
+      "selection_reason": "選択的attentionの入力条件、初期化、表現更新と候補分類の区別（Review 000003 F001）。",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000441",
@@ -1330,6 +1330,17 @@
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000442",
+        "evidence_note": null
+      }
+    },
+    {
+      "evidence_id": "E0106",
+      "content": "SACEの評価時TaMは、強化文脈表現h̄、強化候補表現ḡ_sについて、score(s)=(1−β) h̄·ḡ_s + β max_{r∈R_CSI(s)} h̄·ḡ_r（Eq.(10)）で再スコアリングする。関連集合は同じCoarse Sense Inventoryラベルを共有する語義で、学習各epochに保存した語義表現を使用し表現未取得の関連語義は計算から除く（学習データにlemmaの注釈がある候補の語義表現を学習）。関連集合の利用可能な表現が空の場合の具体的処理は本文から確定しない。β=0.1（SE07選択）。最大化は関連語義の類似スコアであり全候補の周辺化や候補softmaxの学習損失、校正済み確率ではない。",
+      "source_locator": "https://aclanthology.org/2021.acl-long.406.pdf — §4.3 Eq.(10), p.5222; §5.2, p.5223",
+      "selection_reason": "評価時の全機構ありSACEで使う推論演算を学習とは別に記録（Review 000003 F001）。",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000441",
         "evidence_note": null
       }
     }
