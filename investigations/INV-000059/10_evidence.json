@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000059",
   "rq_id": "RQ-000057",
-  "snapshot_at": "2026-12-17T21:27:48.496513Z",
+  "snapshot_at": "2026-12-17T23:35:17.767277+00:00",
   "sources": [
     {
       "source_id": "SRC-000449",
@@ -245,7 +245,7 @@
         "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
         "blob_sha": "469e586133aa57ac72e3ccb88d87fb3cbcc514ab"
       },
-      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "accessed_at": "2026-12-17T23:35:17.767277+00:00",
       "notion_url": "https://app.notion.com/p/439e5855be39815a93ebc484d2b0e757"
     },
     {
@@ -263,7 +263,7 @@
         "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
         "blob_sha": "899069608243f087fecd46b5dd5c26f7a0588c74"
       },
-      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "accessed_at": "2026-12-17T23:35:17.767277+00:00",
       "notion_url": "https://app.notion.com/p/439e5855be39811da550e676b8a05fea"
     },
     {
@@ -1436,6 +1436,118 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/439e5855be39816f8433e4726523c379",
           "title": "EV-001389"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0084",
+      "content": "英語母語話者1人が26文を各5回、計130文提示の無作為順に録音した。PP付加曖昧文の録音時には、意図された読みに導く先行文脈文を話者に提示した。",
+      "source_locator": "§4.2; §5.1 Speech Data Collection (p. 20)",
+      "selection_reason": "F001: PP付加曖昧文の話者録音条件",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981fe9437eaf76862f227",
+          "title": "PP付加曖昧文の話者録音条件"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0085",
+      "content": "聴取者4人のうち2人が英語母語話者であった。PP付加曖昧文について文字と録音音声それぞれで先行文脈文の提示有無を操作し、話者に指定された二つの意味の一方を同定する正答率を測定した。文脈なし音声条件は聴取者への先行文脈文の非提示であり、PP録音の話者には先行文脈文が与えられていた。",
+      "source_locator": "§5.3 Listener tasks; §6 Results (p. 21)",
+      "selection_reason": "F001: 聴取者・文脈なし条件の定義",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398164865cfbb71d02ac50",
+          "title": "聴取者・文脈なし条件の定義"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0086",
+      "content": "全参加者への課題順はコンマ曖昧文文字、同音声、PP付加曖昧文の文脈あり文字、同音声、文脈なし文字、同音声の固定順だった。各課題内の文の順序は無作為化され、著者はこの順序を課題への習熟と難易度の段階的上昇のためと説明する。",
+      "source_locator": "§5.3 Listener tasks (p. 21)",
+      "selection_reason": "F001: 条件ブロック固定順序",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398174aec0c85fc17946f7",
+          "title": "条件ブロック固定順序"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0087",
+      "content": "同じ参加者母集団から20人を選び、談話を付さない名詞結合について最も自然と思われる意味の記述を求めた。文脈外の意味アクセス容易性が高い／低い語句を二つの質問紙でカウンターバランスし、著者1人と実験仮説を知らない補助者が意図された談話内意味との整合性を判定した。判定の不一致はなかった。",
+      "source_locator": "Experiment 3, additional control study (p. 463)",
+      "selection_reason": "F002: 文脈外の解釈照合の方法",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816b93e8f77a39c16d07",
+          "title": "文脈外の解釈照合の方法"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0088",
+      "content": "400件の文脈外意味記述のうち、実験談話が与える意味と整合したのは高アクセス容易性の語句で8件、低アクセス容易性の語句で7件（原著は総400件に対して2%・1.75%と記載）だった。15件の一致のうち7件は一つの語句ペアに集中した。",
+      "source_locator": "Experiment 3, additional control study (p. 463)",
+      "selection_reason": "F002: 文脈なしでの意図意味との一致",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398194b42ce17c724dfd82",
+          "title": "文脈なしでの意図意味との一致"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0089",
+      "content": "英語母語話者20人が実験3の革新的談話のみを読み、結合語句の意図意味を表す文の真偽を判断した。高／低アクセス容易性の二版をラテン方格で割付け、20の実験項目では正しいパラフレーズ、20のフィラーでは誤ったものを提示し、40話を無作為順で読ませた。中立談話でのパラフレーズ判断は実施していない。",
+      "source_locator": "Experiment 4, Method (p. 464)",
+      "selection_reason": "F002: 革新的談話のみでのパラフレーズ判断",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398154a30acc47e0924478",
+          "title": "革新的談話のみでのパラフレーズ判断"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0090",
+      "content": "高アクセス容易性と低アクセス容易性の語句について、パラフレーズ判断時間は3.878秒と4.050秒、誤答率は7.5%と11.0%だった。高容易性の方が172 ms短く3.5パーセントポイント低い誤答率だったが、時間差・誤答率差はいずれも参加者別・項目別検定でp>.10と報告された。",
+      "source_locator": "Experiment 4, Results and Discussion; Table 3 (p. 464)",
+      "selection_reason": "F002: パラフレーズの正誤と判断時間",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811cbd78fc991aa478fa",
+          "title": "パラフレーズの正誤と判断時間"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0091",
+      "content": "高／低アクセス容易性の結合語句を含む文の平均読時間は2.802秒と3.035秒で、高容易性の方が233 ms短かった。参加者別検定p=.102、項目別検定p=.026で、予測された高容易性での干渉（長い読時間）とは逆方向だった。",
+      "source_locator": "Experiment 4, Results and Discussion; Table 3 (p. 464)",
+      "selection_reason": "F002: 革新的談話における読時間差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817584fffea6e04ea135",
+          "title": "革新的談話における読時間差"
         }
       }
     }
