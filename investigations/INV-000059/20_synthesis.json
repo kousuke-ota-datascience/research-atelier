@@ -1,0 +1,553 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "20_synthesis",
+  "investigation_id": "INV-000059",
+  "rq_id": "RQ-000057",
+  "synthesized_at": "2026-12-17T21:29:24.830Z",
+  "knowledge_units": [
+    {
+      "knowledge_unit_id": "K0001",
+      "statement": "有限離散候補のShannon entropyは候補の確率分布の関数であり、単一点への集中で0、固定候補数の一様分布で最大になる。",
+      "evidence_refs": [
+        "E0061",
+        "E0062"
+      ],
+      "qualifiers": [
+        "候補空間と粒度が比較条件で同一である必要がある。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0002",
+      "statement": "条件付けは平均条件付きentropyを減少させるか不変とする。条件付き相互情報量は非負である一方、特定の観測後のentropyは増加・減少・不変のいずれも可能である。",
+      "evidence_refs": [
+        "E0055",
+        "E0056",
+        "E0057"
+      ],
+      "qualifiers": [
+        "同一の適切な離散同時分布の性質であり、計算モデルの推定精度についての定理ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0003",
+      "statement": "孤立した音声多義語の連想反応分布は項目間で異なり、意味数2〜8、最頻割合0.32〜0.99、entropy 0.07〜2.29 bitの範囲が得られている。",
+      "evidence_refs": [
+        "E0063",
+        "E0064",
+        "E0065"
+      ],
+      "qualifiers": [
+        "英国英語の規範データであり、語義コードと連想課題に依存する。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0004",
+      "statement": "曖昧な文脈では両語義関連語が促進されるのに対し、強く一語義に偏る文脈では適合語義関連語のみの促進が報告された。収束した制約の追加は促進を増強した。",
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0003",
+        "E0005"
+      ],
+      "qualifiers": [
+        "英語の命名実験。プライミングは活性化の代理で、意味候補の主観確率を直接測定しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0005",
+      "statement": "強い文文脈の効果は単なる制約語の集合では説明できず、文全体の意味表象との統合に依存した。",
+      "evidence_refs": [
+        "E0004"
+      ],
+      "qualifiers": [
+        "Vuらの実験4・5における条件差。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0006",
+      "statement": "局所的には曖昧な語も二文を統合した強い談話文脈で適合語義のみの活性化を示したと報告され、文を単独で提示すると同パターンは得られなかった。",
+      "evidence_refs": [
+        "E0006",
+        "E0007",
+        "E0008"
+      ],
+      "qualifiers": [
+        "英語の命名課題、強い語義偏向文脈。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0007",
+      "statement": "Martinらは強い談話で優勢・劣勢の読時間差が消え、弱い劣勢文脈で両語義、弱い優勢文脈と強い文脈では適合語義のみが活性化すると報告した。",
+      "evidence_refs": [
+        "E0009",
+        "E0010",
+        "E0011"
+      ],
+      "qualifiers": [
+        "読時間・命名潜時であり、候補分布の直接評定ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0008",
+      "statement": "Binder・Raynerは強い劣勢語義偏向文脈でも従属語義バイアスが残ると報告した。RaynerらはMartinらの方法および理論判別指標としての従属語義バイアスに異議を述べた。",
+      "evidence_refs": [
+        "E0012",
+        "E0013",
+        "E0014",
+        "E0015"
+      ],
+      "qualifiers": [
+        "結果の対立と理論的解釈への批判を区別する。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0009",
+      "statement": "Swinneyの英語実験と都築の日本語実験では初期の文脈不適合語義関連ターゲットにも促進があり、後の測定時点では文脈適合語義のみ促進が持続した。都築は300/500 msを比較した。",
+      "evidence_refs": [
+        "E0016",
+        "E0017",
+        "E0018",
+        "E0049",
+        "E0050",
+        "E0051"
+      ],
+      "qualifiers": [
+        "課題、刺激、SOA定義は同一でないため時間値の直接合算不可。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0010",
+      "statement": "Duffyらの読文実験では多義性、意味優勢度、曖昧性を解く節の位置が注視・読時間に関係した。著者らは頻度および先行文脈が複数活性化の程度に影響するモデルを支持すると解釈した。",
+      "evidence_refs": [
+        "E0019",
+        "E0020",
+        "E0021"
+      ],
+      "qualifiers": [
+        "処理時間によるモデル間の識別は直接確率推定と異なる。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0011",
+      "statement": "遠隔の物語文脈で先に劣勢語義を経験すると後続の連想でその語義への回答が増加した。基準優勢度とは主効果の関係があったが、プライムとの交互作用の証拠はなかった。",
+      "evidence_refs": [
+        "E0022",
+        "E0023",
+        "E0024",
+        "E0025",
+        "E0026"
+      ],
+      "qualifiers": [
+        "後続の独立連想の比較。曖昧回答等除外、統計モデル簡素化、後続の意味利用可能性の測定。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0012",
+      "statement": "粗粒度二語義を用いたYarowskyの10語では同一談話内の多数語義一致率99.8%（適用可能50.1%）と報告された。局所共起・談話制約を用いた識別精度は96%超と報告された。",
+      "evidence_refs": [
+        "E0027",
+        "E0028",
+        "E0029"
+      ],
+      "qualifiers": [
+        "選定語と語義分類に限定、談話制約は絶対制約ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0013",
+      "statement": "WordNet細粒度を使ったKrovetzのコーパス分析では曖昧語の約33%が談話内で複数語義を持ち、一部クラスでは語義の45%が同一文書内に共起した。",
+      "evidence_refs": [
+        "E0030",
+        "E0031",
+        "E0032"
+      ],
+      "qualifiers": [
+        "資料間の分母・語の選択・粒度が異なるため99.8%と33%は直接補数ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0014",
+      "statement": "英語memory-based WSDの窓幅操作ではn=1が多くの項目で最良であり広い窓の一律優位性は得られなかった。少数項目では広い窓が良く粒度による違いもあった。",
+      "evidence_refs": [
+        "E0033",
+        "E0034",
+        "E0035",
+        "E0036"
+      ],
+      "qualifiers": [
+        "EX0も非窓特徴を保持する。ノイズ導入は著者の説明仮説、精度は曖昧さそのものではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0015",
+      "statement": "知識ベースWSDで予測有用性から文脈語を選択すると窓・一律利用より良い成績が得られた。語彙統計特徴の寄与が大きく単純な位置距離は小さかった。同語数の窓選択は性能を損なった。",
+      "evidence_refs": [
+        "E0037",
+        "E0038",
+        "E0039",
+        "E0040"
+      ],
+      "qualifiers": [
+        "データセット・モデル・特徴に限定され、意味entropyの直接計測ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0016",
+      "statement": "既知および新規複合語の文脈整合定義は非整合定義よりもっともらしいと判断され、新規複合句で効果がより大きかった。反応時間の効果は語義優勢度にも依存した。",
+      "evidence_refs": [
+        "E0041",
+        "E0042",
+        "E0043"
+      ],
+      "qualifiers": [
+        "候補提示型の判断課題であり自由生成分布ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0017",
+      "statement": "複合語の修飾語関係頻度は文脈内外で解釈に影響し、支持的対中立談話は関係検証の容易さに影響するが生成解釈の種類の差は検出されなかった。",
+      "evidence_refs": [
+        "E0044",
+        "E0045"
+      ],
+      "qualifiers": [
+        "生成と検証の従属変数を区別する。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0018",
+      "statement": "名詞結合の革新的意味を成立させる談話では、文脈外の意味アクセス容易性による干渉がみられなかった。理解時間に加え実験4でパラフレーズ判断を実施した。",
+      "evidence_refs": [
+        "E0046",
+        "E0047",
+        "E0048"
+      ],
+      "qualifiers": [
+        "新規関係解釈であり固定辞書語義の候補絞り込みと同一ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0019",
+      "statement": "PP付加曖昧文の二択で文脈なし→ありの正答率は文字52.0→93.1%、音声74.4→97.1%と報告された。",
+      "evidence_refs": [
+        "E0052",
+        "E0053",
+        "E0054"
+      ],
+      "qualifiers": [
+        "本文表の値。abstractの文脈なし音声値は72.4%で不一致。小規模実験、強制選択、構文付加曖昧性。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0020",
+      "statement": "語形ごとの語義曖昧性推定値と語形の周囲文脈からの予測不確実性について、WordNet近似では6言語中5、BERT近似では18言語全てで負の相関が得られた。",
+      "evidence_refs": [
+        "E0058",
+        "E0059",
+        "E0060",
+        "E0066",
+        "E0067"
+      ],
+      "qualifiers": [
+        "語形予測可能性を個別入力の意味事後entropyと同一視できない。Wikipedia、共有BERT交絡、語義一様分布近似。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0021",
+      "statement": "文中の語義には段階的適合性・複数語義への適合が観測される。多義注釈の主因は文脈による未決定であったが、syllepsisも3分の1超で、粗粒度化だけでは一部しか解消されなかった。",
+      "evidence_refs": [
+        "E0068",
+        "E0069",
+        "E0079",
+        "E0080"
+      ],
+      "qualifiers": [
+        "相互排他的な単一語義を仮定しない評価の必要性を示す。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0022",
+      "statement": "新規複合語の主要部が既存複合語で示す概念の不確実性と話者間解釈多様性・解釈困難さが関係した。LLMによる新規複合関係予測には関係種への偏りが認められた。",
+      "evidence_refs": [
+        "E0070",
+        "E0081",
+        "E0082"
+      ],
+      "qualifiers": [
+        "前者は著者抄録のみ。後者は人間の許容度評価が課題。追加文脈の効果量ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0023",
+      "statement": "予測分布のモデルの誤り確率としての解釈と人間ラベル頻度としての解釈を区別する必要があり、一般的校正指標には個別の妥当なラベル変動に関する限界がある。",
+      "evidence_refs": [
+        "E0071",
+        "E0072"
+      ],
+      "qualifiers": [
+        "モデル出力を人間判断の分布として利用するには別の検証が必要。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0024",
+      "statement": "有限標本の経験頻度entropyは偏りを持ち、データが乏しいと補正や信頼区間も誤差を過小評価し得る。",
+      "evidence_refs": [
+        "E0073",
+        "E0074"
+      ],
+      "qualifiers": [
+        "候補数、標本サイズ、未観測候補を考慮する。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0025",
+      "statement": "段階的な語義関連性判断でBERT・ELMo距離は人間判断と関連するが、同語義の類似性過小評価、異語義homonymの類似性過大評価が報告された。",
+      "evidence_refs": [
+        "E0075",
+        "E0076"
+      ],
+      "qualifiers": [
+        "意味距離は候補分布のentropyとは異なるconstruct。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0026",
+      "statement": "日本語WSD注釈コーパスと評価課題では語義entropyの易・中・難群でSVM precisionが異なり、予備注釈の二評定者間κは0.678だった。",
+      "evidence_refs": [
+        "E0077",
+        "E0078"
+      ],
+      "qualifiers": [
+        "同一入力の文脈追加効果でなく、項目群の難易度・システム性能。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0027",
+      "statement": "関連した複数語義は語彙判断を促進し、非関連の複数意味は遅延させたという実験結果がある。",
+      "evidence_refs": [
+        "E0083"
+      ],
+      "qualifiers": [
+        "曖昧性の種類と速度指標の関係であり文脈追加に対するentropy効果ではない。"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R0001",
+      "relation_type": "dependency",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0002"
+      ],
+      "description": "同じ候補空間上のentropyで平均条件付きentropyの性質が成立。"
+    },
+    {
+      "relation_id": "R0002",
+      "relation_type": "agreement",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0005",
+        "K0006"
+      ],
+      "description": "文および談話で、文脈制約の整合・統合が語義活性化に影響。"
+    },
+    {
+      "relation_id": "R0003",
+      "relation_type": "conflict",
+      "knowledge_unit_refs": [
+        "K0007",
+        "K0008"
+      ],
+      "description": "強い劣勢語義文脈でバイアスが消失するかについて実験報告が対立。"
+    },
+    {
+      "relation_id": "R0004",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0007",
+        "K0009",
+        "K0010"
+      ],
+      "description": "初期アクセス・後期選択・語義優勢度・文脈位置の違いにより結果が異なる。"
+    },
+    {
+      "relation_id": "R0005",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0007",
+        "K0010",
+        "K0011"
+      ],
+      "description": "語義の基準優勢度と先行文脈が処理・後続連想に関係するが交互作用の証拠は一様でない。"
+    },
+    {
+      "relation_id": "R0006",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0006",
+        "K0011"
+      ],
+      "description": "遠隔文脈でも効果があるが、同時点の活性化と後続経験効果を区別する。"
+    },
+    {
+      "relation_id": "R0007",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0012",
+        "K0013",
+        "K0021"
+      ],
+      "description": "談話内一語義傾向は語義の粗粒度・項目選択、非排他的語義により制約される。"
+    },
+    {
+      "relation_id": "R0008",
+      "relation_type": "agreement",
+      "knowledge_unit_refs": [
+        "K0014",
+        "K0015"
+      ],
+      "description": "WSDで文脈量の増大は有効な文脈選択と同義ではない。"
+    },
+    {
+      "relation_id": "R0009",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0016",
+        "K0017",
+        "K0018"
+      ],
+      "description": "複合語では候補検証・自由生成・革新的意味の形成が異なる結果を示す。"
+    },
+    {
+      "relation_id": "R0010",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0019",
+        "K0006"
+      ],
+      "description": "先行文脈による語・構文の解釈選択を異なる課題で観測。"
+    },
+    {
+      "relation_id": "R0011",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0020"
+      ],
+      "description": "語形予測可能性と意味事後entropyの区別。"
+    },
+    {
+      "relation_id": "R0012",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0021",
+        "K0001"
+      ],
+      "description": "非排他的・段階的語義では単一カテゴリ分布の表現が適さない場合がある。"
+    },
+    {
+      "relation_id": "R0013",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0023",
+        "K0025",
+        "K0026",
+        "K0027"
+      ],
+      "description": "モデル精度、モデル距離、人間の判断・処理速度を同一尺度として扱えない。"
+    },
+    {
+      "relation_id": "R0014",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0024",
+        "K0003"
+      ],
+      "description": "規範反応分布の推定には標本・未観測候補の問題がある。"
+    },
+    {
+      "relation_id": "R0015",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0016",
+        "K0017",
+        "K0018",
+        "K0022"
+      ],
+      "description": "複合語の既存頻度、文脈、解釈生成の多様性および新規意味が関係する。"
+    }
+  ],
+  "uncertainties": [
+    {
+      "uncertainty_id": "U0001",
+      "description": "初期活性化が選択的か多重かに関して相反する報告と方法論上の異議が残る。実験の文脈強度尺度、プローブ時点、刺激語、課題を同一化した比較は未確立。",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0007",
+        "K0008",
+        "K0009",
+        "K0010"
+      ]
+    },
+    {
+      "uncertainty_id": "U0002",
+      "description": "文脈長・量を共通尺度で操作し、同一語または同一入力の人間意味候補分布のentropyを直接比較した一般化可能な効果量は本選択Evidenceから得られない。",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0004",
+        "K0006",
+        "K0011",
+        "K0014",
+        "K0015",
+        "K0019",
+        "K0023",
+        "K0024"
+      ]
+    },
+    {
+      "uncertainty_id": "U0003",
+      "description": "談話・構文・複合語・語義で比較対象・候補空間や測定指標が異なり、課題横断の定量統合は支持されない。",
+      "knowledge_unit_refs": [
+        "K0012",
+        "K0013",
+        "K0016",
+        "K0017",
+        "K0018",
+        "K0019",
+        "K0020",
+        "K0021",
+        "K0022",
+        "K0025",
+        "K0026",
+        "K0027"
+      ]
+    },
+    {
+      "uncertainty_id": "U0004",
+      "description": "文脈の信頼性、矛盾・誤情報、実世界視覚状況の直接操作については本選択Source集合に十分な対照Evidenceがない。音声・局所文脈・談話条件を視覚状況に外挿しない。",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0006",
+        "K0014",
+        "K0015",
+        "K0019"
+      ]
+    },
+    {
+      "uncertainty_id": "U0005",
+      "description": "モデルの確信度改善と集団の意味判断分布集中の対応は検証なしには確立しない。",
+      "knowledge_unit_refs": [
+        "K0014",
+        "K0015",
+        "K0020",
+        "K0023",
+        "K0024",
+        "K0025",
+        "K0026"
+      ]
+    }
+  ]
+}
