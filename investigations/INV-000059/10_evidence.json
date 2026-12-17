@@ -1,0 +1,1443 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000059",
+  "rq_id": "RQ-000057",
+  "snapshot_at": "2026-12-17T21:27:48.496513Z",
+  "sources": [
+    {
+      "source_id": "SRC-000449",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "7817014a96cc40433dffd828f357928cfc9deead"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981989798e4237f92b08c"
+    },
+    {
+      "source_id": "SRC-000450",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "bbcc7e2a88ddacf2a37677e616f89d21e74da082"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981e592b8d912430c1441"
+    },
+    {
+      "source_id": "SRC-000451",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "32da9ba4a9850966890d0b07533d1e3fd8975017"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981a197bbf82a120b6722"
+    },
+    {
+      "source_id": "SRC-000454",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "7096a581ccae9f82226511d0f60d45164ee190cd"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39810b9b75c28820e591b9"
+    },
+    {
+      "source_id": "SRC-000455",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "88574979a890820e5b9733ccc1981caca6d2fdb9"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981489489d75ac45984d1"
+    },
+    {
+      "source_id": "SRC-000458",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "d5e63d222b29a18b26ba9392388e7c63c5afcdc5"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a"
+    },
+    {
+      "source_id": "SRC-000462",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "d244761971e48603837b7beb27ca873b3539c345"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981d7b506fd38139c90f9"
+    },
+    {
+      "source_id": "SRC-000466",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "ec827b412708879cb835050606973a2fcbb15e93"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398175a2eee861b6ba0af9"
+    },
+    {
+      "source_id": "SRC-000476",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "8246b88f3e0740f08a809324b6345b2b97b6567c"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398145b3a1d20dd6aceba2"
+    },
+    {
+      "source_id": "SRC-000477",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "ca2c8742e18a6424024e4a680f599320ac7d3e0c"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f5aa76d6430be1feea"
+    },
+    {
+      "source_id": "SRC-000480",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "93c26b288ca749e71e6be5984f11614664bfc739"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be398146828ac8746b26c6d2"
+    },
+    {
+      "source_id": "SRC-000481",
+      "source_revision": {
+        "commit_sha": "607d6ad7272ab433b3c867917c4b10b50f0f0cae",
+        "blob_sha": "e4255868247bc488268687c9952c8e446991cdbf"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981748456f6d420e9dfec"
+    },
+    {
+      "source_id": "SRC-000484",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "db0cd8bb5d8845551af060f3b1bc6001095145e9"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39819288f7d4ccf3f4a394"
+    },
+    {
+      "source_id": "SRC-000485",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "3736f89910f422f0e8969beb4443159731d22b5e"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981449709c41c1f5b9f08"
+    },
+    {
+      "source_id": "SRC-000486",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "ae9a96dc324abe6ed033bc24d3acc509b32d1190"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981e0a56ed457a9b7421b"
+    },
+    {
+      "source_id": "SRC-000487",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "98d252c23664196b9191c240e1696746d68e96e8"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981eb864af021ced1ad0f"
+    },
+    {
+      "source_id": "SRC-000488",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "cb791fc6c26006a7ca34d9bce76d9627402342fb"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981e691e9d286b1291719"
+    },
+    {
+      "source_id": "SRC-000489",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "bba6e64fc602b5cdf3c390ee668a760081d3cc63"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f99abef247eca61ebf"
+    },
+    {
+      "source_id": "SRC-000490",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "8bc06dd1395c6c7fc9191daed6d4df770be80915"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981a7866cedcfdaa8af28"
+    },
+    {
+      "source_id": "SRC-000491",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "afc31135db5bdf05cafe40c59e15e3cb3e328c20"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f48899e8f2be4280b6"
+    },
+    {
+      "source_id": "SRC-000492",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "5f1b08e8d54d0870ebdacaee8869eeb5cb7c3585"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39818895c6f9a1dfc4e105"
+    },
+    {
+      "source_id": "SRC-000493",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "4665712b0f3c7b1413be49d4ab6913d5b8d4513e"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39812792c1f2ad28096420"
+    },
+    {
+      "source_id": "SRC-000494",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "8e72a88b36d2eb67ead7763e4aefe959a25c7472"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39815f89e3e49d294cc0f9"
+    },
+    {
+      "source_id": "SRC-000495",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "9df6e4828904a9d3b2ee1e8193307da65a4c93f7"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39817f81dbc5838cf1e9c2"
+    },
+    {
+      "source_id": "SRC-000496",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "da7e83705ad1297aface8f3568e1546819c066ee"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f392b0dd41b4e47a00"
+    },
+    {
+      "source_id": "SRC-000497",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "b3b553efd9613f1fd4fbf1eb799787cd3a933cc8"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981af8ae0f0c0d4869b1d"
+    },
+    {
+      "source_id": "SRC-000498",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "469e586133aa57ac72e3ccb88d87fb3cbcc514ab"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39815a93ebc484d2b0e757"
+    },
+    {
+      "source_id": "SRC-000499",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "2849c08781b76394aeed3167d30259cb783736a5"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981f08fd1e657e2ff4739"
+    },
+    {
+      "source_id": "SRC-000500",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "899069608243f087fecd46b5dd5c26f7a0588c74"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39811da550e676b8a05fea"
+    },
+    {
+      "source_id": "SRC-000501",
+      "source_revision": {
+        "commit_sha": "bca55d2492093cc23f43fb4e338fa8181ee8ee42",
+        "blob_sha": "6d17ba0c8317045a31b1560b0c57956da5b08513"
+      },
+      "accessed_at": "2026-12-17T21:27:48.496513Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981268ec9c633590457ec"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "動詞または主語名詞の特異性を操作して、強く一語義を支持する文と曖昧な文を評定により設定した。命名実験で多義語に関連するターゲットへのプライミングを測定した。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "文脈の強度操作",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000484",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e1bf64ce1456d04cf6",
+          "title": "文脈の強度操作"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "曖昧文では両語義関連ターゲットが促進された一方、優勢・劣勢語義いずれを支持する強い文脈でも、文脈適合ターゲットのみが促進された。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "強い文脈と弱い文脈",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000484",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d19424fed3488646f1",
+          "title": "強い文脈と弱い文脈"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "複数の活性化制約が同一方向に収束する場合、プライミングの大きさが増加した。",
+      "source_locator": "Abstract; Experiment 3",
+      "selection_reason": "複数の文脈制約の収束",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000484",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d18abadc6995d6374d",
+          "title": "複数の文脈制約の収束"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "制約源を維持しながら文レベルの意味表象を変更または除去すると先行実験の結果は再現されず、単なる語彙内連想の加算では説明できないと著者らは論じた。",
+      "source_locator": "Abstract; Experiments 4–5",
+      "selection_reason": "手掛かりの集合と統合",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000484",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39813fbcd4f7966ca2c97c",
+          "title": "手掛かりの集合と統合"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "多義語の提示を80 msのSOAとした実験でも先行実験の結果が再現された。",
+      "source_locator": "Abstract; Experiment 6",
+      "selection_reason": "時間条件の再現",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000484",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39815f8291c7f6914a3b01",
+          "title": "時間条件の再現"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "局所的には曖昧な文に同音異義語を含め、その前の文を含む二文談話全体が優勢語義または劣勢語義に偏るよう構成し、命名課題を実施した。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "局所曖昧・談話偏向",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000485",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811aa7ccf8a93ceff337",
+          "title": "局所曖昧・談話偏向"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "強い談話文脈では偏向方向を問わず適合語義のみの活性化が報告された。0 ms ISIの結果は80 ms SOAの条件でも再現された。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "談話文脈による選択",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000485",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819eaf64c02661102b0f",
+          "title": "談話文脈による選択"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "各文を単独で呈示した条件では先の活性化パターンが得られず、著者らはそのパターンが二文の全体表象への統合に依存すると結論した。",
+      "source_locator": "Abstract; Experiment 3",
+      "selection_reason": "談話統合の必要性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000485",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981448d11d1728a558f32",
+          "title": "談話統合の必要性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "偏りのある同音異義語について、優勢・劣勢語義を支持する強い・弱い短い談話を作り、自己ペース読文および命名課題で比較した。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "強弱と優勢度の交互比較",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000486",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981169d50cde6b3f78ad1",
+          "title": "強弱と優勢度の交互比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "強い談話では優勢対劣勢条件の多義語読時間に差がなく、弱い談話では優勢条件の方が速かった。実験2の読時間でもこのパターンを再現したと報告した。",
+      "source_locator": "Abstract; Experiment 1",
+      "selection_reason": "従属語義バイアスの消失報告",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000486",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398126b15eef0c84781f45",
+          "title": "従属語義バイアスの消失報告"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "強い談話では適合語義のみの命名促進と解釈された。弱い劣勢文脈では両語義、弱い優勢文脈では優勢語義のみの活性化を報告した。",
+      "source_locator": "Abstract; Experiment 2",
+      "selection_reason": "弱い劣勢文脈での競合",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000486",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981579ddbd1707e0ab5a0",
+          "title": "弱い劣勢文脈での競合"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "RaynerらはMartinらによる強文脈で従属語義バイアスが消失したという実験に方法論上の問題があると指摘した。",
+      "source_locator": "Abstract",
+      "selection_reason": "方法論的異議",
+      "note_type": "Counterargument",
+      "provenance": {
+        "source_id": "SRC-000487",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398126b4e1db1631738270",
+          "title": "方法論的異議"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "従属語義バイアス効果は再順序アクセス説の必須公理ではなく、効果の消失で選択アクセス説と再順序アクセス説を判別できるか自体が不明確だと論じた。",
+      "source_locator": "Abstract",
+      "selection_reason": "バイアス効果の理論識別限界",
+      "note_type": "Counterargument",
+      "provenance": {
+        "source_id": "SRC-000487",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e09304e5e606791d90",
+          "title": "バイアス効果の理論識別限界"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "文脈強度と意味優勢度を操作した眼球運動実験および自己ペース読文において、強い劣勢語義偏向文脈でも従属語義バイアス効果が消えないと報告した。",
+      "source_locator": "Abstract; Experiments",
+      "selection_reason": "従属語義バイアスの残存",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000488",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817d80e3e19348394ba1",
+          "title": "従属語義バイアスの残存"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "中立の先行文脈では均衡多義語の注視時間が偏向語・対照語より長いという既存結果と、先行文脈が劣勢語義を支持すると偏向語で注視が長くなるという結果を区別している。",
+      "source_locator": "Introduction, p. 271",
+      "selection_reason": "文脈位置と読時間",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000488",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f380bae4b855255fd6",
+          "title": "文脈位置と読時間"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "文を聴取し、文中多義語に関係する視覚ターゲットの語彙判断を行うcross-modal primingで、語提示直後と後続の時点を比較した。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "語義アクセス時点",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000489",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981b9a38dc029394d9cf9",
+          "title": "語義アクセス時点"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "先行文脈が一語義を支持していても、多義語の直後には文脈適合・不適合両語義に関連するターゲットの促進が観察された。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "初期の複数アクセス",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000489",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981cf92e3faa061680193",
+          "title": "初期の複数アクセス"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "後続の測定時点では文脈に適合する語義関連のターゲットに限って促進が観察された。",
+      "source_locator": "Abstract; delayed probe",
+      "selection_reason": "後期の選択的アクセス",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000489",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981fb978bcdab00b27ee9",
+          "title": "後期の選択的アクセス"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "眼球運動を測定し、二語義が同程度の語と一語義が高頻度の語、非曖昧対照語を比較した。曖昧語を特定する節を対象語の前または後に置いた。",
+      "source_locator": "Abstract",
+      "selection_reason": "曖昧性と文脈位置の操作",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000490",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981158c13c746d1becb47",
+          "title": "曖昧性と文脈位置の操作"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "対象語の注視時間と後続部分の読時間は、曖昧性、語義の優勢度、曖昧さを解く節の位置によって変化した。",
+      "source_locator": "Abstract",
+      "selection_reason": "優勢度と位置による処理差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000490",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981478e6bd729258a8965",
+          "title": "優勢度と位置による処理差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "著者らは複数語義が自動活性化されるが、活性化程度が語義頻度および先行文脈の影響を受けるモデルをデータが支持すると解釈した。",
+      "source_locator": "Abstract",
+      "selection_reason": "再順序アクセスの解釈",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000490",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d8a3fcd81502445a10",
+          "title": "再順序アクセスの解釈"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "51人が曖昧語に終わる3文の音声談話を聴取した。最初の文が劣勢語義に適合する状況を設定し、残りは語義を特定する情報を含まなかった。後続の連想課題でプライムあり・なしを比較した。",
+      "source_locator": "Abstract; Methods",
+      "selection_reason": "遠隔文脈による意味履歴",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000491",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39813a8d12ee9f46cef907",
+          "title": "遠隔文脈による意味履歴"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "事前に劣勢語義に出会った条件で、その語義と整合する後続の連想が多かった（logit係数0.53、SE 0.10、p<.001）。",
+      "source_locator": "Results; Test phase: word association task; Fig. 2",
+      "selection_reason": "劣勢語義連想の増加",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000491",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39814d9dcfcc4ed50bd643",
+          "title": "劣勢語義連想の増加"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "独立normの優勢度が高い項目ほど、後続の劣勢語義に整合する連想が少なかった（係数−5.63、SE 0.58、p<.001）。",
+      "source_locator": "Results; exploratory analysis; Fig. 3",
+      "selection_reason": "基準優勢度",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000491",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811db965f43d3202ecf0",
+          "title": "基準優勢度"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "優勢度とプライム条件の交互作用については効果の証拠がなかった（係数0.59、SE 0.44、p=.186）。",
+      "source_locator": "Results; exploratory analysis; Fig. 4",
+      "selection_reason": "優勢度によるプライミング差は未検出",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000491",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d58dcccea0872adedb",
+          "title": "優勢度によるプライミング差は未検出"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "両語義と関連する反応・聞き違い・不明反応等の332試行（8.98%）を除外し、収束のためランダム効果構造を簡素化した。",
+      "source_locator": "Results; coding and model convergence",
+      "selection_reason": "除外と統計モデル",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000491",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a486ddd82ede37b308",
+          "title": "除外と統計モデル"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "粗い二語義を定義した10語37,232例で、同一談話に複数回現れた場合に多数語義を取る平均割合は99.8%、その規則を適用可能な平均割合は50.1%だった。",
+      "source_locator": "§2, one sense per discourse table",
+      "selection_reason": "談話内語義一貫性",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000492",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981999301f7b408ead411",
+          "title": "談話内語義一貫性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "局所語の距離・順序・統語関係と談話内の語義一貫性を反復学習に利用した。談話制約は絶対ではなく、強い局所Evidenceにより上書き可能とした。",
+      "source_locator": "§§1–2",
+      "selection_reason": "局所コロケーションと談話情報",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000492",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398169b286c91971d32453",
+          "title": "局所コロケーションと談話情報"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "著者は評価対象の語義識別精度が96%超だったと報告した。",
+      "source_locator": "Abstract",
+      "selection_reason": "特定WSD手法の性能",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000492",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810c9c9de609a3478281",
+          "title": "特定WSD手法の性能"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "WordNetの語義を用いたSemcorとDSOの語義注釈済みコーパスで、同じ語が文書内で複数語義タグを持つ事例を調べた。",
+      "source_locator": "§2, Methods",
+      "selection_reason": "細粒度談話内の複数語義",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000493",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981899affebfecec5ccf3",
+          "title": "細粒度談話内の複数語義"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "曖昧語の約33%が同一談話内で複数の語義を持つと報告し、先行研究の4%と対比した。",
+      "source_locator": "Abstract; §3, Table 1",
+      "selection_reason": "粗粒度一談話一語義の限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000493",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f889ded4d983f15e13",
+          "title": "粗粒度一談話一語義の限界"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "一部の曖昧語クラスでは語義の最大45%が同一文書内で共起したと報告した。",
+      "source_locator": "Abstract; §3",
+      "selection_reason": "語義クラスの差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000493",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981b8afd9e7f04afbf85b",
+          "title": "語義クラスの差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "Senseval-3英語lexical sampleに対するmemory-based WSDで、左右の語と品詞特徴を0から5語まで対称的に追加した。EX0にも対象語・品詞に加えて窓幅に依存しない特徴が残る。",
+      "source_locator": "§3; §4.1, EX0–EX5",
+      "selection_reason": "文脈窓のアブレーション",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000494",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981edbd7ae89e4628ebbd",
+          "title": "文脈窓のアブレーション"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "微細・粗粒度評価ともn=1の条件が多くの対象語で最良であり、全般として文脈窓拡大による性能向上という予想は支持されなかった。",
+      "source_locator": "§4.2, Table 2",
+      "selection_reason": "最適な窓は単調に広くならない",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000494",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810b992cd9485d94eb9d",
+          "title": "最適な窓は単調に広くならない"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "少数の対象語ではより広い窓が良好であり、n=3・n=5の条件が良い場合にfine/coarseの評価粒度が影響すると報告された。",
+      "source_locator": "§4.2",
+      "selection_reason": "語・粒度別の例外",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000494",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a68cd0e3e9a57bdffc",
+          "title": "語・粒度別の例外"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "著者らは、より広い窓から抽出された特徴が有用情報よりノイズを多く導入する可能性を説明として挙げた。",
+      "source_locator": "§4.2; §5",
+      "selection_reason": "広い窓でのノイズ仮説",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000494",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819c8523c18ba9381835",
+          "title": "広い窓でのノイズ仮説"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "辞書知識ベースWSDで語ごとの有用性を距離、統語、語彙統計などから学習し、有用性の上位候補文脈を選択する方法を提案した。",
+      "source_locator": "Abstract; §1",
+      "selection_reason": "文脈の選択的利用",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000495",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398193a33cf3bb7cc0ac0c",
+          "title": "文脈の選択的利用"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "Koeling et al.のBNC、Sports、FinanceデータのPPR一律文脈成績0.491、0.437、0.554に対しLCS:CWは0.502、0.464、0.565だった。GVでも一律0.382、0.361、0.423に対し0.401、0.377、0.450だった。",
+      "source_locator": "§3, Table 4",
+      "selection_reason": "文脈の選択対一律利用",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000495",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811299d0d2d51e6a8f0a",
+          "title": "文脈の選択対一律利用"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "語彙統計特徴の寄与が最大で、単独特徴としてPMIが有効だった。IDFと語義数も追加改善をもたらし、統語特徴はより小さい追加寄与、単純距離の寄与は小さかった。",
+      "source_locator": "§3, Table 3",
+      "selection_reason": "手掛かり特性のアブレーション",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000495",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398152a1abffc2b9eb4f25",
+          "title": "手掛かり特性のアブレーション"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "選択比率0<r<1の範囲で学習選択法は一律利用baselineより良く、同じ個数を窓で選ぶ方法は成績を損なったと報告した。",
+      "source_locator": "§3, context ratio r",
+      "selection_reason": "同語数でも選び方で性能差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000495",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981929c7bd4f8175e7734",
+          "title": "同語数でも選び方で性能差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "新規複合句の二候補に対する基準選好を調べ、次に新規・既知複合語を優勢または劣勢解釈を支持する文脈に入れ、提示した定義のもっともらしさを評価させた。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "複合語の意味候補の適合度比較",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000496",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c8a8f6ef4492ec4fa1",
+          "title": "複合語の意味候補の適合度比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "前の文と整合する定義は整合しない定義よりもっともらしいと判断されやすかった。効果は既知複合語でもみられ、新規句でより大きかった。",
+      "source_locator": "Abstract; Experiment 2",
+      "selection_reason": "複合語解釈と適合文脈",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000496",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398106a01fd826700caa8b",
+          "title": "複合語解釈と適合文脈"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "反応時間に現れる文脈効果は解釈の優勢度にも依存した。",
+      "source_locator": "Abstract; Experiment 2",
+      "selection_reason": "優勢度と反応時間",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000496",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39818ba607f4a0b7bec107",
+          "title": "優勢度と反応時間"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "修飾語が通常用いられる関係の頻度は、文脈なし・文脈ありいずれでも解釈の容易さに強く影響し、生成される解釈の種類にも影響した。",
+      "source_locator": "Abstract; Experiment 1–2",
+      "selection_reason": "修飾語関係頻度は文脈内外で残る",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000497",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981f0ba3ef803a14cf226",
+          "title": "修飾語関係頻度は文脈内外で残る"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "支持的対中立の談話は関係解釈の検証の容易さに影響したが、生成された解釈の種類には影響がないと報告された。",
+      "source_locator": "Abstract; Experiments",
+      "selection_reason": "生成解釈に対する文脈効果の未検出",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000497",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398104a6dbf3b8383f5494",
+          "title": "生成解釈に対する文脈効果の未検出"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "文脈外の意味アクセス容易性が異なる名詞–名詞結合のペアを構成し、革新的意味を成立させる談話と中立談話を比較した。",
+      "source_locator": "Abstract; Experiments 1–3",
+      "selection_reason": "文脈外アクセス容易性と新規意味",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39812a9e3dd009539e2df3",
+          "title": "文脈外アクセス容易性と新規意味"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "文脈なしで容易に解釈できる名詞結合でも談話内で異なる革新的意味を与えた場合に、文脈外の容易な意味による干渉は認められなかった。",
+      "source_locator": "Abstract; Experiments 3–4",
+      "selection_reason": "文脈による新規解釈と既存意味干渉",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c9831fe88f761528ef",
+          "title": "文脈による新規解釈と既存意味干渉"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "実験3の主たる指標は理解時間であり、同一の意味解釈を行ったかを直接確認しなかったため、実験4では革新的談話についてパラフレーズ判断を加えた。",
+      "source_locator": "Experiment 3 discussion; Experiment 4 introduction",
+      "selection_reason": "理解時間と解釈確認の差",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000498",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c98f00cdde5ee87e00",
+          "title": "理解時間と解釈確認の差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "かな表記多義語をプライム、漢字熟語をターゲットに用い、文脈依存関連強度とSOA（300・500 ms）、実験2では文脈独立関連強度を操作し語彙判断を行った。",
+      "source_locator": "Abstract; Experiments 1–2",
+      "selection_reason": "日本語の語彙多義性",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000499",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39819bba2cef8193c688a4",
+          "title": "日本語の語彙多義性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "SOA 300 msでは文脈適合・不適合ターゲットとも反応時間が促進され、500 msでは文脈適合ターゲットのみ促進が持続した。",
+      "source_locator": "Abstract; Experiment 1",
+      "selection_reason": "日本語における時間依存性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000499",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398174a75dd8a4e58ab71c",
+          "title": "日本語における時間依存性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "実験2の反応時間は短SOAの多重アクセス、長SOAの選択アクセスのパターンを再現した。誤答率では文脈独立の促進効果が300 msで500 msより大きかった。",
+      "source_locator": "Abstract; Experiment 2",
+      "selection_reason": "独立関連強度の時間差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000499",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981fa9f02cd1bebd63a7f",
+          "title": "独立関連強度の時間差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "英語PP付加曖昧文を文字と音声、および曖昧さを解く先行文脈の有無で提示し、二候補のどちらの解釈が正しいかを回答させた。",
+      "source_locator": "§5; §6",
+      "selection_reason": "音声・文字と先行文脈の比較",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811c9631c2aa80d2669c",
+          "title": "音声・文字と先行文脈の比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "PP付加曖昧文では文脈なし文字52.0%、文脈あり文字93.1%、文脈なし音声74.4%、文脈あり音声97.1%の正答率を表で報告した。",
+      "source_locator": "§6, accuracy table p. 21",
+      "selection_reason": "PP解釈の正答率",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981219ad3c8edf30464ee",
+          "title": "PP解釈の正答率"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "文脈なし音声の成績はabstractでは72.4%、本文表では74.4%と異なる。著者はさらなる話者・聴取者・発話標本が必要とする。",
+      "source_locator": "Abstract; §6; §7",
+      "selection_reason": "小規模実験と記載差",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000500",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981289983e17a9959286d",
+          "title": "小規模実験と記載差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "同一の離散確率モデルでH(X|Y)≤H(X)。等号はXとYの独立に対応し、差は非負の相互情報量I(X;Y)である。",
+      "source_locator": "§2.6, Theorem 2.6.5",
+      "selection_reason": "平均条件付きエントロピー",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000501",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d2a2b3c701acf2f0b8",
+          "title": "平均条件付きエントロピー"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "条件付き相互情報量I(X;Y|Z)≥0であり、Zを与えたときXとYが条件付き独立なら等号が成立する。",
+      "source_locator": "§2.6, Corollary Eq. 2.92",
+      "selection_reason": "追加条件付き情報の非負性",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000501",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981d3a1b5f0bd43a6ec2d",
+          "title": "追加条件付き情報の非負性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "平均では条件付けがentropyを減少させる一方、特定観測yについてH(X|Y=y)はH(X)より大きい・小さい・等しいいずれもあり得ると明記している。",
+      "source_locator": "§2.6, immediately after Theorem 2.6.5",
+      "selection_reason": "個別文脈の非単調性",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000501",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398184ae1fe377453c2245",
+          "title": "個別文脈の非単調性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "著者らのcontextual uncertaintyは、周囲文脈を与えた語形wの条件付き負対数確率の平均で定義され、語形がどの程度予測可能かの尺度である。",
+      "source_locator": "§3.2, Eq. 5–7",
+      "selection_reason": "語形の文脈的不確実性",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981bbb970e101c9f7113f",
+          "title": "語形の文脈的不確実性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "WordNet語義数を使用した近似では6言語中5言語で有意な負相関（p<.01）、BERT語義曖昧性近似では18言語全てで負相関（Pearson −0.31〜−0.55、p<.01）が報告された。",
+      "source_locator": "§7.2, Table 3; Fig. 3",
+      "selection_reason": "語形の曖昧性と文脈的予測可能性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981ef862fc9a25f93b0af",
+          "title": "語形の曖昧性と文脈的予測可能性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "著者らはBERTを両尺度に使用した交絡の可能性、WordNet語義一様分布仮定、Wikipediaコーパスに限定され会話の非言語的手掛かりが含まれない点を指摘する。",
+      "source_locator": "§7.2, discussion; Limitations",
+      "selection_reason": "BERT共通測定とコーパスの限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e98a00d8a1891151e6",
+          "title": "BERT共通測定とコーパスの限界"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0061",
+      "content": "有限個の事象に確率 p_i が付与される場合、ShannonはH=-K Σ_i p_i log p_iという形式を導出し、情報・選択・不確実性の尺度とする。Kを単位選択として扱う。",
+      "source_locator": "§6, Theorem 2; entropyの諸性質",
+      "selection_reason": "Shannon entropyの定義",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398195a4e1ef31ca8ccb1a",
+          "title": "EV-001308"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0062",
+      "content": "有限候補数nの下で、確率が一つの事象に集中すればH=0、一様分布p_i=1/nでHは最大となる。また、選択を段階的に分解した場合、全体のHは先の選択のHと条件付きHの加重平均として表現される。",
+      "source_locator": "§6, entropyの性質 1–4",
+      "selection_reason": "一様分布での最大値と分類粒度",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398184b440d11498247a47",
+          "title": "EV-001309"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0063",
+      "content": "英国参加者による音声提示された多義語243語への有効な連想反応29,542件を収集し、反応を意味にコード化した。分析推奨の182語では各語100件以上の有効反応（合計27,626件）があり、意味別反応頻度から相対確率を計算した。",
+      "source_locator": "Abstract; Methods; Results, Fig. 2–4",
+      "selection_reason": "音声語の連想反応による意味確率",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398193bb69de6fffba83db",
+          "title": "EV-001310"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0064",
+      "content": "最多意味の反応割合P1をdominanceとする。全意味の割合p_iから U=Σ_i p_i log₂(1/p_i) を算出し、最多二意味の差を D=(P1−P2)/P1 として標準化する。Uは候補数にも依存し、Dは上位二意味の偏りを表す。",
+      "source_locator": "Results, Figs. 3–6, U and D equations",
+      "selection_reason": "意味優勢度・entropy・標準化margin",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e1b407c97151cda814",
+          "title": "EV-001311"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0065",
+      "content": "分析対象182語の意味コード数は2〜8、最多意味割合は0.32〜0.99、entropy Uは0.07〜2.29 bit（平均0.90）だった。音声が同じ異綴り語も含む。",
+      "source_locator": "Results, Figs. 3–6",
+      "selection_reason": "意味数と分布の実測範囲",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c19d2cc6132629cba5",
+          "title": "EV-001312"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0066",
+      "content": "語形wから意味Mを予測する難しさとしてH(M|W=w)を定式化する。真のp(m|w)は一般に未知で、WordNetのsynsetを可能な意味とみなし、一様分布を仮定した近似値log₂(#senses[w])を用いた。",
+      "source_locator": "§3.1 Eqs. 2–3; §5.1 Eq. 10",
+      "selection_reason": "語タイプの意味entropy",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398170a619d54744838297",
+          "title": "EV-001313"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0067",
+      "content": "6言語における語タイプ別の二種類の推定値のPearson相関は英語0.40（6,995語タイプ、p<0.01）からフィンランド語0.06（1,247語タイプ、p<0.1）まで幅があり、強い同値性は示していない。",
+      "source_locator": "§7.1, Table 1",
+      "selection_reason": "WordNet近似とBERT近似の相関",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e8aa5ccd87284d2336",
+          "title": "EV-001316"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0068",
+      "content": "WSsimでは文中の対象語に対する各WordNet語義の適合度を5段階順序尺度で評定。Usimでは同一lemmaの二つの文脈用例の意味類似性を5段階で評定。全回答を保持し、多評定者の一致度にはSpearman順位相関を用いる。",
+      "source_locator": "§3, Table 4; §4.1",
+      "selection_reason": "WSsimとUsim：段階的意味判断",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000454",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817fa218c1e195f499e9",
+          "title": "EV-001321"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0069",
+      "content": "著者らは段階評定と単一語義・複数の語彙的言い換えとの相関、複数語義の混在する判断、および固定的な粗粒度の語義グループではWSsim評定が完全に包含されないことを報告した。",
+      "source_locator": "Abstract; §4.2.1 Table 6; §4.3; §5",
+      "selection_reason": "複数語義適合と段階判断",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000454",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816b9872f540ef0db1a6",
+          "title": "EV-001322"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0070",
+      "content": "新規英語複合名詞について著者らは、主要部の語が既存複合語で表す概念に関する不確実性が高いほど、話者間の解釈多様性と平均的な解釈困難さが大きかったと報告する。出版社のabstractに基づく記録で、効果量・具体的尺度の詳細は確認できていない。",
+      "source_locator": "Publisher abstract; Study 1/2 outline",
+      "selection_reason": "短い複合名詞の解釈多様性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000455",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c68c01c5723c5052d5",
+          "title": "EV-001323"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0071",
+      "content": "予測分布にはモデルの将来の誤りに関する不確実性と、集団の人間ラベル頻度に関する不確実性という二つの解釈があると論じる。後者の評価には複数annotationで推定した人間分布との統計的divergenceやentropy等の比較を挙げる。",
+      "source_locator": "§2.4; §3.1–3.2",
+      "selection_reason": "予測確率の二つの解釈",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398198a136edbd473a5ae7",
+          "title": "EV-001326"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0072",
+      "content": "ECE等の一般的校正尺度にはbinningやmode確率中心の評価、個別の妥当なラベル変動を捉えない等の限界があり、将来の個別予測への信頼保証にはならないと論じる。",
+      "source_locator": "§3.1",
+      "selection_reason": "校正の限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810ba21de0e1162352ba",
+          "title": "EV-001327"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0073",
+      "content": "有限離散分布からの標本に対する経験頻度のplug-in entropyは一般に偏りを持ち、とりわけ候補数に比べ標本が少ない場合、未観測候補などのため推定が難しくなる。",
+      "source_locator": "Abstract; §§2–3, bias of entropy estimators",
+      "selection_reason": "標本誤差と下方バイアス",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000462",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e4ab1fd810b251e86f",
+          "title": "EV-001336"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0074",
+      "content": "通常のバイアス補正や信頼区間の手続でも、データが乏しい領域では誤差を過小評価し得る。収集標本数だけで推定の適切性は保証されない。",
+      "source_locator": "Abstract; discussion of bias correction and confidence intervals",
+      "selection_reason": "推定器感度・不確実性の必要性",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000462",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398166bf86f3bbc4937b15",
+          "title": "EV-001337"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0075",
+      "content": "112の曖昧な英単語について672文ペアの段階的意味関連性判断と語義優勢度推定を収集し、leave-one-annotator-outの平均一致相関は0.79であった。",
+      "source_locator": "Abstract; §3",
+      "selection_reason": "意味距離の人間評価ベンチマーク",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000466",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981769846ccfa60f737d9",
+          "title": "EV-001348"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0076",
+      "content": "BERTとELMoのcosine距離は人間判断と関係するが、同語義用例の類似性を過小評価し、異語義のhomonym用例の類似性を過大評価する傾向を示した。",
+      "source_locator": "§4, Fig. 4; §5",
+      "selection_reason": "埋め込み距離の系統的誤差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000466",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e5908de554d5f9f165",
+          "title": "EV-001349"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0077",
+      "content": "岩波国語辞典に基づく階層語義を用いた手動注釈コーパスは3437語種・31611例。WSD課題は50語（名詞22、動詞23、形容詞5）の2500例で構成された。",
+      "source_locator": "§2, corpus and dictionary; §3, target words",
+      "selection_reason": "日本語の語義確率推定可能性",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39815fbabbc7346f4bf8f7",
+          "title": "EV-001378"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0078",
+      "content": "予備注釈の二人の評定者間κは0.678（§3.2）。50対象語におけるSVMベースラインのWSD Precisionは、テスト語義entropyが0.5未満の易群11語で0.9418、0.5以上1未満の中群19語で0.7411、1以上の難群20語で0.66（Table 5）。これは最多語義選択baselineの成績ではない。",
+      "source_locator": "§3.2; §4; §6, Table 5",
+      "selection_reason": "候補分布と特定WSDシステムの評価Precision・注釈誤差",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000476",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39813090d0fc9cac2302f2",
+          "title": "EV-001380"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0079",
+      "content": "複数語義を付与された用例では文脈による決定不足が主な原因であったが、複数の語義が同時に成立するsyllepsisも3分の1超を占めた。",
+      "source_locator": "Abstract; analysis of causes of multiple senses",
+      "selection_reason": "排他的分布で捉えられない多義",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000477",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398100855bf9ec82ee9af9",
+          "title": "EV-001381"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0080",
+      "content": "細粒度WordNet語義をまとめる操作によって複数ラベルの必要性を一部しか解消できなかった。",
+      "source_locator": "Sense coarsening analysis; Conclusion",
+      "selection_reason": "粒度統合で同時適合を消去できない",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000477",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39812c818fe98bec2b59e1",
+          "title": "EV-001382"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0081",
+      "content": "既存英語名詞複合語および既存複合語の構成要素を上位語で置換した新規複合語について、関係のパラフレーズ予測をsurprisalとpromptの方法で比較した。",
+      "source_locator": "Abstract; Methods",
+      "selection_reason": "生成モデルの構造解釈検証設計",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000480",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981199770fc0319911109",
+          "title": "EV-001387"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0082",
+      "content": "新規複合語の類推による関係予測は困難であり、より一般的なパラフレーズを持つPURPOSE関係などへの偏りが観察された。選択パラフレーズの人間許容度評価は今後の課題とされた。",
+      "source_locator": "Conclusion, p. 8; Limitations",
+      "selection_reason": "モデル生成候補の偏り・妥当性限界",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000480",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39814ea633c5bacebfcdbf",
+          "title": "EV-001388"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0083",
+      "content": "3件の英語語彙判断実験で関連する複数語義は認識を促進する一方、非関連の複数意味は認識を遅延させたと報告した。",
+      "source_locator": "Abstract",
+      "selection_reason": "意味候補間の関連性と処理効果の方向",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000481",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816f8433e4726523c379",
+          "title": "EV-001389"
+        }
+      }
+    }
+  ]
+}
