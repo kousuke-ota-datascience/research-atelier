@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000059",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "7273f5ee0d6ae17a1775ec1df6892bc9cdfbe3af",
+  "assessment": "FINDINGS。30 canonical Source revisionの固定参照と83 selected Evidence itemの対応Evidence Note・Source関係・locatorを照合し、一次資料または入手可能な著者版・要旨を参照した。主要な数値・方向（WSD窓、語義優勢度、談話と語義選択、PP付加の本文表とabstractの差、entropyの性質）は概ね原文に整合する。ただし比較設計の重要な制約と、候補形成に関する直接的な結果の採取不足がある。全資料の全文・原データを独立に再解析したものではなく、本文非公開の文献は入手可能な要旨等で確認した。既存through-30 deterministic validation PASSは対象固定時点の記録を利用し、ここで再実行していない。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "SRC-000500（Ghaly & Mandel 2017）→ E0052–E0054（K0019、J0008、Working Answer §2への伝播）",
+      "evidence": [
+        "E0052は文字/音声×先行文脈有無の二択課題、E0053は本文の正答率、E0054はabstractとの不一致と標本の小ささを記載するが、録音条件と提示順序の制約を採取していない。",
+        "一次資料 https://aclanthology.org/W17-4603.pdf §5.1、§5.3、§6：全音声は、単一の英語母語話者が曖昧性を解消する文脈を与えられた状態で録音された。音声のwithout contextは聴取者への先行文脈の非提示であり、話者への文脈なし録音ではない。聴取者は4人（英語母語話者2人）で、文脈あり文字→音声、なし文字→音声の固定ブロック順。ブロック内の順は無作為化されるが、条件順は相殺されていない。",
+        "00_context.assumptionsは比較条件の測定設計由来の差、条件差と因果効果を区別するよう要求している。K0019/J0008は小規模・強制選択・entropyでない点は記すが、上記の比較可能性制約を欠く。"
+      ],
+      "impact": "正答率の転記自体は正しいが、音声なし文脈条件の定義を誤解し得る。先行文脈やモダリティによる差と、意図された読みの音響的手掛かりおよび順序効果を分離できない。効果量の一般化や文脈効果の単独同定には用いられない。これは報告された条件別成績の否定ではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "SRC-000500の録音条件、聴取者構成、固定提示順序をEvidence Note・10_evidenceに追加し、実験条件を正確に定義する。本文表の数値とabstractとの差は維持。20_synthesis K0019および30_analysis J0008・profile・Working Answer表の該当箇所を再構築し、記述的な条件差と単独の因果効果を区別する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000498（Gerrig & Bortfeld 1999）→ E0046–E0048（K0018、J0006、Working Answer §3への伝播）",
+      "evidence": [
+        "E0047は文脈外の容易な意味による干渉が認められなかった結果を述べ、E0048は実験3の理解時間の限界と実験4のパラフレーズ判断追加のみを記す。実験4で意図された解釈が実際に確認された結果を選択していない。",
+        "一次資料 https://heatherbortfeld.com/wp-content/uploads/2016/09/gerrigbortfeld_1999.pdf pp. 462–464、Experiment 3・4、Table 3：実験3には文脈外の解釈との照合があり、実験4は革新的談話条件のみでパラフレーズ判断を実施。高・低アクセス容易性の誤答率は7.5%・11.0%、判断時間差172 msと誤答率差は有意でない。提示されたパラフレーズの理解を支持する結果であり、自由生成の全候補分布を測ったものではない。",
+        "K0018は実験4の手続を述べるのみだが、J0006およびWorking Answer §3は革新的解釈を成立させる結果を根拠として、候補形成と固定候補選択を論じている。"
+      ],
+      "impact": "干渉の不検出やパラフレーズ課題の存在だけでは、意図した革新的意味が理解された結果を直接裏付けられない。凍結Contextの主要比較軸である候補形成と選択の区別を支えるEvidence lineageが不十分。元研究は当該理解を支持するデータを持つため、主張そのものが反証されたわけではないが、文脈外に当該候補が客観的に存在しなかったことや自由生成分布の変化までは示さない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "SRC-000498の実験3の文脈外解釈比較および実験4のパラフレーズ判断の結果・条件・限界をEvidence Noteと10_evidenceに追加する。K0018、J0006、Working Answer §3を再評価し、提示意味の理解・候補形成の示唆と、自由生成による候補集合または確率分布の変化の実証とを明確に分離する。"
+      },
+      "finding_id": "F002"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

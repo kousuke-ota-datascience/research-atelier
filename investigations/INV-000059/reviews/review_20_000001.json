@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000059",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "2f6d61b79caa8bcd5c7ccd49faffe1a6dc8ff747",
+  "assessment": "PASS（10_evidence→20_synthesisの独立した変換について）。27 Knowledge Unitと参照Evidenceの意味、方向、適用条件、粒度を照合。K0002の定理と個別entropyの区別、K0004–K0011の活性化・時間・後続経験の代理指標、K0012–K0015の語義粒度とWSD精度、K0016–K0022の候補検証・生成・構文曖昧性、測定上の限定を確認した。K0018は現Evidenceが含む方法と干渉不検出の記述に留まり、K0019は条件別成績・記載差・小規模・強制選択を保持しており、入力を超える別個のSynthesis欠陥は認めない。ただしF001/F002は上流のEvidence不足であり、同一Investigationの修正時にはK0018/K0019を含め20_synthesis全体の依存関係を再検証・再生成し、30_analysisまで下流をinvalidatedとして扱う。PASSは修正後も現成果物を無条件に維持できるという意味ではない。",
+  "findings": [],
+  "verdict": "PASS"
+}
