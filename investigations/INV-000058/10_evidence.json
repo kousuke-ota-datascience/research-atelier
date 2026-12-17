@@ -1,0 +1,381 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000058",
+  "rq_id": "RQ-000056",
+  "snapshot_at": "2026-12-17T12:51:08.015Z",
+  "sources": [
+    {
+      "source_id": "SRC-000449",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "7817014a96cc40433dffd828f357928cfc9deead"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981989798e4237f92b08c"
+    },
+    {
+      "source_id": "SRC-000450",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "bbcc7e2a88ddacf2a37677e616f89d21e74da082"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981e592b8d912430c1441"
+    },
+    {
+      "source_id": "SRC-000451",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "32da9ba4a9850966890d0b07533d1e3fd8975017"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981a197bbf82a120b6722"
+    },
+    {
+      "source_id": "SRC-000452",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "6c613399169e70696e850beef7d04eb31a6d94bf"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39813e8981edb162de9d32"
+    },
+    {
+      "source_id": "SRC-000453",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "17d90f0c106cdd7797e514ab3906f6adb1ddd5a0"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981769bfcfff1a8f3e9bf"
+    },
+    {
+      "source_id": "SRC-000454",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "7096a581ccae9f82226511d0f60d45164ee190cd"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39810b9b75c28820e591b9"
+    },
+    {
+      "source_id": "SRC-000455",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "88574979a890820e5b9733ccc1981caca6d2fdb9"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981489489d75ac45984d1"
+    },
+    {
+      "source_id": "SRC-000456",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "81d9372e2332dad97ac82622d66a9825493780b0"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981acbd38d1d0fd1a6f60"
+    },
+    {
+      "source_id": "SRC-000457",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "0898fef2b0eb740bb5ea2cff60b22852e2a3f2b3"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981afb20cf6bd2bb83e04"
+    },
+    {
+      "source_id": "SRC-000458",
+      "source_revision": {
+        "commit_sha": "a3b2c31328f5d5f90b2a850c9a2e290dc6154e58",
+        "blob_sha": "d5e63d222b29a18b26ba9392388e7c63c5afcdc5"
+      },
+      "accessed_at": "2026-12-17T12:39:35Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "有限個の事象に確率 p_i が付与される場合、ShannonはH=-K Σ_i p_i log p_iという形式を導出し、情報・選択・不確実性の尺度とする。Kを単位選択として扱う。",
+      "source_locator": "§6, Theorem 2; entropyの諸性質",
+      "selection_reason": "Shannon entropyの定義",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398195a4e1ef31ca8ccb1a",
+          "title": "EV-001308"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "有限候補数nの下で、確率が一つの事象に集中すればH=0、一様分布p_i=1/nでHは最大となる。また、選択を段階的に分解した場合、全体のHは先の選択のHと条件付きHの加重平均として表現される。",
+      "source_locator": "§6, entropyの性質 1–4",
+      "selection_reason": "一様分布での最大値と分類粒度",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398184b440d11498247a47",
+          "title": "EV-001309"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "英国参加者による音声提示された多義語243語への有効な連想反応29,542件を収集し、反応を意味にコード化した。分析推奨の182語では各語100件以上の有効反応（合計27,626件）があり、意味別反応頻度から相対確率を計算した。",
+      "source_locator": "Abstract; Methods; Results, Fig. 2–4",
+      "selection_reason": "音声語の連想反応による意味確率",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398193bb69de6fffba83db",
+          "title": "EV-001310"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "最多意味の反応割合P1をdominanceとする。全意味の割合p_iから U=Σ_i p_i log₂(1/p_i) を算出し、最多二意味の差を D=(P1−P2)/P1 として標準化する。Uは候補数にも依存し、Dは上位二意味の偏りを表す。",
+      "source_locator": "Results, Figs. 3–6, U and D equations",
+      "selection_reason": "意味優勢度・entropy・標準化margin",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e1b407c97151cda814",
+          "title": "EV-001311"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "分析対象182語の意味コード数は2〜8、最多意味割合は0.32〜0.99、entropy Uは0.07〜2.29 bit（平均0.90）だった。音声が同じ異綴り語も含む。",
+      "source_locator": "Results, Figs. 3–6",
+      "selection_reason": "意味数と分布の実測範囲",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000450",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c19d2cc6132629cba5",
+          "title": "EV-001312"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "語形wから意味Mを予測する難しさとしてH(M|W=w)を定式化する。真のp(m|w)は一般に未知で、WordNetのsynsetを可能な意味とみなし、一様分布を仮定した近似値log₂(#senses[w])を用いた。",
+      "source_locator": "§3.1 Eqs. 2–3; §5.1 Eq. 10",
+      "selection_reason": "語タイプの意味entropy",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398170a619d54744838297",
+          "title": "EV-001313"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "文脈付きBERT表現を意味の近似とし、語と文脈の組によって意味が決定されると仮定。Wikipedia上の用例から共分散Σ_wを推定し、同一の共分散を持つガウス分布の微分entropy ½ log₂ det(2πeΣ_w) を上界として用いる。微分entropyは負にもなり得る。",
+      "source_locator": "§5.1 Eqs. 11–13; footnotes 8–9",
+      "selection_reason": "BERT共分散に基づく連続entropy上界",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39811c969ef5cf2776c9f2",
+          "title": "EV-001314"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "共分散推定の精度と意味分布の形状により上界のtightnessは変動する。近い領域に意味が集中する場合は比較的tightになり得るが、遠く離れた複数のmodeを持つ同音異義などでは非常にlooseになり得ると著者らは述べる。",
+      "source_locator": "§5.1, following Eq. 13",
+      "selection_reason": "ガウス上界のtightness",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981b0a4f6da157a78709c",
+          "title": "EV-001315"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "6言語における語タイプ別の二種類の推定値のPearson相関は英語0.40（6,995語タイプ、p<0.01）からフィンランド語0.06（1,247語タイプ、p<0.1）まで幅があり、強い同値性は示していない。",
+      "source_locator": "§7.1, Table 1",
+      "selection_reason": "WordNet近似とBERT近似の相関",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000451",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e8aa5ccd87284d2336",
+          "title": "EV-001316"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "大規模コーパスの文脈をLSAベクトルで表し、対象語を含む文脈の全組合せのcosine similarityの平均を求め、log変換後に符号を反転した値をSemDとする。高頻度語は最大2,000文脈を抽出。38,544語について算出した。",
+      "source_locator": "Method, Calculation of SemD, pp. 721–723",
+      "selection_reason": "Semantic diversity (SemD) の算出",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000452",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981a0b14ff2186f3221b1",
+          "title": "EV-001317"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "SemDは既存尺度のlog number of sensesとr=0.36、文脈多様性とr=0.56、語頻度とr=0.49、具体性とr=−0.51を示した（これらN=325、p<0.001）。著者らは健康者と語義関連障害の患者の同義語判断に対する独自の予測寄与を報告。 また、辞書上1語義である語にもSemD値の大きな幅が見られた。",
+      "source_locator": "Table 2, p. 724; General discussion, p. 727",
+      "selection_reason": "SemDと既存尺度・語彙特性の相関",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000452",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816684d4fd8e9f1348ca",
+          "title": "EV-001318"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "英語の単義語、多義語（関連語義）、同音・同綴異義語（非関連語義）の分類に対し、対象語の分布ベクトルと定義・使用文脈・近傍語のベクトルとの類似性を比較する。回帰による語彙共変量調整を用いる。",
+      "source_locator": "§§3–4, Abstract",
+      "selection_reason": "語義構造をベクトルprobeで評価",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000453",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981048258c789c7d01306",
+          "title": "EV-001319"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "word2vecでは辞書定義および学習コーパスの一部であるWikipediaの使用文脈をprobeとした場合に、単義語、多義語、異義語の順で類似度が低い有意差を報告した。一方、SUBTLEXusでのprobeでは単義語と多義語に有意差がなく、近傍probeでは多義語と異義語に有意差がなかった。",
+      "source_locator": "§4.1.1–4.1.3, Figure 2",
+      "selection_reason": "文脈コーパス・probe依存の識別結果",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000453",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398180a5b2da778f209ca7",
+          "title": "EV-001320"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "WSsimでは文中の対象語に対する各WordNet語義の適合度を5段階順序尺度で評定。Usimでは同一lemmaの二つの文脈用例の意味類似性を5段階で評定。全回答を保持し、多評定者の一致度にはSpearman順位相関を用いる。",
+      "source_locator": "§3, Table 4; §4.1",
+      "selection_reason": "WSsimとUsim：段階的意味判断",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000454",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39817fa218c1e195f499e9",
+          "title": "EV-001321"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "著者らは段階評定と単一語義・複数の語彙的言い換えとの相関、複数語義の混在する判断、および固定的な粗粒度の語義グループではWSsim評定が完全に包含されないことを報告した。",
+      "source_locator": "Abstract; §4.2.1 Table 6; §4.3; §5",
+      "selection_reason": "複数語義適合と段階判断",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000454",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39816b9872f540ef0db1a6",
+          "title": "EV-001322"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "新規英語複合名詞について著者らは、主要部の語が既存複合語で表す概念に関する不確実性が高いほど、話者間の解釈多様性と平均的な解釈困難さが大きかったと報告する。出版社のabstractに基づく記録で、効果量・具体的尺度の詳細は確認できていない。",
+      "source_locator": "Publisher abstract; Study 1/2 outline",
+      "selection_reason": "短い複合名詞の解釈多様性",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000455",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981c68c01c5723c5052d5",
+          "title": "EV-001323"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "Wall Street Journal部Penn Treebankの名詞連接から選んだ2,169英語名詞複合語を20種の意味関係でラベル付与。二名の訓練済み評定者に必要な場合の複数ラベルを許し、初期一致率52.31%、最終データ178語に複数関係を付与した。",
+      "source_locator": "Abstract; §2.2 Table 1",
+      "selection_reason": "名詞複合語の構造化意味関係annotation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000456",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39812b9307cc60184e8050",
+          "title": "EV-001324"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "生成モデルの出力文字列を相互含意を用いて同じ意味の類へ分類し、類内文字列の確率を集約した意味分布のentropyを提案。質問応答の精度予測の実験で比較指標より有用と報告する。測定対象は生成モデルの意味出力の不確実性である。",
+      "source_locator": "§4, Steps 2–3, Eqs. 2–4; Abstract",
+      "selection_reason": "生成文字列の意味同値類への集約",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000457",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39813fab1ff22557bf1b7f",
+          "title": "EV-001325"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "予測分布にはモデルの将来の誤りに関する不確実性と、集団の人間ラベル頻度に関する不確実性という二つの解釈があると論じる。後者の評価には複数annotationで推定した人間分布との統計的divergenceやentropy等の比較を挙げる。",
+      "source_locator": "§2.4; §3.1–3.2",
+      "selection_reason": "予測確率の二つの解釈",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398198a136edbd473a5ae7",
+          "title": "EV-001326"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "ECE等の一般的校正尺度にはbinningやmode確率中心の評価、個別の妥当なラベル変動を捉えない等の限界があり、将来の個別予測への信頼保証にはならないと論じる。",
+      "source_locator": "§3.1",
+      "selection_reason": "校正の限界",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be39810ba21de0e1162352ba",
+          "title": "EV-001327"
+        }
+      }
+    }
+  ]
+}
