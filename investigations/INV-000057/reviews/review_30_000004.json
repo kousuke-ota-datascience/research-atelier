@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 4,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "9839a2fc372d683418c8b0417df21c10c7a7bf0d",
+  "assessment": "Methodologicalなfrozen RQに対する13代表方式（SBERT/WiCは補助比較）のWorking Answer、12 Judgments、7 Limitations、5 unresolved questions、4 alternative interpretations。表現対象・数理対象・学習／推論・評価を区別し、横断的な性能順位や語義確率の校正・言語一般化を根拠なく導かない。方式6/11、比較軸、J0002/J0009/J0011/J0012、limitationsにSACE選択的attentionと評価時TaMの区別、CSI依存性・完全独立評価でない点、混合Gaussianのrock例における絶対分散未確定と相対方向のみの扱いが伝播している。Synthesisの支持境界を超えず、Source/Evidenceによるbypassなし。既往3 cycleの修復を維持しており、今回の変更から新たなsemantic defectは認めない。原著の全実験を再実行したわけではなく、対象資料範囲内のsemantic reviewである。",
+  "findings": [],
+  "verdict": "PASS"
+}

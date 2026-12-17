@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 4,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "8eb71ed15da70616401a479f92ac032060a6343f",
+  "assessment": "19 Source・106 Evidence。Seq 3 targetからSource revisionと未修正Evidenceは同一、変更4件・追加1件を原著と再照合し、既往Reviewを含めて評価した。Seq 3 F001についてE0027/E0103はSACEの学習時CEおよび選択的attentionを区別し、他語の前iteration予測語義（初回は第1語義）、CLSとgloss token間の平均内積を正しく表示。E0106は原著§4.3 Eq.(10)／§5.2のTaMを独立Evidence化し、CSI同一ラベル関連語義の最大内積と対象候補内積の(1−β), βによる加重、β=.1、学習時保存ベクトル、利用不能表現の除外、空集合時の仕様未確認を保持。E0028のTable 1 ablation・SE07開発集合込みALL等の評価条件も原著に整合する。Seq 3 F002についてE0084はAthiwaratkun & Wilson (2017) §4.6 rock例の印刷値1.65/.82とexp(-1.8)=.1653、exp(-2.5)=.0821の不整合を明記し、絶対値を確定せず報告された相対的低下方向に限定した。いずれのFindingも解消。原著にない補完、条件の欠落、引用・provenanceの新たなsemantic defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

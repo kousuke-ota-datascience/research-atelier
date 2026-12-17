@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000057",
+  "review_seq": 4,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "4cf7636245500474e57cacd553fe74506177e167",
+  "assessment": "29 Knowledge Units、20 relations、8 uncertaintiesを現行Evidenceとの連結および既往Review・修復差分に基づき確認。K0012/K0021/K0026等はSACEの学習時候補分布、前iteration予測ラベルによるsense-level attention、評価時CSI-TaM最大類似度スコアを分離し、グラフ伝播・密度・正規化済み語義posteriorと混同しない。K0027とU0005等の開発集合重複などの制約も維持する。K0022/K0025と新U0008ではrock例の原著内数値不整合と絶対分散未確定を保持し、R0013等の比較も相対的方向に制限する。変更したrelationsとuncertainties、関連KUへの伝播を確認。Sourceの主張とcross-source比較の区別、前回までに修正済みのPhrase-BERT独立encode等の支持境界は維持され、unsupported proposition・重要なqualification消失を認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
