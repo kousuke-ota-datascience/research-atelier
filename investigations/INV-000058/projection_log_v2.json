@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "report_type": "projection_log",
+  "target_rq_url": "https://app.notion.com/p/439e5855be398115abdff38ecb96186f",
+  "rq_id": "RQ-000056",
+  "source_investigation_id": "INV-000058",
+  "source_30_analysis_commit_sha": "11253695f736ecacad865cb83fceb6bea97d06aa",
+  "projection_timestamp": "2026-12-17T12:56:59.019097+00:00",
+  "projection_target": {
+    "surface": "page_body",
+    "section_heading": "# Working Answer"
+  },
+  "result": "FAILURE",
+  "note": "Notion write succeeded; readback verification STALE solely due to Notion escaping the symbolic exponent 2^H as 2\\^H. Canonical analysis and all content preserved."
+}
