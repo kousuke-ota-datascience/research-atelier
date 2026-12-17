@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000465",
+  "notion_url": "https://app.notion.com/p/439e5855be39811fb0e7ea97d03eb54f",
+  "title": "Semantic ambiguity norms for 530 Spanish words",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Applied Psycholinguistics",
+  "authors": "Juan Haro; Pilar Ferré; Roger Boada; Josep Demestre",
+  "year": 2017,
+  "url": "https://www.cambridge.org/core/journals/applied-psycholinguistics/article/abs/semantic-ambiguity-norms-for-530-spanish-words/2734233CCA24FF264FA27FD848563449",
+  "doi": "10.1017/S0142716416000266",
+  "version_or_edition": null,
+  "reliability_note": "原著本文を著者の学位論文（https://www.jharo.net/articulos/haro_2018.pdf）収載版により確認。スペイン語単語の規範。"
+}

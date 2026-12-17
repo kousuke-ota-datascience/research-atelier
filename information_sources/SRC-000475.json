@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000475",
+  "notion_url": "https://app.notion.com/p/439e5855be3981368bd3e80fdda57789",
+  "title": "A semantic analysis of polysemy through an experimental method",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "GENGO KENKYU (Journal of the Linguistic Society of Japan)",
+  "authors": "Toshiaki Suzuki",
+  "year": 1994,
+  "url": "https://www.jstage.jst.go.jp/article/gengo1939/1994/106/1994_106_45/_article/-char/en",
+  "doi": "10.11435/gengo1939.1994.106_45",
+  "version_or_edition": null,
+  "reliability_note": "J-STAGE原著抄録を確認。日本語一動詞の事例に限定。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000479",
+  "notion_url": "https://app.notion.com/p/439e5855be39816fba5adeb4e5ead532",
+  "title": "テキストにおける多義語の語義の分布―『現代日本語書き言葉均衡コーパス』を利用して―",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "計量国語学",
+  "authors": "山崎 誠",
+  "year": 2014,
+  "url": "https://www.jstage.jst.go.jp/article/mathling/29/7/29_251/_article/-char/ja/",
+  "doi": "10.24701/mathling.29.7_251",
+  "version_or_edition": null,
+  "reliability_note": "日本語BCCWJの語義分布研究。今回の問いでは標本単位・依存性に限定して使用。"
+}

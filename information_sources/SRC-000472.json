@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000472",
+  "notion_url": "https://app.notion.com/p/439e5855be39812c812edc86a02d8767",
+  "title": "日本語語彙評定データの構築：ベイズ線形混合モデルによる分析",
+  "source_type": "Preprint",
+  "journal_or_publisher": "Jxiv (JST)",
+  "authors": "浅原 正幸",
+  "year": 2025,
+  "url": "https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/2164",
+  "doi": "10.51094/jxiv.2164",
+  "version_or_edition": null,
+  "reliability_note": "2025年12月10日公開のプレプリント。日本語大規模主観評定であり離散意味確率ではない。査読状態に留意。"
+}

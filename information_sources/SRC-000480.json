@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000480",
+  "notion_url": "https://app.notion.com/p/439e5855be398146828ac8746b26c6d2",
+  "title": "Can Large Language Models Interpret Noun-Noun Compounds? A Linguistically-Motivated Study on Lexicalized and Novel Compounds",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ACL",
+  "authors": "Giulia Rambelli; Emmanuele Chersoni; Claudia Collacciani; Marianna Bolognesi",
+  "year": 2024,
+  "url": "https://aclanthology.org/2024.acl-long.637/",
+  "doi": "10.18653/v1/2024.acl-long.637",
+  "version_or_edition": null,
+  "reliability_note": "複合語のLLM関係解釈。人間解釈分布そのものではなくモデルの構造解釈性能を検証。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000470",
+  "notion_url": "https://app.notion.com/p/439e5855be39816d9e99e790b2f0e835",
+  "title": "Competition between conceptual relations affects compound recognition: the role of entropy",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Psychonomic Bulletin & Review",
+  "authors": "Daniel Schmidtke; Victor Kuperman; Christina L. Gagné; Thomas L. Spalding",
+  "year": 2016,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6507423/",
+  "doi": "10.3758/s13423-015-0926-0",
+  "version_or_edition": null,
+  "reliability_note": "英語既存複合語の関係解釈entropyを人間頻度と語彙判断で検証した原著。"
+}

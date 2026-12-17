@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000477",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f5aa76d6430be1feea",
+  "title": "An Analysis of Ambiguity in Word Sense Annotations",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of LREC 2014",
+  "authors": "David Jurgens",
+  "year": 2014,
+  "url": "https://aclanthology.org/L14-1692/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "複数WordNet語義が割り当てられた用例に限定した原因分析。母集団の多ラベル率を示すものではない。"
+}

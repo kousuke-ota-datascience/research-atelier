@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000467",
+  "notion_url": "https://app.notion.com/p/439e5855be3981b28ec4f22545e32777",
+  "title": "Patterns of Polysemy and Homonymy in Contextualised Language Models",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Findings of ACL: EMNLP",
+  "authors": "Janosch Haber; Massimo Poesio",
+  "year": 2021,
+  "url": "https://aclanthology.org/2021.findings-emnlp.226/",
+  "doi": "10.18653/v1/2021.findings-emnlp.226",
+  "version_or_edition": null,
+  "reliability_note": "ACL書誌タイトルを採用（配布PDF表題はPatterns of Lexical Ambiguity in Contextualised Language Models）。人間評価と埋め込み比較。"
+}

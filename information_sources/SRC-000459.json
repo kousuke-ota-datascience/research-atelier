@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000459",
+  "notion_url": "https://app.notion.com/p/439e5855be39811497f7ce76a5744c5f",
+  "title": "Diversity and Evenness: A Unifying Notation and Its Consequences",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Ecology",
+  "authors": "Mark O. Hill",
+  "year": 1973,
+  "url": "https://ricottalab.com/wp-content/uploads/2015/10/hill-1973.pdf",
+  "doi": "10.2307/1934352",
+  "version_or_edition": null,
+  "reliability_note": "数学的多様度の原著。生態学の尺度であり、言語的妥当性の実証ではない。"
+}

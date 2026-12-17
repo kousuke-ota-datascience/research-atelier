@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000481",
+  "notion_url": "https://app.notion.com/p/439e5855be3981748456f6d420e9dfec",
+  "title": "Making Sense of Semantic Ambiguity: Semantic Competition in Lexical Access",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Memory and Language",
+  "authors": "Jennifer Rodd; Gareth Gaskell; William Marslen-Wilson",
+  "year": 2002,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0749596X01928104",
+  "doi": "10.1006/jmla.2001.2810",
+  "version_or_edition": null,
+  "reliability_note": "原著抄録確認。効果量・実験条件の詳細は未確認。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000468",
+  "notion_url": "https://app.notion.com/p/439e5855be3981b3a0c5ec49b37c0899",
+  "title": "Unsupervised Word Polysemy Quantification with Multiresolution Grids of Contextual Embeddings",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EACL",
+  "authors": "Christos Xypolopoulos; Antoine J.-P. Tixier; Michalis Vazirgiannis",
+  "year": 2021,
+  "url": "https://aclanthology.org/2021.eacl-main.297/",
+  "doi": "10.18653/v1/2021.eacl-main.297",
+  "version_or_edition": null,
+  "reliability_note": "文脈埋め込み幾何から語義数順位を推定。参照は辞書等のランキングであって人間解釈確率ではない。"
+}

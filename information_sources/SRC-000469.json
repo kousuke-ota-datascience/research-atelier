@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000469",
+  "notion_url": "https://app.notion.com/p/439e5855be398115b286ef6e4486cd5c",
+  "title": "Automatic quantification of lexical ambiguity using large-scale word association data",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Behavior Research Methods",
+  "authors": "Ignacio Iglesias; Blair C. Armstrong; Julieta Laurino; Laura Kaczer; Álvaro Cabana",
+  "year": 2026,
+  "url": "https://www.blairarmstrong.net/papers/IglesiasEtAl.26.BRM.SWOWAmbiguity.Author.pdf",
+  "doi": "10.3758/s13428-026-03050-9",
+  "version_or_edition": null,
+  "reliability_note": "著者公開原稿の方法・表を確認。英語・リオプラテンセスペイン語で複数の曖昧性尺度を直接比較。"
+}

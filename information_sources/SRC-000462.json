@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000462",
+  "notion_url": "https://app.notion.com/p/439e5855be3981d7b506fd38139c90f9",
+  "title": "Estimation of Entropy and Mutual Information",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Neural Computation",
+  "authors": "Liam Paninski",
+  "year": 2003,
+  "url": "https://www.cns.nyu.edu/pub/lcv/paninski-infoEst-2003.pdf",
+  "doi": "10.1162/089976603321780272",
+  "version_or_edition": null,
+  "reliability_note": "有限標本entropy推定の理論・数値分析。言語標本での必要回答数は直接定めない。"
+}

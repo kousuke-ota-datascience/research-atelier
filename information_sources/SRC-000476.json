@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000476",
+  "notion_url": "https://app.notion.com/p/439e5855be398145b3a1d20dd6aceba2",
+  "title": "SemEval-2010 Task: Japanese WSD",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SemEval-2010, Association for Computational Linguistics",
+  "authors": "Manabu Okumura; Kiyoaki Shirai; Kanako Komiya; Hikaru Yokono",
+  "year": 2010,
+  "url": "https://aclanthology.org/S10-1012/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "日本語WSD評価の原著。対象語は難易度に基づき選定され、一般語彙に対する無作為規範ではない。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000478",
+  "notion_url": "https://app.notion.com/p/439e5855be3981dc8a6bc3c4b5d994c1",
+  "title": "Opposing Effects of Semantic Diversity in Lexical and Semantic Relatedness Decisions",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Experimental Psychology: Human Perception and Performance",
+  "authors": "Paul Hoffman; Anna M. Woollams",
+  "year": 2015,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378535/pdf/",
+  "doi": "10.1037/a0038995",
+  "version_or_edition": null,
+  "reliability_note": "SemDを用いる同じ英語刺激の課題横断実験。処理負荷と語義拡散を同一視しない。"
+}

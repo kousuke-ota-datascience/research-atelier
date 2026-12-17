@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000464",
+  "notion_url": "https://app.notion.com/p/439e5855be3981d39fbecee9bfca8ec7",
+  "title": "eDom: Norming software and relative meaning frequencies for 544 English homonyms",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Behavior Research Methods",
+  "authors": "Blair C. Armstrong; Natasha Tokowicz; David C. Plaut",
+  "year": 2012,
+  "url": "https://cnbc.cmu.edu/~plaut/papers/pdf/ArmstrongTokowiczPlaut12BRM.eDom.pdf",
+  "doi": "10.3758/s13428-012-0199-8",
+  "version_or_edition": null,
+  "reliability_note": "辞書定義を提示した語義頻度評定の原著。自由連想と観測課題が異なる。"
+}

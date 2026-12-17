@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000466",
+  "notion_url": "https://app.notion.com/p/439e5855be398175a2eee861b6ba0af9",
+  "title": "RAW-C: Relatedness of Ambiguous Words in Context (A New Lexical Resource for English)",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ACL-IJCNLP",
+  "authors": "Sean Trott; Benjamin Bergen",
+  "year": 2021,
+  "url": "https://aclanthology.org/2021.acl-long.550/",
+  "doi": "10.18653/v1/2021.acl-long.550",
+  "version_or_edition": null,
+  "reliability_note": "複数用例の人間意味類似度と文脈埋め込みを同じデータで評価した原著。"
+}

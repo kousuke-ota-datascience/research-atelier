@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000461",
+  "notion_url": "https://app.notion.com/p/439e5855be3981739d43dd5096c2aace",
+  "title": "Measuring diversity: the importance of species similarity",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Ecology",
+  "authors": "Tom Leinster; Christina A. Cobbold",
+  "year": 2012,
+  "url": "https://www.research.ed.ac.uk/files/16566744/Measuring_diversity_the_importance_of_species_similarity.pdf",
+  "doi": "10.1890/10-2402.1",
+  "version_or_edition": null,
+  "reliability_note": "一般化多様度の原著。類似度行列と次数選択の形式根拠、言語への直接検証ではない。"
+}

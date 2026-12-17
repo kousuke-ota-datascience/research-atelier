@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000482",
+  "notion_url": "https://app.notion.com/p/439e5855be3981b5be5ae319381312ed",
+  "title": "We probably sense sense probabilities",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Language, Cognition and Neuroscience",
+  "authors": "Dušica Filipović Đurđević; Aleksandar Kostić",
+  "year": 2023,
+  "url": "https://dusicafilipovicdurdevic.net/wp-content/uploads/2021/04/filipovicdurdevic.kostic.18.03.2021.ms_.accepted.pdf",
+  "doi": "10.1080/23273798.2021.1909083",
+  "version_or_edition": null,
+  "reliability_note": "2021年先行公開・2023年巻号掲載。著者受理稿確認。セルビア語150多義名詞の語義数・頻度均等度の直接実験。"
+}

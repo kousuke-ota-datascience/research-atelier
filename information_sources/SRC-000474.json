@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000474",
+  "notion_url": "https://app.notion.com/p/439e5855be398183a75cf24be0e98ca0",
+  "title": "Ambiguity and synonymy effects in lexical decision, naming, and semantic categorization tasks: interactions between orthography, phonology, and semantics",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+  "authors": "Yasushi Hino; Stephen J. Lupker; Penny M. Pexman",
+  "year": 2002,
+  "url": "https://psychology.uwo.ca/faculty/lupkerpdfs/Hino%20et%20al.%2C%202002.pdf",
+  "doi": "10.1037/0278-7393.28.4.686",
+  "version_or_edition": null,
+  "reliability_note": "日本語文字体系と課題を変えた実験。処理時間の妥当性は課題特異的。"
+}

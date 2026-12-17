@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000473",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f68771ffb7d1e91931",
+  "title": "The Relatedness-of-Meaning Effect for Ambiguous Words in Lexical-Decision Tasks: When Does Relatedness Matter?",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Canadian Journal of Experimental Psychology",
+  "authors": "Yasushi Hino; Yuu Kusunose; Stephen J. Lupker",
+  "year": 2010,
+  "url": "https://psychology.uwo.ca/faculty/lupkerpdfs/hino%20et%20al.%2C%202010.pdf",
+  "doi": "10.1037/a0020475",
+  "version_or_edition": null,
+  "reliability_note": "日本語カタカナ語の3実験。意味関連性効果の課題条件依存を検証。"
+}

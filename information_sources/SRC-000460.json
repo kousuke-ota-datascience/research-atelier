@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000460",
+  "notion_url": "https://app.notion.com/p/439e5855be3981198e09cdbc2e9c82ab",
+  "title": "Diversity and dissimilarity coefficients: A unified approach",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Theoretical Population Biology",
+  "authors": "C. Radhakrishna Rao",
+  "year": 1982,
+  "url": "https://ricottalab.com/wp-content/uploads/2015/10/rao-1982.pdf",
+  "doi": "10.1016/0040-5809(82)90004-1",
+  "version_or_edition": null,
+  "reliability_note": "一般距離を使う数学的定義の原著。言語への移植は別途検証を要する。"
+}

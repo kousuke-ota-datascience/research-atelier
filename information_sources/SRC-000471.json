@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000471",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f49404c92072ca76aa",
+  "title": "SemEval-2013 Task 4: Free Paraphrases of Noun Compounds",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Second Joint Conference on Lexical and Computational Semantics (*SEM), SemEval",
+  "authors": "Iris Hendrickx; Zornitsa Kozareva; Preslav Nakov; Diarmuid Ó Séaghdha; Stan Szpakowicz; Tony Veale",
+  "year": 2013,
+  "url": "https://aclanthology.org/S13-2025/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "英語名詞複合語人間パラフレーズ課題。表層言い換え頻度は排他的意味確率ではない。"
+}
