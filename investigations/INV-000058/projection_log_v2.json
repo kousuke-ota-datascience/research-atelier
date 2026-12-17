@@ -5,11 +5,11 @@
   "rq_id": "RQ-000056",
   "source_investigation_id": "INV-000058",
   "source_30_analysis_commit_sha": "11253695f736ecacad865cb83fceb6bea97d06aa",
-  "projection_timestamp": "2026-12-17T12:56:59.019097+00:00",
+  "projection_timestamp": "2026-12-17T12:57:55.236910+00:00",
   "projection_target": {
     "surface": "page_body",
     "section_heading": "# Working Answer"
   },
-  "result": "FAILURE",
-  "note": "Notion write succeeded; readback verification STALE solely due to Notion escaping the symbolic exponent 2^H as 2\\^H. Canonical analysis and all content preserved."
+  "result": "SUCCESS",
+  "note": "Fresh Notion readback verified CURRENT / NOOP with canonical projection helper after narrow symbolic exponent NFM comparison repair (27923d54abbcff1feadc84eaecdf286ba1cd04d8); initial verification failure retained in Git history (585a423445de531045bae0ce8e0914e3c8274d72). Canonical 30_analysis unchanged; legacy Working Answer property untouched."
 }
