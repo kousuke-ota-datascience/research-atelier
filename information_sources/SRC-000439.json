@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000439",
+  "notion_url": "https://app.notion.com/p/439e5855be3981b18457eb9fc704dfd4",
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NAACL-HLT 2019, Association for Computational Linguistics",
+  "authors": "Jacob Devlin; Ming-Wei Chang; Kenton Lee; Kristina Toutanova",
+  "year": 2019,
+  "url": "https://aclanthology.org/N19-1423/",
+  "doi": "10.18653/v1/N19-1423",
+  "version_or_edition": null,
+  "reliability_note": "原初BERTの学習目標と評価を報告。"
+}

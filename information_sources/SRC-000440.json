@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000440",
+  "notion_url": "https://app.notion.com/p/439e5855be398159a6c2e998f8ed7237",
+  "title": "Boot-Strapping a WordNet Using Multiple Existing WordNets",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "LREC 2008, European Language Resources Association",
+  "authors": "Francis Bond; Hitoshi Isahara; Kyoko Kanzaki; Kiyotaka Uchimoto",
+  "year": 2008,
+  "url": "https://www.lrec-conf.org/proceedings/lrec2008/summaries/411.html",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "日本語WordNet構築の初期報告。現行版・日英意味体系の完全対応を示さない。"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000438",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f0a11af92e2cfc103a",
+  "title": "Mathematical Foundations for a Compositional Distributional Model of Meaning",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Bob Coecke; Mehrnoosh Sadrzadeh; Stephen Clark",
+  "year": 2010,
+  "url": "https://arxiv.org/abs/1003.4394",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "理論モデルの著者原稿。今回参照した版は理論的枠組みを提示し実用実装を将来課題とする。"
+}

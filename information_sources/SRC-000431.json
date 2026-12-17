@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000431",
+  "notion_url": "https://app.notion.com/p/439e5855be3981f89305ef9a1356d691",
+  "title": "Computational Semantics",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Theoria",
+  "authors": "Patrick Blackburn; Johan Bos",
+  "year": 2003,
+  "url": "https://www.let.rug.nl/bos/pubs/BlackburnBos2003Theoria.pdf",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "論理ベースの計算意味論の方法論的解説。特定モデルの実験比較ではない。"
+}

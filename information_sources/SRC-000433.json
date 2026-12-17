@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000433",
+  "notion_url": "https://app.notion.com/p/439e5855be3981d9ac06e9ff02bf8daf",
+  "title": "Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP 2014, Association for Computational Linguistics",
+  "authors": "Arvind Neelakantan; Jeevan Shankar; Alexandre Passos; Andrew McCallum",
+  "year": 2014,
+  "url": "https://aclanthology.org/D14-1113/",
+  "doi": "10.3115/v1/D14-1113",
+  "version_or_edition": null,
+  "reliability_note": "複数語義埋め込み原著。データ・類似性の評価条件に依存。"
+}

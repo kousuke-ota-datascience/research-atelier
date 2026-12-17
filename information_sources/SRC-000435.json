@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000435",
+  "notion_url": "https://app.notion.com/p/439e5855be39819883d6ddad43799d09",
+  "title": "Composition in Distributional Models of Semantics",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Cognitive Science",
+  "authors": "Jeff Mitchell; Mirella Lapata",
+  "year": 2010,
+  "url": "https://doi.org/10.1111/j.1551-6709.2010.01106.x",
+  "doi": "10.1111/j.1551-6709.2010.01106.x",
+  "version_or_edition": null,
+  "reliability_note": "語句類似性の実験原著。類似性評価を意味の完全な表現と同一視しない。"
+}

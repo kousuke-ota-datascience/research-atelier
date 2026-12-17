@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000432",
+  "notion_url": "https://app.notion.com/p/439e5855be3981329ee3cce0746b0e80",
+  "title": "Neural Word Embedding as Implicit Matrix Factorization",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Advances in Neural Information Processing Systems 27",
+  "authors": "Omer Levy; Yoav Goldberg",
+  "year": 2014,
+  "url": "https://proceedings.neurips.cc/paper/2014/hash/b78666971ceae55a8e87efb7cbfd9ad4-Abstract.html",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "SGNSの理論分析と実験。独立な内積の最適解は十分な次元・負例分布等を仮定する。"
+}

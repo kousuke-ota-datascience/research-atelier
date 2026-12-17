@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000437",
+  "notion_url": "https://app.notion.com/p/439e5855be398152a1e3d66bc49596e6",
+  "title": "How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EMNLP-IJCNLP 2019, Association for Computational Linguistics",
+  "authors": "Kawin Ethayarajh",
+  "year": 2019,
+  "url": "https://aclanthology.org/D19-1006/",
+  "doi": "10.18653/v1/D19-1006",
+  "version_or_edition": null,
+  "reliability_note": "対象モデル・層・コーパスに条件づけられた幾何学的分析。"
+}

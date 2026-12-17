@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000436",
+  "notion_url": "https://app.notion.com/p/439e5855be3981be82a7e42c9b4b9331",
+  "title": "Bayesian Word Sense Induction",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "EACL 2009, Association for Computational Linguistics",
+  "authors": "Samuel Brody; Mirella Lapata",
+  "year": 2009,
+  "url": "https://aclanthology.org/E09-1013/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "語義誘導の生成モデル原著。語義は潜在変数で既存辞書語義との同一性は前提ではない。"
+}

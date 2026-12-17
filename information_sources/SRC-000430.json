@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000430",
+  "notion_url": "https://app.notion.com/p/439e5855be39811e896bd10be3139d73",
+  "title": "WordNet: A Lexical Database for English",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Communications of the ACM",
+  "authors": "George A. Miller",
+  "year": 1995,
+  "url": "https://doi.org/10.1145/219717.219748",
+  "doi": "10.1145/219717.219748",
+  "version_or_edition": null,
+  "reliability_note": "初期英語WordNetについての原著。1995年時点の資源に関する記述であり現行版の網羅性は示さない。"
+}

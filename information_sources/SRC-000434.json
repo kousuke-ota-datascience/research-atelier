@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000434",
+  "notion_url": "https://app.notion.com/p/439e5855be39817bac64c8143d0a284e",
+  "title": "Deep Contextualized Word Representations",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NAACL-HLT 2018, Association for Computational Linguistics",
+  "authors": "Matthew E. Peters; Mark Neumann; Mohit Iyyer; Matt Gardner; Christopher Clark; Kenton Lee; Luke Zettlemoyer",
+  "year": 2018,
+  "url": "https://aclanthology.org/N18-1202/",
+  "doi": "10.18653/v1/N18-1202",
+  "version_or_edition": null,
+  "reliability_note": "ELMoのモデルと評価原著。"
+}
