@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "df2c14729fafc70a03f5ded927adf626a4f4c224",
+  "assessment": "Review 000001と同一blobのfrozen Contextを再確認。RQ-000056のNotion Question・Significance及びInvestigationの唯一のResearch Question relationと一致。Methodological、限定文脈・単語／語句、観測条件・参照集団の明示、意味候補と検索意図・モデル不確実性の区別は互いに整合する。固定Evidence cutoffなしでの選択的文献統合として有効であり、Context-defining changeは不要。Review eligibilityはfrozenかつnon-null Question Typeにより成立。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "1e325fdbe2b15592de370e870d524970d0dde78a",
+  "assessment": "前回F001–F004を修正後のcanonical Evidenceと原著で独立に確認し、解消。F001: E0007/E0087–E0088（SRC-000451 §5.1 Eq.13, Appendix A Eqs.18–20）は768次元の標本対角分散による実際の推定と正定値母共分散の理論上界を区別し、標本値には厳密な母entropy上界保証がない。F002: E0051–E0053/E0089–E0091（SRC-000469 Table 3, pp.41–42,47–48）はRP追加モデルのΔBICがすべて正であること、eDom先行投入後に独自RT分散の説明なし、eDom校正・検出力・言語間条件差・個別語義対応検証の限界を保持。F003: E0072–E0073/E0092（SRC-000476 §§3–4,6 Table 5）は選定50語、テスト語義分布entropyでの難易度群、SVM Precision 0.9418/0.7411/0.66と特徴セットを正しく記録し、最多語義baselineではない。F004: SRC-000483 E0093–E0099はRiceらの直接比較（Figs.4–5, Tables 2–3）を追加。FAN/SUBTLの評定者一致90%超に対しbiggestの方法間相関.55–.57、Twilley Uとの.26–.45、共通語限定でSUBTLのELP正答率のみ有意という結果・片側検定・対象語と測定統計の制約が原著と整合する。35 Source revisionすべての存在・commit/path/blob SHAをGitHubから照合しローカル取得バイトのGit blob SHAも一致。99 Evidence Noteの本文・locator・Note Type・Source relation・Nameと固定snapshotを照合（Notion Markdown表現差を正規化）。Source identity/metadataも確認。前回未修正箇所を含めchainを確認し、新規Findingなし。原著再照合は修正箇所・追加研究を重点とするauditであり、全35資料・99項目の原著全文逐語検証を意味しない。",
+  "findings": [],
+  "verdict": "PASS"
+}

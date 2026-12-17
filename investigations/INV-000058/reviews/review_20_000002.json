@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000058",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "29457a2561e635c1dcdfa28d5289ba88c1e647cb",
+  "assessment": "28 knowledge unitのEvidence support、relationsとuncertaintiesの伝播を確認。F001–F004の修正はK0004/K0005、K0019、K0023、K0027/K0028、R0014/R0016、U0002/U0003/U0006等に反映。eDom null result、RP BIC、Riceの収束と外的予測限界、WSDのテストentropyによる群分けを欠落させず、全pの同等性・因果的言語間比較・普遍的尺度優位を主張しない。F005はK0001/K0012/R0009でinventory数n、真の正質量support数m、経験support数m_obsを分離。D_0=m、H≤log₂m≤log₂n、各均等度の分母と定義条件が整合し、母supportの有限標本同定を仮定しない。R0017はK0001/K0008/K0009/K0013/K0024から集合内部多重性と集合間変動の区別を方法論的含意として導出し、経験的優位性と混同しない。前回SynthesisのFindingは解消し、新たなunsupported proposition又は重要qualification消失を認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
