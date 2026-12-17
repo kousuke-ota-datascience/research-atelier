@@ -1,0 +1,350 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "20_synthesis",
+  "investigation_id": "INV-000058",
+  "rq_id": "RQ-000056",
+  "synthesized_at": "2026-12-17T12:52:22.367Z",
+  "knowledge_units": [
+    {
+      "knowledge_unit_id": "K0001",
+      "statement": "有限離散分布のShannon entropyは、Kを単位定数としてH=−K Σp_i log p_iで表される。固定候補数nの下で一点集中が最小（0）、一様分布が最大であり、階層的分類では粗い分類のentropyと条件付きentropyの加重和に分解できる。",
+      "evidence_refs": [
+        "E0001",
+        "E0002"
+      ],
+      "qualifiers": [
+        "数学的性質。言語的意味の候補・確率が適切に定義されること自体を保証しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0002",
+      "statement": "語タイプの意味不確実性をH(M|W=w)で操作化する方法が提案されている。WordNetの語義候補を一様と仮定する場合はlog₂ nとなるが、真の意味確率は未知である。",
+      "evidence_refs": [
+        "E0006",
+        "E0002"
+      ],
+      "qualifiers": [
+        "WordNetの意味候補空間と一様仮定に依存。語句全般の意味候補空間の完全性は確認されていない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0003",
+      "statement": "Gilbert & Roddは英国英語の音声語の連想反応を語義に分類して相対頻度を推定し、dominance（最多語義割合）、Shannon entropy、(P1−P2)/P1を用いた。対象182語では2〜8意味コード、P1=0.32〜0.99、H=0.07〜2.29 bit（平均0.90）であった。",
+      "evidence_refs": [
+        "E0003",
+        "E0004",
+        "E0005"
+      ],
+      "qualifiers": [
+        "音声提示、英国英語、調査参加者・連想課題・語義コードに固有。表記同一語の結果とは直ちに同一視できない。",
+        "上位二語義の差は全確率分布を使用しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0004",
+      "statement": "Pimentelらは文脈付きBERT表現の語タイプ内共分散Σを用い、同じ共分散のガウス分布の微分entropy ½ log₂ det(2πeΣ)を意味entropyの上界として近似した。多峰性の強い場合には上界がlooseであり、微分entropyは負にもなる。",
+      "evidence_refs": [
+        "E0007",
+        "E0008"
+      ],
+      "qualifiers": [
+        "ベクトルが意味を近似するという仮定。推定共分散・分布形状に依存。離散entropyと同じ数値尺度ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0005",
+      "statement": "WordNet一様候補entropy近似とBERTベクトル近似の相関は調査6言語で英語r=0.40からフィンランド語r=0.06まで差があり、一対一の尺度対応を実証していない。",
+      "evidence_refs": [
+        "E0006",
+        "E0007",
+        "E0009"
+      ],
+      "qualifiers": [
+        "観測相関であり、どちらがより正確に真の曖昧さを測るかは判定できない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0006",
+      "statement": "HoffmanらのSemDは対象語を含むコーパス文脈のLSAベクトル間平均cosine similarityのlogを負にした文脈使用の多様性尺度である。log語義数とr=0.36、頻度とr=0.49、具体性とr=−0.51であり、同義語判断への独自の予測寄与も報告された。辞書で一語義の語にもSemDの幅がある。",
+      "evidence_refs": [
+        "E0010",
+        "E0011"
+      ],
+      "qualifiers": [
+        "原著の計算条件・語彙に依存。意味候補への人間の確率分布ではない。相関のある語彙特性を区別する必要がある。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0007",
+      "statement": "Beekhuizenらのベクトルprobeは、辞書定義やWikipedia文脈の場合に単義・関連多義・非関連異義の識別差を示したが、別コーパス（SUBTLEXus）では単義と多義の有意差がなく、近傍probeでは多義と異義の有意差がない。",
+      "evidence_refs": [
+        "E0012",
+        "E0013"
+      ],
+      "qualifiers": [
+        "英語語彙、モデル・probe・コーパス固有。意味的関連性の検出可能性は一様ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0008",
+      "statement": "ErkらはWSsimの各語義適合度とUsimの用例間意味類似性を5段階順序尺度で評価した。複数語義適合の判断があり、固定的な粗粒度語義グループだけで全評定が包含されないと報告した。",
+      "evidence_refs": [
+        "E0014",
+        "E0015"
+      ],
+      "qualifiers": [
+        "文中の用例に対する実験であり、無文脈への適用は当該研究で直接検証されていない。評定値はカテゴリ確率ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0009",
+      "statement": "英語名詞複合語には語間関係の複数解釈が実際にannotationされている。Kim & Baldwinは20種の関係、2,169複合語、複数関係178語、初期一致52.31%を報告した。Schäfer & Bellは新規複合名詞で主要部の概念の不確実性と解釈多様性・困難さの関連を報告した。",
+      "evidence_refs": [
+        "E0016",
+        "E0017"
+      ],
+      "qualifiers": [
+        "後者は出版社abstractに基づき尺度詳細・効果量未確認。前者の一致率は語句別の意味確率や曖昧さ尺度の妥当性を直接意味しない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0010",
+      "statement": "Kuhnらは生成モデルの表層文字列を相互含意に基づく意味同値類に集約し、類への確率のentropyを用いた。質問応答で精度予測への有用性を報告した。",
+      "evidence_refs": [
+        "E0018"
+      ],
+      "qualifiers": [
+        "モデル生成出力の不確実性を測定する方法。短い入力の人間にとっての意味曖昧さを推定できるという直接的証拠ではない。"
+      ]
+    },
+    {
+      "knowledge_unit_id": "K0011",
+      "statement": "Baanらはモデル予測確率を将来の正誤の不確実性と人間ラベル分布の変動という異なる意味に分けて評価すべきだと論じる。後者では複数annotationの分布とのdivergence等を用いる。ECE等の指標に個別予測の信頼性保証がないことにも注意を促す。",
+      "evidence_refs": [
+        "E0019",
+        "E0020"
+      ],
+      "qualifiers": [
+        "方法論的論考。語義分布に固有の校正結果は報告されていない。"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R0001",
+      "relation_type": "dependency",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0002"
+      ],
+      "description": "意味entropyの一様推定は離散entropyの数学的性質に依存する。",
+      "evidence_refs": [
+        "E0001",
+        "E0002",
+        "E0006"
+      ]
+    },
+    {
+      "relation_id": "R0002",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0003"
+      ],
+      "description": "実測された多様なdominanceは一様な意味確率を一般仮定とする場合の限界を示す。測定条件が異なるので同一語の直接比較ではない。",
+      "evidence_refs": [
+        "E0004",
+        "E0005",
+        "E0006"
+      ]
+    },
+    {
+      "relation_id": "R0003",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0004",
+        "K0005"
+      ],
+      "description": "両近似は関連するが、相関の言語差・低さと微分entropyの性質から交換可能とは言えない。",
+      "evidence_refs": [
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0009"
+      ]
+    },
+    {
+      "relation_id": "R0004",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0002",
+        "K0006"
+      ],
+      "description": "語義数のlogとSemDに正の相関がある一方、辞書一語義にもSemDのばらつきがあり、操作化は異なる。",
+      "evidence_refs": [
+        "E0006",
+        "E0010",
+        "E0011"
+      ]
+    },
+    {
+      "relation_id": "R0005",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0006",
+        "K0007"
+      ],
+      "description": "コーパス分布・意味ベクトルによる尺度は分布形状と使用文脈・probeに依存し、単義と多義の分離が安定して得られるわけではない。",
+      "evidence_refs": [
+        "E0007",
+        "E0008",
+        "E0010",
+        "E0011",
+        "E0012",
+        "E0013"
+      ]
+    },
+    {
+      "relation_id": "R0006",
+      "relation_type": "association",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0008",
+        "K0009"
+      ],
+      "description": "人間判断を利用した測定は実施可能だが、連想の排他的語義コード、段階評定、複数関係annotationは異なる観測である。",
+      "evidence_refs": [
+        "E0003",
+        "E0004",
+        "E0014",
+        "E0015",
+        "E0016",
+        "E0017"
+      ]
+    },
+    {
+      "relation_id": "R0007",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0008",
+        "K0009"
+      ],
+      "description": "複数の意味や関係が同時に適合する評定は、そのまま排他的カテゴリの確率としてentropyに代入できない。",
+      "evidence_refs": [
+        "E0001",
+        "E0014",
+        "E0015",
+        "E0017"
+      ]
+    },
+    {
+      "relation_id": "R0008",
+      "relation_type": "qualification",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0010",
+        "K0011"
+      ],
+      "description": "人間の頻度から得た分布と、意味同値類に集約したモデル出力分布は同じ数式を使用し得るが対象が異なり、後者の解釈には別の評価を要する。",
+      "evidence_refs": [
+        "E0003",
+        "E0004",
+        "E0018",
+        "E0019",
+        "E0020"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "uncertainty_id": "U0001",
+      "description": "同一の限定文脈入力に対する候補空間の完全性・粒度・排他性、特に短い語句の関係解釈および開集合の取り扱いは未確立。",
+      "knowledge_unit_refs": [
+        "K0001",
+        "K0002",
+        "K0008",
+        "K0009"
+      ],
+      "evidence_refs": [
+        "E0002",
+        "E0006",
+        "E0014",
+        "E0015",
+        "E0016",
+        "E0017"
+      ]
+    },
+    {
+      "uncertainty_id": "U0002",
+      "description": "離散entropyと幾何的分散・SemDが同じconstructをどの程度測るか、候補間の近さをどの尺度で表すべきかを、共通データで比較した直接Evidenceは不足。",
+      "knowledge_unit_refs": [
+        "K0004",
+        "K0005",
+        "K0006",
+        "K0007",
+        "K0008"
+      ],
+      "evidence_refs": [
+        "E0007",
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0011",
+        "E0012",
+        "E0013",
+        "E0014",
+        "E0015"
+      ]
+    },
+    {
+      "uncertainty_id": "U0003",
+      "description": "主な実証は英語語彙または英語複合名詞であり、多言語比較も使用言語の範囲に限定される。日本語および非名詞語句への妥当性、人口集団・提示条件間の再現性は未確認。",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0005",
+        "K0006",
+        "K0007",
+        "K0008",
+        "K0009"
+      ],
+      "evidence_refs": [
+        "E0003",
+        "E0005",
+        "E0009",
+        "E0011",
+        "E0013",
+        "E0014",
+        "E0016",
+        "E0017"
+      ]
+    },
+    {
+      "uncertainty_id": "U0004",
+      "description": "生成モデルの意味クラス確率が限定文脈入力の人間の意味解釈分布として校正されるか、どのようなサンプル数・評価設計が適切かの直接比較は未確認。",
+      "knowledge_unit_refs": [
+        "K0003",
+        "K0010",
+        "K0011"
+      ],
+      "evidence_refs": [
+        "E0003",
+        "E0018",
+        "E0019",
+        "E0020"
+      ]
+    },
+    {
+      "uncertainty_id": "U0005",
+      "description": "Schäfer & Bellの全文を取得できず、具体的な測定尺度、効果量、分析設計の詳細は不明。",
+      "knowledge_unit_refs": [
+        "K0009"
+      ],
+      "evidence_refs": [
+        "E0016"
+      ]
+    }
+  ]
+}
