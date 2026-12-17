@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000483",
+  "notion_url": "https://app.notion.com/p/439e5855be39811a84c0d80049164727",
+  "title": "A comparison of homonym meaning frequency estimates derived from movie and television subtitles, free association, and explicit ratings",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Behavior Research Methods",
+  "authors": "Caitlin A. Rice; Barend Beekhuizen; Vladimir Dubrovsky; Suzanne Stevenson; Blair C. Armstrong",
+  "year": 2019,
+  "url": "https://link.springer.com/content/pdf/10.3758/s13428-018-1107-7.pdf",
+  "doi": "10.3758/s13428-018-1107-7",
+  "version_or_edition": null,
+  "reliability_note": "2018年先行公開・2019巻号掲載。英語同形異義語のSUBTL、FAN、eDom（およびTwilley U）の直接比較。出版社版の方法・図表・付録を確認。優勢度biggestが主な指標で、全語義分布のentropy直接比較ではない。語彙処理研究用の選定語と字幕／連想プロトコルに限定。"
+}
