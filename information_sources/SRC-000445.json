@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000445",
+  "notion_url": "https://app.notion.com/p/439e5855be3981a9bbe2c83495c901db",
+  "title": "Multimodal Word Distributions",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "authors": "Ben Athiwaratkun; Andrew Wilson",
+  "year": 2017,
+  "url": "https://aclanthology.org/P17-1151/",
+  "doi": "10.18653/v1/P17-1151",
+  "version_or_edition": null,
+  "reliability_note": "ACL査読原著。Gaussian混合による多峰性と成分内共分散の区別、類似性・含意の評価。混合重みは文脈別の正解語義確率の校正を保証しない。"
+}

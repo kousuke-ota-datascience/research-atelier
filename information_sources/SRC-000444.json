@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000444",
+  "notion_url": "https://app.notion.com/p/439e5855be398174a287ed46aa80b99c",
+  "title": "Word Representations via Gaussian Embedding",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "ICLR 2015 (arXiv:1412.6623v4)",
+  "authors": "Luke Vilnis; Andrew McCallum",
+  "year": 2015,
+  "url": "https://arxiv.org/abs/1412.6623v4",
+  "doi": "10.48550/arXiv.1412.6623",
+  "version_or_edition": "arXiv v4 (2015-05-01)",
+  "reliability_note": "ICLR 2015 原著の著者公開版。単峰Gaussian密度、対称・非対称距離、コーパス学習と評価。密度の広がりを校正済み語義事後確率と同一視しない。"
+}

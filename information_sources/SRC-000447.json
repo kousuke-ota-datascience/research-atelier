@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000447",
+  "notion_url": "https://app.notion.com/p/439e5855be3981a29005ffb7e3e9cdcb",
+  "title": "The Berkeley FrameNet Project",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "36th Annual Meeting of the ACL and 17th International Conference on Computational Linguistics, Volume 1",
+  "authors": "Collin F. Baker; Charles J. Fillmore; John B. Lowe",
+  "year": 1998,
+  "url": "https://aclanthology.org/P98-1013/",
+  "doi": "10.3115/980845.980860",
+  "version_or_edition": null,
+  "reliability_note": "ACL/COLING原著。フレーム、役割、継承、統語的実現とコーパス注釈の構造。1998年時点の構築計画・具体例であり現行版の網羅性や自動曖昧性解消性能の証拠ではない。"
+}

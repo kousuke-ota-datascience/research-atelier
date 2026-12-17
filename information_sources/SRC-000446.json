@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000446",
+  "notion_url": "https://app.notion.com/p/439e5855be3981db9dccc61cac390b9c",
+  "title": "Personalizing PageRank for Word Sense Disambiguation",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of the 12th Conference of the European Chapter of the ACL (EACL 2009)",
+  "authors": "Eneko Agirre; Aitor Soroa",
+  "year": 2009,
+  "url": "https://aclanthology.org/E09-1005/",
+  "doi": null,
+  "version_or_edition": null,
+  "reliability_note": "EACL原著。辞書語義グラフ上で文脈依存の構造的関連度を計算し、評価の知識ベースおよびベースラインを明記。PageRankを語義正解確率と同一視しない。"
+}

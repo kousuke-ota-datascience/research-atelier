@@ -1,0 +1,15 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000448",
+  "notion_url": "https://app.notion.com/p/439e5855be39810d96a5c7d1b4c9d404",
+  "title": "WiC: the Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Proceedings of NAACL-HLT 2019, Volume 1 (Long and Short Papers)",
+  "authors": "Mohammad Taher Pilehvar; Jose Camacho-Collados",
+  "year": 2019,
+  "url": "https://aclanthology.org/N19-1128/",
+  "doi": "10.18653/v1/N19-1128",
+  "version_or_edition": null,
+  "reliability_note": "NAACL査読原著。文脈間の同一語の同義・異義の判定、語義粒度と人間評価、BERT・ELMo等の独立比較。二値分類は距離の絶対的意味や確率校正の評価ではない。"
+}
