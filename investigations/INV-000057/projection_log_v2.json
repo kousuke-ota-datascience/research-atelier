@@ -4,12 +4,12 @@
   "target_rq_url": "https://app.notion.com/p/439e5855be3981f398fad7f3006602a5",
   "rq_id": "RQ-000055",
   "source_investigation_id": "INV-000057",
-  "source_30_analysis_commit_sha": "a3868d0189c76f1584a6672a03e4e47a459a2dd5",
-  "projection_timestamp": "2026-12-17T11:12:40.315900Z",
+  "source_30_analysis_commit_sha": "879bd3591ff795267c3dd7f85d55f75ad953b74c",
+  "projection_timestamp": "2026-12-17T12:01:13.014851Z",
   "projection_target": {
     "surface": "page_body",
     "section_heading": "# Working Answer"
   },
   "result": "SUCCESS",
-  "note": "Rebuilt synthesis and analysis after expanded Evidence and Review 000002 repair. Notion body section updated through existing connector and refetched; deterministic projection state CURRENT. RQ Status and legacy Working Answer property unchanged. Review target stale; Review Status reconciled to 再レビュー待."
+  "note": "Review 000003 F001/F002 repaired; Evidence, synthesis, analysis committed. First Notion readback was STALE solely due to provider caret escaping in exponent notation; mathematically equivalent exp notation committed and reprojected. Refetched canonical body CURRENT. RQ Status and legacy property unchanged. Review target stale and Review Status reconciled to 再レビュー待; seq 3 unchanged."
 }
