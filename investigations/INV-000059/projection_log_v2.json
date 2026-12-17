@@ -4,12 +4,12 @@
   "target_rq_url": "https://app.notion.com/p/439e5855be398183820ddc3a979d67c9",
   "rq_id": "RQ-000057",
   "source_investigation_id": "INV-000059",
-  "source_30_analysis_commit_sha": "522ad95bba647190d0f724587cef7af651fad3bd",
-  "projection_timestamp": "2026-12-17T21:32:00.841054+00:00",
+  "source_30_analysis_commit_sha": "bc74c5bafcced0ef98370f0fc270f39d23dc26fd",
+  "projection_timestamp": "2026-12-17T23:39:15.608133+00:00",
   "projection_target": {
     "surface": "page_body",
     "section_heading": "# Working Answer"
   },
   "result": "SUCCESS",
-  "note": "Through-30 PASS; 30 selected Sources (18 new, 12 reused), 83 Evidence (60 new, 23 reused), 27 knowledge units. RQ body readback CURRENT / NOOP; Status Dormant and legacy Working Answer property unchanged. Optional Workflow 20 not requested. Two further Notion candidate Source drafts were excluded from selected evidence because their exact formula IDs could not be verified under the Notion Query Data Source limit. New Evidence Notes use descriptive Name with stable page URLs, without assuming the formula Evidence ID."
+  "note": "Review 000001 F001–F003 repaired in same Investigation; frozen Context and prior Review history unchanged. 30 Sources, 91 Evidence items (83 preserved, 8 new notes E0084–E0091), 27 knowledge units. Through-30 PASS on fetched remote commit; fresh Notion RQ body readback CURRENT / NOOP. RQ Status Dormant and legacy Working Answer property unchanged. Review Status reconciled to 再レビュー待; independent re-review pending."
 }
