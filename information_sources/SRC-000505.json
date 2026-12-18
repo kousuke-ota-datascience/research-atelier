@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000505",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981709e67ce928a7af8d9",
+  "title": "Understanding User Goals in Web Search",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "WWW",
+  "authors": "Daniel E. Rose; Danny Levinson",
+  "year": 2004,
+  "url": "https://www.cse.iitb.ac.in/~soumen/doc/www2013/QirWoo/RoseL2004FunctionalIntent.pdf",
+  "doi": "10.1145/988672.988675"
+}

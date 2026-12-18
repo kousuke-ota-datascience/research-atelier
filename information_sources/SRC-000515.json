@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000515",
+  "notion_url": "https://app.notion.com/p/43ae5855be39810d8b28ed339bb5b0cb",
+  "title": "Extracting Information Seeking Intentions for Web Search Sessions",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Matthew Mitsui; Chirag Shah; Nicholas J. Belkin",
+  "year": 2016,
+  "url": "https://doi.org/10.1145/2911451.2914746",
+  "doi": "10.1145/2911451.2914746"
+}

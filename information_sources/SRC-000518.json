@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000518",
+  "notion_url": "https://app.notion.com/p/43ae5855be39815886e3e34165f21d3e",
+  "title": "User Intent Prediction in Information-seeking Conversations",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CHIIR",
+  "authors": "Chen Qu; Liu Yang; W. Bruce Croft; Yongfeng Zhang; Johanne R. Trippas; Minghui Qiu",
+  "year": 2019,
+  "url": "https://www.johannetrippas.com/papers/chen2019user.pdf",
+  "doi": "10.1145/3295750.3298924"
+}

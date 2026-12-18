@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000523",
+  "notion_url": "https://app.notion.com/p/43ae5855be39812b95fdf9b9a31d091e",
+  "title": "Predicting Search Intent Based on Pre-Search Context",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Weize Kong; Rui Li; Jie Luo; Aston Zhang; Yi Chang; James Allan",
+  "year": 2015,
+  "url": "https://yichang-cs.com/yahoo/SIGIR15_intent.pdf",
+  "doi": "10.1145/2766462.2767757"
+}

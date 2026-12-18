@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000516",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981c987c8cb0471089eb2",
+  "title": "Predicting Information Seeking Intentions from Search Behaviors",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Matthew Mitsui; Jiqun Liu; Nicholas J. Belkin; Chirag Shah",
+  "year": 2017,
+  "url": "https://doi.org/10.1145/3077136.3080737",
+  "doi": "10.1145/3077136.3080737"
+}

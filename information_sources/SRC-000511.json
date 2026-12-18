@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000511",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981aea558ed803935b5fc",
+  "title": "Inferring Query Intent from Reformulations and Clicks",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "WWW",
+  "authors": "Filip Radlinski; Martin Szummer; Nick Craswell",
+  "year": 2010,
+  "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2010/04/RadlinskiSzummerCraswell-query-intent-www10.pdf",
+  "doi": "10.1145/1772690.1772859"
+}

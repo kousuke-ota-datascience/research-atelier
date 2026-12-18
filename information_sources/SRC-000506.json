@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000506",
+  "notion_url": "https://app.notion.com/p/43ae5855be398158966cf25b26a58b2c",
+  "title": "Automatic Identification of User Goals in Web Search",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "WWW",
+  "authors": "Uichin Lee; Zhenyu Liu; Junghoo Cho",
+  "year": 2005,
+  "url": "https://www.cse.iitb.ac.in/~soumen/doc/www2013/QirWoo/LeeLC2005FunctionalIntent.pdf",
+  "doi": "10.1145/1060745.1060804"
+}

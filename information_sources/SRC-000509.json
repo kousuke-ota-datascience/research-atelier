@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000509",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981319af8d09950e1fdf4",
+  "title": "Reliability and Validity of Query Intent Assessments",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of the American Society for Information Science and Technology",
+  "authors": "Suzan Verberne; Maarten van der Heijden; Max Hinne; Maya Sappelli; Saskia Koldijk; Eduard Hoenkamp; Wessel Kraaij",
+  "year": 2013,
+  "url": "https://doi.org/10.1002/asi.22948",
+  "doi": "10.1002/asi.22948"
+}

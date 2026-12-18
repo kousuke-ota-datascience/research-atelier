@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000517",
+  "notion_url": "https://app.notion.com/p/43ae5855be398115b806d799a83df873",
+  "title": "Task, Information Seeking Intentions, and User Behavior: Toward A Multi-level Understanding of Web Search",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CHIIR",
+  "authors": "Jiqun Liu; Matthew Mitsui; Nicholas J. Belkin; Chirag Shah",
+  "year": 2019,
+  "url": "https://doi.org/10.1145/3295750.3298922",
+  "doi": "10.1145/3295750.3298922"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000513",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981a4940ddb43dd60e648",
+  "title": "To Personalize or Not to Personalize: Modeling Queries with Variation in User Intent",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Jaime Teevan; Susan T. Dumais; Daniel J. Liebling",
+  "year": 2008,
+  "url": "https://www.microsoft.com/en-us/research/publication/to-personalize-or-not-to-personalize-modeling-queries-with-variation-in-user-intent/",
+  "doi": null
+}

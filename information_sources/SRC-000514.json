@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000514",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981bcb20ffedaccb38152",
+  "title": "Accurately Interpreting Clickthrough Data as Implicit Feedback",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Thorsten Joachims; Laura Granka; Bing Pan; Helene Hembrooke; Geri Gay",
+  "year": 2005,
+  "url": "https://www.cs.cornell.edu/people/tj/publications/joachims_etal_05a.pdf",
+  "doi": "10.1145/1076034.1076063"
+}

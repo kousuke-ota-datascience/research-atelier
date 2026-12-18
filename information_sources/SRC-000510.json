@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000510",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981e386a0cc08b62a91f2",
+  "title": "Exploring Client-Side Instrumentation for Personalized Search Intent Inference: Preliminary Experiments",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "AAAI Workshop",
+  "authors": "Qi Guo; Eugene Agichtein",
+  "year": 2008,
+  "url": "https://m.aaai.org/Papers/Workshops/2008/WS-08-06/WS08-06-002.pdf",
+  "doi": null
+}

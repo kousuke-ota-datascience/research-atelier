@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000522",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981a98f66ea8ff1066207",
+  "title": "Coached Conversational Preference Elicitation: A Case Study in Understanding Movie Preferences",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGDIAL",
+  "authors": "Filip Radlinski; Krisztian Balog; Bill Byrne; Karthik Krishnamoorthi",
+  "year": 2019,
+  "url": "https://aclanthology.org/W19-5941/",
+  "doi": "10.18653/v1/W19-5941"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000504",
+  "notion_url": "https://app.notion.com/p/43ae5855be398188a740e30901362367",
+  "title": "A taxonomy of web search",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "ACM SIGIR Forum",
+  "authors": "Andrei Broder",
+  "year": 2002,
+  "url": "https://sigir.hosting.acm.org/files/forum/F2002/broder.pdf",
+  "doi": "10.1145/792550.792552"
+}

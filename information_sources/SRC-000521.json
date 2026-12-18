@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000521",
+  "notion_url": "https://app.notion.com/p/43ae5855be398189930acc1e4841921d",
+  "title": "Interactive Information Need Prediction with Intent and Context",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Kevin Ros; Dhyey Pandya; ChengXiang Zhai",
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2501.02635",
+  "doi": null
+}

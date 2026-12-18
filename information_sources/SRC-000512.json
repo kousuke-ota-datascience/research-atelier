@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000512",
+  "notion_url": "https://app.notion.com/p/43ae5855be398165a84af572be644a32",
+  "title": "Predicting Short-Term Interests Using Activity-Based Search Context",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CIKM",
+  "authors": "Ryen W. White; Paul N. Bennett; Susan T. Dumais",
+  "year": 2010,
+  "url": "https://www.cs.cmu.edu/~pbennett/papers/predict-short-term-white-bennett-dumais.pdf",
+  "doi": null
+}

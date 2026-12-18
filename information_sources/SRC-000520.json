@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000520",
+  "notion_url": "https://app.notion.com/p/43ae5855be39813399f4c2c94b9dddae",
+  "title": "Analyzing and Learning from User Interactions for Search Clarification",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "SIGIR",
+  "authors": "Hamed Zamani; Bhaskar Mitra; Everest Chen; Gord Lueck; Fernando Diaz; Paul N. Bennett; Nick Craswell; Susan T. Dumais",
+  "year": 2020,
+  "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/05/SIGIR_2020___Analyzing_Clarification_in_Web_Search.pdf",
+  "doi": "10.1145/3397271.3401160"
+}

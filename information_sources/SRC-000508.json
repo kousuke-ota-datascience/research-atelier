@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000508",
+  "notion_url": "https://app.notion.com/p/43ae5855be3981158036defbed8f6993",
+  "title": "Collection and Analysis of Ground Truth Data for Query Intent",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "Dutch-Belgian Information Retrieval Workshop (DIR)",
+  "authors": "Maya Sappelli; Suzan Verberne; Maarten van der Heijden; Max Hinne; Wessel Kraaij",
+  "year": 2012,
+  "url": "https://liacs.leidenuniv.nl/~verbernes/papers/DIR2012_query-intent.pdf",
+  "doi": null
+}
