@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000059",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "041c5080f08bdd82ada0740885ddca282a9d8fb4",
+  "assessment": "RQ-000057の現Notion Research QuestionおよびInvestigation relationとfrozen 00_contextを再照合した。Review 000001と同一blob 041c5080f08bdd82ada0740885ddca282a9d8fb4。ComparativeのQuestion Type、同一または比較可能な自然言語入力、意味候補空間と粒度、確率の意味、参照集団、測定・推定法、文脈条件の異質性、平均条件付きentropyと個別観測の区別、候補形成と選択の区別、因果効果の識別要件にsemantic contradictionを認めない。Contextを変えず修正する判断は妥当。",
+  "findings": [],
+  "verdict": "PASS"
+}

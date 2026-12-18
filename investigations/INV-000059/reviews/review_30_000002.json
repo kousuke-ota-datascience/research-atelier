@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000059",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "9f2b747a60b3c32c3bea790654fa7f952b96bb5d",
+  "assessment": "改訂されたComparative analysisのprofile・全Judgment・Working Answer・limitations・unresolved questions・alternative interpretationsをfrozen Contextと27 KUに照合した。Review 000001 F001について、J0008、比較表、profile、limitations、alternative interpretationsに話者への先行文脈付き録音・聴取者条件・固定順序・単独因果効果の非同定が伝播している。F002についてJ0006と比較表・§3・limitationsが独立文脈外自由記述と革新的談話内の提示パラフレーズ判断を区別し、8件/7件および誤答率/時間差のデータをK0018に基づき記述する。候補形成は示唆に留め、新規候補の生成・分布変化の直接的実証として断定しない。F003について冒頭が固定排他的候補空間・共通同時分布下の平均entropy非増加と、選択された人間・モデル課題の代理指標の条件差に分離された。Bayes則による相対オッズの更新は当該確率モデルと正の事前確率・分母尤度を前提とする数学的導出であり、多候補で相対オッズ増加と絶対確率増加が非同値である限定も正しい。0.9/0.1・尤度1/9/1の構成例の事後0.5/0.5、事後entropy 1 bit、期待事後entropy 0.2 bitを再計算し整合。K0001/K0002の確率モデルからの数学的推論と、実証的代理指標を混同しない。中心的結論、反例、実証比較の適用限界・Evidence gap・対立仮説が整合し、raw Sourceをbypassして結論を補強する欠陥も認めない。前回F001–F003は全て解消し、本targetに新たな修正を必要とするsemantic findingを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

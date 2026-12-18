@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000059",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "d39108ac189e18b6e14adabd77ce0722458b9558",
+  "assessment": "Review 000001に対する修正後のcanonical chainを独立に再評価した。30 canonical Source revisionのraw bytesからGit blob SHAを再計算し全件一致。旧83 Evidence itemは完全一致、E0084–E0091の8件が追加され、91件全てのNotion Evidence Noteの内容・locator・title・Note Type・Source relationをcurrent frozen snapshotと照合して一致した。前回F001（SRC-000500）について、原著 https://aclanthology.org/W17-4603.pdf §4.2、§5.1、§5.3、§6とE0084–E0086を照合。PP付加録音の単一英語母語話者への先行文脈、聴取者4人（英語母語話者2人）、文脈非提示の定義、固定条件順・条件内無作為化が正確に反映され、既存E0052–E0054の数値・abstractとの差も維持。前回F002（SRC-000498）について原著 https://heatherbortfeld.com/wp-content/uploads/2016/09/gerrigbortfeld_1999.pdf Experiment 3–4 pp.463–464、Table 3とE0087–E0091を照合。文脈外記述400件中の8件・7件（15件中7件が同一ペア）、判定者、革新的談話のみの真偽判断、真の実験項目・偽のフィラー、パラフレーズ判断時間3.878/4.050秒、誤答率7.5/11.0%、差の非有意性、読時間2.802/3.035秒と参加者別/項目別検定値を確認。いずれの修正もsource-faithfulであり前回2件のEvidence omissionを解消した。変更のない既存Evidence/Sourceは前回の原著・著者版・要旨照合結果に加え現snapshotの一致と意味・選択範囲を再評価した。全資料の原データ独立再解析・全文再読を行ったものではなく、一部文献は要旨等に限定される。through-30 deterministic validationは修正後のtargetに対するPASS記録（projection_log_v2.json、30_analysis commit bc74c5bafcced0ef98370f0fc270f39d23dc26fd、現targetではcanonical chain不変）を使用し、Review内でCLIを重複実行していない。新たなsemantic findingを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
