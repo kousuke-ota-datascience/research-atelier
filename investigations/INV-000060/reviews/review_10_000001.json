@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "89820dc8bd2a6ebde03e4d2c35690a3274c0a380",
+  "assessment": "21 canonical Source revisionsを記録commitで取得しblob SHAを全件確認、49 Evidence itemsをNotion Evidence NoteのEvidence・Location・Note Type・Source relationと照合し一致した。21資料について原著本文または公表抄録を参照し、主要な数値、対象、測定設計を照合した（Mitsui 2016/2017・Liu 2019は公表抄録を中心とした確認、全資料の全文全行を網羅的に再検証したものではない）。大部分の記述・数値は追跡可能だが、RQに重要な既採用一次資料内の結果・ラベル生成条件・対象構成の取りこぼしと定義精度に以下の欠陥がある。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "SRC-000505 / E0003–E0004: 追加観測条件の比較結果の欠落",
+      "evidence": [
+        "Rose & Levinson (2004), §4.2 Results, Table 3, Fig.2, pp.17–18: https://www.cse.iitb.ac.in/~soumen/doc/www2013/QirWoo/RoseL2004FunctionalIntent.pdf",
+        "10_evidence E0003–E0004; 20_synthesis K0002, R0004–R0005; 30_analysis J0004, J0008, J0009"
+      ],
+      "impact": "約500件ずつの異なる3組の初期クエリを外部判定し、行動履歴を使わない2組と使う1組で、粗粒度の目標分布に大差がないと報告している。これは追加行動情報が常に結果を変えるわけではないというRQに直接関係する反対方向の結果。ただし異なる標本の周辺分布で、同一事例の正解一致や本人意図の精度を比較していないため、追加観測が無価値だという証拠でもない。現Evidenceは観測方法のみでこの比較結果を欠く。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "§4.2/Table 3の結果を、標本の非対応、外部判断、分布比較と個別精度比較の区別を保ったEvidence Noteとして追加しSynthesis/Analysisへ伝播する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Minor",
+      "target": "SRC-000506 / E0005–E0006: ラベル対象と集約単位の不足",
+      "evidence": [
+        "Lee et al. (2005), §2.1–2.3, §4.1–4.2, Fig.11: https://www.cse.iitb.ac.in/~soumen/doc/www2013/QirWoo/LeeLC2005FunctionalIntent.pdf",
+        "E0005–E0006; K0003, K0005"
+      ],
+      "impact": "28名は自身の実行済み検索の意図を報告したのではなく、あらかじめ選ばれた50クエリに対する想定目標を選んだ。25/30は人名・ソフトウェアを除くクエリ型の集約目標分類であり個別クエリinstanceの本人正解ではない。E0005–E0006にはこの参照ラベル生成過程が明示されていない。K0005は個別正解率でないと留保するが、想定目標との一致という更に具体的な制約が必要。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "想定的な選択回答、i(q)の集約、二分類の割当規則、除外条件と評価単位を明記し、実際にその検索を行った本人の申告と区別する。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000507 / E0007–E0008: 74%の一致と25%の曖昧性推定の測定境界",
+      "evidence": [
+        "Jansen, Booth & Spink (2008), §4.3 algorithm, §5.3 Table 5, §6: https://bernardjjansen.com/uploads/2/4/1/8/24188166/jansen_user_intent_queries.pdf",
+        "E0007, E0008; K0003, K0005"
+      ],
+      "impact": "400件中103件(25.8%)の不一致は3評価者の合意ラベル対規則分類の差である。著者が約25%の曖昧・複数意図を示唆したのは主に不一致例の解釈と単一意図仮定に依存し、本人の複数意図を直接測った率ではない。さらに自動分類は語句・長さ・検索源・セッション位置等を用い、クリックを用いた条件との違いがEvidenceに記載されていない。K0003の約4分の1を実測された曖昧性率と読む危険がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "400件の評価者合意手順、103件の不一致、著者による解釈とその仮定、使用特徴と検索時点を記録する。約25%を本人意図の観測値としない。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Minor",
+      "target": "SRC-000508 / E0009, E0011: 意図次元の操作化・語数の資格条件",
+      "evidence": [
+        "Sappelli et al. (2012), §§3,5–6, Table 1, Fig.2: https://liacs.leidenuniv.nl/~verbernes/papers/DIR2012_query-intent.pdf",
+        "E0009, E0011; K0001, K0003; J0001"
+      ],
+      "impact": "原著のsource authority sensitivity・location sensitivity・time sensitivityはいずれも適合性が権威・位置・時点にどの程度依存するかの4段階順序尺度であり、E0009の『情報源の権威、時間的範囲、地理的範囲』は対象となる範囲や権威の値そのものと誤読される。E0011は著者の結論に沿うが、語数とspecificityの非常に弱い負の相関(τ=-0.0968, p=0.0047)という結果を省くと無相関という強い意味に読まれうる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "各構成概念を原著の感応度・尺度として明確化し、語数については統計的に有意だがきわめて弱い負相関と著者の実用的解釈を分離して記録する。"
+      },
+      "finding_id": "F004"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000509 / E0012–E0013: 本人ラベル基準の観測条件別結果を欠落",
+      "evidence": [
+        "Verberne et al. (2013), Are Some Queries Easier to Classify Than Others?, pp.2232–2234, Table 8; DOI https://doi.org/10.1002/asi.22948 ; 本文確認 https://www.academia.edu/13937890/Reliability_and_validity_of_query_intent_assessments",
+        "E0012, E0013; K0004, K0007, K0010, U0002, J0004, J0006–J0009"
+      ],
+      "impact": "外部評価者にはクエリの発行順が提供されたが他の明示的文脈はなく、本人ラベルに対する一致PW-ASAはセッション位置と相関を識別できなかった(τ=.03, p=.16)。一方、直前クエリの再定式化・特殊化・一般化群は新トピック開始群より高い一致(.76 vs .66, p<.0001)だった。この本人基準での正負両方の観測条件別結果はRQに極めて直接的だが収録されていない。プライバシーによるクエリのスキップ・複数タブ・ラベル付与の設計誤差があり、観測追加の因果効果又はオンライン事前予測の証明ではない。なお抄録の『全次元』表現に対し本文Table 7のペア比較は信頼性のある4次元に限定される。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著の方法、本人基準の数値と陰性結果、観察比較と同一標本ablationの違い、表示順・欠損・タブ・ラベル生成の留保をEvidenceに追加し、信頼性/妥当性差の検定対象も本文に照らして明確化する。"
+      },
+      "finding_id": "F005"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000510 / E0014–E0016: モデル入力と参照ラベルの非独立性・比較設計の欠落",
+      "evidence": [
+        "Guo & Agichtein (2008), Creating manual 'truth' labels, Metrics, Methods Compared, Table 3/4/8, Re-Finding queries: https://m.aaai.org/Papers/Workshops/2008/WS-08-06/WS08-06-002.pdf#page=1",
+        "E0014–E0016; K0006/R0004/R0005; J0004,J0008, Working Answer"
+      ],
+      "impact": "ラベルは著者が検索結果画面・マウス軌跡・クエリ・遷移先URLを再生して推測したもので、詳細行動特徴がモデル入力に加え参照判定にも使われている。これは参照基準への情報取り込みによる循環性（本人意図の独立な評価ではない）であり、単なる第三者ラベルとは別の問題。加えてserver側はJ48、client側はSMO、各特徴表現ごとにモデルを選択しており、Table 4を同一モデルへの観測追加のみの効果と読めない。Task 3はtransactionalもnavigationへ再分類してから再発見候補を加え、容易な検索との識別が未確認。現在のK0006等はこれらの重要な制約を保存していない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "ラベル作成手順・モデル選択・Task 2/3の区分・再発見判定と容易な検索の代替説明をEvidenceに追加。比較数値は正しいが、本人意図の観測識別力の実証・独立なablationとは区別して20/30を再構築する。"
+      },
+      "finding_id": "F006"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000521 / E0036–E0039: 評価入力が参照Questionから生成される構成の欠落",
+      "evidence": [
+        "Ros, Pandya & Zhai (2025), §4 Building the Datasets, §6.2, §7: https://arxiv.org/html/2501.02635v1",
+        "E0036–E0039; K0015, J0005, J0007, Working Answer"
+      ],
+      "impact": "Inquisitiveのpartial intentは正解質問からLlamaで抽出、MS MARCOでは元の正解クエリを使うBM25でSourceを構成し、Context/IntentをYiで再定式化して人手修正した。『利用者が指定すると想定』『既存データセット』という留保のみでは、入力が参照対象由来で構成され、実際の利用者が推定前に独立に指定する観測ではないことを明確にしない。結果は条件付け入力の有用性を示すが、実運用でのelicitationの品質・負担・意図同定性能を実証しない。これは設計されたシミュレーションであり、不正な学習/test leakageと断定すべきではない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "データセット別のSource/Context/Intent/Question/Targetの生成 lineageを追加し、参照対象由来のシミュレーションと実利用者の観測を分離。結果を生成/検索代理課題に限定してSynthesis/Analysisを修正する。"
+      },
+      "finding_id": "F007"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

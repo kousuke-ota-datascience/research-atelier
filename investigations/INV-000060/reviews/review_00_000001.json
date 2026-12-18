@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "aeff9f08509e17aefd293c099ebe387066329ea7",
+  "assessment": "frozen ContextのRQ-000058、Methodological Question Type、Scope、Include/Exclude、assumptionsを独立に照合した。推定対象を言語意味から区別し、観測時点、粒度、参照ラベル、理論的同定と実用予測を分離する設計に意味論的矛盾はない。Notion RQ・Investigationの対応も確認した。Evidenceの不足はContext-defining changeを要しない。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "9e3b9377830e179c795204a77c0b723ec84881a9",
+  "assessment": "16 knowledge units、10 relations、6 uncertaintiesをEvidence参照と照合した。現10_evidenceの範囲で数値と主要な異質性・代理課題・未来発話・Qulac oracle本文/抄録不一致等の留保は概ね忠実。追加観測の有効性を一律に主張せず、対照条件の不足も明示している。上流のF001–F007に起因する問題はここでSourceを直接補完せず、10 repair後に20をinvalidateし再構築する。独立したSynthesis Findingは記録しない（現Evidenceへの相対的評価であり、上流のsemantic defect解消を意味しない）。",
+  "findings": [],
+  "verdict": "PASS"
+}

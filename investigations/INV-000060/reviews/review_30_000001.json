@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "aad7007470708a5327d989b0049798c596ae2592",
+  "assessment": "Methodological profile、Working Answer、10 judgments、limitations、unresolved/alternative interpretationsをContextおよび20 Synthesisと照合。観測同値性に基づく一意同定の限界と、追加観測を無視できる最適推定器の条件付き期待損失の非増加（J0008）は論理的に妥当。母集団、構成概念、時間、本人ラベルの限界を概ね保持している。一方、Working Answerの前文脈に関する一般化がSynthesisの直接的supportを越えるためFindingを記録する。上流修復後の再構築では各代理課題・ラベル依存の結論を区別して再評価する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "30_analysis.working_answer.text / J0003, J0010: 前文脈の実証対象と本人意図への一般化",
+      "evidence": [
+        "20_synthesis K0008（後続カテゴリ・クエリ予測）、K0009（行動/適合性）、K0015（質問生成・回答検索）、U0002, U0004",
+        "00_context assumptions: 異なるconstruct・評価設計を直接比較せず、理論的同定と実用予測を分離",
+        "30_analysis Working Answer: 『検索前の課題・閲覧・履歴・状況は候補の事前分布を絞り』; J0003の代理対象に関する留保"
+      ],
+      "impact": "K0008などの実証対象は後続の観測可能なクエリ/カテゴリ等であり、個人の情報要求の事前分布が実際に狭まることを独立な本人意図ラベルで検証していない。J0003の但し書きは適切だがWorking Answerの断定は、その区別を失い、状況の付加だけで対象意図について識別情報が増えるように読める。対象意図に関する観測の追加価値は現在のEvidenceで条件付き仮説と区別すべきである。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "Working Answerを観測条件ごとの測定対象・支持範囲に揃え、前文脈は後続カテゴリ/クエリ予測の実証、本人意図への候補絞り込みは仮説的・条件付き利用として明示する。J0010でも測定妥当性・情報の存在と所定精度でのモデル学習可能性を別条件として表現し、上流修復後の新20に基づいて再評価する。"
+      },
+      "finding_id": "F008"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
