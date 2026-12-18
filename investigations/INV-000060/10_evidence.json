@@ -1,0 +1,837 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000060",
+  "rq_id": "RQ-000058",
+  "snapshot_at": "2026-12-18T01:56:35.855Z",
+  "sources": [
+    {
+      "source_id": "SRC-000504",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "627436b23ae310ad569a09e328680b84cac36544"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398188a740e30901362367"
+    },
+    {
+      "source_id": "SRC-000505",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "6c2a19624240bd1529c271f9cfaa77a0ec985c2e"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981709e67ce928a7af8d9"
+    },
+    {
+      "source_id": "SRC-000506",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "3a61a858c89dcfe5533ab291630f57c36378ff91"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398158966cf25b26a58b2c"
+    },
+    {
+      "source_id": "SRC-000507",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "49bcb3f2f7d2f0d8585a626927ce9438e558e515"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398165923bd181417ecc3c"
+    },
+    {
+      "source_id": "SRC-000508",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "fbe25dfb6c6c8a42274e8323c70b09318deaf231"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981158036defbed8f6993"
+    },
+    {
+      "source_id": "SRC-000509",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "77843e525021a5fd2c0b5776a6801b184bca5dd2"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981319af8d09950e1fdf4"
+    },
+    {
+      "source_id": "SRC-000510",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "9b26d178a29804a70f3c03269dde3cff9ad85198"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981e386a0cc08b62a91f2"
+    },
+    {
+      "source_id": "SRC-000511",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "0496c5a49448dbe371577c74d8d1dc95986c47a6"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981aea558ed803935b5fc"
+    },
+    {
+      "source_id": "SRC-000512",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "2d58e8942398cc06b234573a208ebc9b7b23dfb1"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398165a84af572be644a32"
+    },
+    {
+      "source_id": "SRC-000513",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "bd332d16bab204a1f742c8a1d814b3cfb6b0bc55"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981a4940ddb43dd60e648"
+    },
+    {
+      "source_id": "SRC-000514",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "186b0318b6497435d2755a6876d0b64ee59fb904"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981bcb20ffedaccb38152"
+    },
+    {
+      "source_id": "SRC-000515",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "0f6bdae0014421bd8ce381dc8eaa97e6218b752e"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be39810d8b28ed339bb5b0cb"
+    },
+    {
+      "source_id": "SRC-000516",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "130d59ae4f52ae7f1dfc0fddd7f3812217f345d1"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981c987c8cb0471089eb2"
+    },
+    {
+      "source_id": "SRC-000517",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "222c9bac1b56d6ae38e355c03244460cbe907041"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398115b806d799a83df873"
+    },
+    {
+      "source_id": "SRC-000518",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "ab09ff58b8b2e7939ed5cd72cedbebb215cdf3cf"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be39815886e3e34165f21d3e"
+    },
+    {
+      "source_id": "SRC-000336",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    },
+    {
+      "source_id": "SRC-000519",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "25955f6a37937798b1dcbf36bdb32baf3c07c611"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981149ac4de941babc4c7"
+    },
+    {
+      "source_id": "SRC-000520",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "ea9ee01054d0e589bf2241b8f0043869ccf842fb"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be39813399f4c2c94b9dddae"
+    },
+    {
+      "source_id": "SRC-000521",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "57e93d6aeb874eb0e234b893def8d5d47f46101b"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398189930acc1e4841921d"
+    },
+    {
+      "source_id": "SRC-000522",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "7bb81b10df2c9c40ce6625b2d1be873f1d8f853c"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981a98f66ea8ff1066207"
+    },
+    {
+      "source_id": "SRC-000523",
+      "source_revision": {
+        "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
+        "blob_sha": "51b904ea92319d66def0635f65e85c1686d20757"
+      },
+      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be39812b95fdf9b9a31d091e"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "Web検索の目的を、目的のサイトに到達する navigational、話題について情報を得る informational、Webを介した活動を行う transactional に区分した。",
+      "source_locator": "§3 A taxonomy of web search",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000504",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981768a4ae7786ec1a482",
+          "title": "探索目的の三分類"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "AltaVistaでの任意回答調査では3,190件の有効回答を得た（応答率は約10%）。別のログ調査では英語以外と性的内容のクエリを除いた400件を人手で分類した。",
+      "source_locator": "§4 Data analysis: survey and query-log analysis",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000504",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981e49720e3d3f3c39622",
+          "title": "本人調査とログ分類"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "Rose・Levinsonは情報探索目標を助言などの下位分類に分け、リソース獲得を独立した目標類型として含む階層的分類を提案した。",
+      "source_locator": "§3 A framework for understanding user goals",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000505",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981539538f49bdaa7314d",
+          "title": "階層的目標"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "著者らはクエリ、提示された結果、クリック、追加行動を参照して目標を判定したが、目標を確実に知るには本人に尋ねる必要があると述べる。",
+      "source_locator": "§4.1 Determining the goal of a search",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000505",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a4b48ace2a4891e6e1",
+          "title": "目標の外部判断"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "UCLAのコンピュータ科学関連の人気クエリ50件について28名が目標を判定し、複数の目標が回答されるクエリが存在した。",
+      "source_locator": "§2 User goals survey; §4 Experimental results",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000506",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981fb9996d610c16f49ae",
+          "title": "目標の利用者間相違"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "ソフトウェア名・人名を除く30クエリを対象に、クリック分布による手法は25件（83.3%）の目標を正しく分類したと報告された。",
+      "source_locator": "§4 Experimental results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000506",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981198187f926e53c3dd7",
+          "title": "クリック・アンカーによる分類"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "150万件超のWeb検索ログに基づく自動分類を、400件の人手分類と比較した場合の一致率を74%と報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000507",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981878402e51bf99a9fb6",
+          "title": "ログ特徴による三分類"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "約4分の1のクエリが曖昧または複数意図を持ち、分類は確率的に扱う必要があると著者らは論じる。ログだけでは利用者本人の意図を直接取得できない。",
+      "source_locator": "Abstract; §6 Discussion",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000507",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981e5aeb0c8ef2b402f0a",
+          "title": "曖昧・複数意図と評価限界"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "検索意図について、話題、行為、modus、情報源の権威、時間的範囲、地理的範囲、具体性の7次元を設け、各クエリの本人ラベルを取得する設計を提案した。",
+      "source_locator": "§3 Query intent dimensions",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000508",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39811c94fddce3717e8311",
+          "title": "意図の多次元定義"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "研究者・博士課程学生を中心とした11名が過去48時間の自身の検索をラベル付けする方式で、605クエリを収集した。複数選択や回答しない選択も認めた。",
+      "source_locator": "§4 Data collection; §5 Results",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000508",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981748f3fe9263ec72924",
+          "title": "本人申告データ"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "複数の意図次元ではクエリの文字列に手掛かりが少ないことが報告され、語数は要求の具体性を予測する指標にならなかった。",
+      "source_locator": "§6 Conclusions",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000508",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39813d9f09e61206d69e7e",
+          "title": "文字列の情報制約"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "著者らは意図の各次元について第三者間の一致（reliability）と、第三者ラベルと検索実行者本人のラベルとの一致（validity）を区別して評価した。",
+      "source_locator": "Abstract; Method",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a48268d99eb4479b7c",
+          "title": "本人と外部評価者の分離"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "7次元中4次元について第三者判断の信頼性が認められたが、本人基準で妥当と評価されたのはtopicとspatial sensitivityの2次元であった。全次元で信頼性と妥当性の差が有意と報告された。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981558e60e8ff5abc1353",
+          "title": "一致度と妥当性の乖離"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "300クエリの標本では14%が曖昧、3%がエラーと判定され、これらを除くデータで分類評価を行った。",
+      "source_locator": "Table 3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000510",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981f39f17e68cb5c13c29",
+          "title": "曖昧クエリの除外"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "4-fold評価でserver-side特徴（クエリ文字列・URL・クリック等）のaccuracyは65.46%、簡易client-side特徴は67.70%、マウス軌跡等を含むfull client-side特徴は75.50%、server+full clientの結合は76.31%であった。transactional classのF1は全条件で0であった。",
+      "source_locator": "Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000510",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39811e9275dfc03973134d",
+          "title": "クライアント観測の追加"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "再発見をnavigationに含めたラベル条件で、full client-side特徴は79.71%、server+full clientの結合は77.53%のaccuracyとなった。再発見のラベルは著者の行動からの判断で、本人申告ではない。",
+      "source_locator": "Table 8",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000510",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981918254c347a097b9f7",
+          "title": "再発見を含めた条件差"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "10分以内のクエリ変更を候補とし、複数利用者の観測とクリックグラフによる絞り込み・クラスタリングを通じ、元クエリの候補意図を同定する方法を提案した。",
+      "source_locator": "§3 Query intent discovery",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000511",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a68e18d4ffe7cd6868",
+          "title": "再クエリとクリックによる意図発見"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "TRECの評価トピックと編集者の候補意図との比較で、再クエリ由来の方法は追加のファセットを発見した。一方、50トピック中7件では有効な再クエリが得られなかった。",
+      "source_locator": "§4 Experiments",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000511",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981b4ace4fce5ff54a445",
+          "title": "意図候補のカバレッジ"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "著者らは直前の検索、クリック、閲覧ページ等から、ユーザーが後続の検索で関心を示すカテゴリを予測する方法を比較した。",
+      "source_locator": "§3–5 Activity-based search context; Evaluation",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000512",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398158b9d0f6ba5d4eca62",
+          "title": "検索前行動を使う予測"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "活動文脈に基づく予測は文脈なしの方法より良好な結果を示し、クエリ毎に適切な文脈源を選択するモデルが検討された。単一の文脈源が全クエリに最適ではなかった。",
+      "source_locator": "§5 Evaluation; Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000512",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981619780d2ba8acaec8a",
+          "title": "文脈源の選択"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "同じクエリに対する利用者間の明示的適合性評価と実際の検索ログに基づく行動変動を利用し、パーソナライズで改善し得るクエリを調べた。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000513",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981bab737fa7b2073a264",
+          "title": "意図多様性の評価指標"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "行動変動と意図の変動には関連があるが、検索結果の品質やタスクなども行動の変動に影響し得ると報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000513",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981779103fc5f868e6cff",
+          "title": "行動変動の代替説明"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "視線計測と明示的な文書適合性判断を含む研究で、検索結果へのクリックを適合性の暗黙フィードバックとして評価した。",
+      "source_locator": "Abstract; Introduction",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000514",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398165bb96e32da332da23",
+          "title": "クリックと本人評価の比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "クリックは適合性の情報を含むが偏りがある。著者らはクリックから絶対的な適合性判断を読むより、結果間の相対的な選好を導く方が平均的には正確であると報告した。",
+      "source_locator": "Abstract; Results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000514",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398193be55e604ec8a8e1d",
+          "title": "順位・提示バイアス"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "27人の利用者が各2件の実験タスクに参加し、検索セッションの動画を再生しながら自身の情報探索 intention をラベル付けする手法を用いた。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000515",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39812f9c2fdf9fcca933ee",
+          "title": "検索セッションの回顧的自己ラベル"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "提示されたintentionの集合が4種類のジャーナリズム関連の情報探索タスクにおける意図の記述に適していると報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000515",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39812f9a33f47353725ac4",
+          "title": "意図分類の適用範囲"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "40名が各2件のジャーナリズム関連タスクに取り組んだ研究の725クエリセグメントを用い、ブラウザで記録可能な行動特徴の線形結合によってセグメントの情報探索intentionを予測できると報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000516",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39816cb155ee63824d7397",
+          "title": "セグメント行動による意図予測"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "40名、693クエリセグメントの実験データを分析し、時間経過とともにタスク型の影響が弱まり、行動特徴の異なる組合せが現在・後続の情報探索intentionの検出に関係したと報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000517",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398144b96cc10f3e21fac6",
+          "title": "タスク・意図・行動の階層性"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "情報探索会話の発話に対して、質問・追加情報・フィードバック等を含む複数の発話意図ラベルを付与する分類体系を定義した。",
+      "source_locator": "§3 Intent taxonomy",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000518",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981098811dc1539faa8e9",
+          "title": "発話の対話機能"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "対象発話の前後の発話を取り入れる文脈表現が評価され、直後の発話も入力に含まれる。対話全体に対する位置等の構造的特徴も用いられた。",
+      "source_locator": "§5.1.2 Contextual representations; §5.1 Features",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000518",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981669758f70b95f17089",
+          "title": "未来発話を含む文脈"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "MSDialogのCNN-Context-Repではaccuracy 0.6885、F1 0.7134、CNN-Featureでは0.6509、0.6781であった。Ubuntu対話への評価ではCNN-Context-Repのaccuracy 0.4708、F1 0.5375を報告した。",
+      "source_locator": "Table 8; Table 9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000518",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39811f9e4aee8aa0a76dcf",
+          "title": "会話文脈・ドメイン比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "Bingの明確化パネルについて、MIMICS-Clickは40万件超の固有クエリ、ClickExploreは6万件超の固有クエリの複数パネル、Manualは2千件超のクエリと3名以上の訓練評価者の品質ラベルを含む。",
+      "source_locator": "Abstract; §3–5",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000519",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398184b7fcfd1c7b376df1",
+          "title": "明確化応答の大規模観測"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "データは候補応答への集約されたクリック信号と明確化パネル等の品質評価を含む。各検索者の意図の本人申告や個人単位のセッション情報を提供するデータではない。",
+      "source_locator": "§6 Conclusion and limitations; Abstract",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000519",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981baab5ed4037acae8c4",
+          "title": "集約クリックの範囲"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "実際の検索サービスで5.5百万件超の固有クエリに対する約74.6百万回の明確化パネル表示を収集した。",
+      "source_locator": "§3.1 Data Collection; §4 Click Bias",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000520",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39814f8d58f6a6db2b3529",
+          "title": "明確化パネルの実運用ログ"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "同じクエリ・質問・候補応答で隣接候補の提示位置が変わるログを用いた分析で、候補へのクリックには位置・提示バイアスがあると報告した。",
+      "source_locator": "§4 Click Bias",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000520",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981dbb778c7f5284c0483",
+          "title": "候補応答の提示依存"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "InquisitiveとMS MARCOから作った評価データで、検索前の文章等と利用者が指定すると想定した部分的な意図から、質問生成・回答検索を行うモデルを比較した。",
+      "source_locator": "§4 Datasets; §5 Methodology",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398104b20ec3b96922e7fa",
+          "title": "検索前文脈と部分意図の明示"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "広い範囲の検索前文脈は質問生成・回答検索性能を低下させ、回答検索では文脈幅の増加による有意な低下が報告された。",
+      "source_locator": "§6.1 Pre-search context",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981eabd96ea35f5b614ac",
+          "title": "文脈増加の負の結果"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "部分的意図を付加すると質問生成と多くの回答検索条件で改善を報告したが、cross-encoderのsource+intent条件の差は有意ではなかった（p=0.6748）。",
+      "source_locator": "§6.2 Search intent",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981b4b72ad1b11fa53a6f",
+          "title": "部分意図の効果と例外"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "著者らは生成された質問が指定した部分意図を無視する事例を示した。評価は既存データセットでの予測で、実利用者による反復的な対話実験ではない。",
+      "source_locator": "§6.3 Qualitative analysis; §7 Conclusion",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a18b94d1050df16238",
+          "title": "部分意図を無視する失敗"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "映画選好を会話によって引き出すWizard-of-Oz方式で500件超の対話、1万件の選好を収集した。",
+      "source_locator": "Abstract; §3 Data collection",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000522",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398141beedf63e9de11573",
+          "title": "選好の自然言語取得"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "得られた映画選好には標準的な映画メタデータによって単純には表せない自然言語の主観的な属性が含まれた。",
+      "source_locator": "Abstract; Discussion",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000522",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398156b22ad028a5700e68",
+          "title": "非定型の選好表明"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "大規模ログのページ閲覧等の検索前文脈に対してどの文脈が後続クエリを誘発したかを隠れ変数として扱い、教師なし混合生成モデルを構築した。",
+      "source_locator": "Abstract; §4 Model",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000523",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39816a9430ca06ded71204",
+          "title": "検索開始前の隠れた誘発関係"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "2つのテストデータセット上で提案モデルが比較ベースラインをMRRと平均対数尤度で有意に上回ったと報告した。評価対象は後続の検索クエリであって、本人の心理的意図ラベルではない。",
+      "source_locator": "§5.2.1 Results for Query Prediction; Tables 6–7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000523",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39817ab84ae9f708954db3",
+          "title": "検索クエリ予測の比較"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "QulacはTREC Web Track 2009–2012に基づく198トピック・762ファセットに対する1万件超の質問回答ペアをクラウドソーシングで収集したオフライン評価データセットである。",
+      "source_locator": "Abstract; §1 Introduction",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be39814d8463df594ffd131e",
+          "title": "EV-000617"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "質問候補検索、質問選択、文書検索からなる枠組みを提案し、原クエリと過去の質問回答履歴をニューラル質問選択モデルの入力とする。利用者の応答後に文書を再検索する。",
+      "source_locator": "§1 Introduction; Fig.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e7bef1fa7d592e52a4",
+          "title": "EV-000618"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "Qulac-Tで文書検索MRR・P@1はOriginalQueryが0.2715・0.1842、NeuQSが0.3625・0.2664。Qulac-FのNeuQSは0.3641・0.2682。表ではNeuQSの全比較ベースラインに対する有意差をp\\<0.001とする。",
+      "source_locator": "§6.2, Table 3, PDF p.7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aaa85be7fdbeb27637",
+          "title": "EV-000681"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "最良質問を1件選ぶoracleの本文報告はP@1が0.1933から0.4986（相対158%改善）、nDCG@1が0.1460から0.3988（相対173%改善）。抄録のP@1 170%超という表現とは数値が一致しない。結論節は両指標150%超としている。",
+      "source_locator": "§6.2, Oracle question selection: performance, PDF p.7; Abstract; §8, PDF p.9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981e2a158ce5627235756",
+          "title": "EV-000682"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "NeuQSと原クエリのMRR比較ではファセットの45%で改善し19%で悪化した。著者は回答に追加情報があっても文書との語彙不一致で順位が悪化する例、無関係な質問に否定回答だけが返る失敗例を示す。",
+      "source_locator": "§6.2, Impact of clarifying questions on facets; Table 4, PDF pp.8–9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398168a64dcab7f1a8634e",
+          "title": "EV-000683"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "Qulacは実対話を収集したものではなく、単一質問・回答を基礎にする。候補質問の品質は参照した商用検索結果の多様性に依存し得る。著者は対話ターン数を固定しており、信頼度による停止判断は今後の課題とする。",
+      "source_locator": "§7 Limitations and Future Work, PDF p.9",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
+          "title": "EV-000684"
+        }
+      }
+    }
+  ]
+}
