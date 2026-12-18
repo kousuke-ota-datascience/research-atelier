@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "eb227969df426f9d02f8aa6cb91a1b43027bcffe",
+  "assessment": "現18 knowledge units、10 relations、7 uncertaintiesを現10_evidenceとのsupport境界で再評価した。F001の分布結果はK0017、F005の本人基準の観察比較と陰性結果はK0018/K0004として独立に整理され、R0004–5及びU0002等で同一事例の追加観測ablationとの非同一性を保持する。K0002–6は想定回答、第三者合意、本人ラベル、感応度、行動の参照基準への取り込み、モデル・集約単位・タスクの相違を保存。K0015/R0009/U0007は参照Question由来の模擬入力と独立取得された本人応答を区別する。K0008は後続クエリ/カテゴリ予測、K0009は適合性・選好、K0011は発話機能、K0013–14は文書検索指標に限定され、Qulac oracle原著内不一致、悪化例、未来情報、標本の非代表性も保持した。上流の修正を再構築したEvidenceから追跡でき、Source直接参照によるupstream healingは用いていない。独立したSynthesis Findingは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

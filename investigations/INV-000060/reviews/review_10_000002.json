@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000060",
+  "review_seq": 2,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "382fcbcca8b56945565f89665a31371514533069",
+  "assessment": "Review 000001のF001–F007を個別に再評価した。21 Source revisionのcommit存在とblob SHAを全件再確認し、現60 Evidence items（前回49、追加11、既存13変更、36不変）のNotion Evidence Noteの内容・locator・type・title・Source relationを全件照合した。修正箇所は採用一次資料の本文・表と再照合。(F001) E0050: Rose & Levinson §4.2/Table 3の異標本周辺分布を追加し、対応比較・本人精度でないことを保持。(F002) E0005–6: Lee §2/§4, Fig.11の想定選択、i(q)、30クエリ型・除外条件・25/30を区別。(F003) E0007–8,E0051: Jansen §§4.3,5.2–5.3/Table 5の第三者合意297/400、103/400（25.8%）不一致、約25%の著者解釈と規則特徴・時点を区別。(F004) E0009,E0011: Sappelli Table 1, Fig.2の4段階感応度と有意だが微弱な負相関（τ=-0.0968,p=.0047）を保存。(F005) E0012–13,E0052–56: Verberne本文Tables 4–5,7–8、PW-IAA/ASA、発行順のみ、相対位置τ=.03,p=.16、転換群.76/.66,p<.0001、語数、欠損・タブ・UIの制約、本文の4次元検定を保存。https://www.academia.edu/13937890/Reliability_and_validity_of_query_intent_assessments （著者本文の公開ミラー、DOI 10.1002/asi.22948）。(F006) E0014–16,E0057–58: Guo & Agichtein pp.13–16, Tables 1,3–5,7–8（https://ed.aaai.org/Papers/Workshops/2008/WS-08-06/WS08-06-002.pdf）でラベル作成における入力観測の共有、J48/SMOの区別、Task 2/3のラベル変更、再発見と容易な検索の代替説明を確認。(F007) E0036–39,E0059–60: Ros et al. §4/§6–7（https://arxiv.org/html/2501.02635v1）でQuestion由来の部分Intent/Source/Context生成、模擬条件と実利用者からの独立した取得との差を確認。7件とも解消。変更のないEvidenceは前回の原著本文・公表抄録に基づく確認結果を踏まえ、現snapshotおよび今回の論点との整合を再評価した。Mitsui 2016/2017・Liu 2019は引き続き公表抄録に依拠し、全資料の全行や網羅的検索の再実施まではしていない。既知の重要な反証・限定・不一致が修正版で不当に脱落したとは認めず、追加の修正を要するFindingはない。",
+  "findings": [],
+  "verdict": "PASS"
+}
