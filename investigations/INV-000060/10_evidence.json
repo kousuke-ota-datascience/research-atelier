@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000060",
   "rq_id": "RQ-000058",
-  "snapshot_at": "2026-12-18T01:56:35.855Z",
+  "snapshot_at": "2026-12-18T02:48:43.165Z",
   "sources": [
     {
       "source_id": "SRC-000504",
@@ -20,7 +20,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "6c2a19624240bd1529c271f9cfaa77a0ec985c2e"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be3981709e67ce928a7af8d9"
     },
     {
@@ -29,7 +29,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "3a61a858c89dcfe5533ab291630f57c36378ff91"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be398158966cf25b26a58b2c"
     },
     {
@@ -38,7 +38,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "49bcb3f2f7d2f0d8585a626927ce9438e558e515"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be398165923bd181417ecc3c"
     },
     {
@@ -47,7 +47,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "fbe25dfb6c6c8a42274e8323c70b09318deaf231"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be3981158036defbed8f6993"
     },
     {
@@ -56,7 +56,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "77843e525021a5fd2c0b5776a6801b184bca5dd2"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be3981319af8d09950e1fdf4"
     },
     {
@@ -65,7 +65,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "9b26d178a29804a70f3c03269dde3cff9ad85198"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be3981e386a0cc08b62a91f2"
     },
     {
@@ -173,7 +173,7 @@
         "commit_sha": "626e829fc61cff45ea239186ad4667dabf3511a7",
         "blob_sha": "57e93d6aeb874eb0e234b893def8d5d47f46101b"
       },
-      "accessed_at": "2026-12-18T01:54:17.179Z",
+      "accessed_at": "2026-12-18T02:48:43.165Z",
       "notion_url": "https://app.notion.com/p/43ae5855be398189930acc1e4841921d"
     },
     {
@@ -250,8 +250,8 @@
     },
     {
       "evidence_id": "E0005",
-      "content": "UCLAのコンピュータ科学関連の人気クエリ50件について28名が目標を判定し、複数の目標が回答されるクエリが存在した。",
-      "source_locator": "§2 User goals survey; §4 Experimental results",
+      "content": "UCLAのCS大学院生28名が、選定済みの人気クエリ50種について、自分なら特定サイトだけを訪れるか（navigation）、既知サイトに加え他サイトも訪れるか、目的サイトなしで複数サイトを訪れるか（後二者はinformation）を想定回答した。未知のクエリへの回答を除いてinformation回答比率i(q)を計算し、i(q)>0.5をinformation、i(q)<0.5をnavigationと分類した。実際の検索者の検索時点の申告ではない。",
+      "source_locator": "§2.1–2.3",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000506",
@@ -263,8 +263,8 @@
     },
     {
       "evidence_id": "E0006",
-      "content": "ソフトウェア名・人名を除く30クエリを対象に、クリック分布による手法は25件（83.3%）の目標を正しく分類したと報告された。",
-      "source_locator": "§4 Experimental results",
+      "content": "人名・ソフトウェア名の20種を除いた30クエリ型について、クリック分布の中央値を閾値τ1=1.0で二分類する方法は、想定回答の多数派ラベルと25/30（83.3%）一致した。クリックは集約行動であり、個別検索instanceの本人意図を評価した値ではない。",
+      "source_locator": "§4.1–4.2; Fig.11",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000506",
@@ -276,8 +276,8 @@
     },
     {
       "evidence_id": "E0007",
-      "content": "150万件超のWeb検索ログに基づく自動分類を、400件の人手分類と比較した場合の一致率を74%と報告した。",
-      "source_locator": "Abstract",
+      "content": "Dogpileの処理済み1,523,793検索クエリのうち無作為400件を3評価者が独立に判断後、Delphi方式で合意ラベルを付与した。規則分類との一致は297/400（論文表記74%）、不一致は103/400（25.8%）で、情報型の過大分類、案内型・取引型の過小分類がみられた。",
+      "source_locator": "§4.3; §5.3 Table 5",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000507",
@@ -289,8 +289,8 @@
     },
     {
       "evidence_id": "E0008",
-      "content": "約4分の1のクエリが曖昧または複数意図を持ち、分類は確率的に扱う必要があると著者らは論じる。ログだけでは利用者本人の意図を直接取得できない。",
-      "source_locator": "Abstract; §6 Discussion",
+      "content": "著者は規則分類と人手合意の不一致例を検討し、手動分類が正しく各クエリに単一の意図があるという評価上の仮定のもとで、約25%のクエリは曖昧または複数意図を持ち得ると解釈し、確率的分類を提案した。25.8%は分類間の不一致率であり、検索者本人の曖昧性・複数意図の実測割合ではない。",
+      "source_locator": "§5.3 Table 5; §6 Discussion",
       "note_type": "Limitation",
       "provenance": {
         "source_id": "SRC-000507",
@@ -302,8 +302,8 @@
     },
     {
       "evidence_id": "E0009",
-      "content": "検索意図について、話題、行為、modus、情報源の権威、時間的範囲、地理的範囲、具体性の7次元を設け、各クエリの本人ラベルを取得する設計を提案した。",
-      "source_locator": "§3 Query intent dimensions",
+      "content": "7次元はtopic、action type（情報・案内・取引）、modus（テキスト・地図・画像・動画等）、source authority sensitivity、location sensitivity、time sensitivity、specificity。後四者は4段階順序尺度であり、前三つの感応度は適合性が権威・場所・時点にどの程度依存するか（値や範囲そのものではない）、specificityは具体的な事実を求める程度を表す。",
+      "source_locator": "§3; Table 1",
       "note_type": "Definition",
       "provenance": {
         "source_id": "SRC-000508",
@@ -328,8 +328,8 @@
     },
     {
       "evidence_id": "E0011",
-      "content": "複数の意図次元ではクエリの文字列に手掛かりが少ないことが報告され、語数は要求の具体性を予測する指標にならなかった。",
-      "source_locator": "§6 Conclusions",
+      "content": "語数と本人ラベルのspecificityには統計的に有意だが極めて弱い負のKendall相関（τ=-0.0968, p=0.0047）があった。著者は語数が具体性の有用な予測指標にならないと解釈した。複数の意図次元について文字列のみから手掛かりを得にくいとも論じた。",
+      "source_locator": "§5 Fig.2; §6 Conclusions",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000508",
@@ -341,8 +341,8 @@
     },
     {
       "evidence_id": "E0012",
-      "content": "著者らは意図の各次元について第三者間の一致（reliability）と、第三者ラベルと検索実行者本人のラベルとの一致（validity）を区別して評価した。",
-      "source_locator": "Abstract; Method",
+      "content": "第三者間一致（reliability）と第三者・本人一致（validity）を分離した。11名の学術研究者等が過去48時間の自身の605クエリを自己ラベル化。4名の著者が外部評価者として各クエリを少なくとも2名で判定し、本人と同じ発行順を提示されたが、順序以外の明示的文脈は提供されなかった。",
+      "source_locator": "Experiments: Collecting Searchers’ Annotations; Collecting Labels From External Assessors, pp.2228–2229",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000509",
@@ -354,8 +354,8 @@
     },
     {
       "evidence_id": "E0013",
-      "content": "7次元中4次元について第三者判断の信頼性が認められたが、本人基準で妥当と評価されたのはtopicとspatial sensitivityの2次元であった。全次元で信頼性と妥当性の差が有意と報告された。",
-      "source_locator": "Abstract",
+      "content": "7次元中κによる第三者間信頼性が認められたのはtopic、modus、spatial sensitivity、time sensitivityの4次元、本人との一致で妥当とされたのはtopicとspatial sensitivityの2次元。抄録は全次元について差が有意と述べるが、本文Table 7のper-query agreementのペア比較は信頼性のある4次元に限定され、各次元でp<0.0001であった。",
+      "source_locator": "Results: Reliability/Validity; Comparing Interassessor and Assessor–Searcher Agreement, Tables 4–5, 7",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000509",
@@ -367,8 +367,8 @@
     },
     {
       "evidence_id": "E0014",
-      "content": "300クエリの標本では14%が曖昧、3%がエラーと判定され、これらを除くデータで分類評価を行った。",
-      "source_locator": "Table 3",
+      "content": "初期検索の異なるクエリ文字列ごとの最初のinstanceを無作為300件抽出した。人手ラベルが不明な42件（14%）と元の結果ページを再生できない9件（3%）を除いた249件がTask 1/2の評価対象。",
+      "source_locator": "Creating manual ‘truth’ labels; Table 3",
       "note_type": "Data",
       "provenance": {
         "source_id": "SRC-000510",
@@ -380,8 +380,8 @@
     },
     {
       "evidence_id": "E0015",
-      "content": "4-fold評価でserver-side特徴（クエリ文字列・URL・クリック等）のaccuracyは65.46%、簡易client-side特徴は67.70%、マウス軌跡等を含むfull client-side特徴は75.50%、server+full clientの結合は76.31%であった。transactional classのF1は全条件で0であった。",
-      "source_locator": "Table 4",
+      "content": "Task 1の三分類の4-fold交差検証でS（server側）65.46%、CS（簡易client側）67.70%、CF（軌跡等の詳細client側）75.50%、CSIP（S+CF）76.31%のaccuracy、transactional F1は全条件0。各特徴方式で予備比較により分類器を選び、SはJ48（C4.5）、CS/CF/CSIPはSMO（SVM）を用いたため、同一モデルへの特徴追加のみを比較したものではない。",
+      "source_locator": "Methods Compared; Results; Table 4",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000510",
@@ -393,8 +393,8 @@
     },
     {
       "evidence_id": "E0016",
-      "content": "再発見をnavigationに含めたラベル条件で、full client-side特徴は79.71%、server+full clientの結合は77.53%のaccuracyとなった。再発見のラベルは著者の行動からの判断で、本人申告ではない。",
-      "source_locator": "Table 8",
+      "content": "Task 3はTask 2（transactionalをnavigationに統合）に加え、曖昧42件中再発見と推測した27件をnavigationに再ラベル化した条件。CF 79.71%、CSIP 77.53%。再発見候補は結果を詳しく読まず素早くクリックする行動からの推測で、単に望む結果を容易に発見した場合との区別には閲覧履歴等が必要と著者は指摘した。本人申告ではない。",
+      "source_locator": "Re-Finding queries; Tables 7–8",
       "note_type": "Result",
       "provenance": {
         "source_id": "SRC-000510",
@@ -653,8 +653,8 @@
     },
     {
       "evidence_id": "E0036",
-      "content": "InquisitiveとMS MARCOから作った評価データで、検索前の文章等と利用者が指定すると想定した部分的な意図から、質問生成・回答検索を行うモデルを比較した。",
-      "source_locator": "§4 Datasets; §5 Methodology",
+      "content": "InquisitiveとMS MARCOからSource（検索を誘発する文章）、Context、Intent、Question（参照質問）、Target（検索目標テキスト）を構成して質問生成・回答検索を評価した。部分Intentや一部のSource/Contextは既存参照Questionに基づき生成したシミュレーション入力で、実際の検索者が推定前に独立に提供した入力ではない。",
+      "source_locator": "§4 Building the Datasets; §5 Methodology",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000521",
@@ -692,8 +692,8 @@
     },
     {
       "evidence_id": "E0039",
-      "content": "著者らは生成された質問が指定した部分意図を無視する事例を示した。評価は既存データセットでの予測で、実利用者による反復的な対話実験ではない。",
-      "source_locator": "§6.3 Qualitative analysis; §7 Conclusion",
+      "content": "指定部分意図がモデルから無視されたとみられる場合を著者が報告した。既存質問を起点に構成した入力での質問生成・検索実験であり、実利用者の反復対話による意図聞き出しの精度・負担を測定していない。",
+      "source_locator": "§6.2 Search Intent; §7 Discussion; §8 Conclusion",
       "note_type": "Limitation",
       "provenance": {
         "source_id": "SRC-000521",
@@ -830,6 +830,149 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
           "title": "EV-000684"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "異なる時期・時間帯の米国英語のセッション初期クエリ3組（各約500件）を外部判定。Set 1/2は利用者のイベント履歴なし、Set 3は履歴あり。情報型は63.0/61.3/61.5%、資源型は21.7/27.0/25.0%、案内型は15.3/11.7/13.5%と近い周辺分布だった。同じクエリの対応比較や本人ラベルとの一致度の比較ではない。",
+      "source_locator": "§4.2, Table 3, Fig.2, pp.17–18",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000505",
+        "evidence_note": {
+          "title": "行動履歴の有無と粗粒度目標分布",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981ce804ed32cb6131a7d"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "規則分類は語句、クエリ長、検索対象collection、セッション内の位置、検索結果ページの閲覧数等を利用する。クリック自体を分類入力とする記述はなく、結果ページ閲覧を含む事後ログ処理の評価である。初回検索送信時のクエリ文字列単独による評価ではない。",
+      "source_locator": "§4.3 algorithm; §5.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000507",
+        "evidence_note": {
+          "title": "ログ分類の特徴と観測時点",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981828d87fc23af9695b1"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "4次元のクエリ単位一致（カテゴリ次元はJaccard、順序次元は正規化距離に基づく一致）PW-IAA/PW-ASAはtopic .66/.50、modus .82/.74、spatial .95/.86、time .91/.70、平均 .84/.70。κとは別指標で、本文の対応差検定はこの4次元で実施された。",
+      "source_locator": "Comparing Interassessor and Assessor–Searcher Agreement, Table 7, pp.2231–2232",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "title": "本人・外部評価のクエリ単位一致",
+          "notion_url": "https://app.notion.com/p/43ae5855be39818e8dbbff4b28f987c1"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "30分の間隔でセッションを区切った分析で、発行順を見た外部評価者と本人のクエリ単位一致PW-ASAとセッション中の相対位置の相関はτ=.03, p=.16で、有意な相関を検出しなかった。順序情報を取り除いた同一事例の比較ではない。",
+      "source_locator": "Are Some Queries Easier to Classify Than Others? Position of a Query in the Session, p.2233",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "title": "セッション位置の陰性結果",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981d1956dc0ac36070448"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "新トピックの開始群と、直前クエリの再定式化・特殊化・一般化群を比較すると、平均PW-ASAはそれぞれ.66と.76（Welch t=-4.2, p<.0001）だった。既に順序を提示された外部判定を異なるクエリ群で比較した観察結果であり、同一事例への文脈追加の効果を操作したものではない。",
+      "source_locator": "Are Some Queries Easier to Classify Than Others? Type of Query Transition; Table 8, pp.2232–2234",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "title": "直前クエリとの関係による本人一致差",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981dd8198f81e4a8d3bad"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "クエリ語数とPW-ASAには極めて弱い正のKendall相関（τ=.096, p<.001）があった。これはspecificityそのものではなく、本人と外部評価者との一致度との相関である。",
+      "source_locator": "Are Some Queries Easier to Classify Than Others? Length of a Query, p.2232",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "title": "語数と本人一致の弱い関係",
+          "notion_url": "https://app.notion.com/p/43ae5855be39811eb46fff4a1ee5815b"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0056",
+      "content": "本人はプライバシーのため任意のクエリを省略でき、複数タブからの検索が発行順に混ざり得る。前クエリのラベルを初期値として引き継ぐUIによる明白な誤ラベル例も報告された。著者は自己ラベルも内的意図の真値そのものではないと明記し、標本の一般代表性を主張していない。",
+      "source_locator": "Discussion: Methodological Contributions; Limitations of Our Data, pp.2233–2234",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "title": "自己ラベル・セッション観測上の制約",
+          "notion_url": "https://app.notion.com/p/43ae5855be39815aa668d060b3d0ab4c"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0057",
+      "content": "著者は実検索結果画面とマウス軌跡、検索語、次URLを再生し、それらの手掛かりと判断により目標を付与した。これらの観測は分類器の特徴にも含まれる。Sのデータは別の商用検索エンジンの1500万クエリログから同じクエリ文字列の利用者間行動を集約したもので、個人識別子はない。CF等は研究用clientで収集した検索instanceの観測を用いる。accuracyは著者の人手ラベルとの一致である。",
+      "source_locator": "Creating manual ‘truth’ labels; Metrics; Methods Compared, pp.13–14",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000510",
+        "evidence_note": {
+          "title": "人手ラベルへの行動情報の取り込み",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981e99590da06361728e8"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0058",
+      "content": "Task 2ではTask 1のtransactionalをnavigationに再ラベル化した。S 67.87%、CS 70.28%、CF 78.71%、CSIP 79.92%のaccuracyだった。Task 3と異なり、曖昧例から推定された再発見はこの時点では加えていない。",
+      "source_locator": "Specific intent classification tasks; Results, Table 5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000510",
+        "evidence_note": {
+          "title": "取引型を案内型にまとめた二分類",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981bb92b3f3aa0f3bdf72"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0059",
+      "content": "Inquisitiveの約1,500ニュース記事・約19,000読者質問では、読者が選んだspanに基づくSource文とContext、実際の質問をQuestionとし、Llama-3-8B-Instructで参照Questionから部分的Intentを抽出した。最初の100 validation事例でpromptを調整した。Targetは利用せず質問生成のみを評価した。",
+      "source_locator": "§4 Building the Datasets: Inquisitive",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "title": "Inquisitiveの参照質問由来の部分意図",
+          "notion_url": "https://app.notion.com/p/43ae5855be3981c9b4d1f70924d556f0"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0060",
+      "content": "MS MARCO V2のvalidation 10,000クエリをQuestion、関連する正例paragraphをTargetとした。QuestionによるBM25検索で非回答paragraphをSourceとし、Yi-34B-ChatでQuestionをContextとIntentに再定式化して人手確認・補正した。Source/Context/Intentは参照対象に依存するシミュレーション構成である。",
+      "source_locator": "§4 Building the Datasets: MS MARCO",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000521",
+        "evidence_note": {
+          "title": "MS MARCOの参照質問由来の入力生成",
+          "notion_url": "https://app.notion.com/p/43ae5855be398110ad13dad6e535542f"
         }
       }
     }
