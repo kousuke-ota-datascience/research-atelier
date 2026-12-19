@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 1,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "005f2eb5e67bc9abde38fc624e02010a0259c790",
+  "assessment": "17 knowledge unitは大部分のEvidenceを適切に集約しており、代理変数、頻度別の逆転、校正とconfidence、分布シフト、周辺保証、情報価値・質問効果の非同一性を保存する。10_evidenceで指摘した欠落はこの層で直接補完できない。また、E0003の方法論的内容がK0002で失われ、Methodological RQの重要な検証手段の不足につながっている。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "E0003 / K0002, K0010–K0011 → 30_analysis Working Answer §1・§4, J0004/J0008",
+      "evidence": [
+        "E0003（Baan et al. 2024 §§2.3–3.2）は予測正誤に基づく校正と、人間ラベル頻度との分布比較を明示し、複数annotationから推定する比較分布、divergenceやentropy等の評価を採録する。https://aclanthology.org/2024.eacl-short.24.pdf",
+        "K0002は二つの解釈のみを記述し、参照分布の推定と評価の違いを保持しない。K0010はtop confidence、K0011はproper scoring一般論。Working Answer §4は本人の複数選択・保留を認めつつ単一真値log loss・class indicator Brier・ECEを主として提示し、複数同時意図、単一意図についてのラベルのばらつき、第三者集団分布をどの事象・評価ラベルとして区別するかを運用化しない。"
+      ],
+      "impact": "方法論的に中心となる『何の確率を推定・検証するか』の区別が評価設計へ接続されず、本人の個別意図の分布と集団annotation分布の混同を防げない。単一ラベル用評価法を複数同時意図へそのまま適用できない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "20_synthesis",
+        "instruction": "E0003の複数annotationによる参照分布推定、分布比較の評価法と対象construct・限界をK0002等へ保持する。E0004・E0027・E0032等の関連内容も必要な範囲でsynthesisへ保持し、予測分布の生成・校正を区別する。Analysisで単一排他ラベル用のscore、複数annotatorの確率分布適合性、真の複数同時意図の集合/多ラベル評価を区別する。必要な根拠が不足する方法はEvidence stageへ戻すか明示的な未確立のgapとする。"
+      },
+      "finding_id": "F005"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

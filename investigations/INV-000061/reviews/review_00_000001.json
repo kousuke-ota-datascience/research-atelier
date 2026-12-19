@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 1,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "e36ce8b1f8942f38a30dc88209b00118436eee41",
+  "assessment": "RQ-000059の問い・significanceはNotion Research Questionsのbindingと一致する。測定対象（推定時点の検索意図／情報要求）、構成概念、候補空間、確率とスコア、検証、意思決定を分離し、Methodologicalとして評価対象・比較条件・限界を明示している。閉集合・単一ラベルを普遍化しないこと、proxyと本人意図を同一視しないことも明記され、Context内部の実質的矛盾は認めない。必要な修正はfrozen Contextを変更せずに下流で可能。",
+  "findings": [],
+  "verdict": "PASS"
+}

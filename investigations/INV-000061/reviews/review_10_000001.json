@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 1,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "2706358b50336428aed07417c3ae2a7f5eb2b2dc",
+  "assessment": "現行validator through-30 PASS（GitHubで取得した固定commit/treeの事実をgit read adapterに渡しcanonical validatorを実行）。28 Source revisionのcommit/tree/blob照合、46 Evidence NoteのName・Evidence・Location・Note Type・Source relationとsnapshotの照合は一致。原著・公開抄録を独立照合した範囲で、Wang & Agichtein Table 4、Wu et al. Table 1、Larson et al.、Qulac、CLARINET Table 1、CICC Table 2の主要数値は対応する。Song、Yanoは公開抄録で確認。Parsons et al.は書誌・抄録を確認したが本文の直接検証はアクセス制限でできず、EVSIの数理的定義自体への反証はない。以下の原著の重要な制約・定義の欠落は修正を要する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "SRC-000525 / E0022–E0023 → K0008（click pattern entropyの検証と限界）",
+      "evidence": [
+        "10_evidence E0022–E0023はpattern entropyの改善を採録する一方、同じ論文の反例・比較上の欠点を採録していない。",
+        "Duan, Kıcıman & Zhai 2012, §4.2.1 Table 3: synthetic query iではパターンの重なりにより3種類の行動を識別できなかった。§4.2.2 Figs. 2–4: 期間別相関はclick entropy 0.81、pattern entropy 0.68、average entropy 0.54。§5.1でWang & Agichteinと同じ150件の人手ラベルデータを使用。原著 https://timan.cs.illinois.edu/czhai/pub/cikm12-click-pattern.pdf"
+      ],
+      "impact": "直接関連するproxy尺度の識別失敗、時間安定性のtrade-off、および検証データ共有が失われるため、尺度選択・頑健性・独立検証の評価を歪める。単なる精度改善の列挙ではfrozen Contextが要求する反例と比較可能性を満たさない。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "原著の該当箇所から、合成データにおける重複patternの失敗、実ログの時間安定性比較、150件ラベルデータ共有をsource-faithfulにcaptureする。K0008とWorking Answerで、改善の条件・失敗・時間安定性・非独立性を区別して反映する。"
+      },
+      "finding_id": "F001"
+    },
+    {
+      "severity": "Minor",
+      "target": "E0031（ECEの定義）→ K0010",
+      "evidence": [
+        "E0031は『ビンの頻度で重み付けした精度と確信度の差』と記述するが絶対値が明示されていない。",
+        "Guo et al. 2017 §2 Eq. (3): ECE = Σ_m (|B_m|/n) |acc(B_m)−conf(B_m)|。 https://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
+      ],
+      "impact": "符号付き差の加重平均と解釈すると過信・過小確信が相殺され、ECEが0でも各ビンのミスキャリブレーションが大きい場合がある。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "Guoのtop-confidence ECEについて、各ビンの絶対差・頻度重み・範囲・binning依存性を明記する。K0010および校正説明にも正しい定義と対象を保つ。"
+      },
+      "finding_id": "F002"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000533 / E0036 → K0012（Bayes型分解とcredal-set代替）",
+      "evidence": [
+        "E0036は二階確率分布の分解とproper scoring ruleによる一般化だけを採録し、論文が代替表現へ切り替える点を落としている。",
+        "Hofman, Sale & Hüllermeier 2024, §§3.2–3.3, 4: 一般的な二階分布の平均化に対する批判を背景に、Levi agentのcredal set（確率分布の集合）表現とproper scoring rulesによる尺度を提案。https://arxiv.org/pdf/2404.12215"
+      ],
+      "impact": "一般化をBayes事後分布の単なる別スコアと誤解させ得る。またfrozen Contextの『集合・その他の不確実性表現』への重要な方法論的代替が失われる。conformal label setとは異なる構成である。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "提案の実体（credal set/Levi agent、二階確率分布との差、proper scoring rulesによる定義の適用範囲）を原著から補足し、検索意図への直接検証がない旨とともにK0012・Analysisで明示する。"
+      },
+      "finding_id": "F003"
+    },
+    {
+      "severity": "Moderate",
+      "target": "SRC-000355 / E0044–E0046 → K0014 / Working Answer §2–3（conformal集合サイズ・拒否）",
+      "evidence": [
+        "CICC Table 2 IND行の数値そのものは一致する。ただし§4 Metrics Eqs. (8)–(10)は非拒否例mを分母にするcoverage、Single、CQ sizeを定義し、§4 DataのINDはオランダ語の銀行領域。Table 2 captionでは曖昧性のground truthがない。",
+        "同論文§3.2はmarginal CPの集合サイズが入力のhardnessを反映しない可能性を明示。§5 Table 3ではvanilla CICCと専用CICC-OOSを比較し、前者のOOD性能が劣ると報告。https://aclanthology.org/2024.findings-naacl.156.pdf",
+        "E0044–E0046はこれらを保持せず、K0014/Working Answerは集合サイズを候補確認負荷の指標として採用する。"
+      ],
+      "impact": "coverageとサイズの同時報告だけでは入力ごとの残存不確実性指標としての妥当性やOOD検出を保証しない。IND集計条件、拒否の意味・対象領域の限定が薄れる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "10_evidence",
+        "instruction": "Table 2の各指標の分母・INDの領域/言語・Ambのラベル欠如と、原著の集合サイズhardness限界、専用OOS variantの必要性をcaptureする。Synthesis/Analysisで集合サイズを確認負荷の指標と個別不確実性の指標に分け、後者の妥当性は未確立と明記する。"
+      },
+      "finding_id": "F004"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

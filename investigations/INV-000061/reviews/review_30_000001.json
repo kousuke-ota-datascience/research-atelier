@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 1,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "679fb49b6f7a92c40882eaca70d5ceba6e5bdd2d",
+  "assessment": "Methodological profileはfrozen questionに概ね適合する。有限排他的確率分布でのentropy・least confidence・margin、正規化と候補粒度、モデル依存entropy/分散分解、代理指標の構成概念限界、情報価値と検索目的の区別は数学的に概ね妥当で、直接的検索意図の検証不足を明示する。主結論（普遍的単一尺度を採用せず対象・分布・意思決定を分ける）は維持できる。一方、下記のRQ-specific methodological defectは修正が必要。上流findingはno-bypassに従い修復後に再構築する。",
+  "findings": [
+    {
+      "severity": "Moderate",
+      "target": "Working Answer §1, §4（非確率出力とmargin）/ profile.comparators, J0008",
+      "evidence": [
+        "00_context assumptions[0–2]は確率・スコアの意味と尺度の定義/値域/正規化・比較可能性を要求。K0009は確率上のmarginであり、E0038–E0039の対象も確率。",
+        "Working Answer §1は有限排他的網羅的候補の定義からpを確率分布と解釈すると記述。§4は『確率でないスコアの順位はmargin等に使えても』とするが、順位だけから数値差は決まらず、単調変換で順位を保ったまま項目間marginの比較を逆転できる。J0008は尺度一般へ校正を最低条件として記述する。"
+      ],
+      "impact": "非確率スコアを確率と誤認したり、異なるスコアスケールでmarginを比較したりする危険。校正が必要な確率型と、順位や集合サイズ等のヒューリスティック尺度のvalidation要件が混同される。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "有限候補の定義とは別に、推定器出力が非負・総和1の確率表現であること、その予測対象・校正と真の条件付き分布の違いを明示する。ordinal順位とscore差を区別し、非確率marginを使う場合は尺度・変換・候補生成条件を固定して誤り識別等で検証する。probability marginの値域・Bayesリスクの解釈を転用しない。J0008の校正必須条件は確率的解釈を要求する場合に限定し、他の尺度では目的に応じた検証を説明する。"
+      },
+      "finding_id": "F006"
+    },
+    {
+      "severity": "Moderate",
+      "target": "Working Answer §5 / J0007（EVSIの行動集合と方策選択）",
+      "evidence": [
+        "K0015は観測前後それぞれの最適行動による期待損失の差としてEVSIを要約。00_context assumptions[3]は目的・損失・代替行動・情報価値・コストを分けることを要求。",
+        "Working Answer §5はaに提示、複数候補提示、確認質問、保留等を含め、その同じaに対してR(X)=min_a E[L(a,Z)|X]を置いている。確認質問をterminal actionと同列にすると、追加観測の方策および費用がEVSIの外側と内側で混在する。またEVSI>cは質問しない方策との比較を与えるが、複数の質問間の最適化を保証しない。"
+      ],
+      "impact": "判断式を実装した際、質問を二重に評価したり、費用を上回るが別の質問より劣る行動を最適と解釈したりする可能性がある。主結論は維持できるが推奨procedureの定式化が不完全。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "現在情報で停止後に選ぶterminal decision集合Aと、追加観測を取得する質問方策q（応答モデルY_q、費用c_q）を分離する。一段階・固定意図/損失/terminal action集合の場合、停止との比較はEVSI_q−c_q、複数候補では最大正のnet valueの選択と明記する。log lossの一致には真の予測分布を報告可能なactionと条件付き期待値が必要。多段階や意図変化は別の未検証な動的意思決定問題として扱う。"
+      },
+      "finding_id": "F007"
+    }
+  ],
+  "verdict": "FINDINGS"
+}
