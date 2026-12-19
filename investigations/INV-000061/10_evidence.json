@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000061",
   "rq_id": "RQ-000059",
-  "snapshot_at": "2026-12-19T07:03:01.645Z",
+  "snapshot_at": "2026-12-19T08:53:38.181Z",
   "sources": [
     {
       "source_id": "SRC-000336",
@@ -20,7 +20,7 @@
         "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
         "blob_sha": "e3e8107910dc3bdf56f101f26fa85dc21486dd7d"
       },
-      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "accessed_at": "2026-12-19T08:53:38.181Z",
       "notion_url": "https://app.notion.com/p/430e5855be398146a664cceb406d7c69"
     },
     {
@@ -38,7 +38,7 @@
         "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
         "blob_sha": "d5e63d222b29a18b26ba9392388e7c63c5afcdc5"
       },
-      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "accessed_at": "2026-12-19T08:53:38.181Z",
       "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a"
     },
     {
@@ -146,7 +146,7 @@
         "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
         "blob_sha": "958c7acdf6470aadf3581d8f72b0483ca39a2f90"
       },
-      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "accessed_at": "2026-12-19T08:53:38.181Z",
       "notion_url": "https://app.notion.com/p/43be5855be398162acb6dcfd80fff926"
     },
     {
@@ -191,7 +191,7 @@
         "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
         "blob_sha": "effdb91b5bfbbbb9e81619ed10adc43bffdc6a7f"
       },
-      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "accessed_at": "2026-12-19T08:53:38.181Z",
       "notion_url": "https://app.notion.com/p/43be5855be3981529f7eec1e78bcfb42"
     },
     {
@@ -218,7 +218,7 @@
         "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
         "blob_sha": "3682edd2aae78a32add50737b99cdbd0f8ea2537"
       },
-      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "accessed_at": "2026-12-19T08:53:38.181Z",
       "notion_url": "https://app.notion.com/p/43be5855be3981f2af4bc841d2fe4c2d"
     },
     {
@@ -651,8 +651,8 @@
     },
     {
       "evidence_id": "E0031",
-      "content": "confidence calibrationは、モデルの予測確信度とその予測が正しい経験的確率の一致を目的とする。ECEは確信度ビンの頻度で重み付けした精度と確信度の差である。",
-      "source_locator": "§2",
+      "content": "confidence calibrationは最上位予測クラスの確信度sとその予測の条件付き正解率の一致を目標とする。ECEは確信度のM個の等幅ビンB_mについて、各ビンの正解率accと平均確信度confの絶対差を標本頻度 |B_m|/n で加重平均する（空ビンの寄与は0）。確率を0–1で表すと値域は0–1。ビン数・境界に依存する集約指標で、符号付き差ではない。",
+      "source_locator": "§2, Eqs. (1)–(3)",
       "note_type": "Definition",
       "provenance": {
         "source_id": "SRC-000530",
@@ -820,8 +820,8 @@
     },
     {
       "evidence_id": "E0044",
-      "content": "CICCは分類器のnonconformity scoreと校正標本から意図候補集合を構成し、単一候補なら分類、複数候補なら確認質問、範囲外を別途検出する。",
-      "source_locator": "§3.1–3.2",
+      "content": "CICCは分類器のnonconformity scoreと校正標本から候補集合を構成する。Algorithm 1は単一候補を直接分類し、集合サイズが閾値thを超えると曖昧応答を返し、それ以外は確認質問を生成する。§4 Eq. (7)のAmbの条件はサイズがth以上と記載され、境界の表現が一致しない。範囲外検出は別の校正設定で最適化する拡張（CICC-OOS）として扱う。",
+      "source_locator": "§3.1–3.3; Algorithm 1; §3.4",
       "note_type": "Method",
       "provenance": {
         "source_id": "SRC-000355",
@@ -854,6 +854,123 @@
         "evidence_note": {
           "notion_url": "https://app.notion.com/p/43be5855be3981ec95dbc9e46d5666a6",
           "title": "EV-001556"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0047",
+      "content": "合成クエリiでは3種のクリックパターンがあり、中間パターン（文書3–8）が他の二つ（1–5と6–10）に重複したため、アルゴリズムが3種すべてを識別できず、中間からの例を他のパターンとして扱った。",
+      "source_locator": "§4.2.1, Table 3 (synthetic query i)",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000525",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ce9d5cc38a5f7e2e88",
+          "title": "EV-001557"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0048",
+      "content": "ランダムに選んだ5,000クエリのログを期間で二分して算出した指標値間の相関はclick entropy 0.81、pattern entropy 0.68、average entropy 0.54。著者らは前二者の時間安定性を評価したが、時事的なクエリでは期間間の変動も生じた。",
+      "source_locator": "§4.2.2, Figs. 2–4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000525",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398111bd91d214675839de",
+          "title": "EV-001558"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0049",
+      "content": "Wang & Agichtein (2010) と同一の人手3分類150クエリ（κ=0.77、2006年MSNログ）を使用し、明確／曖昧の二値ロジスティック回帰・10分割交差検証を行った。基準clk-entの精度0.77にpattern entropyを加えて0.81、average entropyを加えて0.78、双方で0.79。曖昧クラスの再現率はそれぞれ0.07、0.21、0.20、0.19と低い。",
+      "source_locator": "§5.1–5.2, Table 5",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000525",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981c1a570fd30b99662cb",
+          "title": "EV-001559"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0050",
+      "content": "Bayesian agentは仮説空間の事後分布から確率分布上の二階確率を得る。Levi agentは候補仮説集合の像として一次予測分布の集合C（credal set）を保持し、各分布への二階確率重みを要求しない。著者らは一様分布と無知の区別や事前分布設定の困難を指摘する。",
+      "source_locator": "§2.3–2.4, §§3.2–3.3",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000533",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398126930de9e2f7f331ac",
+          "title": "EV-001560"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0051",
+      "content": "proper scoring ruleに対応する損失ℓにより、真の分布を報告した期待損失Hℓと、誤った分布を報告したときの超過損失Dℓを定義する。二階確率ではAU=E[Hℓ]、EU=独立に抽出した二分布間のDℓの期待値。credal setではAUの下・上限をC上のHℓのinf・sup、EUをC内の最大Dℓと定める。log lossではentropy・KL、Brierでは二乗距離となる。実証的検討は今後の課題とする。",
+      "source_locator": "§4.1 Eq. (12), Table 1; §4.2, Table 2; §5",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000533",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981cb9056f56839b1e519",
+          "title": "EV-001561"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0052",
+      "content": "INDはオランダ語の銀行業務領域の実データ（約2万件、61意図）。Ambは全テスト例nのうち集合サイズが閾値以上の割合。Cov（真ラベル包含）、Single（集合サイズ1）、CQ size（候補数平均）は本文上は非拒否例mを分母に定義する。Table 2 captionは真の曖昧性ラベルがないことを明記する。",
+      "source_locator": "§4 Data, Table 1; Metrics Eqs. (7)–(10); Table 2 caption",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39810cae00facb030e9728",
+          "title": "EV-001562"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0053",
+      "content": "marginal conformal predictionは平均候補集合サイズが小さい利点があるが、著者らは個別入力の難しさを集合サイズが反映しない場合があると指摘する。adaptive法は不確実性が高い場合に大きな集合を返すことを狙うが、平均サイズとのtrade-offがあり、実験のadaptivity評価は混合した結果だった。",
+      "source_locator": "§3.1 (marginal vs adaptive CP); §5 Figure 2",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39810ebce5eda24f4b6d69",
+          "title": "EV-001563"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0054",
+      "content": "OOS例を校正用に用いてαと集合サイズ閾値をF1最適化するCICC-OOSを別に評価した。C150-OOSで通常CICCのF1 0.07、AUROC 0.88に対しCICC-OOSは0.91、0.97、B77-OOSは0.76、0.92から0.90、0.97となった。専用設定を通常の対話ループに適用すると確認質問が多く大きくなり得ると著者らは述べる。",
+      "source_locator": "§3.4; §5 Table 3",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981a0b785ddf9b3d76a92",
+          "title": "EV-001564"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0055",
+      "content": "著者らは予測の正誤と最大予測確率の対応を集団的に検証するconfidence calibrationと、各入力への複数人のannotationから推定したラベル頻度分布を予測分布と比較する方法（KL・JS divergence、total variation、entropy等）を区別する。二つを一つの予測分布に担わせることを限界とし、分離された表現を推奨した。",
+      "source_locator": "§2.2–2.3; §4; Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ac889be7bf7a87a54b",
+          "title": "EV-001565"
         }
       }
     }
