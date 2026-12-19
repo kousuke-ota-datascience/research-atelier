@@ -3,7 +3,7 @@
   "artifact_type": "20_synthesis",
   "investigation_id": "INV-000061",
   "rq_id": "RQ-000059",
-  "synthesized_at": "2026-12-19T07:02:38.260Z",
+  "synthesized_at": "2026-12-19T07:03:15.201Z",
   "knowledge_units": [
     {
       "knowledge_unit_id": "K0001",
@@ -136,14 +136,14 @@
     },
     {
       "knowledge_unit_id": "K0014",
-      "statement": "split conformal predictionは交換可能性下の周辺coverageを制御する候補集合を返す。CICCは集合の複数候補を確認質問に用い、CLINC150 INDでcoverage 0.91、単一候補割合0.25、質問内平均候補3.46と報告する。",
+      "statement": "split conformal predictionは交換可能性下の周辺coverageを制御する候補集合を返す。CICCは集合の複数候補を確認質問に用い、IND設定では非拒否例でcoverage 0.91、単一候補割合0.25、平均候補サイズ3.46を報告し、全例の0.11を曖昧として拒否した。",
       "evidence_refs": [
         "E0044",
         "E0045",
         "E0046"
       ],
       "qualifiers": [
-        "周辺coverageであり、個別例に真意図が含まれる確率の保証ではない。"
+        "周辺coverageの定理と、非拒否例で報告した経験coverageを区別する。個別例や拒否後の条件付きcoverageの保証ではない。"
       ]
     },
     {
