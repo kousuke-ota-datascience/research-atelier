@@ -3,7 +3,7 @@
   "artifact_type": "10_evidence",
   "investigation_id": "INV-000061",
   "rq_id": "RQ-000059",
-  "snapshot_at": "2026-12-19T07:01:49.255Z",
+  "snapshot_at": "2026-12-19T07:03:01.645Z",
   "sources": [
     {
       "source_id": "SRC-000336",
@@ -846,7 +846,7 @@
     },
     {
       "evidence_id": "E0046",
-      "content": "七つの意図認識データセットによる評価でCLINC150 INDのcoverage 0.91（設定0.90）、単一意図予測割合0.25、確認質問の平均候補数3.46を報告している。",
+      "content": "七つの意図認識データセットの比較でIND設定（CLINC150-IDとは別行）のCICCは、拒否しなかった例でcoverage 0.91（設定0.90）、単一候補予測割合0.25、報告された平均候補サイズ3.46であり、全例中の曖昧としての拒否率は0.11であった。",
       "source_locator": "Table 2",
       "note_type": "Result",
       "provenance": {
