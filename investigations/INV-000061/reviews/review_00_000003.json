@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 3,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "e36ce8b1f8942f38a30dc88209b00118436eee41",
+  "assessment": "frozen ContextはReview 000001・000002と同じblob e36ce8b1f8942f38a30dc88209b00118436eee41。RQ-000059の質問、MethodologicalのQuestion Type、比較可能な尺度・検証・意思決定への接続を求めるscope/assumptions、include/excludeは一貫する。本人意図・人間集団の頻度・代理指標を同一視せず、非排他的・未知意図への対応、根拠不足の明示を要求する点も妥当。今回の修正はContextを変更せずに完了でき、semantic defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

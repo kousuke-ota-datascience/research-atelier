@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 3,
+  "layer": "10_evidence",
+  "review_kind": "source_evidence_note_to_10_evidence",
+  "target_blob_sha": "d1c09783e42dfa42a1628eb48d5a2dfc6cee946c",
+  "assessment": "10_evidenceはReview 000002のtargetとbyte-identical（d1c09783e42dfa42a1628eb48d5a2dfc6cee946c）。28件のSource revisionのcommit/path/blobをGit上で再確認し、55件のNotion Evidence NoteのName、Note Type、Location、Evidence本文、Source relationをsnapshotと再照合して一致を確認（Notion Markdownの文字escapeを除く）。Review 000001 F001–F004およびF005に関する補足は前回の原著照合済みの状態を維持し、Duanの失敗・安定性・非独立性、ECEの定義、Hofmanの二階分布とcredal set、CICCの測定分母・hardness・専用OOS設定、Baanの参照分布評価条件を保持している。今回はSource/Evidence content自体の再captureは行われておらず、原著との照合はReview 000001/000002の検証記録を利用した。Parsonsらの原著全文へのアクセス制約は残る。現在の修正に伴う新規のEvidence-faithfulness defectや前回Findingの再発は認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

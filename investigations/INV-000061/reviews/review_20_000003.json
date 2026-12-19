@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 3,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "a4568f8281d03a5d1d69ad682a0de0498a269cb6",
+  "assessment": "20_synthesisはReview 000002のtargetとbyte-identical（a4568f8281d03a5d1d69ad682a0de0498a269cb6）。全17 knowledge unitと根拠参照は不変。K0008/K0010/K0012/K0014の前回修正、K0002/K0003の本人・annotator頻度・同時意図の区別、K0009の確率に基づくleast confidence/margin、K0011のproper scoring、K0015の期待損失・情報価値の支持境界を再確認。変更されたAnalysisの§2は、K0009にある確率尺度の定義とfrozen Contextの要求に基づく0–1損失の数理的帰結であって、新たにSourceの経験的claimを上流を迂回して追加したものではない。前回確保されたqualification/limitationは保持され、新規のsemantic defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

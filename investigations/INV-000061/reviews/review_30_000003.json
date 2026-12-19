@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 3,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "69b1b77bfd5a5cca4014c13c7039146806df82fe",
+  "assessment": "Review 000002 F001は解消。Git差分はanalyzed_at更新とWorking Answer §2のleast confidenceの段落のみで、他の本文・profile・judgments・根拠参照・limitationsは不変。独立に0–1損失の数式を確認した。U(x)=1−max pとBayes条件付きリスクR_B(x)=1−max Pの等値の必要十分条件はmax p=max Pであり、p=Pは十分条件に過ぎない。モデルが選択するẑについて実際の条件付き誤選択確率は1−P(ẑ|x)で、Uとの一致の必要十分条件はP(ẑ|x)=max p、Bayes最適性の必要十分条件はẑ∈argmax P。本文はこれら三つを明示的に区別した。P=(0.60,0.30,0.10)、p=(0.60,0.25,0.15)の第1候補選択は3量0.40、p=(0.25,0.60,0.15)の第2候補選択はU=R_B=0.40かつ実際の誤選択確率0.70となり、二つの反例の計算は正しい。top-confidenceの集団校正では個別入力条件確率・数値一致・Bayes最適性を保証しないという限定も適切。前回のF001のrepair方向をすべて満たし、Review 000001 F001–F007の修正に回帰はない。Methodologicalな主結論（普遍的単一尺度でなく測定対象・予測の妥当性・意思決定を分離、出力表現と目的に応じた尺度選択）はfrozen ContextとSynthesisに整合し、検索意図に固有の実証的未確立事項や閾値・損失・質問方策の制約を保持する。追加修正の必要なsemantic defectを認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
