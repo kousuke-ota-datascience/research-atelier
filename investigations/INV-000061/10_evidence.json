@@ -1,0 +1,861 @@
+{
+  "schema_version": "2.1.0",
+  "artifact_type": "10_evidence",
+  "investigation_id": "INV-000061",
+  "rq_id": "RQ-000059",
+  "snapshot_at": "2026-12-19T07:01:49.255Z",
+  "sources": [
+    {
+      "source_id": "SRC-000336",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "cb8397b8efe65013cd688548d91503ae93ac21e4"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/42ae5855be3981dda1acec64a0e85b5f"
+    },
+    {
+      "source_id": "SRC-000355",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "e3e8107910dc3bdf56f101f26fa85dc21486dd7d"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/430e5855be398146a664cceb406d7c69"
+    },
+    {
+      "source_id": "SRC-000449",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "7817014a96cc40433dffd828f357928cfc9deead"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981989798e4237f92b08c"
+    },
+    {
+      "source_id": "SRC-000458",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "d5e63d222b29a18b26ba9392388e7c63c5afcdc5"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/439e5855be39816f87acf856adbde94a"
+    },
+    {
+      "source_id": "SRC-000462",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "d244761971e48603837b7beb27ca873b3539c345"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/439e5855be3981d7b506fd38139c90f9"
+    },
+    {
+      "source_id": "SRC-000504",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "627436b23ae310ad569a09e328680b84cac36544"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398188a740e30901362367"
+    },
+    {
+      "source_id": "SRC-000505",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "6c2a19624240bd1529c271f9cfaa77a0ec985c2e"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981709e67ce928a7af8d9"
+    },
+    {
+      "source_id": "SRC-000507",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "49bcb3f2f7d2f0d8585a626927ce9438e558e515"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be398165923bd181417ecc3c"
+    },
+    {
+      "source_id": "SRC-000508",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "fbe25dfb6c6c8a42274e8323c70b09318deaf231"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981158036defbed8f6993"
+    },
+    {
+      "source_id": "SRC-000509",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "77843e525021a5fd2c0b5776a6801b184bca5dd2"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981319af8d09950e1fdf4"
+    },
+    {
+      "source_id": "SRC-000513",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "bd332d16bab204a1f742c8a1d814b3cfb6b0bc55"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981a4940ddb43dd60e648"
+    },
+    {
+      "source_id": "SRC-000514",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "186b0318b6497435d2755a6876d0b64ee59fb904"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981bcb20ffedaccb38152"
+    },
+    {
+      "source_id": "SRC-000519",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "25955f6a37937798b1dcbf36bdb32baf3c07c611"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be3981149ac4de941babc4c7"
+    },
+    {
+      "source_id": "SRC-000520",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "ea9ee01054d0e589bf2241b8f0043869ccf842fb"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43ae5855be39813399f4c2c94b9dddae"
+    },
+    {
+      "source_id": "SRC-000524",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "7d727fdd786f7dafca8293031263e1b9901ddca8"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be398155b646c1b531b5b343"
+    },
+    {
+      "source_id": "SRC-000525",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "958c7acdf6470aadf3581d8f72b0483ca39a2f90"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be398162acb6dcfd80fff926"
+    },
+    {
+      "source_id": "SRC-000526",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "37582ac7f7aa2647e7623f00a400d0dd1e205d31"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be39810f9165f9b71f3a6475"
+    },
+    {
+      "source_id": "SRC-000527",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "fc92e34fb71b3bc2456ae75f82bc868a6f36d8fa"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981658be8d65227af7556"
+    },
+    {
+      "source_id": "SRC-000528",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "6dd48d31cedc372efa8744e59785e9787010c26b"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981789d38f678d002c424"
+    },
+    {
+      "source_id": "SRC-000529",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "220ed03e3386eb3fe89878e37431d6c05f3b646f"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be398128a600c448a3e7ac8a"
+    },
+    {
+      "source_id": "SRC-000530",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "effdb91b5bfbbbb9e81619ed10adc43bffdc6a7f"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981529f7eec1e78bcfb42"
+    },
+    {
+      "source_id": "SRC-000531",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "9c7be7cc6ec6f8c20cb94efa903d94babf4ec6d2"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be39815c8c88de98b19b936b"
+    },
+    {
+      "source_id": "SRC-000532",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "6627bf35e9d87718588d2185bb8f8a9e09300c4d"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be39813b9f12c5f0e7375001"
+    },
+    {
+      "source_id": "SRC-000533",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "3682edd2aae78a32add50737b99cdbd0f8ea2537"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981f2af4bc841d2fe4c2d"
+    },
+    {
+      "source_id": "SRC-000534",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "997dc9f716bdc4549528889ed10248479e59d676"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981b8aebade2746e517bc"
+    },
+    {
+      "source_id": "SRC-000535",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "da20522d363f2e99545966bb8b67b31db53c5ecb"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be398161b087d1e32cbdd44b"
+    },
+    {
+      "source_id": "SRC-000536",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "88fb9ec00f7770ce238b09afddd8b020bec43f2a"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981a9860dc0b9306cac98"
+    },
+    {
+      "source_id": "SRC-000537",
+      "source_revision": {
+        "commit_sha": "1477f6f3360e081ecd707749a928445b6f2376f6",
+        "blob_sha": "64627ba952efe005daa75224dba064d65416fd80"
+      },
+      "accessed_at": "2026-12-19T07:01:49.255Z",
+      "notion_url": "https://app.notion.com/p/43be5855be3981efb596c3b1f0d682ef"
+    }
+  ],
+  "evidence_items": [
+    {
+      "evidence_id": "E0001",
+      "content": "有限個の事象に確率 p_i が付与される場合、ShannonはH=-K Σ_i p_i log p_iという形式を導出し、情報・選択・不確実性の尺度とする。Kを単位選択として扱う。",
+      "source_locator": "§6, Theorem 2; entropyの諸性質",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398195a4e1ef31ca8ccb1a",
+          "title": "EV-001308"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0002",
+      "content": "有限候補数nの下で、確率が一つの事象に集中すればH=0、一様分布p_i=1/nでHは最大となる。また、選択を段階的に分解した場合、全体のHは先の選択のHと条件付きHの加重平均として表現される。",
+      "source_locator": "§6, entropyの性質 1–4",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000449",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398184b440d11498247a47",
+          "title": "EV-001309"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0003",
+      "content": "予測分布にはモデルの将来の誤りに関する不確実性と、集団の人間ラベル頻度に関する不確実性という二つの解釈があると論じる。後者の評価には複数annotationで推定した人間分布との統計的divergenceやentropy等の比較を挙げる。",
+      "source_locator": "§2.4; §3.1–3.2",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000458",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be398198a136edbd473a5ae7",
+          "title": "EV-001326"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0004",
+      "content": "有限離散分布からの標本に対する経験頻度のplug-in entropyは一般に偏りを持ち、とりわけ候補数に比べ標本が少ない場合、未観測候補などのため推定が難しくなる。",
+      "source_locator": "Abstract; §§2–3, bias of entropy estimators",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000462",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/439e5855be3981e4ab1fd810b251e86f",
+          "title": "EV-001336"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0005",
+      "content": "Web検索の目的を、目的のサイトに到達する navigational、話題について情報を得る informational、Webを介した活動を行う transactional に区分した。",
+      "source_locator": "§3 A taxonomy of web search",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000504",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981768a4ae7786ec1a482",
+          "title": "EV-001475"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0006",
+      "content": "著者らはクエリ、提示された結果、クリック、追加行動を参照して目標を判定したが、目標を確実に知るには本人に尋ねる必要があると述べる。",
+      "source_locator": "§4.1 Determining the goal of a search",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000505",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a4b48ace2a4891e6e1",
+          "title": "EV-001478"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0007",
+      "content": "著者は規則分類と人手合意の不一致例を検討し、手動分類が正しく各クエリに単一の意図があるという評価上の仮定のもとで、約25%のクエリは曖昧または複数意図を持ち得ると解釈し、確率的分類を提案した。25.8%は分類間の不一致率であり、検索者本人の曖昧性・複数意図の実測割合ではない。",
+      "source_locator": "§5.3 Table 5; §6 Discussion",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000507",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981e5aeb0c8ef2b402f0a",
+          "title": "EV-001482"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0008",
+      "content": "7次元はtopic、action type（情報・案内・取引）、modus（テキスト・地図・画像・動画等）、source authority sensitivity、location sensitivity、time sensitivity、specificity。後四者は4段階順序尺度であり、前三つの感応度は適合性が権威・場所・時点にどの程度依存するか（値や範囲そのものではない）、specificityは具体的な事実を求める程度を表す。",
+      "source_locator": "§3; Table 1",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000508",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be39811c94fddce3717e8311",
+          "title": "EV-001483"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0009",
+      "content": "研究者・博士課程学生を中心とした11名が過去48時間の自身の検索をラベル付けする方式で、605クエリを収集した。複数選択や回答しない選択も認めた。",
+      "source_locator": "§4 Data collection; §5 Results",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000508",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981748f3fe9263ec72924",
+          "title": "EV-001484"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0010",
+      "content": "第三者間一致（reliability）と第三者・本人一致（validity）を分離した。11名の学術研究者等が過去48時間の自身の605クエリを自己ラベル化。4名の著者が外部評価者として各クエリを少なくとも2名で判定し、本人と同じ発行順を提示されたが、順序以外の明示的文脈は提供されなかった。",
+      "source_locator": "Experiments: Collecting Searchers’ Annotations; Collecting Labels From External Assessors, pp.2228–2229",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981a48268d99eb4479b7c",
+          "title": "EV-001486"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0011",
+      "content": "7次元中κによる第三者間信頼性が認められたのはtopic、modus、spatial sensitivity、time sensitivityの4次元、本人との一致で妥当とされたのはtopicとspatial sensitivityの2次元。抄録は全次元について差が有意と述べるが、本文Table 7のper-query agreementのペア比較は信頼性のある4次元に限定され、各次元でp<0.0001であった。",
+      "source_locator": "Results: Reliability/Validity; Comparing Interassessor and Assessor–Searcher Agreement, Tables 4–5, 7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000509",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981558e60e8ff5abc1353",
+          "title": "EV-001487"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0012",
+      "content": "行動変動と意図の変動には関連があるが、検索結果の品質やタスクなども行動の変動に影響し得ると報告した。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000513",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981779103fc5f868e6cff",
+          "title": "EV-001496"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0013",
+      "content": "クリックは適合性の情報を含むが偏りがある。著者らはクリックから絶対的な適合性判断を読むより、結果間の相対的な選好を導く方が平均的には正確であると報告した。",
+      "source_locator": "Abstract; Results",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000514",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be398193be55e604ec8a8e1d",
+          "title": "EV-001498"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0014",
+      "content": "データは候補応答への集約されたクリック信号と明確化パネル等の品質評価を含む。各検索者の意図の本人申告や個人単位のセッション情報を提供するデータではない。",
+      "source_locator": "§6 Conclusion and limitations; Abstract",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000519",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981baab5ed4037acae8c4",
+          "title": "EV-001507"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0015",
+      "content": "同じクエリ・質問・候補応答で隣接候補の提示位置が変わるログを用いた分析で、候補へのクリックには位置・提示バイアスがあると報告した。",
+      "source_locator": "§4 Click Bias",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000520",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43ae5855be3981dbb778c7f5284c0483",
+          "title": "EV-001509"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0016",
+      "content": "Qulac-Tで文書検索MRR・P@1はOriginalQueryが0.2715・0.1842、NeuQSが0.3625・0.2664。Qulac-FのNeuQSは0.3641・0.2682。表ではNeuQSの全比較ベースラインに対する有意差をp<0.001とする。",
+      "source_locator": "§6.2, Table 3, PDF p.7",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981aaa85be7fdbeb27637",
+          "title": "EV-000681"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0017",
+      "content": "NeuQSと原クエリのMRR比較ではファセットの45%で改善し19%で悪化した。著者は回答に追加情報があっても文書との語彙不一致で順位が悪化する例、無関係な質問に否定回答だけが返る失敗例を示す。",
+      "source_locator": "§6.2, Impact of clarifying questions on facets; Table 4, PDF pp.8–9",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be398168a64dcab7f1a8634e",
+          "title": "EV-000683"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0018",
+      "content": "Qulacは実対話を収集したものではなく、単一質問・回答を基礎にする。候補質問の品質は参照した商用検索結果の多様性に依存し得る。著者は対話ターン数を固定しており、信頼度による停止判断は今後の課題とする。",
+      "source_locator": "§7 Limitations and Future Work, PDF p.9",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000336",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/42ae5855be3981938290eb41fec36651",
+          "title": "EV-000684"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0019",
+      "content": "クエリ単位のクリック先分布のエントロピーと個人ごとのクリック分布のエントロピーの平均を区別し、情報型クエリと曖昧クエリの判別に利用する。",
+      "source_locator": "§3–4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000524",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981aca3c3d995535ce28f",
+          "title": "EV-001529"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0020",
+      "content": "低頻度群のSVM精度は個人単位エントロピーを含む場合0.79、除く場合0.68。高頻度群・中頻度群では除いた場合の精度の方が高い。",
+      "source_locator": "Table 4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000524",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398148a58ae5fa72474bee",
+          "title": "EV-001530"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0021",
+      "content": "集約クリック分散が大きくても広い情報探索と複数の意図の両方に整合する。手動の不明確ラベルと比較した場合も個人単位エントロピーの追加効果は分類器に依存する。",
+      "source_locator": "§5, Table 6",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000524",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39816ab22ed29c3e59d3fa",
+          "title": "EV-001531"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0022",
+      "content": "クリック文書の集合・分布からユーザ間で共有されるクリックパターンを推定し、クエリに対するパターンの分布を構成する。",
+      "source_locator": "§3–4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000525",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981d49ca7cd9a5a9eb8a0",
+          "title": "EV-001532"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0023",
+      "content": "著者らはクリックパターンへのエントロピー適用で、クリック文書単位のエントロピーより高再現率の情報要求と複数のナビゲーション意図を区別しやすくなると報告している。",
+      "source_locator": "§5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000525",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981cfafe6e686659e83a2",
+          "title": "EV-001533"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0024",
+      "content": "クリックまたはセッション特徴単独より上位検索文書を用いるモデルが良く、これらを組み合わせたモデルで86%の精度を報告している。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000526",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ddaeabecb985936b2c",
+          "title": "EV-001534"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0025",
+      "content": "クリック文書を一意のカテゴリとして数える方式では文書間類似性を無視するため、トピック分布を用いるクエリ曖昧性尺度を提案した。",
+      "source_locator": "Abstract",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000527",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398148abc7c3f83a514b8b",
+          "title": "EV-001535"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0026",
+      "content": "EC検索ログと人間判断による評価で提案法の改善を報告している。ただし公開抄録では詳細な効果量を確認できない。",
+      "source_locator": "Abstract",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000527",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39815cb214f42801b9991d",
+          "title": "EV-001536"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0027",
+      "content": "MC dropoutで複数予測を得る近似を使い、最大softmax確率と予測エントロピーによる領域外検出を評価した。",
+      "source_locator": "§3",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000528",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ba8018fb551bb7813a",
+          "title": "EV-001537"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0028",
+      "content": "CLINC FullのBERTで最大softmax確率によるOOD F1が52.79から71.25、エントロピーによるOOD F1が68.97から72.85へ改善した。",
+      "source_locator": "Table 1",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000528",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398110acdbd8550d1894bf",
+          "title": "EV-001538"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0029",
+      "content": "CLINCは10領域150の定義済み意図に属する22,500件と範囲外1,200件の発話を含む。",
+      "source_locator": "§3",
+      "note_type": "Data",
+      "provenance": {
+        "source_id": "SRC-000529",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398159877dce753885f36a",
+          "title": "EV-001539"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0030",
+      "content": "定義済み意図の分類では高精度のモデルでも範囲外予測に困難が残り、範囲外例を用いるモデルでも最良の範囲外再現率は66%と報告された。",
+      "source_locator": "§5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000529",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398137b3cad8787f477fc2",
+          "title": "EV-001540"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0031",
+      "content": "confidence calibrationは、モデルの予測確信度とその予測が正しい経験的確率の一致を目的とする。ECEは確信度ビンの頻度で重み付けした精度と確信度の差である。",
+      "source_locator": "§2",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000530",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981409049e72d61aefc93",
+          "title": "EV-001541"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0032",
+      "content": "temperature scalingは正のスカラーTでlogitを割る後処理で、最大クラスの予測を変えずに確率の確信度を調整する。",
+      "source_locator": "§4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000530",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ce9d43f767ee5ab5ee",
+          "title": "EV-001542"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0033",
+      "content": "実験対象でtemperature scalingはしばしば有効であったが、対象データとモデルに依存する。",
+      "source_locator": "§5",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000530",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981c3916fefb68bbdb720",
+          "title": "EV-001543"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0034",
+      "content": "データ分布の変化に伴い予測精度および校正品質が低下し、IID検証時のよい校正はシフト下のよい校正を保証しない。モデル平均化手法は比較対象でしばしば強かった。",
+      "source_locator": "Abstract; §3–4",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000531",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be398119b204fd343d7ef97a",
+          "title": "EV-001544"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0035",
+      "content": "条件付きエントロピーと相互情報量によるaleatoric・epistemic不確実性の一般的分解には、期待される尺度の性質に照らした問題が残ると指摘する。",
+      "source_locator": "Abstract",
+      "note_type": "Counterargument",
+      "provenance": {
+        "source_id": "SRC-000532",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39814bac10e2f86d0b818a",
+          "title": "EV-001545"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0036",
+      "content": "二階の確率分布を用いるBayes分類における条件付きエントロピーと相互情報量の分解を整理し、proper scoring ruleによる一般化を提案する。",
+      "source_locator": "§3–4",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000533",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39812c80b2f853cf941407",
+          "title": "EV-001546"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0037",
+      "content": "strictly proper scoring ruleでは真の分布を報告したとき期待スコアが一意に最適になる。対数スコアと二次スコアは代表例である。",
+      "source_locator": "§2",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000534",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39812b83e5e2f6ccabd0f3",
+          "title": "EV-001547"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0038",
+      "content": "least confidenceは1−最大クラス確率、margin samplingは上位2クラスの確率差が小さい対象、entropy samplingはクラス分布のエントロピーが大きい対象を優先する。",
+      "source_locator": "§3.1",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000535",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ef9976d7b1c531e943",
+          "title": "EV-001548"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0039",
+      "content": "二値分類で選択の順序は一致するが、多クラスでは異なる。どれが有効かは利用目的・データに依存する。",
+      "source_locator": "§3.1",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000535",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39812c9a25cc8bc855144e",
+          "title": "EV-001549"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0040",
+      "content": "観測前後それぞれで期待損失を最小にする行動を求め、その損失差の期待値で標本情報の価値EVSIを定義する。",
+      "source_locator": "§2.1",
+      "note_type": "Definition",
+      "provenance": {
+        "source_id": "SRC-000536",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981028332ea1f53211ad9",
+          "title": "EV-001550"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0041",
+      "content": "対象書籍の検索における確認質問を、候補分布に対する期待情報利得等と、検索へ直接最適化した方式によって比較した。",
+      "source_locator": "§3–4",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000537",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981278ad6cfc9f4ae6ef5",
+          "title": "EV-001551"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0042",
+      "content": "10ターン設定でCLARINET deltaのretrieval rate 0.5853、MRR 0.6590に対し、EIGは0.4893、0.5709。KL方式の累積指標0.7766はdeltaの0.7640を上回る。",
+      "source_locator": "Table 1",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000537",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39819fa0c6eed64273cdf9",
+          "title": "EV-001552"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0043",
+      "content": "実ユーザとの対話評価を実施せずシミュレータを利用しており、模擬応答の誤りが連鎖する可能性がある。",
+      "source_locator": "Limitations",
+      "note_type": "Limitation",
+      "provenance": {
+        "source_id": "SRC-000537",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be39816280fbececf5e9c622",
+          "title": "EV-001553"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0044",
+      "content": "CICCは分類器のnonconformity scoreと校正標本から意図候補集合を構成し、単一候補なら分類、複数候補なら確認質問、範囲外を別途検出する。",
+      "source_locator": "§3.1–3.2",
+      "note_type": "Method",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981e7b779ff143fd47e83",
+          "title": "EV-001554"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0045",
+      "content": "交換可能性を仮定したsplit conformal predictionでは、新規例の真の意図が集合に含まれる周辺確率を所定の水準以上にする。個別例や各クラスの条件付き保証とは異なる。",
+      "source_locator": "§3, conformal prediction",
+      "note_type": "Theory",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981299d98c093385f9241",
+          "title": "EV-001555"
+        }
+      }
+    },
+    {
+      "evidence_id": "E0046",
+      "content": "七つの意図認識データセットによる評価でCLINC150 INDのcoverage 0.91（設定0.90）、単一意図予測割合0.25、確認質問の平均候補数3.46を報告している。",
+      "source_locator": "Table 2",
+      "note_type": "Result",
+      "provenance": {
+        "source_id": "SRC-000355",
+        "evidence_note": {
+          "notion_url": "https://app.notion.com/p/43be5855be3981ec95dbc9e46d5666a6",
+          "title": "EV-001556"
+        }
+      }
+    }
+  ]
+}
