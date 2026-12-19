@@ -3,7 +3,7 @@
   "artifact_type": "20_synthesis",
   "investigation_id": "INV-000061",
   "rq_id": "RQ-000059",
-  "synthesized_at": "2026-12-19T07:03:15.201Z",
+  "synthesized_at": "2026-12-19T08:54:38.269Z",
   "knowledge_units": [
     {
       "knowledge_unit_id": "K0001",
@@ -18,16 +18,21 @@
     },
     {
       "knowledge_unit_id": "K0002",
-      "statement": "モデルの誤りの見込みと母集団の人間ラベル頻度は、予測分布の異なる解釈である。",
+      "statement": "予測正誤に関するconfidence calibration（複数入力で最上位予測の確信度と正解率の対応を検証）と、人間ラベル頻度に関する分布適合性（同じ入力に複数annotationを集め、母集団のラベル頻度を推定してKL/JS divergence、total variation、entropy等で予測分布と比較）は異なる評価対象である。Baanらは単一予測分布が二つを表現することに限界があるとし、分離された表現を推奨する。",
       "evidence_refs": [
-        "E0003"
+        "E0003",
+        "E0055"
+      ],
+      "qualifiers": [
+        "元論文は一般NLPに関するposition paper。annotationの分布は特定本人の潜在意図分布と同一ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0003",
-      "statement": "経験頻度のplug-in entropyは有限標本で偏り、候補数に対して標本数が少ない場合に推定困難が生じる。",
+      "statement": "経験頻度のplug-in entropyは有限標本で偏り、候補数が標本数に比べて大きい場合や未観測候補がある場合は推定困難。複数annotationによる参照分布の推定にも有限標本の問題が存在する。",
       "evidence_refs": [
-        "E0004"
+        "E0004",
+        "E0055"
       ]
     },
     {
@@ -73,16 +78,19 @@
     },
     {
       "knowledge_unit_id": "K0008",
-      "statement": "クリックパターン分布、トピック分布、検索結果・セッション特徴を使う代替的なクエリ曖昧性判定法が提案され、条件付き改善が報告されている。",
+      "statement": "クリックパターンやトピック分布を用いたクエリ曖昧性判定は、文書クリック単位のentropyとは異なる情報を提供するが、改善は条件依存。Duanらの合成クエリiでは重複patternにより3種類の行動を識別できなかった。2006年5月MSNログ5,000クエリの前後半の相関はclick 0.81、pattern 0.68、average 0.54で、識別能力と時間安定性にはtrade-offがある。Wang & Agichteinと同一の人手150件を二値分類に使用し、clk-ent精度0.77、pattern追加0.81、average追加0.78、双方0.79を報告したが曖昧クラスの再現率は最大0.21。独立な外部再現ではない。Songらは検索結果とログを併用し、Yanoらはトピック分布を用いた改善を報告する。",
       "evidence_refs": [
         "E0022",
         "E0023",
         "E0024",
         "E0025",
-        "E0026"
+        "E0026",
+        "E0047",
+        "E0048",
+        "E0049"
       ],
       "qualifiers": [
-        "Song・Yanoの根拠は公開抄録に限る。検索者本人の事後確率を直接検証した結果ではない。"
+        "Song・Yanoは公開抄録に限る。クリックからの集団proxyで、本人の事後確率を直接検証した結果ではない。"
       ]
     },
     {
@@ -98,12 +106,15 @@
     },
     {
       "knowledge_unit_id": "K0010",
-      "statement": "確信度校正は予測確信度に対する正解率の一致を意味し、ECEはビンごとの乖離の加重平均。temperature scalingで予測クラスを変えずに調整できるが、IID校正性能は分布シフト後の性能を保証しない。",
+      "statement": "top-confidence calibrationは最上位クラスの確信度と条件付き予測正解率の一致。ECEは各ビンにおける経験正解率と平均確信度の絶対差を該当標本頻度で重み付けする0–1の指標で、ビン数・境界に依存する。temperature scalingは正の温度でlogitを割りsoftmaxを計算する後処理で、argmaxを変えずに確信度を調整する。確率生成と事後校正は別過程であり、IIDでの良好な校正はシフト下の良好な校正を保証しない。",
       "evidence_refs": [
         "E0031",
         "E0032",
         "E0033",
         "E0034"
+      ],
+      "qualifiers": [
+        "GuoのECEはtop-confidence評価でありクラス別・全ベクトル校正の保証ではない。"
       ]
     },
     {
@@ -115,18 +126,20 @@
     },
     {
       "knowledge_unit_id": "K0012",
-      "statement": "二階の確率分布による条件付きentropy・相互情報量の分解やproper scoring ruleによる一般化が研究されている。一方、entropy・MIによる一般的なaleatoric/epistemic分解には理論上の異論がある。",
+      "statement": "Bayesian agentの二階確率分布からの予測entropy・期待条件付きentropy・MIによる分解に対して、理論的な異論がある。Hofmanらは、proper scoring ruleに由来するHℓ（真の分布報告時の期待損失）とDℓ（別分布報告時の超過損失）を用い、二階分布ではAU=E[Hℓ]、EU=二つの独立分布抽出間の期待Dℓを提案する。Levi agentは二階重みを持たず一次確率分布の集合Cを保持し、AUの下・上限をC上のHℓのinf/sup、EUをC内の最大Dℓとする。log lossでは期待または上下限entropyとKL、Brierでは二乗距離の形になる。",
       "evidence_refs": [
         "E0035",
-        "E0036"
+        "E0036",
+        "E0050",
+        "E0051"
       ],
       "qualifiers": [
-        "Wimmerは公開抄録に限る。Hofmanはプレプリント。"
+        "Wimmerは公開抄録のみ。Hofmanは一般分類のプレプリント、実証は今後の課題。credal setはラベル集合ではない。"
       ]
     },
     {
       "knowledge_unit_id": "K0013",
-      "statement": "定義済み150意図の発話分類で高精度でも領域外検出は困難である。CLINC FullにおけるMC dropoutベース改良はMSP・entropyのOOD F1を改善したが、分類タスクでの検証である。",
+      "statement": "定義済み150意図で高分類精度でもOOS/OOD検出は困難。WuらはMC dropoutにより複数予測を得る近似を使って最大softmax確率又はentropyでOODを判定し、CLINC FullのBERTでOOD F1を改善した。生成された確率をconfidenceまたはentropyで判定する方式で、未知意図そのものの確率と同一ではない。",
       "evidence_refs": [
         "E0027",
         "E0028",
@@ -136,14 +149,17 @@
     },
     {
       "knowledge_unit_id": "K0014",
-      "statement": "split conformal predictionは交換可能性下の周辺coverageを制御する候補集合を返す。CICCは集合の複数候補を確認質問に用い、IND設定では非拒否例でcoverage 0.91、単一候補割合0.25、平均候補サイズ3.46を報告し、全例の0.11を曖昧として拒否した。",
+      "statement": "split conformal predictionは交換可能性下で周辺coverageを制御する候補集合を生成する。CICCのINDはオランダ語銀行領域約2万件・61意図で、Table 2のINDは非拒否例でCov 0.91（設定0.90）、Single 0.25、CQ size 3.46、全例に対するAmb 0.11。本文Eqs. (8)–(10)では非拒否例mでCov、Single、CQ sizeを定義しEq. (7)は全例nを分母とする。原著でAmbの真のラベルはなく、Algorithm 1の拒否条件はサイズ>th、Eq. (7)はサイズ≥thで境界が一致しない。marginal CPの集合サイズが個別入力hardnessを反映しない可能性が明記され、adaptive法の評価も混合。専用OOS variantはOOS校正例で設定を最適化しC150-OOS F1 0.07→0.91、B77-OOS 0.76→0.90だが通常の対話では質問数・サイズが増える可能性がある。",
       "evidence_refs": [
         "E0044",
         "E0045",
-        "E0046"
+        "E0046",
+        "E0052",
+        "E0053",
+        "E0054"
       ],
       "qualifiers": [
-        "周辺coverageの定理と、非拒否例で報告した経験coverageを区別する。個別例や拒否後の条件付きcoverageの保証ではない。"
+        "理論の周辺coverageを非拒否例・個別例の保証とはしない。CQ sizeは本文上の定義と表の報告値として扱い、実装上の集計条件は独立再現していない。集合サイズは提示候補数であり、真の曖昧性の妥当な尺度かは未確立。"
       ]
     },
     {
@@ -199,7 +215,7 @@
         "K0007",
         "K0008"
       ],
-      "description": "クリック多様性を用いる方法について、提示やタスクに依存する測定限界と改善の条件を示す。"
+      "description": "クリック多様性を用いる方法について、提示・タスク依存、pattern重複時の失敗、時間安定性の差、共有検証データと改善の条件を区別する。"
     },
     {
       "relation_id": "R0004",
@@ -214,11 +230,12 @@
       "relation_id": "R0005",
       "relation_type": "qualification",
       "knowledge_unit_refs": [
+        "K0002",
         "K0009",
         "K0010",
         "K0011"
       ],
-      "description": "確信度を用いる不確実性指標と確率予測の評価は異なる。"
+      "description": "個別の確率ベクトルの不確実性指標、top-confidence calibration、複数annotation分布との適合性、proper scoringによる確率予測の評価は別概念。"
     },
     {
       "relation_id": "R0006",
@@ -236,7 +253,7 @@
         "K0013",
         "K0014"
       ],
-      "description": "閉集合外の検出と候補集合の保証は相補的な問題。"
+      "description": "候補集合の周辺coverage・サイズとOOD検出は別問題。専用OOD校正なしの通常CICCのOOS性能には限界。"
     },
     {
       "relation_id": "R0008",
@@ -252,7 +269,7 @@
   "uncertainties": [
     {
       "uncertainty_id": "U0001",
-      "description": "同一ユーザの真意図・複数意図をどの粒度で取得するか、本人申告の安定性も未確定。",
+      "description": "本人の意図・複数同時意図の参照ラベルの粒度・時間安定性、および複数annotationの標本設計と本人意図の識別は未確定。",
       "knowledge_unit_refs": [
         "K0002",
         "K0004",
@@ -262,7 +279,7 @@
     },
     {
       "uncertainty_id": "U0002",
-      "description": "検索サービス・言語・頻度の異なる領域における推定及び校正の一般化が未確定。",
+      "description": "ログの時間区分・検索サービス・言語・頻度の異なる領域での一般化が未確定。Duanらの評価はWangらのラベルデータを共有し、独立再現ではない。",
       "knowledge_unit_refs": [
         "K0003",
         "K0007",
@@ -280,7 +297,7 @@
     },
     {
       "uncertainty_id": "U0004",
-      "description": "開集合・複数意図での個別例保証と実対話での集合サイズ・停止方策は十分検証されていない。",
+      "description": "未知意図・複数同時意図での個別保証、集合サイズが個人残存不確実性を表すという妥当性、CICCの境界条件とCQ集計再現、実対話での停止方策は検証不足。",
       "knowledge_unit_refs": [
         "K0013",
         "K0014",
