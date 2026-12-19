@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 2,
+  "layer": "20_synthesis",
+  "review_kind": "10_evidence_to_20_synthesis",
+  "target_blob_sha": "a4568f8281d03a5d1d69ad682a0de0498a269cb6",
+  "assessment": "Review 000001 F001–F005のevidence-to-knowledge transitionを再確認。K0008はE0047–E0049の重複pattern反例・時間安定性・比較精度と低再現率・共有評価データを保持し、独立再現とみなさない（F001解消）。K0010はE0031のビン絶対差・頻度重み・範囲・top confidence / binning条件を保持する（F002解消）。K0012はE0050–E0051に基づく二階確率とLevi agentのcredal set・proper-score型AU/EUを分離し、検索意図への外的妥当性を未確立とする（F003解消）。K0014はE0044/E0052–E0054のIND母集団、非拒否分母、曖昧性ラベル不在、周辺被覆と個別難度の差、専用OOS校正条件を維持する（F004解消）。K0002/K0003はE0003/E0055等に即して本人の単一意図・人間集団のラベル選択頻度・複数同時意図を区別し、参照分布推定、分布比較と母集団・標本誤差制約を保持する（F005解消）。全17 knowledge unitは尺度の数学的性質・代理指標・校正・分解・集合・意思決定を対象範囲に沿って構成する。新たな主要な根拠の脱落や過剰な一般化は認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 2,
+  "layer": "30_analysis",
+  "review_kind": "20_synthesis_plus_00_context_to_30_analysis",
+  "target_blob_sha": "76b246f480fdd260291737fbc2edc67d889a6af7",
+  "assessment": "前回F001–F005の修正はK0008/K0010/K0012/K0014/K0002–K0003からWorking Answer §1–4/J0002/J0004–J0006へ反映済み。F006: §1でpとPを区別し、非確率スコアの順位と数値marginを§2で反例付きで区別、§4/J0008で校正要求を確率解釈に限定したため解消。F007: §5/J0007は停止後のterminal action集合Aと質問方策Q、net EVSIの最大正値と停止、固定意図・損失・A、log lossでの真の条件付き分布報告条件を区別し、動的方策は未検証とするため解消。F005のA/B/C別評価も単一真値のproper score、複数annotationの参照分布比較、同時意図の包含・組合せ集合評価とそれぞれの適用限界に分離された。前回7件はすべて解消し、普遍的な単一尺度を採用せず測定対象・不確実性指標・予測妥当性・意思決定を分ける主結論は引き続き支持される。独立再評価の結果、§2のleast confidenceとBayes条件付き誤選択確率の一致条件の記述に、必要条件を過度に強く限定する局所的な新規Findingが1件ある。",
+  "findings": [
+    {
+      "severity": "Minor",
+      "target": "30_analysis Working Answer §2「Least confidence U = 1 − maxᵢ pᵢ」（Bayes条件付き誤選択確率との一致条件）",
+      "evidence": [
+        "00_context assumptions[1–2]は確率・スコアの意味、予測正誤・校正・期待損失の区別を要求する。K0009とWorking Answer §1で有限排他的候補上の予測分布pと真の条件付き分布Pを区別している。",
+        "Working Answer §2は『pが真の条件付き分布に等しく、最大確率候補を選ぶ一律誤分類損失の場合に限り、個別入力条件下でBayes誤選択確率に一致する』と記述する。0–1損失でのBayes条件付きリスクはR*(x)=1−maxᵢ P_i(x)、least confidenceはU(x)=1−maxᵢ p_i(x)であり、数値の一致の必要十分条件はmaxᵢ p_i(x)=maxᵢ P_i(x)であってp=Pではない。",
+        "反例：P=(0.60,0.30,0.10)、p=(0.60,0.25,0.15)ではp≠Pだがargmaxはともに第1候補、U=R*=0.40で、選択した候補の真の条件付き誤選択確率も0.40。従ってp=Pは十分条件（Bayes actionも選択する場合）だが必要条件ではない。なおtop-confidence calibrationだけでは入力ごとの一致を保証しないとの記述は正しい。"
+      ],
+      "impact": "保証の十分条件と数値一致の必要条件を混同し、分布全体に誤差があっても最大確率および意思決定が正しい場合を誤って除外する。least confidenceの測定対象と全分布推定品質を分離するという主結論自体は維持でき、局所的なqualificationの修正で足りる。",
+      "repair_direction": {
+        "mode": "same_investigation",
+        "affected_layer": "30_analysis",
+        "instruction": "§2の『場合に限り』を、p=Pなら一致するという十分条件の記述へ修正する。0–1損失では数値としてU=R*である条件はmax p=max Pであり、モデルが実際に選ぶẑの誤選択確率は1−P(ẑ|x)、Bayes actionにはẑ∈argmax Pが必要と明示して両者を区別する。top-confidenceの集団的校正だけでは個別入力の真の条件付き確率やBayes最適性を保証しないとの限定は維持する。上流の10/20の修正は不要。"
+      },
+      "finding_id": "F001"
+    }
+  ],
+  "verdict": "FINDINGS"
+}

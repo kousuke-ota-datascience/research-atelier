@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "report_type": "semantic_review_layer",
+  "investigation_id": "INV-000061",
+  "review_seq": 2,
+  "layer": "00_context",
+  "review_kind": "context_semantic_validity",
+  "target_blob_sha": "e36ce8b1f8942f38a30dc88209b00118436eee41",
+  "assessment": "修正後のfrozen ContextはReview 000001とbyte-identical（e36ce8b1f8…）。RQ-000059の質問「情報探索システムによる利用者の検索意図の推定に伴う不確実性は、どのような尺度によって定量評価できるか？」にMethodologicalが適合する。scope・include/exclude・assumptionsは測定対象の操作化、代理指標と本人意図の分離、尺度の定義、校正・妥当性、意思決定への接続およびEvidence gapを整合的に要求する。非排他・未知意図を無理に単一閉集合へ閉じず、固定した候補意味・時点・比較条件を要求するため、semantic context defectは認めない。",
+  "findings": [],
+  "verdict": "PASS"
+}
