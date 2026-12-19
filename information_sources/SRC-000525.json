@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000525",
+  "notion_url": "https://app.notion.com/p/43be5855be398162acb6dcfd80fff926",
+  "title": "Click Patterns: An Empirical Representation of Complex Query Intents",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CIKM",
+  "authors": "Huizhong Duan; Emre Kıcıman; ChengXiang Zhai",
+  "year": 2012,
+  "url": "https://timan.cs.illinois.edu/czhai/pub/cikm12-click-pattern.pdf",
+  "doi": "10.1145/2396761.2398400",
+  "reliability_note": "原著本文。クリックで近似された意図。"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000534",
+  "notion_url": "https://app.notion.com/p/43be5855be3981b8aebade2746e517bc",
+  "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of the American Statistical Association",
+  "authors": "Tilmann Gneiting; Adrian E. Raftery",
+  "year": 2007,
+  "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf",
+  "doi": "10.1198/016214506000001437",
+  "reliability_note": "原著理論論文。予測分布の評価。"
+}

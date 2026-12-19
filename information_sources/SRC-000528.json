@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000528",
+  "notion_url": "https://app.notion.com/p/43be5855be3981789d38f678d002c424",
+  "title": "Distribution Calibration for Out-of-Domain Detection with Bayesian Approximation",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "COLING",
+  "authors": "Yanan Wu; Zhiyuan Zeng; Keqing He; Yutao Mou; Pei Wang; Weiran Xu",
+  "year": 2022,
+  "url": "https://aclanthology.org/2022.coling-1.50/",
+  "doi": null,
+  "reliability_note": "原著本文。タスク指向意図分類でのOOD検出。"
+}

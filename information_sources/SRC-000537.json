@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000537",
+  "notion_url": "https://app.notion.com/p/43be5855be3981efb596c3b1f0d682ef",
+  "title": "CLARINET: Augmenting Language Models to Ask Clarification Questions for Retrieval",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Yizhou Chi; Jessy Lin; Kevin Lin; Dan Klein",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2405.15784",
+  "doi": "10.48550/arXiv.2405.15784",
+  "reliability_note": "プレプリント本文。書籍検索、模擬対話。"
+}

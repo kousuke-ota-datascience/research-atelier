@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000532",
+  "notion_url": "https://app.notion.com/p/43be5855be39813b9f12c5f0e7375001",
+  "title": "Quantifying aleatoric and epistemic uncertainty in machine learning: Are conditional entropy and mutual information appropriate measures?",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "UAI / PMLR",
+  "authors": "Lisa Wimmer; Yusuf Sale; Paul Hofman; Bernd Bischl; Eyke Hüllermeier",
+  "year": 2023,
+  "url": "https://proceedings.mlr.press/v216/wimmer23a.html",
+  "doi": null,
+  "reliability_note": "原著の出版社公開抄録。本文未確認。"
+}

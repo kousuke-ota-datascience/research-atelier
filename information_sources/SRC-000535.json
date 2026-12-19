@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000535",
+  "notion_url": "https://app.notion.com/p/43be5855be398161b087d1e32cbdd44b",
+  "title": "Active Learning Literature Survey",
+  "source_type": "Report",
+  "journal_or_publisher": "University of Wisconsin–Madison, TR1648",
+  "authors": "Burr Settles",
+  "year": 2009,
+  "url": "https://research.cs.wisc.edu/techreports/2009/TR1648.pdf",
+  "doi": null,
+  "reliability_note": "技術報告のレビュー。能動学習の尺度、検索に直接適用した検証ではない。"
+}

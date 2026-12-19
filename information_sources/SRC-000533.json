@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000533",
+  "notion_url": "https://app.notion.com/p/43be5855be3981f2af4bc841d2fe4c2d",
+  "title": "Quantifying Aleatoric and Epistemic Uncertainty with Proper Scoring Rules",
+  "source_type": "Preprint",
+  "journal_or_publisher": "arXiv",
+  "authors": "Paul Hofman; Yusuf Sale; Eyke Hüllermeier",
+  "year": 2024,
+  "url": "https://arxiv.org/abs/2404.12215",
+  "doi": null,
+  "reliability_note": "プレプリント本文。一般理論、直接のIR検証なし。"
+}

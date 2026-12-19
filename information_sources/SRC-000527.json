@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000527",
+  "notion_url": "https://app.notion.com/p/43be5855be3981658be8d65227af7556",
+  "title": "Quantifying Query Ambiguity with Topic Distributions",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "CIKM",
+  "authors": "Yuki Yano; Yukihiro Tagami; Akira Tajima",
+  "year": 2016,
+  "url": "https://research.lycorp.co.jp/jp/publications/185",
+  "doi": "10.1145/2983323.2983863",
+  "reliability_note": "著者所属機関の公開抄録のみ。効果量未確認。"
+}

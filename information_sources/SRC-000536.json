@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000536",
+  "notion_url": "https://app.notion.com/p/43be5855be3981a9860dc0b9306cac98",
+  "title": "Evaluating the relative contribution of data sources in a Bayesian analysis with the application of estimating the size of hard to reach populations",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Statistical Communications in Infectious Diseases",
+  "authors": "Jacob Parsons; Xiaoyue Niu; Le Bao",
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8409486/",
+  "doi": "10.1515/scid-2019-0020",
+  "reliability_note": "原著本文。統計的意思決定の情報価値理論。"
+}

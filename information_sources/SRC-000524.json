@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000524",
+  "notion_url": "https://app.notion.com/p/43be5855be398155b646c1b531b5b343",
+  "title": "Query Ambiguity Revisited: Clickthrough Measures for Distinguishing Informational and Ambiguous Queries",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NAACL-HLT",
+  "authors": "Yu Wang; Eugene Agichtein",
+  "year": 2010,
+  "url": "https://aclanthology.org/N10-1055/",
+  "doi": null,
+  "reliability_note": "原著本文。MSNログ・手動ラベルによる限定的検証。"
+}

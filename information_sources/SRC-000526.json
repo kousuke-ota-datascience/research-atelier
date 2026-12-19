@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000526",
+  "notion_url": "https://app.notion.com/p/43be5855be39810f9165f9b71f3a6475",
+  "title": "Learning Query Ambiguity Models by Using Search Logs",
+  "source_type": "Journal Article",
+  "journal_or_publisher": "Journal of Computer Science and Technology",
+  "authors": "Ruihua Song; Zhicheng Dou; Hsiao-Wuen Hon; Yong Yu",
+  "year": 2010,
+  "url": "https://jcst.ict.ac.cn/article/doi/10.1007/s11390-010-1056-9",
+  "doi": "10.1007/s11390-010-1056-9",
+  "reliability_note": "出版社公開抄録のみ。実験詳細は未確認。"
+}

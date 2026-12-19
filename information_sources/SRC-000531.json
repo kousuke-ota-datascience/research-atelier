@@ -1,0 +1,14 @@
+{
+  "schema_version": "2.0.0",
+  "artifact_type": "information_source",
+  "source_id": "SRC-000531",
+  "notion_url": "https://app.notion.com/p/43be5855be39815c8c88de98b19b936b",
+  "title": "Can you trust your model's uncertainty? Evaluating predictive uncertainty under dataset shift",
+  "source_type": "Conference Paper",
+  "journal_or_publisher": "NeurIPS",
+  "authors": "Yaniv Ovadia et al.",
+  "year": 2019,
+  "url": "https://proceedings.neurips.cc/paper/2019/hash/8558cb408c1d76621371888657d2eb1d-Abstract.html",
+  "doi": null,
+  "reliability_note": "原著本文。汎用分類のデータシフト検証。"
+}
